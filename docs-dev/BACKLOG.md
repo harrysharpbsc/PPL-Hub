@@ -4,7 +4,6 @@ These are ideas and unfinished work, kept so they are not lost between sessions.
 
 ## Waiting for Harry
 - **Aircraft type in the Ground taxi request and the Circuits line-up call.** Both calls still require it, although DECISIONS.md says type does not belong in taxi or line-up calls. Should it be dropped? (Raised by Claude, from CLAUDE.md.)
-- **Review the new `docs-dev/` notes** on branch `claude/amazing-franklin-j6aqv4` before they go to `main`. (2026-11-30)
 
 ## Content
 - **Topics from Harry's own notes exist only for Air Law** (16 of its 19 topics). The other eight subjects have only CAA-guidance topics, so most of the content will come from new scans or notes:

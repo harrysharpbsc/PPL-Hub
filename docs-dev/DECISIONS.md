@@ -74,4 +74,4 @@ Dates come from the commit log. A decision without a date was made before the hi
 - **Harry.** Pushing to `main` is shipping. Changes he hasn't approved go on a branch. A new or changed diagram always goes through a review page on a branch first.
 - **Harry.** Monetisation is shelved until the notes are finished.
 - **Harry.** The older claude.ai artifact "PPL(A) Revision" must not be overwritten. The claude.ai artifact of this hub has been replaced by the Pages site.
-- **2026-11-30 · Pending.** Development notes live in `docs-dev/`: this file, `SESSION_LOG.md`, `CODEMAP.md`, `GUIDELINES.md`, `TESTING.md` and `BACKLOG.md`. They are waiting for Harry's review on branch `claude/amazing-franklin-j6aqv4`.
+- **2026-11-30 · Harry.** Development notes live in `docs-dev/`: this file, `SESSION_LOG.md`, `CODEMAP.md`, `GUIDELINES.md`, `TESTING.md` and `BACKLOG.md`. Each session reads and updates them, as `CLAUDE.md` says.

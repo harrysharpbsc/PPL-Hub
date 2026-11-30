@@ -15,7 +15,7 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - the "Plotted route" design
   - Drive sync
   - Piper/Kokoro voices and Moonshine speech recognition
-- **On a branch, waiting for review:** `claude/amazing-franklin-j6aqv4`, the `docs-dev/` notes (see below).
+- **On a branch, waiting for review:** nothing.
 - **Blocked:** nothing.
 - **Next likely work:** new scans for the other subjects (`ppl-scans`). See `BACKLOG.md`.
 
@@ -26,9 +26,8 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - Added `docs-dev/` with `SESSION_LOG`, `DECISIONS`, `CODEMAP`, `GUIDELINES`, `TESTING` and `BACKLOG`, plus `tests/t_codemap.py` (checks the code map lists every file).
   - Slimmed `CLAUDE.md` to point at these files.
   - Updated `README.md`.
-- **Left:** Harry to review, then merge to `main`.
+- **Left:** nothing. Harry approved, and it was merged to `main` the same day.
 - **Questions:**
-  - Is the split between `CLAUDE.md` and `docs-dev/` right?
   - Should the aircraft type be dropped from the taxi and line-up calls?
 
 ### Before this log (summary of the git history)
