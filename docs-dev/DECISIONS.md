@@ -1,0 +1,77 @@
+# Decisions
+
+These are product and design decisions, each with its date and reason, so a later session does not undo them. Add new decisions at the top of their section.
+
+Each decision is tagged by who made it:
+- **Harry**: Harry decided it himself.
+- **Default**: Claude chose it and Harry has not objected. Ask before changing it.
+- **Pending**: still open.
+
+Dates come from the commit log. A decision without a date was made before the history was clear enough to tell.
+
+## Radio calls (CAP 413)
+- **Harry.** On first contact the full callsign is required. Once the station has used the abbreviated callsign, the pilot may use it too. After first contact the station name is optional.
+- **Harry.** A circuit call is callsign + position + intention. The runway is optional. A position report does not include QFE.
+- **Harry.** An overhead join needs "overhead" and "deadside descending", in either order.
+- **Harry.** The aircraft type goes in:
+  - the details call to a new unit
+  - transit and joining requests
+  - emergencies
+
+  It does not go in taxi, line-up or circuit calls.
+- **Pending.** Two calls still require the aircraft type: the Ground taxi request and the Circuits line-up call. Harry hasn't yet asked to change this. See `BACKLOG.md`.
+
+## Voices and speech
+- **Harry.** ATC voices are natural UK voices only, varied per station.
+  - Default: Piper VCTK (about 95 MB, downloaded once).
+  - Optional: Kokoro ("Richer").
+  - Fallback: the tablet's en-GB voice.
+- **Default.** Speech recognition runs Moonshine base on the device and records the whole call. The call ends after the quiet time (`FS.hold`) or when Done is pressed. If that is unavailable, Chrome's recogniser is used.
+- **Harry.** Every flight ends with a transcript of every radio exchange, for feedback.
+
+## Content
+- **2026-11-26 · Harry.** The pressure rule of thumb is **30 ft per hPa** everywhere, with "(27 ft more precisely)" in brackets where it helps. Calculations use 30.
+- **2026-11-28 · Default.** Content is stored as one JSON file per topic and checked by a lint on every build. A known wrong fact is added to `errata.json` so the lint catches it if it comes back. `lint_baseline.json` is now empty, so the content has no old lint debt.
+- **2026-11-28 · Harry.** Every card and question has a `ref`. After each answer the app shows "From your note NN: ... / Show the note".
+- **2026-11-06 · Harry.** A subject page lists topics from his notes first, in note-number order ("Your notes"). The CAA-guidance topics come after.
+- **Harry.** Randomised scenarios stay inside their original lab, not in separate "random" entries.
+- **Harry.** Quiz questions are written in the style of his textbooks' practice questions, but never copied word for word, because the repo is public.
+
+## Design
+- **2026-11-26 · Harry.** The app design is "Plotted route":
+  - chart-paper greys, logo navy, airspace-blue accent
+  - route magenta only for Today's route and the 75% pass mark
+  - Barlow Semi Condensed headings with Barlow body text
+  - Mock-up: `mockups/route/`.
+- **2026-11-27 · Harry.** Diagrams use style B:
+  - plain card, nothing overlapping
+  - labels 11 px or more
+  - aircraft facing the way they travel
+  - puffy grey clouds
+  - the circuit drawn like the overhead join
+
+  Every diagram was converted to style B by 2026-11-27. How to draw one: the `ppl-diagram` skill.
+- **Harry.** Spacing between buttons and tiles is generous (8 px or more), and nothing may overflow its card. A decision that is not a radio call uses option tiles, not the speech box.
+- **Harry.** The app's branding uses no real aircraft brands.
+- **Harry.** The logo is a GA aircraft in plan view: cream on navy `#16284A`, with a cobalt windscreen.
+
+## Practice and progress
+- **Harry.** Mock exams use numbered question tiles. "Show right or wrong" (as I go / at the end) is a setting on the Practice page.
+- **Default.** Progress is stored in browser storage per site. Progress → Save backup file / Restore from file. A restore *merges* progress and *replaces* settings.
+- **Default.** Progress is keyed on topic name + question text. Renaming a topic, rewording a question or reordering sections resets progress, so warn Harry before doing any of these.
+
+## Sync between devices
+- **Harry.** Sync uses a Google Drive `appDataFolder` file, `ppl-hub-sync.json`, through the Google Identity Services token flow. There is no backend, so a token lasts 1 hour; "Tap to sync" reconnects.
+  - Only progress (`ppl-hub-v1`) syncs. Device settings don't.
+  - The merge is three-way, against the last synced copy:
+    - counters add
+    - histories are combined
+    - for a card, the version with the most reviews wins
+    - deletions carry over
+  - `SYNC_CID` is the OAuth web client ID in Harry's Google Cloud project "PPL Study Hub". The project is in Testing mode, with origin `https://harrysharpbsc.github.io` and Harry as the test user. Test: `t_sync.py`.
+
+## Process
+- **Harry.** Pushing to `main` is shipping. Changes he hasn't approved go on a branch. A new or changed diagram always goes through a review page on a branch first.
+- **Harry.** Monetisation is shelved until the notes are finished.
+- **Harry.** The older claude.ai artifact "PPL(A) Revision" must not be overwritten. The claude.ai artifact of this hub has been replaced by the Pages site.
+- **2026-11-30 · Pending.** Development notes live in `docs-dev/`: this file, `SESSION_LOG.md`, `CODEMAP.md`, `GUIDELINES.md`, `TESTING.md` and `BACKLOG.md`. They are waiting for Harry's review on branch `claude/amazing-franklin-j6aqv4`.

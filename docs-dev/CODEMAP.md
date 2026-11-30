@@ -1,0 +1,181 @@
+# Code map
+
+This is where things live in the code. Update it when you add, rename or remove a file in `src/` or `tests/`; `tests/t_codemap.py` fails if a file is missing from this page.
+
+## Build pipeline
+`src/build.py` builds the app in this order:
+1. **Shell.** Reads `hub.html`.
+2. **Content.** Loads `content/**/*.json` via `content.py`. `content.gate()` fails the build on new lint errors.
+3. **Data.** Puts `data.js` + the generated `NOTES`/`SUM`/`MN` + `radio.js` at the `/*DATA*/` marker.
+4. **Labs.** Puts every `labs*.js`, in sorted filename order, at `/*LABS*/`. `labs50data.js` is compressed first by `packdata.py`.
+5. **Output.**
+   - `hub_built.html` (unminified, then minified by `mini.js`: terser + csso)
+   - `hub_download.html` (single file to download)
+   - `hub_test.html` (exposes `window.__T`)
+   - `../docs/index.html` (the Pages site, with the service worker registered)
+
+Because labs load in filename order, a file can only use globals from files before it. For example, `labs80b.js` comes before `labs84*.js`, which come before `labs85sky.js` and then `labs86al.js`.
+
+## src/
+| File | What it holds |
+|---|---|
+| `hub.html` | The shell: all CSS (light/dark tokens on `:root`) and the core app in one IIFE. See "Core app" below. |
+| `data.js` | `SUBJECTS` (the nine subject names). |
+| `radio.js` | `RB`: radio phraseology data (facts, read-backs, numbers, spelling). |
+| `content.py` | Loads, checks and lints `content/`. Writes `NOTES`/`SUM`/`MN`. `load()`, `gate()`, `to_js()`. |
+| `content/` | One JSON per topic, `<NN-subject>/<seq>-<slug>.json`. Format: `content/README.md`. Also `errata.json` (known wrong facts) and `lint_baseline.json` (old lint debt, now empty). |
+| `build.py` | The build (see above). |
+| `mini.js` | Minifier (terser + csso), run by `build.py`. |
+| `packdata.py` | Packs the airspace coordinates in `labs50data.js`. |
+| `labs1.js` | Lab framework: `addLab`, `startLab`, `labOn`, `RND`/`LABS`/`LABLIST`/`QGEN`. Flight framework `flightLab`. Voice marking (`vnorm`, `vGradeBuild`, `vGradeMcq`). Flight settings `FS` (localStorage `ppl-fs`). Map/chart drawing (`mapBase`, `chartPaper`, `airShape`). Labs `xc`, `circ` (their scenarios come from `labs62.js`) and `inf`. |
+| `labs2.js` | Visual quiz engine `quizLab`. Labs `row`, `chart`, `alt`, `inst`, `wind`. |
+| `labs3.js` | Weight and balance (`wb`), load factor (`ls`), branching scenarios (`scen`), weather go/no-go (`goNo`), emergency checklist order (`chk`). |
+| `labs4.js` | Matching game (`match`), sorting drill (`sort`), diagram labelling (`diag`), daily challenge (`daily`). |
+| `labs50data.js` | UK airspace `UKA` (YAIXM, CC0), coastline and chart layer (Natural Earth). |
+| `labs51.js` | UK airspace map (`ukmap`) and quiz (`ukquiz`). |
+| `labs60.js` | Circuit joining (`join`), Class D arrival/departure (`ctlarr`, `ctldep`). |
+| `labs61.js` | Aerodrome signs, markings and lights (`signs`), diversion drill (`divert`). |
+| `labs62.js` | Random scenario generators for the fly-and-talk flights, stored in `RND` (`RND.xc`, `RND.circ`, ...). Also `makeXC`, call signs, frequencies, squawks. |
+| `labs63kb.js` | Kneeboard `KB` (`kb*` functions; localStorage `ppl-kb`). |
+| `labs64tts.js` | ATC voices `NTTS`: Piper VCTK (default) or Kokoro. Runs in a blob worker; models are cached in IndexedDB `ppl-tts`. |
+| `labs65asr.js` | Speech recognition `ASR`: Moonshine base on the device, with Chrome's recogniser as a fallback. |
+| `labs66art.js` | Chicago Convention articles (`articles`). |
+| `labs70.js` | One-page cheat sheets (`KEYS`, `vSheet`). |
+| `labs80.js` | Older shared diagram helpers: `dz*` functions, `dzPie`, `ACPATH`. |
+| `labs80b.js` | Style B diagram library: `dbFig`, `dbT`, `dbL`, `dbAR`, `dbPlane`, `dbSide`, `dbArc`, `dbSector`, `dbCloud`, `dbMist`. |
+| `labs84ad.js` | Aerodromes diagrams. |
+| `labs84air.js` | Rules of the Air diagrams. |
+| `labs84alt.js` | Altimeter Setting Procedures diagrams. |
+| `labs84as.js` | Airspace and ATS diagrams. |
+| `labs84law.js` | Aviation Law and Operations of Aircraft diagrams. |
+| `labs84ss.js` | Safety Sense topic diagrams (including the UK VMC figure). |
+| `labs85sky.js` | Skyway Code diagrams. |
+| `labs86al.js` | Air Law chapters 08–16 diagrams. Reuses earlier figures by title. |
+
+Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figure]`.
+
+## Core app (`src/hub.html`)
+- **Views:**
+  - `vToday`, `vSubjects`, `vSubject`, `vTopic`, `vRead`, `vPractice`, `vRadio`, `vProgress`, `vMock`, `vCalc`, `vSession`
+  - `render()` draws the current view; `go()` navigates.
+- **Study and spacing:** `isDue`, `nextBox`, `ivl`, `buildReview`, `streak`, `readiness`, `heatmap`, `weekStats`.
+- **Quiz and mock:**
+  - `mkQ`, `startQuiz`, `topicQuiz`, `mistakeQuiz`, `logQuiz`
+  - `startMock`, `finishMock`, `recordMock`, `mockGrid`
+  - `refLine` (the "From your note 03" line), `secFigs` (diagrams in sections)
+- **Radio drills and weather:**
+  - `startRadio`, `startRq`, `startRb`, `mk*` generators
+  - METAR/TAF: `mkMetar*`, `mkTaf*`
+- **Sync:** the `sy*` functions (`syMerge`, `syncNow`, `syAuth`, `syFetch`, `syWrite`) and `SYNC_CID`.
+- **Backup:** `backupSave`, `backupLoad`.
+- **Theme:** `curTheme`, `setTheme`.
+
+## Storage keys
+| Key | Kind | What |
+|---|---|---|
+| `ppl-hub-v1` | localStorage | All progress. This is the only key that syncs. |
+| `pplsync-*` | localStorage | Sync state, including `pplsync-base` (the last synced copy). |
+| `ppl-hub-sync-part` | Drive | Sync file part. |
+| `ppl-hub-backup-*` | file name | Backup file name. |
+| `ppl-hub-theme` | localStorage | Light/dark. |
+| `ppl-fs` | localStorage | Flight settings `FS`. |
+| `ppl-voice`, `ppl-voice-kb` | localStorage | Voice settings. |
+| `ppl-kb` | localStorage | Kneeboard. |
+| `ppl-tts` | IndexedDB | Cached voice models. |
+
+## Lab ids
+| Id | Lab |
+|---|---|
+| `alt` | Altimeter lab |
+| `articles` | Chicago Convention articles |
+| `chart` | Chart and airspace reading |
+| `chk` | Emergency checklist order |
+| `circ` | Circuit and radio calls |
+| `ctlarr` | Class D arrival radio |
+| `ctldep` | Class D departure radio |
+| `daily` | Daily challenge |
+| `diag` | Diagram labelling |
+| `divert` | Diversion and 1-in-60 drill |
+| `goNo` | Weather go or no-go |
+| `inf` | Airspace infringement trainer |
+| `inst` | Instrument failures |
+| `join` | Circuit joining |
+| `ls` | Load factor and stall speed |
+| `match` | Matching game |
+| `row` | Right of way and collision avoidance |
+| `scen` | Branching scenarios |
+| `signs` | Aerodrome signs, markings and lights |
+| `sort` | Sorting drill |
+| `ukmap` | UK airspace map |
+| `ukquiz` | UK airspace quiz |
+| `wb` | Weight and balance loader |
+| `wind` | Wind triangle planner |
+| `xc` | Cross-country radio flight |
+
+## Other folders
+- **`docs/`:** the published site.
+  - `index.html` is generated. Don't edit it.
+  - Also here: `sw.js` (network-first offline cache), `manifest.webmanifest` and the icons.
+- **`index.html` (root):** redirects to `docs/`.
+- **`mockups/route/`:** the "Plotted route" design mock-up (`DESIGN.md`, `src.html`, `build.py`, fonts, shots).
+- **`.claude/skills/`:**
+  - `ppl-scans`: scripts `md2sec.py`, `assemble.py`, `review.py`, `figs.js`
+  - `ppl-notes-sync`: `drift.py`
+  - `ppl-content-review`: `review_quiz.py`, `suggest_refs.py`
+  - `ppl-diagram`
+- **`docs-dev/`:** these development notes. They are not published.
+
+## tests/
+Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.html`. `_srv.py` starts a local server for the tests that need one. Which test to run for which change: see `TESTING.md`.
+
+| Test | Checks |
+|---|---|
+| `t_smoke.py` | Opens every subject and lab; reports page errors. |
+| `t_min.py` | The minified download build loads without errors. |
+| `t_codemap.py` | This page names every file in `src/` and `tests/` (no browser). |
+| `t_content.py` | Content lint (no browser). |
+| `t_ref.py` | Source line after answers in mock and review. |
+| `t_md2sec.py` | Note → sections converter. |
+| `t_drift.py` | Vault drift check. |
+| `t_assemble.py` | New topic files. |
+| `t_caa.py` | CAA-guidance topics open from Subjects. |
+| `t_sheet.py` | Cheat sheets. |
+| `t_stb.py` | Subject page. |
+| `t_mock.py` | Mock exam tiles; every button inside its card. |
+| `t_prog.py` | Progress page (including the empty state). |
+| `t_wx.py`, `t_wx2.py` | METAR/TAF practice. |
+| `t_backup.py` | Backup and restore. |
+| `t_sync.py` | Sync merge rules, plus two "devices" syncing through a mocked Drive. |
+| `t_dark.py` | Dark theme in labs. |
+| `t_scan.py`, `t_scan2.py`, `t_sp.py` | Button spacing (8 px apart; grouped rows may touch). |
+| `t_tiles.py` | Map tile layers. |
+| `t_dg.py` | Topic diagrams. |
+| `t_dgsize.py` | Style B labels ≥ 11 px at 430/800/1100 px. |
+| `t_dgtext.py` | Labels stay inside their boxes (real Barlow fonts). |
+| `t_secdg.py` | Diagrams sit in their note sections. |
+| `t_labs1.py`–`t_labs4.py` | Basic runs of the labs in `labs1.js`–`labs4.js`. |
+| `t_inf.py` | Infringement trainer. |
+| `t_inst.py` | Instrument and dial labs. |
+| `t_paper.py` | Chart-paper figures. |
+| `t_chs.py` | Right-of-way, joining and diagram labs. |
+| `t_pitot.py` | Pitot/static diagram questions. |
+| `t_art.py` | Chicago Convention articles. |
+| `t_sg.py` | Aerodrome signs. |
+| `t_uk.py`, `t_ukc.py` | UK airspace map. |
+| `t_ops.py`, `t_ops2.py` | Joining, Class D, signs and diversion labs at two widths; full flights. |
+| `t_rnd.py`, `t_rnd2.py` | Random scenarios (flights complete; no duplicates). |
+| `t_rmap.py` | Route maps in the flight labs. |
+| `t_circ.py`, `t_ta.py`, `t_ts.py` | Circuit flight with speaking/typed answers. |
+| `t_xc2.py`, `t_tf.py`, `t_tf2.py` | Cross-country and Class D flights, repeated runs. |
+| `t_fl.py` | Building a call by tapping pieces. |
+| `t_shot.py` | Screenshots of flight labs. |
+| `t_grade.py` | Radio call marking (`vGradeBuild`). |
+| `t_listen.py` | Pause handling while listening. |
+| `t_voice.py`, `t_voice_asr.py` | Voice answering. |
+| `t_kb.py`, `t_kbc.py`, `t_kbd.py`, `t_kbp.py` | Kneeboard: drawing, clearing, the button on wide/narrow screens, per-page notes. |
+| `t_ntts.py`, `t_ntts2.py`, `t_ntts3.py` | Voice engine selection and download, with mocked CDN. |
+| `t_piper.py` | Piper plumbing with stand-ins. |
+| `t_asr.py`, `t_asr2.py` | Speech recognition with mocked models. |
+| `t_wk.py`, `t_wk2.py` | Blob workers can import from the CDN (mocked). |
+
+`fixtures/notes/` holds sample notes in Harry's old and new styles. `fonts/` holds the Barlow fonts for `t_dgtext.py`.

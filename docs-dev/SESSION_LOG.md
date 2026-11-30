@@ -1,0 +1,52 @@
+# Session log
+
+This is memory between Claude sessions.
+- **At the start of a session,** read "Current state" and the latest entry.
+- **Before the final push,** add an entry at the top of "Entries" and update "Current state".
+- **When there are more than about 30 entries,** move the oldest to `SESSION_LOG_ARCHIVE.md`.
+
+An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
+
+## Current state (updated 2026-11-30)
+- **Live on `main`:**
+  - Air Law notes 01–16 with style B diagrams
+  - "From your note" source lines after answers
+  - one JSON file per topic, with a content lint (no old lint debt)
+  - the "Plotted route" design
+  - Drive sync
+  - Piper/Kokoro voices and Moonshine speech recognition
+- **On a branch, waiting for review:** `claude/amazing-franklin-j6aqv4`, the `docs-dev/` notes (see below).
+- **Blocked:** nothing.
+- **Next likely work:** new scans for the other subjects (`ppl-scans`). See `BACKLOG.md`.
+
+## Entries
+
+### 2026-11-30 · `claude/amazing-franklin-j6aqv4`
+- **Done:**
+  - Added `docs-dev/` with `SESSION_LOG`, `DECISIONS`, `CODEMAP`, `GUIDELINES`, `TESTING` and `BACKLOG`, plus `tests/t_codemap.py` (checks the code map lists every file).
+  - Slimmed `CLAUDE.md` to point at these files.
+  - Updated `README.md`.
+- **Left:** Harry to review, then merge to `main`.
+- **Questions:**
+  - Is the split between `CLAUDE.md` and `docs-dev/` right?
+  - Should the aircraft type be dropped from the taxi and line-up calls?
+
+### Before this log (summary of the git history)
+- **2026-11-28:**
+  - Content moved to one JSON file per topic, checked by a lint.
+  - Every card and question got a source `ref` and a "From your note" line.
+  - Notes converter and vault drift check.
+  - `ppl-content-review` skill.
+- **2026-11-27:**
+  - Every diagram converted to style B and signed off by Harry.
+  - Air Law notes 08–16 imported.
+  - `ppl-scans` skill.
+- **2026-11-26:**
+  - "Plotted route" design applied.
+  - 30 ft per hPa rule.
+  - Test suite fixed to run from `src/`.
+- **2026-11-24:** Air Law 05 Altimeter Setting Procedures, 06 Airspace and 07 ATS added; Aerodromes and altimeter figures redrawn.
+- **2026-11-06 to 2026-11-07:**
+  - Aerodromes topic added.
+  - Diagrams placed inside their note sections.
+  - Topics ordered by note number.
