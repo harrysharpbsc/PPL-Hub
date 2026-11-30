@@ -36,7 +36,7 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - Slimmed `CLAUDE.md` to point at these files.
   - Updated `README.md`.
 - **Left:** nothing. Harry approved, and it was merged to `main` the same day.
-- **Questions:**
+- **Questions:** none left (see the later entry).
 
 ### Before this log (summary of the git history)
 - **2026-11-28:**
