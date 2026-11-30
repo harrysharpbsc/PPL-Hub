@@ -82,7 +82,7 @@ Sandbox note: cdn.jsdelivr.net, huggingface.co, fonts and github.io are blocked 
   - full callsign on first contact
   - circuit calls = callsign + position + intention
   - aircraft type only in the details call to a new unit, transit/joining requests and emergencies
-  - the Ground taxi request and Circuits line-up still require type (pending Harry)
+  - the Ground taxi request and Circuits line-up still require type (Harry: keep for now, until checked against CAP 413)
 - **Pressure:** **30 ft per hPa** everywhere, with 27 ft in brackets where it helps. Calculations use 30.
 - **Diagrams:** style B only (signed off 27 Nov 2026), through the `ppl-diagram` skill and a review page on a branch before `main`.
 - **Voices:** natural UK voices only, varied per station.

@@ -19,7 +19,9 @@ Dates come from the commit log. A decision without a date was made before the hi
   - emergencies
 
   It does not go in taxi, line-up or circuit calls.
-- **Pending.** Two calls still require the aircraft type: the Ground taxi request and the Circuits line-up call. Harry hasn't yet asked to change this. See `BACKLOG.md`.
+- **2026-11-30 · Harry.** The Ground taxi request and the Circuits line-up call keep requiring the aircraft type for now.
+  - The app's own drills include the type in the taxi request; neither the drills nor the CAP 413 and Safety Sense 22 topics put it in line-up or "ready for departure" calls.
+  - Not yet checked against CAP 413 itself: `www.caa.co.uk` is blocked from the cloud environment. Revisit once CAP 413 can be read (site allowed, or the PDF put in Drive).
 
 ## Voices and speech
 - **Harry.** ATC voices are natural UK voices only, varied per station.

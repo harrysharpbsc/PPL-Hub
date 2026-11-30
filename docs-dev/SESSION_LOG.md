@@ -16,10 +16,19 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - Drive sync
   - Piper/Kokoro voices and Moonshine speech recognition
 - **On a branch, waiting for review:** nothing.
-- **Blocked:** nothing.
+- **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` is blocked from the environment).
 - **Next likely work:** new scans for the other subjects (`ppl-scans`). See `BACKLOG.md`.
 
 ## Entries
+
+### 2026-11-30 (later) · `main`
+- **Done:**
+  - Summarised the app's latest changes for Harry.
+  - Merged the `docs-dev/` notes to `main`.
+  - Checked the study material on the aircraft type in taxi and line-up calls: the drills include it in the taxi request but not in line-up calls.
+- **Decided:** keep the type required in both calls for now (Harry).
+- **Blocked:** CAP 413 couldn't be read, because `www.caa.co.uk` is blocked from the environment.
+- **Left:** check CAP 413 once it is readable (see `BACKLOG.md`).
 
 ### 2026-11-30 · `claude/amazing-franklin-j6aqv4`
 - **Done:**
@@ -28,7 +37,6 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - Updated `README.md`.
 - **Left:** nothing. Harry approved, and it was merged to `main` the same day.
 - **Questions:**
-  - Should the aircraft type be dropped from the taxi and line-up calls?
 
 ### Before this log (summary of the git history)
 - **2026-11-28:**

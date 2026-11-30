@@ -3,7 +3,7 @@
 These are ideas and unfinished work, kept so they are not lost between sessions. When an item ships, remove it and mention it in `SESSION_LOG.md`. Each item says who raised it.
 
 ## Waiting for Harry
-- **Aircraft type in the Ground taxi request and the Circuits line-up call.** Both calls still require it, although DECISIONS.md says type does not belong in taxi or line-up calls. Should it be dropped? (Raised by Claude, from CLAUDE.md.)
+- **Check CAP 413 on the aircraft type in taxi and line-up calls.** Harry chose to keep the type required for now (2026-11-30). To check, CAP 413 must be readable: allow `www.caa.co.uk` in the environment, or put the PDF in Drive. Then quote its example calls to Harry.
 
 ## Content
 - **Topics from Harry's own notes exist only for Air Law** (16 of its 19 topics). The other eight subjects have only CAA-guidance topics, so most of the content will come from new scans or notes:
