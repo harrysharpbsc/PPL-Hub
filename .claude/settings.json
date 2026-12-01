@@ -1,0 +1,44 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/session_start.py\"",
+            "timeout": 10,
+            "statusMessage": "Reading the PPL Hub session brief"
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(python3 build.py)",
+      "Bash(python3 syllabus.py*)",
+      "Bash(python3 ../tests/t_*.py*)",
+      "Bash(python3 ../tests/run.py*)",
+      "Bash(python3 ../.claude/skills/*)",
+      "Bash(node ../.claude/skills/*)",
+      "Bash(python3 .claude/hooks/session_start.py)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(git branch*)",
+      "Bash(git fetch*)"
+    ],
+    "deny": [
+      "Bash(git push origin main)",
+      "Bash(git push origin main *)",
+      "Bash(git push * origin main)",
+      "Bash(git push origin HEAD:main*)",
+      "Bash(git push origin *:main)",
+      "Bash(git push origin *:refs/heads/main)",
+      "Bash(git push -f origin main*)",
+      "Bash(git push --force origin main*)"
+    ]
+  }
+}

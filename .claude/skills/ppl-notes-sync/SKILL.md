@@ -12,8 +12,9 @@ rename or trash his notes** (Drive usually refuses anyway for notes not made thr
 
 ## 1. List the vault
 
-Drive IDs (Nov 2026; search by title if one fails): vault root `PPL` = `1Mie_qVkhpFFHEezayHV2oTS1x-UOE_X8`,
-`01 Air Law` = `1jaKrv9fpV0j0AgQKfl3mDTymOWdItLvO`.
+Folder IDs are not kept in the repo (it is public). Find the vault root first: `search_files` with
+`title = 'PPL' and mimeType = 'application/vnd.google-apps.folder'` (if several match, pick the one whose
+children are the numbered subject folders such as `01 Air Law`, or ask Harry). Keep the ID in the scratchpad only.
 
 - Folders: `search_files` with `parentId = '<root>'` and `mimeType = 'application/vnd.google-apps.folder'`.
 - Notes: `search_files` with `'<root>' in ancestors and title contains '.md'`, `excludeContentSnippets: true`.

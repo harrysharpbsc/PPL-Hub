@@ -77,7 +77,14 @@ Dates come from the commit log. A decision without a date was made before the hi
   - `SYNC_CID` is the OAuth web client ID in Harry's Google Cloud project "PPL Study Hub". The project is in Testing mode, with origin `https://harrysharpbsc.github.io` and Harry as the test user. Test: `t_sync.py`.
 
 ## Process
-- **Harry.** Pushing to `main` is shipping. Changes he hasn't approved go on a branch. A new or changed diagram always goes through a review page on a branch first.
+- **2026-12-01 · Harry.** Shipping is a pull request to `main`, merged on Harry's say-so. Claude never pushes to `main` directly; `.claude/settings.json` denies it. (Before this, pushing to `main` was shipping.) Suggested: protect `main` on GitHub too.
+- **2026-12-01 · Harry.** The project memory lives only in committed files: `SESSION_LOG.md` (last 10 entries in full, older ones summarised in `SESSION_LOG_ARCHIVE.md`) and `DECISIONS.md`. No reliance on `~/.claude`, `CLAUDE.local.md` or auto-memory, because cloud sessions start from a fresh clone. A SessionStart hook prints a brief (branch, unmerged `claude/*` branches, last log entries, BACKLOG "Now", coverage, skills); a session checks unmerged `claude/*` branches before new work.
+- **2026-12-01 · Harry.** Development docs stay in `docs-dev/`, never `docs/` (Pages publishes `docs/`). New: `AUDIT.md`, `ARCHITECTURE.md`, `CONTENT_SCHEMA.md` (replaces the detail in `src/content/README.md`), `QUESTION_WRITING_GUIDE.md`, `SYLLABUS.md`. The roadmap is folded into `BACKLOG.md` as Now / Next / Later; there is no `ROADMAP.md`.
+- **2026-12-01 · Harry.** BACKLOG "Now" order: quiz-format doc fix, `settings.json`, stable item IDs with a progress-preserving migration (scheme shown to Harry first, plus a test), CI, global error handler, `tests/run.py`, `radio.js` under the lint. Search, per-subject mocks and accessibility are "Next".
+- **2026-12-01 · Harry.** The CAA syllabus list and the per-subject mock exam figures stay "TBC — needs CAA source" until Harry supplies the CAA material. Claude doesn't fill them from memory.
+- **2026-12-01 · Harry.** Skills: existing ones are extended rather than duplicated (`ppl-scans` covers adding a topic by hand; `ppl-content-review` covers `radio.js` and calls the `aviation-reviewer` agent). New: `ppl-questions`, `ppl-rt-scenario`, `ppl-ship`.
+- **2026-12-01 · Harry.** Google Drive folder IDs are not kept in the repo (it is public). Skills look folders up by title each session and keep IDs in the scratchpad.
+- **Harry (until 2026-12-01).** Pushing to `main` was shipping; replaced by pull requests (above). Changes he hasn't approved go on a branch. A new or changed diagram always goes through a review page on a branch first.
 - **Harry.** Monetisation is shelved until the notes are finished.
 - **Harry.** The older claude.ai artifact "PPL(A) Revision" must not be overwritten. The claude.ai artifact of this hub has been replaced by the Pages site.
 - **2026-11-30 · Harry.** Development notes live in `docs-dev/`: this file, `SESSION_LOG.md`, `CODEMAP.md`, `GUIDELINES.md`, `TESTING.md` and `BACKLOG.md`. Each session reads and updates them, as `CLAUDE.md` says.

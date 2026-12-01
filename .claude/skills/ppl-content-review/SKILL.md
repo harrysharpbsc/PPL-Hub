@@ -5,7 +5,7 @@ description: Independent second pass over flashcards and quiz questions in Harry
 
 # Content review: cards and questions
 
-The app's content is in `src/content/<NN-subject>/<seq>-<slug>.json` (format: `src/content/README.md`).
+The app's content is in `src/content/<NN-subject>/<seq>-<slug>.json` (format: `docs-dev/CONTENT_SCHEMA.md`; writing standards: `docs-dev/QUESTION_WRITING_GUIDE.md`).
 The lint (`tests/t_content.py`, also run by every build) catches what a machine can: missing or dangling refs,
 guessable longest answers, duplicates, malformed items, known wrong facts (`src/content/errata.json`). This
 skill is the part a machine can't do: **is it true, is it the UK rule, is it fair, does it teach.** Work in
@@ -42,6 +42,21 @@ For each card and question:
 
 Record every change you make: old item, new item, and the reason (one line), for the review page.
 
+### Independent fact check (aviation-reviewer agent)
+For a batch of more than a handful of items, or any item Harry questioned, ask the `aviation-reviewer`
+agent (`.claude/agents/aviation-reviewer.md`) for a second opinion: give it the topic file path and the
+list of items (or the CHANGES.json). It returns CONFIRMED / UNSURE / WRONG per item with the source it used,
+and never edits. Fix every WRONG; list every UNSURE for Harry with the source that would settle it (don't
+guess). It can't read `www.caa.co.uk` from the cloud sandbox, so CAP 413 / ANO points often come back UNSURE.
+
+### Radio items in `src/radio.js`
+`RB.facts` (`[q, [4 options], index, why]`), `rbk`, `calls`, `emerg` and `scen` follow the same standards
+(CAP 413 phraseology, one-element distractors, a `why` that covers the trap) but have no `ref` and aren't
+linted yet (BACKLOG "Now" item 7). Review them by hand against CAP 413 and the radio decisions in
+`CLAUDE.md`; formats are in `CONTENT_SCHEMA.md`. Rewording a `facts` question resets nothing today (radio
+progress is per drill), but keep wording stable anyway: stable IDs are coming. Run `t_grade`, `t_fl` after
+changing them. For fly-and-talk flights use the `ppl-rt-scenario` skill.
+
 ## 3. Lint again
 
 `python3 ../tests/t_content.py` must PASS; when items from the baseline are fixed, run it with
@@ -61,4 +76,4 @@ Publish with the Artifact tool (load `artifact-design` / `artifact-capabilities`
 `capabilities: {"db": {}, "user": {}}`, icon `checklist`; check with one `ArtifactData list` of the collection
 that it's reachable. Give Harry the link and a short summary (how many items, the facts you corrected, anything
 he must decide). When he has reviewed, `ArtifactData list` the collection, fix every "needs work" item, show
-him just those, and ship to `main` only when he says so.
+him just those. Shipping is a pull request to `main` (the `ppl-ship` skill), merged when he says so.
