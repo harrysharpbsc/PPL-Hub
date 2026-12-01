@@ -1,5 +1,6 @@
 {
  "seq": 11,
+ "id": "operation-of-aircraft",
  "s": 0,
  "topic": "Operation of Aircraft",
  "num": 12,
@@ -16,7 +17,8 @@
    "Operational rules (UK ANO and Part-NCO)",
    [
     "ICAO <b class=\"k\">Annex 6</b> (international GA) differs in places from the <b class=\"k\">ANO</b>, so the ANO rules come first, then the Annex 6 extracts for international flights. Air operations: <b class=\"k\">Regulation (EU) 965/2012</b> (Part-NCO for private flights in other-than-complex aircraft)."
-   ]
+   ],
+   "sj7dsjn"
   ],
   [
    "Pre-flight actions of the PIC (NCO.GEN.105, ANO Articles 69 and 75)",
@@ -33,13 +35,15 @@
     "– <code>10%</code> more weight → about <code>20%</code> more take-off distance",
     "– <b class=\"k\">tailwind</b> of <code>10%</code> of lift-off speed (about <code>5 kt</code>) → about <code>20%</code> more",
     "– <code>10°C</code> warmer or <code>1,000 ft</code> higher → about <code>10%</code> more"
-   ]
+   ],
+   "sixe6uo"
   ],
   [
    "Passenger briefing (ANO Article 73)",
    [
     "Before take-off, brief passengers on <b class=\"k\">emergency exits</b>, <b class=\"k\">seat belts or harnesses</b>, and <b class=\"k\">oxygen</b> and <b class=\"k\">life jackets</b> when carried."
-   ]
+   ],
+   "sjrczxl"
   ],
   [
    "In flight",
@@ -53,7 +57,8 @@
     "<b class=\"k\">Disruptive behaviour</b> (Article 245) and <b class=\"k\">endangering</b> aircraft, people or property recklessly or negligently (Articles 240-241) are offences, e.g. flying dangerously low or with too little fuel.",
     "<code>Radio</code> (Article 79): the operator needs an <b class=\"k\">R/T licence</b> and the radio its own licence.",
     "<code>Flight recorders</code> (Article 231): aeroplanes over <code>5,700 kg</code> and helicopters over <code>2,700 kg</code> in some cases."
-   ]
+   ],
+   "sjhde8m"
   ],
   [
    "Towing, dropping and parachuting",
@@ -64,7 +69,8 @@
     "<code>Weapons</code> (Article 98): operator's consent, <b class=\"k\">unloaded</b>, not accessible to passengers.",
     "<code>Munitions of war</code>: CAA <b class=\"k\">written permission</b>.",
     "<code>Dangerous goods</code> (Article 97, NCO.GEN.140): harmless items on the ground can be dangerous at altitude in a small cabin (aerosols, lighters, gas cylinders, batteries, fire lighters). <b class=\"k\">If in doubt, leave it out.</b> <b class=\"k\">Mobile phones</b> off before engine start; portable electronic devices: NCO.GEN.125."
-   ]
+   ],
+   "skbc7bj"
   ],
   [
    "Balloons, kites, airships and winch launches (Articles 92-93)",
@@ -72,7 +78,8 @@
     "A <b class=\"k\">captive balloon or kite</b> must not fly higher than <code>60 m</code> agl, within <code>60 m</code> of a vessel, vehicle or structure, or <b class=\"k\">within an ATZ</b>.",
     "A balloon over <code>2 m</code> in any dimension must not fly in notified controlled airspace.",
     "Gliders and parascending parachutes: no winch or ground-tow launch above <code>60 m</code> agl. The CAA can vary any of these in writing."
-   ]
+   ],
+   "sk1clmk"
   ],
   [
    "Documents to be carried (NCO.GEN.135, ANO Article 229)",
@@ -93,19 +100,22 @@
     "Taking off and landing at the <b class=\"k\">same aerodrome</b> (staying in UK airspace): items <b class=\"k\">2 to 8</b> may stay on the ground.",
     "<b class=\"k\">Non-Part-21</b> aircraft within the UK: only <b class=\"k\">navigation charts</b> are required.",
     "Using a <b class=\"k\">Part-FCL licence</b>: carry the <b class=\"k\">licence</b> and <b class=\"k\">photo ID</b> (passport or driving licence), and your medical."
-   ]
+   ],
+   "skvbeph"
   ],
   [
    "Production of documents (Article 235)",
    [
     "Within a <b class=\"k\">reasonable time</b> of a request from an <b class=\"k\">authorised person</b> (police, CAA, Secretary of State), produce the <b class=\"k\">registration and airworthiness certificates</b>, <b class=\"k\">crew licences</b>, <b class=\"k\">personal logbooks</b> (up to <code>2 years</code> after the last entry), and other documents that should be carried."
-   ]
+   ],
+   "sklbt0i"
   ],
   [
    "Offences (Article 256)",
    [
     "Using a <b class=\"k\">forged, altered, revoked or suspended</b> document, or one you're not entitled to; <b class=\"k\">lending</b> one with intent to deceive; forging, defacing or <b class=\"k\">falsifying a logbook</b> or record, or destroying it while it must be kept. Entries in <b class=\"k\">ink or indelible pencil</b>."
-   ]
+   ],
+   "slfam3f"
   ],
   [
    "SSR transponders",
@@ -125,13 +135,15 @@
     "<b><code>0033</code></b>: <b class=\"k\">Parachute dropping</b> (from 5 minutes before until parachutists are down)",
     "<b><code>0030</code></b>: <b class=\"k\">Lost</b> (UK)",
     "Select <b class=\"k\">Mode C</b> with all of them. Don't pass through <b class=\"k\">7500/7600/7700</b> when changing codes."
-   ]
+   ],
+   "sl5b0eg"
   ],
   [
    "Airprox",
    [
     "If you think your aircraft was <b class=\"k\">endangered by another aircraft's proximity</b>, report an <b class=\"k\">Airprox</b>: first <b class=\"k\">by radio</b> to the ATSU you're talking to (or by phone after landing, preferably to an ACC), then confirm within <code>7 days</code> online on <b class=\"k\">CA Form 1094</b>. AIP ENR 1.14."
-   ]
+   ],
+   "s97t81s"
   ],
   [
    "International flights (ICAO Annex 6)",
@@ -148,7 +160,8 @@
     "<b class=\"k\">Report</b> weather or hazards (volcanic ash, dust storms) likely to affect other flights.",
     "<code>Taxiing</code>: only if authorised, competent, radio-qualified where needed, and briefed on the aerodrome's layout, signs and procedures.",
     "<code>Refuelling with passengers on board</code>: only with the PIC or a qualified person ready to organise an <b class=\"k\">evacuation</b>."
-   ]
+   ],
+   "s9hstqr"
   ],
   [
    "Part-NCO aeroplanes",
@@ -158,14 +171,16 @@
     "<b class=\"k\">Spare fuses</b> (if fuses, not circuit breakers)",
     "A <b class=\"k\">seat</b> and <b class=\"k\">seat belt</b> for each person (above an age set by the State)",
     "<b class=\"k\">ELT</b>: any type if the first CofA was on or before <b class=\"k\">1 July 2008</b>; an <b class=\"k\">automatic ELT</b> if later; or, for aircraft with <b class=\"k\">six seats or fewer</b>, a <b class=\"k\">survival ELT or PLB</b> carried by someone on board. They transmit on <code>121.5 MHz</code> and <code>406 MHz</code>."
-   ]
+   ],
+   "s9rsffq"
   ],
   [
    "Instruments",
    [
     "<code>VFR by day</code>: <b class=\"k\">magnetic heading</b>, <b class=\"k\">time</b> (hours, minutes, seconds), <b class=\"k\">pressure altitude</b>, <b class=\"k\">indicated airspeed</b>.",
     "<b class=\"k\">VFR at night</b> (or where instruments are needed to hold a flight path), also: <b class=\"k\">turn and slip</b>, <b class=\"k\">attitude</b>, <b class=\"k\">vertical speed</b>, <b class=\"k\">stabilised heading</b>, and a warning when <b class=\"k\">gyro power</b> is inadequate. Where instruments are needed: <b class=\"k\">pitot heat</b>."
-   ]
+   ],
+   "sa1s14p"
   ],
   [
    "Over water (Part-NCO)",
@@ -174,14 +189,16 @@
     "More than <code>30 minutes</code> at cruise or <code>50 nm</code> from land suitable for an emergency landing, <b class=\"k\">whichever is less</b>: the PIC assesses the <b class=\"k\">survival risk</b> and decides on <b class=\"k\">life rafts</b>, <b class=\"k\">distress signals</b> and life-saving equipment.",
     "ICAO Annex 6 (book): life rafts beyond <code>100 nm</code> (single-engine) or <code>200 nm</code> (multi-engine).",
     "Areas where search and rescue would be <b class=\"k\">especially difficult</b>: signalling and survival equipment."
-   ]
+   ],
+   "sabrmto"
   ],
   [
    "Oxygen (unpressurised)",
    [
     "<code>Crew</code>: continuously above <code>10,000 ft</code> for more than <code>30 minutes</code>, and at all times above <code>13,000 ft</code>.",
     "<code>Passengers</code>: above <code>13,000 ft</code>."
-   ]
+   ],
+   "salr8in"
   ]
  ],
  "sum": {
@@ -204,6 +221,7 @@
  },
  "cards": [
   {
+   "id": "cfmwyxs",
    "q": "What must a PIC brief passengers on before take-off?",
    "a": "Emergency exits, seat belts or harnesses, and oxygen and life jackets if carried.",
    "ref": {
@@ -212,6 +230,7 @@
    }
   },
   {
+   "id": "cwj3kuy",
    "q": "Rough effect of 10% extra weight on take-off distance?",
    "a": "About 20% more.",
    "ref": {
@@ -220,6 +239,7 @@
    }
   },
   {
+   "id": "cys4jsa",
    "q": "Rough effect of a 10°C rise or 1,000 ft higher aerodrome?",
    "a": "About 10% more take-off distance.",
    "ref": {
@@ -228,6 +248,7 @@
    }
   },
   {
+   "id": "cartg96",
    "q": "Legal blood alcohol limit for crew?",
    "a": "20 mg per 100 ml of blood.",
    "ref": {
@@ -235,6 +256,7 @@
    }
   },
   {
+   "id": "cpuiuml",
    "q": "Rule of thumb after drinking?",
    "a": "At least 8 hours, longer after heavy drinking.",
    "ref": {
@@ -242,6 +264,7 @@
    }
   },
   {
+   "id": "cveqs4x",
    "q": "Who has final authority over the safe conduct of a flight?",
    "a": "The pilot-in-command (commander).",
    "ref": {
@@ -250,6 +273,7 @@
    }
   },
   {
+   "id": "chnfu8h",
    "q": "Can an aircraft tow a glider?",
    "a": "Only if its CofA expressly allows it.",
    "ref": {
@@ -257,6 +281,7 @@
    }
   },
   {
+   "id": "c7kajfj",
    "q": "Captive balloon or kite height limit?",
    "a": "60 m agl, and not within 60 m of a structure or inside an ATZ.",
    "ref": {
@@ -264,6 +289,7 @@
    }
   },
   {
+   "id": "cwmx0cl",
    "q": "Documents that may stay on the ground for an A-to-A flight?",
    "a": "Items 2 to 8: registration, CofA, noise certificate, approvals, radio licence, insurance, journey log.",
    "ref": {
@@ -272,6 +298,7 @@
    }
   },
   {
+   "id": "cg8wt9k",
    "q": "Squawk for radio failure?",
    "a": "7600.",
    "ref": {
@@ -279,6 +306,7 @@
    }
   },
   {
+   "id": "cmar4v5",
    "q": "Squawk for an emergency?",
    "a": "7700 (keep an assigned code if already with a unit).",
    "ref": {
@@ -286,6 +314,7 @@
    }
   },
   {
+   "id": "cuwpgbr",
    "q": "Squawk for unlawful interference?",
    "a": "7500.",
    "ref": {
@@ -293,6 +322,7 @@
    }
   },
   {
+   "id": "co7dr03",
    "q": "UK lost code?",
    "a": "0030.",
    "ref": {
@@ -300,6 +330,7 @@
    }
   },
   {
+   "id": "c1wbdp8",
    "q": "Parachute dropping squawk?",
    "a": "0033, from 5 minutes before the drop until the parachutists are down.",
    "ref": {
@@ -307,6 +338,7 @@
    }
   },
   {
+   "id": "cl01kni",
    "q": "How do you confirm an Airprox?",
    "a": "Online on CA Form 1094 within 7 days.",
    "ref": {
@@ -314,6 +346,7 @@
    }
   },
   {
+   "id": "c9j7rhj",
    "q": "ELT frequencies?",
    "a": "121.5 MHz and 406 MHz.",
    "ref": {
@@ -321,6 +354,7 @@
    }
   },
   {
+   "id": "c8os04m",
    "q": "Day VFR instruments?",
    "a": "Magnetic heading, time (h, min, s), pressure altitude, indicated airspeed.",
    "ref": {
@@ -328,6 +362,7 @@
    }
   },
   {
+   "id": "ctv80mq",
    "q": "When must single-engine aeroplanes carry life jackets?",
    "a": "Beyond gliding distance from land, or where take-off or approach is over water and a ditching is likely.",
    "ref": {
@@ -335,6 +370,7 @@
    }
   },
   {
+   "id": "c0030en",
    "q": "Crew oxygen rule?",
    "a": "Above 10,000 ft for more than 30 minutes, and at all times above 13,000 ft.",
    "ref": {
@@ -344,6 +380,7 @@
  ],
  "quiz": [
   {
+   "id": "q4mf44z",
    "q": "Before take-off the pilot-in-command must brief passengers on:",
    "o": [
     "Emergency exits, seat belts or harnesses, and oxygen and life jackets if carried",
@@ -359,6 +396,7 @@
    }
   },
   {
+   "id": "qzc3gp8",
    "q": "The legal blood alcohol limit for a pilot is:",
    "o": [
     "20 mg per 100 ml of blood",
@@ -373,6 +411,7 @@
    }
   },
   {
+   "id": "q69lvc7",
    "q": "The transponder code for radio failure is:",
    "o": [
     "7600",
@@ -387,6 +426,7 @@
    }
   },
   {
+   "id": "qw22bdf",
    "q": "Below FL100 a VFR pilot should squawk 7000 with ALT unless:",
    "o": [
     "ATC has assigned a code, or a special-purpose code applies",
@@ -401,6 +441,7 @@
    }
   },
   {
+   "id": "qdbsegn",
    "q": "An Airprox reported by radio must be confirmed:",
    "o": [
     "Within 7 days on CA Form 1094",
@@ -415,6 +456,7 @@
    }
   },
   {
+   "id": "q1kdidz",
    "q": "The final authority for the safe conduct of a flight rests with:",
    "o": [
     "The pilot-in-command",
@@ -430,6 +472,7 @@
    }
   },
   {
+   "id": "q1gliz1",
    "q": "A pilot plans a local flight, taking off and landing at the same aerodrome within the UK, in a Part-21 aeroplane. Which document may stay on the ground?",
    "o": [
     "The certificate of insurance",
@@ -445,6 +488,7 @@
    }
   },
   {
+   "id": "qscff0g",
    "q": "A captive balloon or kite must not be flown:",
    "o": [
     "Higher than 60 m agl, within 60 m of a structure, or inside an ATZ",
@@ -459,6 +503,7 @@
    }
   },
   {
+   "id": "qvpqkcf",
    "q": "Under Part-NCO, a single-engine aeroplane flying further from land than 30 minutes at cruise or 50 nm (whichever is less):",
    "o": [
     "The PIC must assess the survival risk and decide on life rafts and distress signals",
@@ -473,6 +518,7 @@
    }
   },
   {
+   "id": "qj9bxc8",
    "q": "In an unpressurised aeroplane the crew must use oxygen:",
    "o": [
     "Above 10,000 ft for more than 30 minutes, and at all times above 13,000 ft",

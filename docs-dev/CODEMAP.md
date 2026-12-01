@@ -22,8 +22,8 @@ Because labs load in filename order, a file can only use globals from files befo
 | `hub.html` | The shell: all CSS (light/dark tokens on `:root`) and the core app in one IIFE. See "Core app" below. |
 | `data.js` | `SUBJECTS` (the nine subject names). |
 | `radio.js` | `RB`: radio phraseology data (facts, read-backs, numbers, spelling). |
-| `content.py` | Loads, checks and lints `content/`. Writes `NOTES`/`SUM`/`MN`. `load()`, `gate()`, `to_js()`. |
-| `content/` | One JSON per topic, `<NN-subject>/<seq>-<slug>.json`. Format: `docs-dev/CONTENT_SCHEMA.md` (`content/README.md` is a short pointer). Also `errata.json` (known wrong facts) and `lint_baseline.json` (old lint debt, now empty). |
+| `content.py` | Loads, checks and lints `content/`. Writes `NOTES`/`SUM`/`MN` and `IDTMAP`/`IDEXC`. `load()`, `gate()`, `to_js()`; stable ids: `H()`, `assign_ids()` (`--assign-ids`), `check_ids()`, `write_topic()`. |
+| `content/` | One JSON per topic, `<NN-subject>/<seq>-<slug>.json`. Format: `docs-dev/CONTENT_SCHEMA.md` (`content/README.md` is a short pointer). Also `errata.json` (known wrong facts), `lint_baseline.json` (old lint debt, now empty) and the stable-id files `ids_lock.json`, `topic_map.json` (frozen), `retired_ids.json`, `id_exceptions.json` (see `CONTENT_SCHEMA.md`). |
 | `build.py` | The build (see above). |
 | `syllabus.py` | Coverage report per subject/topic: topics, sections, cards, MCQs, topics with diagrams. `--topics`, `--md`, `--write` (refreshes `docs-dev/SYLLABUS.md`). Stdlib only; also used by the SessionStart hook. |
 | `mini.js` | Minifier (terser + csso), run by `build.py`. |
@@ -69,13 +69,15 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
   - METAR/TAF: `mkMetar*`, `mkTaf*`
 - **Sync:** the `sy*` functions (`syMerge`, `syncNow`, `syAuth`, `syFetch`, `syWrite`) and `SYNC_CID`.
 - **Backup:** `backupSave`, `backupLoad`.
+- **Stable ids:** `idH` (same hash as `content.py` `H`), `idMigrate` (old text keys → `topicId/itemId`; run on load, restore and sync), `idKey`, `idJoin`, `idMulti`, `missWhat`.
 - **Theme:** `curTheme`, `setTheme`.
 - **Glass tab bar:** `glassBar()` adds the lens-edge SVG filter to `#tabbar` (Chromium only), redrawn on resize.
 
 ## Storage keys
 | Key | Kind | What |
 |---|---|---|
-| `ppl-hub-v1` | localStorage | All progress. This is the only key that syncs. |
+| `ppl-hub-v1` | localStorage | All progress (`v: 2` = keyed on stable ids). This is the only key that syncs. |
+| `ppl-hub-v1-premig` | localStorage | Untouched copy of the progress from before the stable-id migration (written once, never synced or restored). |
 | `pplsync-*` | localStorage | Sync state, including `pplsync-base` (the last synced copy). |
 | `ppl-hub-sync-part` | Drive | Sync file part. |
 | `ppl-hub-backup-*` | file name | Backup file name. |
@@ -138,7 +140,10 @@ Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.
 | `t_smoke.py` | Opens every subject and lab; reports page errors. |
 | `t_min.py` | The minified download build loads without errors. |
 | `t_codemap.py` | This page names every file in `src/` and `tests/` (no browser). |
-| `t_content.py` | Content lint (no browser). |
+| `t_content.py` | Content lint and id checks (no browser). |
+| `t_ids.py` | Stable ids: lint self-tests, Python/JS hash agree, every old key migrates with identical stats, renamed topic, old backup restore. |
+| `t_idsync.py` | Mixed-version sync: this version and the previous one (`origin/main`, built in a temp folder) syncing through mocked Drive. |
+| `t_sec3.py` | Sections with a third element (id): no code reads a section's length; same rendered text with 2, 3 or 4 elements. |
 | `t_ref.py` | Source line after answers in mock and review. |
 | `t_md2sec.py` | Note → sections converter. |
 | `t_drift.py` | Vault drift check. |
@@ -182,5 +187,7 @@ Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.
 | `t_piper.py` | Piper plumbing with stand-ins. |
 | `t_asr.py`, `t_asr2.py` | Speech recognition with mocked models. |
 | `t_wk.py`, `t_wk2.py` | Blob workers can import from the CDN (mocked). |
+
+Helpers: `_srv.py` (local server), `_variant.py` (build another version or an edited copy in a temp folder; `PPL_VARIANT_DIR` sets where). `check_backup.py BACKUP.json ...` runs the id migration on real backup files and reports counts, stats and orphans (keep backups out of the repo).
 
 `fixtures/notes/` holds sample notes in Harry's old and new styles. `fonts/` holds the Barlow fonts for `t_dgtext.py`.

@@ -1,5 +1,6 @@
 {
  "seq": 0,
+ "id": "operations-of-aircraft",
  "s": 0,
  "topic": "Operations of Aircraft",
  "num": 1,
@@ -18,7 +19,8 @@
     "Commercial or non-commercial, based on the presence of remuneration",
     "Air transport or specialised operation, based on the activity performed",
     "Complex motor-powered or other-than-complex motor-powered, based on the aircraft used"
-   ]
+   ],
+   "s3d4kk2"
   ],
   [
    "Definition of complex (air operations)",
@@ -27,7 +29,8 @@
     "Certificated for a maximum passenger seating configuration of more than <code>19</code>",
     "Certificated for a minimum crew of at least <code>2</code> pilots",
     "Equipped with at least <code>one</code> turbojet engine or more than <code>one</code> turboprop engine"
-   ]
+   ],
+   "s3n4691"
   ],
   [
    "Structure of the assimilated EU law",
@@ -36,7 +39,8 @@
     "<b>Part-NCO</b> deals with NCO operations",
     "<b>Part-FCL</b> deals with flight crew licensing",
     "<b>SERA</b> (Standardised European Rules of the Air) deals with rules of the air"
-   ]
+   ],
+   "s2t5d64"
   ],
   [
    "Documents for a UK pilot in a G-registered aeroplane",
@@ -47,14 +51,16 @@
     "<b>Part-NCO</b>: operational regulations for Part-21 other-than-complex motor-powered aircraft",
     "<b>ANO 2016 Part 6 &amp; Schedule 8</b>: licensing for non-Part-21 aircraft",
     "<b>ANO 2016 Part 5 &amp; Schedule 5</b>: operational regulations for non-Part-21 aircraft"
-   ]
+   ],
+   "s334yv3"
   ],
   [
    "Part-21 or non-Part-21?",
    [
     "Most modern factory-built aircraft (not microlights or gyroplanes) are <b>Part-21</b>",
     "Vintage, ex-military, amateur-built aircraft, microlights and gyroplanes are <b>non-Part-21</b>"
-   ]
+   ],
+   "s2965s6"
   ]
  ],
  "sum": {
@@ -66,6 +72,7 @@
  },
  "cards": [
   {
+   "id": "chrdtu7",
    "q": "What three ways does EASA classify civil aviation activity?",
    "a": "Commercial vs non-commercial; air transport vs specialised operation; complex vs other-than-complex motor-powered aircraft.",
    "ref": {
@@ -73,6 +80,7 @@
    }
   },
   {
+   "id": "cjetf6p",
    "q": "What decides commercial vs non-commercial?",
    "a": "The presence of remuneration.",
    "ref": {
@@ -80,6 +88,7 @@
    }
   },
   {
+   "id": "c0umpap",
    "q": "What decides air transport vs specialised operation?",
    "a": "The activity performed.",
    "ref": {
@@ -87,6 +96,7 @@
    }
   },
   {
+   "id": "c0fa8q5",
    "q": "Complex aircraft: take-off mass threshold?",
    "a": "Maximum certificated take-off mass exceeding 5,700 kg.",
    "ref": {
@@ -94,6 +104,7 @@
    }
   },
   {
+   "id": "co9509z",
    "q": "Complex aircraft: passenger seating threshold?",
    "a": "Maximum certificated seating of more than 19.",
    "ref": {
@@ -101,6 +112,7 @@
    }
   },
   {
+   "id": "ct1p940",
    "q": "Complex aircraft: minimum crew?",
    "a": "At least 2 pilots.",
    "ref": {
@@ -108,6 +120,7 @@
    }
   },
   {
+   "id": "ckum4b4",
    "q": "Complex aircraft: engine criterion?",
    "a": "At least one turbojet, or more than one turboprop.",
    "ref": {
@@ -115,6 +128,7 @@
    }
   },
   {
+   "id": "c8qswml",
    "q": "What does Part-NCO cover?",
    "a": "Operational regulations for Part-21 other-than-complex motor-powered aircraft.",
    "ref": {
@@ -122,6 +136,7 @@
    }
   },
   {
+   "id": "cbmdhm6",
    "q": "What does Part-FCL cover?",
    "a": "Licensing requirements for Part-21 aeroplanes.",
    "ref": {
@@ -129,6 +144,7 @@
    }
   },
   {
+   "id": "cqmo93q",
    "q": "What does SERA stand for, and cover?",
    "a": "Standardised European Rules of the Air; the rules of the air.",
    "ref": {
@@ -136,6 +152,7 @@
    }
   },
   {
+   "id": "cc5i8et",
    "q": "What does the Air Navigation Order (ANO) 2016 contain?",
    "a": "Safety rules for all aircraft in UK airspace and the people operating them, including the rules for non-Part-21 aircraft.",
    "ref": {
@@ -143,6 +160,7 @@
    }
   },
   {
+   "id": "c3ggl7p",
    "q": "Which ANO 2016 parts cover licensing and operations for non-Part-21 aircraft?",
    "a": "Licensing: Part 6 and Schedule 8. Operations: Part 5 and Schedule 5.",
    "ref": {
@@ -150,6 +168,7 @@
    }
   },
   {
+   "id": "c0wbirz",
    "q": "Which aircraft are non-Part-21?",
    "a": "Vintage, ex-military, amateur-built aircraft, microlights and gyroplanes.",
    "ref": {
@@ -157,6 +176,7 @@
    }
   },
   {
+   "id": "cr225pt",
    "q": "Which aircraft are Part-21?",
    "a": "Most modern factory-built aircraft, excluding microlights and gyroplanes.",
    "ref": {
@@ -166,6 +186,7 @@
  ],
  "quiz": [
   {
+   "id": "q568zmf",
    "q": "Which take-off mass makes an aircraft complex?",
    "o": [
     "2,730 kg",
@@ -180,6 +201,7 @@
    }
   },
   {
+   "id": "qvy1x2p",
    "q": "Which maximum seating configuration meets the complex threshold?",
    "o": [
     "9",
@@ -194,6 +216,7 @@
    }
   },
   {
+   "id": "qf9ookc",
    "q": "What makes an activity commercial?",
    "o": [
     "Carrying passengers",
@@ -208,6 +231,7 @@
    }
   },
   {
+   "id": "qk8jjnl",
    "q": "Which engine fit meets the complex criterion?",
    "o": [
     "One piston engine",
@@ -222,6 +246,7 @@
    }
   },
   {
+   "id": "qjzxhtz",
    "q": "What separates air transport from specialised operation?",
    "o": [
     "The activity performed",
@@ -236,6 +261,7 @@
    }
   },
   {
+   "id": "qnnffko",
    "q": "Which regulation covers the rules of the air?",
    "o": [
     "Part-FCL",
@@ -250,6 +276,7 @@
    }
   },
   {
+   "id": "qkn4by2",
    "q": "Which part covers flight crew licensing for Part-21 aeroplanes?",
    "o": [
     "Part-FCL",
@@ -264,6 +291,7 @@
    }
   },
   {
+   "id": "qyzxiwu",
    "q": "Which of these is a non-Part-21 aircraft?",
    "o": [
     "A modern factory-built aeroplane",
@@ -278,6 +306,7 @@
    }
   },
   {
+   "id": "qq2yar6",
    "q": "Which part covers operations of Part-21 other-than-complex aircraft?",
    "o": [
     "Part-NCO",

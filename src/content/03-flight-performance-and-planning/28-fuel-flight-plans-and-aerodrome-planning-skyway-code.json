@@ -1,5 +1,6 @@
 {
  "seq": 28,
+ "id": "fuel-flight-plans-and-aerodrome-planning",
  "s": 2,
  "topic": "Fuel, flight plans and aerodrome planning (Skyway Code)",
  "order": 30,
@@ -22,7 +23,8 @@
     "Fuel gauges are not reliable for planning: use a dipstick or equivalent. Never ignore a low gauge in flight",
     "A <b>fuel totaliser</b> measures fuel used, depends on the starting figure and would not show a leak",
     "Lean the mixture for cruise per the AFM. Several accidents came from fuel system misconfiguration, so understand tanks and selectors"
-   ]
+   ],
+   "sj4bg5t"
   ],
   [
    "Mass and balance reminders",
@@ -32,7 +34,8 @@
     "CG = total moments / total mass (example 2,386.05 / 1,045 = 2.28 m)",
     "Check CG for take-off and landing as burning fuel can move it out of limits. Utility category may limit manoeuvres",
     "In most light aircraft you cannot fill the tanks and all the seats"
-   ]
+   ],
+   "siubugu"
   ],
   [
    "Performance reminders",
@@ -42,7 +45,8 @@
     "Safety factors: dry grass x1.2 and x1.15, wet grass x1.3 and x1.35, soft ground or snow x1.25, then general x1.33 for take-off and x1.43 for landing",
     "Do not operate if factored distances exceed distances available",
     "Do not fly if the climb would be under <code>500 ft/min</code> in a typical single, or <code>150 ft/min</code> on a twin with one engine failed. Vx is slower than Vy and gives the better gradient"
-   ]
+   ],
+   "sikc8rv"
   ],
   [
    "Flight plans (Skyway Code)",
@@ -51,7 +55,8 @@
     "'Booking out' fulfils the night abbreviated flight plan if an ATSU can receive it. Otherwise file a full plan",
     "Full plans go via AFTN. Abbreviated plans can be given by radio or phone and are not passed to other units",
     "Filing is recommended over water more than <code>10 NM</code> from the UK coast, to the Scottish Highlands and Islands, and over sparse areas"
-   ]
+   ],
+   "siacn2w"
   ],
   [
    "Unfamiliar aerodromes",
@@ -59,7 +64,8 @@
     "The AIP covers licensed or certificated aerodromes only. Unlicensed information may be unverified",
     "Ask about PPR, local procedures, surface (long, wet or soft grass), usable length, obstacles, wind effects, noise abatement and other hazards",
     "Do the same for alternates. Considering alternates is often overlooked in GA"
-   ]
+   ],
+   "sk89uxp"
   ]
  ],
  "sum": {
@@ -71,6 +77,7 @@
  },
  "cards": [
   {
+   "id": "c0i408u",
    "q": "Recommended minimum fuel at landing for VFR non-Part 21 aircraft?",
    "a": "Not less than 30 minutes.",
    "ref": {
@@ -78,6 +85,7 @@
    }
   },
   {
+   "id": "cvf6bbv",
    "q": "Best way to check fuel on board?",
    "a": "Physically with a dipstick or equivalent.",
    "ref": {
@@ -85,6 +93,7 @@
    }
   },
   {
+   "id": "ch5m4r7",
    "q": "What does a fuel totaliser measure?",
    "a": "Fuel consumed by the engine, not tank contents.",
    "ref": {
@@ -92,6 +101,7 @@
    }
   },
   {
+   "id": "cdlno2r",
    "q": "Specific gravity of Avgas?",
    "a": "About 0.72 kg/L.",
    "ref": {
@@ -99,6 +109,7 @@
    }
   },
   {
+   "id": "cqemwpe",
    "q": "Specific gravity of Jet A-1 in the Skyway Code?",
    "a": "About 0.82 kg/L.",
    "ref": {
@@ -106,6 +117,7 @@
    }
   },
   {
+   "id": "ceb4bzp",
    "q": "Climb rate below which not to fly in a single piston aircraft?",
    "a": "500 ft/min.",
    "ref": {
@@ -113,6 +125,7 @@
    }
   },
   {
+   "id": "cldtada",
    "q": "Climb rate minimum on a twin with one engine failed?",
    "a": "150 ft/min.",
    "ref": {
@@ -120,6 +133,7 @@
    }
   },
   {
+   "id": "ce79xa2",
    "q": "When must a flight plan be filed?",
    "a": "International flights, under ATC service, and leaving the aerodrome vicinity at night.",
    "ref": {
@@ -127,6 +141,7 @@
    }
   },
   {
+   "id": "ccvowkp",
    "q": "What is an abbreviated flight plan?",
    "a": "Information to an ATSU by radio or phone for part of a flight.",
    "ref": {
@@ -134,6 +149,7 @@
    }
   },
   {
+   "id": "c53tmx0",
    "q": "Over-water distance from the UK coast where a flight plan is recommended?",
    "a": "More than 10 NM.",
    "ref": {
@@ -141,6 +157,7 @@
    }
   },
   {
+   "id": "c5l565a",
    "q": "Does the AIP cover unlicensed aerodromes?",
    "a": "No, only licensed or certificated ones.",
    "ref": {
@@ -148,6 +165,7 @@
    }
   },
   {
+   "id": "csugz67",
    "q": "Which speed gives the better climb gradient for obstacles?",
    "a": "Vx.",
    "ref": {
@@ -157,6 +175,7 @@
  ],
  "quiz": [
   {
+   "id": "qx4xlq6",
    "q": "What minimum fuel at landing is recommended for a VFR flight in non-Part 21 aircraft?",
    "o": [
     "10 minutes",
@@ -171,6 +190,7 @@
    }
   },
   {
+   "id": "qh5v7qw",
    "q": "A flight plan is required when:",
    "o": [
     "Leaving the vicinity of an aerodrome at night",
@@ -185,6 +205,7 @@
    }
   },
   {
+   "id": "qazljtu",
    "q": "Which is the most reliable fuel quantity check?",
    "o": [
     "Dipstick or equivalent",
@@ -199,6 +220,7 @@
    }
   },
   {
+   "id": "q1k0y68",
    "q": "A twin with one engine failed should not operate if it climbs below:",
    "o": [
     "50 ft/min",
@@ -213,6 +235,7 @@
    }
   },
   {
+   "id": "qgljc99",
    "q": "Which is true of the general safety factors?",
    "o": [
     "Applied after other factors: x1.33 take-off, x1.43 landing",

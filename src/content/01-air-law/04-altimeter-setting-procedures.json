@@ -1,5 +1,6 @@
 {
  "seq": 4,
+ "id": "altimeter-setting-procedures",
  "s": 0,
  "topic": "Altimeter Setting Procedures",
  "num": 5,
@@ -21,7 +22,8 @@
     "The <b>subscale knob</b> sets the datum pressure, shown in the <b>pressure window</b>. The altimeter reads height or altitude above whatever pressure level is set",
     "Units: <b>hectopascals</b> (hPa) replaced millibars in the UK on 17 November 2011. 1 hPa = 1 mb",
     "Below 5,000 ft, <code>1 hPa</code> is roughly <code>30 ft</code>"
-   ]
+   ],
+   "s6zfrjy"
   ],
   [
    "QNH, QFE and standard pressure",
@@ -33,7 +35,8 @@
     "<b>Standard pressure</b>: <code>1013.2 hPa</code> (1013). The altimeter reads <b>pressure altitude</b>; drop the last two zeros for a <b>flight level</b> (PA 3,500 ft = FL35)",
     "1013 is used for vertical separation between aircraft on the same setting, at higher levels where terrain is no longer the concern, and saves updating QNH",
     "Example, high-pressure day (QNH 1030, aerodrome 1,500 ft, QFE 980): an aircraft at <b>4,000 ft altitude</b> is at <b>FL35</b> on 1013 and <b>2,500 ft height</b> on QFE"
-   ]
+   ],
+   "s79fd8x"
   ],
   [
    "Altimeter Setting Regions and the RPS",
@@ -44,7 +47,8 @@
     "ATS update the RPS every hour. Change it when you cross into another region",
     "The ASR chart is in the UK AIP (ENR 6). Names: Portree, Skerry, Belfast, Holyhead, Scillies, Shetland, Orkney, Marlin, Petrel, Rattray, Tyne, Skua, Puffin, Barnsley, Humber, Wessex, Cotswold, Chatham, Portland, Yarmouth",
     "Ask for it by name: \"Chatham regional pressure setting\""
-   ]
+   ],
+   "s6fgk60"
   ],
   [
    "Transition altitude, layer and level",
@@ -55,7 +59,8 @@
     "Climbing through TA, give your position as a <b>flight level</b>; descending through TL, give it as an <b>altitude</b>",
     "Flight plans: altitudes below TA, flight levels above TL",
     "Pick a cruising level that clears terrain, meets any ATS requirement, and follows the semicircular rule where it applies"
-   ]
+   ],
+   "s6pg5uz"
   ],
   [
    "A typical cross-country",
@@ -63,7 +68,8 @@
     "Most PPL cross-countries stay outside controlled airspace and below 3,000 ft amsl",
     "<b>In the circuit</b>, at either end: aerodrome <b>QFE</b> (height aal) or aerodrome <b>QNH</b> (altitude), as you prefer",
     "<b>En route</b>: the <b>Regional Pressure Setting</b>, so the altimeter shows altitude amsl"
-   ]
+   ],
+   "s83e6bu"
   ],
   [
    "Take-off and climb",
@@ -73,7 +79,8 @@
     "Climb on aerodrome QNH up to the TA, reporting altitude. Once cleared above the TA and climbing, report a <b>flight level</b>, provided you are no more than <code>2,000 ft</code> below the TA (unless ATC ask otherwise)",
     "<b>Outside controlled airspace</b>: QNH or QFE for take-off and climb; report <b>altitude</b>. Under IFR, report a flight level once through the TA",
     "Departing from under a <b>TMA or CTA</b>: use <b>aerodrome QNH</b> below the TA beneath it. QFE may still be used in the circuit"
-   ]
+   ],
+   "s8dds0t"
   ],
   [
    "En route: high to low, beware below",
@@ -84,7 +91,8 @@
     "<b>Colder air</b> is denser, so a pressure level is lower in cold air than warm. Flying from warm to cold, you descend in real terms",
     "In very cold air you can be up to about <code>10%</code> lower than indicated. Still fly by the altimeter, but allow for it",
     "<b>\"High to low, beware below\"</b>: applies to both low pressure and low temperature"
-   ]
+   ],
+   "s7jeyxw"
   ],
   [
    "Choosing a flight level when the QNH is low",
@@ -94,7 +102,8 @@
     "Traffic at 3,000 ft would be only 500 ft below you at FL40; a 2,800 ft hill only 700 ft below",
     "To be 1,000 ft above something at 3,000 ft amsl that day, the lowest suitable level is <b>FL45</b> (about 4,000 ft amsl)",
     "Quick conversion: altitude ≈ flight level × 100 + (QNH − 1013) × 30 ft"
-   ]
+   ],
+   "s7tekmv"
   ],
   [
    "Inside controlled airspace",
@@ -102,7 +111,8 @@
     "Above <code>3,000 ft amsl</code> or the TA, whichever is higher, en-route aircraft fly <b>flight levels</b> on 1013",
     "The RPS goes on the second altimeter en route for checking terrain clearance",
     "In a <b>CTR or TMA</b>, at or below the TA, ATC give you the QNH in your clearance to enter"
-   ]
+   ],
+   "s4riy06"
   ],
   [
    "Outside controlled airspace",
@@ -113,7 +123,8 @@
     "Report vertical position as <b>altitude</b>. On an advisory route at or below 3,000 ft, use the RPS",
     "<b>IFR</b> in level flight above 3,000 ft (or the TA if higher): 1013 set, semicircular levels, report flight levels; RPS for terrain checks",
     "<b>VFR</b> above 3,000 ft may stay on the RPS (useful with changing headings and heights). Semicircular levels are not required, but if you choose them you <b>must</b> set 1013"
-   ]
+   ],
+   "s51ijp5"
   ],
   [
    "The semicircular rule",
@@ -124,7 +135,8 @@
     "Track <code>180°–359°</code> (westbound): IFR at <b>even</b> thousands (FL40, FL60); VFR at <b>even + 500</b> (FL45, FL65)",
     "Memory aid: east is odd, west is even; VFR adds 500",
     "Common trap: a question gives a <b>heading</b>. The rule uses track; with no wind information, treat the heading as the track"
-   ]
+   ],
+   "sncskz7"
   ],
   [
    "Approach, landing and missed approach",
@@ -135,7 +147,8 @@
     "Radar approach: the controller assumes <b>QNH</b> and gives altitudes, with a reminder in the phraseology. Tell them if you are on QFE and they will give heights instead. QNH is recommended",
     "Landing beneath a TMA or CTA: aerodrome QNH below the TA; QFE may be used in the circuit",
     "<b>Missed approach</b>: you may keep the final-approach setting, but report <b>altitude on aerodrome QNH</b> unless ATC say otherwise"
-   ]
+   ],
+   "sn2sza8"
   ]
  ],
  "sum": {
@@ -154,6 +167,7 @@
  },
  "cards": [
   {
+   "id": "cnensu0",
    "q": "What is the altimeter, really?",
    "a": "A barometer (aneroid capsule) with a scale in feet.",
    "ref": {
@@ -161,6 +175,7 @@
    }
   },
   {
+   "id": "ciml5m5",
    "q": "Below 5,000 ft, 1 hPa is about how many feet?",
    "a": "30 ft.",
    "ref": {
@@ -168,6 +183,7 @@
    }
   },
   {
+   "id": "cfbiu1k",
    "q": "What does a striped sector on the altimeter show?",
    "a": "You are below 10,000 ft.",
    "ref": {
@@ -175,6 +191,7 @@
    }
   },
   {
+   "id": "cpk1f13",
    "q": "QNH set: the altimeter reads?",
    "a": "Altitude (above mean sea level).",
    "ref": {
@@ -182,6 +199,7 @@
    }
   },
   {
+   "id": "caijyy8",
    "q": "QFE set: the altimeter reads?",
    "a": "Height above aerodrome level.",
    "ref": {
@@ -189,6 +207,7 @@
    }
   },
   {
+   "id": "c99objb",
    "q": "1013 set: the altimeter reads?",
    "a": "Pressure altitude, given as a flight level.",
    "ref": {
@@ -196,6 +215,7 @@
    }
   },
   {
+   "id": "caslp8m",
    "q": "What is aerodrome elevation?",
    "a": "The highest point on the landing area.",
    "ref": {
@@ -203,6 +223,7 @@
    }
   },
   {
+   "id": "ccds8bb",
    "q": "PA 3,500 ft as a flight level?",
    "a": "FL35.",
    "ref": {
@@ -210,6 +231,7 @@
    }
   },
   {
+   "id": "clgahew",
    "q": "How many UK Altimeter Setting Regions?",
    "a": "20.",
    "ref": {
@@ -217,6 +239,7 @@
    }
   },
   {
+   "id": "c78yo50",
    "q": "What is the Regional Pressure Setting?",
    "a": "The lowest forecast QNH in the region for each hour.",
    "ref": {
@@ -224,6 +247,7 @@
    }
   },
   {
+   "id": "cma1kco",
    "q": "Can an aerodrome QNH be lower than the RPS?",
    "a": "It should not be: the RPS is the lowest forecast value.",
    "ref": {
@@ -231,6 +255,7 @@
    }
   },
   {
+   "id": "cb0gbx8",
    "q": "How often is the RPS updated?",
    "a": "Every hour.",
    "ref": {
@@ -238,6 +263,7 @@
    }
   },
   {
+   "id": "c3nk5kf",
    "q": "Where is the ASR chart?",
    "a": "UK AIP, ENR 6.",
    "ref": {
@@ -245,6 +271,7 @@
    }
   },
   {
+   "id": "cp4yv54",
    "q": "Usual UK transition altitude?",
    "a": "3,000 ft amsl (exceptions in AIP ENR 1.7).",
    "ref": {
@@ -252,6 +279,7 @@
    }
   },
   {
+   "id": "cxg4l39",
    "q": "What is the transition level?",
    "a": "The lowest flight level available above the transition altitude.",
    "ref": {
@@ -259,6 +287,7 @@
    }
   },
   {
+   "id": "cknormg",
    "q": "What is the transition layer?",
    "a": "The airspace between the transition altitude and the transition level.",
    "ref": {
@@ -266,6 +295,7 @@
    }
   },
   {
+   "id": "ck3k6oo",
    "q": "Climbing through TA, report as?",
    "a": "A flight level.",
    "ref": {
@@ -273,6 +303,7 @@
    }
   },
   {
+   "id": "c6d8x4o",
    "q": "Descending through TL, report as?",
    "a": "An altitude.",
    "ref": {
@@ -280,6 +311,7 @@
    }
   },
   {
+   "id": "chdolls",
    "q": "Two altimeters in controlled airspace on take-off?",
    "a": "At least one on aerodrome QNH.",
    "ref": {
@@ -287,6 +319,7 @@
    }
   },
   {
+   "id": "c9x1rky",
    "q": "Departing beneath a TMA, which setting below TA?",
    "a": "Aerodrome QNH (QFE allowed in the circuit).",
    "ref": {
@@ -294,6 +327,7 @@
    }
   },
   {
+   "id": "c9gvym1",
    "q": "En-route setting on a typical VFR cross-country?",
    "a": "The Regional Pressure Setting.",
    "ref": {
@@ -301,6 +335,7 @@
    }
   },
   {
+   "id": "cr2x2ff",
    "q": "Effect of flying into lower pressure without resetting?",
    "a": "You are lower than indicated.",
    "ref": {
@@ -308,6 +343,7 @@
    }
   },
   {
+   "id": "cetka5d",
    "q": "Effect of flying into colder air?",
    "a": "You are lower than indicated (up to about 10% in very cold air).",
    "ref": {
@@ -315,6 +351,7 @@
    }
   },
   {
+   "id": "czhvy5o",
    "q": "Memory aid for pressure and temperature errors?",
    "a": "High to low, beware below.",
    "ref": {
@@ -322,6 +359,7 @@
    }
   },
   {
+   "id": "cd0s61c",
    "q": "QNH 996: roughly what altitude is FL40?",
    "a": "About 3,500 ft amsl.",
    "ref": {
@@ -329,6 +367,7 @@
    }
   },
   {
+   "id": "c5qq2w0",
    "q": "QNH 996: lowest FL to clear 3,000 ft amsl by 1,000 ft?",
    "a": "FL45.",
    "ref": {
@@ -336,6 +375,7 @@
    }
   },
   {
+   "id": "cr5b5o0",
    "q": "Under a TMA outside controlled airspace, which setting?",
    "a": "QNH of an aerodrome beneath the TMA.",
    "ref": {
@@ -343,6 +383,7 @@
    }
   },
   {
+   "id": "c7dsco6",
    "q": "MATZ penetration: usual setting?",
    "a": "Aerodrome QFE (clutch QFE in a combined MATZ).",
    "ref": {
@@ -350,6 +391,7 @@
    }
   },
   {
+   "id": "ckmbz5b",
    "q": "What is the clutch QFE?",
    "a": "The lowest QFE of the aerodromes in a combined MATZ.",
    "ref": {
@@ -357,6 +399,7 @@
    }
   },
   {
+   "id": "ci24xed",
    "q": "VFR above 3,000 ft on semicircular levels: which setting?",
    "a": "1013 hPa (it must be).",
    "ref": {
@@ -364,6 +407,7 @@
    }
   },
   {
+   "id": "ctzjc0i",
    "q": "Semicircular rule is based on?",
    "a": "Magnetic track.",
    "ref": {
@@ -371,6 +415,7 @@
    }
   },
   {
+   "id": "ci9ual9",
    "q": "VFR, track 000–179°M: which levels?",
    "a": "Odd thousands + 500 (FL35, 55, 75...).",
    "ref": {
@@ -378,6 +423,7 @@
    }
   },
   {
+   "id": "cgu5n6y",
    "q": "VFR, track 180–359°M: which levels?",
    "a": "Even thousands + 500 (FL45, 65...).",
    "ref": {
@@ -385,6 +431,7 @@
    }
   },
   {
+   "id": "cu3elca",
    "q": "IFR, track 000–179°M: which levels?",
    "a": "Odd thousands (FL30, 50, 70...).",
    "ref": {
@@ -392,6 +439,7 @@
    }
   },
   {
+   "id": "c8cn8o4",
    "q": "Radar approach: which setting does the controller assume?",
    "a": "QNH.",
    "ref": {
@@ -399,6 +447,7 @@
    }
   },
   {
+   "id": "cpn95g9",
    "q": "Missed approach: report vertical position as?",
    "a": "Altitude on aerodrome QNH, unless ATC say otherwise.",
    "ref": {
@@ -408,6 +457,7 @@
  ],
  "quiz": [
   {
+   "id": "qxmrwo1",
    "q": "With QNH set on the subscale, you report vertical position as:",
    "o": [
     "Altitude",
@@ -422,6 +472,7 @@
    }
   },
   {
+   "id": "q2go0h7",
    "q": "The Regional Pressure Setting is:",
    "o": [
     "The lowest forecast QNH in the region for each hour",
@@ -436,6 +487,7 @@
    }
   },
   {
+   "id": "q4fwzyu",
    "q": "The main purpose of (i) QFE and (ii) QNH is:",
    "o": [
     "(i) Height above the aerodrome (ii) terrain and obstacle clearance",
@@ -450,6 +502,7 @@
    }
   },
   {
+   "id": "qqkpq05",
    "q": "If you don't update the altimeter setting, which is the dangerous direction to fly?",
    "o": [
     "High to low pressure, or warmer to colder air",
@@ -464,6 +517,7 @@
    }
   },
   {
+   "id": "qx0p19w",
    "q": "A VFR flight cruising above 3,000 ft amsl:",
    "o": [
     "Should consider the semicircular rule as good practice; the lowest westbound level is FL45",
@@ -478,6 +532,7 @@
    }
   },
   {
+   "id": "qzjjub1",
    "q": "Flying beneath a TMA outside controlled airspace, which setting should you use?",
    "o": [
     "The QNH of an aerodrome beneath the TMA",
@@ -492,6 +547,7 @@
    }
   },
   {
+   "id": "q1lmsps",
    "q": "The transition altitude is:",
    "o": [
     "The altitude at or below which vertical position is given as altitude on QNH",
@@ -506,6 +562,7 @@
    }
   },
   {
+   "id": "q25bcic",
    "q": "A VFR aircraft is on a magnetic track of 055°. Which semicircular level is correct?",
    "o": [
     "FL55",
@@ -520,6 +577,7 @@
    }
   },
   {
+   "id": "qo2ixpw",
    "q": "The semicircular rule is based on:",
    "o": [
     "Magnetic track",
@@ -534,6 +592,7 @@
    }
   },
   {
+   "id": "qfjdb2q",
    "q": "An IFR flight on a magnetic track of 250°. Which is a correct cruising level?",
    "o": [
     "FL60",
@@ -548,6 +607,7 @@
    }
   },
   {
+   "id": "qcn874q",
    "q": "A VFR flight on a magnetic track of 180°. Which level?",
    "o": [
     "FL45",
@@ -562,6 +622,7 @@
    }
   },
   {
+   "id": "qkzc4jh",
    "q": "QNH is 996 hPa. Roughly what altitude is FL40?",
    "o": [
     "3,500 ft amsl",
@@ -576,6 +637,7 @@
    }
   },
   {
+   "id": "qumh5qw",
    "q": "QNH 996. You need 1,000 ft clearance above traffic at 3,000 ft amsl. Lowest suitable level?",
    "o": [
     "FL45",
@@ -590,6 +652,7 @@
    }
   },
   {
+   "id": "q5f074o",
    "q": "Cruising at 1,000 ft with 1020 set, you fly into an area where the QNH is 1010. Your actual altitude is about:",
    "o": [
     "700 ft",
@@ -604,6 +667,7 @@
    }
   },
   {
+   "id": "qfwnarx",
    "q": "In very cold air, how much lower than indicated could you be?",
    "o": [
     "Up to about 10%",
@@ -618,6 +682,7 @@
    }
   },
   {
+   "id": "ql65hkg",
    "q": "The transition level is:",
    "o": [
     "The lowest flight level available above the TA",
@@ -632,6 +697,7 @@
    }
   },
   {
+   "id": "qrvep3s",
    "q": "Climbing through the transition altitude, you give your vertical position as:",
    "o": [
     "A flight level",
@@ -646,6 +712,7 @@
    }
   },
   {
+   "id": "qwcn6fw",
    "q": "Inside controlled airspace with two altimeters, for take-off you should have:",
    "o": [
     "At least one on aerodrome QNH",
@@ -660,6 +727,7 @@
    }
   },
   {
+   "id": "qjkxtf5",
    "q": "How is the aircraft's vertical position reported outside controlled airspace?",
    "o": [
     "As altitude",
@@ -674,6 +742,7 @@
    }
   },
   {
+   "id": "qhlydzg",
    "q": "Crossing a combined MATZ, what setting are you usually given?",
    "o": [
     "The clutch QFE: the lowest QFE of the aerodromes",
@@ -688,6 +757,7 @@
    }
   },
   {
+   "id": "qlym2pr",
    "q": "A VFR pilot above 3,000 ft chooses to fly semicircular levels. Which setting?",
    "o": [
     "1013 hPa must be set",
@@ -702,6 +772,7 @@
    }
   },
   {
+   "id": "qdomfk5",
    "q": "How often is the Regional Pressure Setting updated?",
    "o": [
     "Every hour",
@@ -716,6 +787,7 @@
    }
   },
   {
+   "id": "qh7q08b",
    "q": "On a radar approach, which setting does the controller assume you have?",
    "o": [
     "QNH",
@@ -730,6 +802,7 @@
    }
   },
   {
+   "id": "qrktdlp",
    "q": "During a missed approach, vertical position should be reported as:",
    "o": [
     "Altitude on aerodrome QNH, unless ATC instruct otherwise",
@@ -744,6 +817,7 @@
    }
   },
   {
+   "id": "qg2bvdu",
    "q": "Below 5,000 ft, a 1 hPa change in setting moves the altimeter reading by about:",
    "o": [
     "30 ft",
@@ -758,6 +832,7 @@
    }
   },
   {
+   "id": "qd3z7lt",
    "q": "On a high-pressure day (QNH 1030), an aircraft is at 4,000 ft altitude. Its flight level is about:",
    "o": [
     "FL35",
@@ -772,6 +847,7 @@
    }
   },
   {
+   "id": "qmbv2nn",
    "q": "Aerodrome elevation 1,500 ft. With QFE set on the ground, the altimeter reads:",
    "o": [
     "Zero",
@@ -786,6 +862,7 @@
    }
   },
   {
+   "id": "qce9lkv",
    "q": "Which statement about the RPS and an aerodrome QNH in the same region is right?",
    "o": [
     "The aerodrome QNH should not be lower than the RPS",
@@ -800,6 +877,7 @@
    }
   },
   {
+   "id": "q5iagvo",
    "q": "Outside controlled airspace at or below 3,000 ft amsl, which settings may you use?",
    "o": [
     "The RPS or the QNH of an aerodrome nearby",
@@ -814,6 +892,7 @@
    }
   },
   {
+   "id": "qzgejmt",
    "q": "Since when has the UK used hectopascals instead of millibars?",
    "o": [
     "17 November 2011",

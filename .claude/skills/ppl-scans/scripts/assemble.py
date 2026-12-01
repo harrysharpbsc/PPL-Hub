@@ -65,5 +65,9 @@ for f, d in sorted(T.items(), key=lambda kv: kv[1]['num']):
     assert not os.path.exists(out), 'refusing to overwrite ' + out
     open(out, 'w', encoding='utf-8').write(json.dumps(t, ensure_ascii=False, indent=1) + '\n')
     topics.add(d['topic']); seq += 1
+    new.append(out)
     print(d['num'], d['topic'], len(secs), 'sections', len(t['cards']), 'cards', len(t['quiz']), 'quiz ->', os.path.relpath(out), file=sys.stderr)
     for fg in figs: print('   diagram idea:', fg[1], '(section: %s)' % fg[2], file=sys.stderr)
+
+# Stable ids for the new topics, sections, cards and questions (frozen from now on; recorded in ids_lock.json).
+if new: print("ids assigned in", content.assign_ids(), "topic file(s)", file=sys.stderr)

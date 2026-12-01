@@ -18,7 +18,8 @@ Run every test from `src/`, for example `python3 ../tests/t_smoke.py`. A test pr
 | You changed | Run |
 |---|---|
 | Anything | `t_smoke.py` (every subject and lab, page errors), `t_codemap.py` |
-| Topic content (cards, questions, sections) | `t_content.py`, `t_ref.py`; then `python3 syllabus.py --write` |
+| Topic content (cards, questions, sections) | `python3 content.py --assign-ids` for new items, then `t_content.py`, `t_ref.py`; then `python3 syllabus.py --write` |
+| Progress keys, ids, migration, sync or backup | `t_ids.py`, `t_idsync.py`, `t_sec3.py`, `t_sync.py`, `t_backup.py`, `t_prog.py` |
 | Notes import / scans scripts | `t_md2sec.py`, `t_drift.py`, `t_assemble.py` |
 | A diagram | `t_dgsize.py`, `t_dgtext.py`, `t_secdg.py` |
 | Layout, buttons, cards | `t_scan.py`, `t_scan2.py`, `t_sp.py`, `t_mock.py`, `t_dark.py` |

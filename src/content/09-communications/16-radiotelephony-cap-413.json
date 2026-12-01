@@ -1,5 +1,6 @@
 {
  "seq": 16,
+ "id": "radiotelephony-cap-413",
  "s": 8,
  "topic": "Radiotelephony (CAP 413)",
  "order": 10,
@@ -17,7 +18,8 @@
     "Press the transmit switch fully before speaking and release it only when the message is complete. A <b>stuck microphone</b> blocks the frequency for everyone",
     "After a call, wait at least <code>10 seconds</code> before calling again",
     "A message should not contain more than <b>three</b> items (clearances, instructions or information)"
-   ]
+   ],
+   "sujk233"
   ],
   [
    "Letters, numbers and time",
@@ -28,7 +30,8 @@
     "Altitude, height, cloud height, visibility and pressure settings in whole hundreds or thousands use <b>HUNDRED</b> and <b>TOUSAND</b>, for example 2,500 ft is TOO TOUSAND FIFE HUNDRED and QNH 1000 is WUN TOUSAND",
     "Frequencies use all six figures, except when the last two digits are zero, so 118.000 is WUN WUN AIT DAYSEEMAL ZERO",
     "Time is given in <b>UTC</b>. Normally only the minutes are given, preceded by the word TIME if a time check"
-   ]
+   ],
+   "su9kge4"
   ],
   [
    "Standard words and phrases",
@@ -42,7 +45,8 @@
     "<b>READ BACK</b> asks you to repeat the message exactly. <b>CONFIRM</b> asks for verification",
     "<b>CONTACT</b> means your details have been passed. <b>FREECALL</b> means they have not, so give full details",
     "<b>OVER</b> and <b>OUT</b> are not normally used on VHF"
-   ]
+   ],
+   "sv3j9h1"
   ],
   [
    "Callsigns and stations",
@@ -54,7 +58,8 @@
     "You must not change callsign type during a flight unless ATC instructs it",
     "Station suffixes show the service: <b>TOWER</b> (aerodrome control), <b>GROUND</b>, <b>APPROACH</b>, <b>RADAR</b>, <b>CONTROL</b>, <b>INFORMATION</b> (flight information), <b>RADIO</b> (air/ground), <b>DELIVERY</b>",
     "On initial contact state the service you want, for example <i>request Basic Service</i>"
-   ]
+   ],
+   "sutjns2"
   ],
   [
    "Clearances and readbacks",
@@ -68,7 +73,8 @@
     "The word <b>TAKE-OFF</b> is used only when cleared for take-off or when that clearance is cancelled. At other times the word is <b>DEPARTURE</b>",
     "A take-off clearance is issued separately from any other clearance",
     "<b>CLEARED</b> and <b>CLIMB</b> are not used by air/ground radio operators or FISOs"
-   ]
+   ],
+   "stflnb7"
   ],
   [
    "Aerodrome calls",
@@ -81,7 +87,8 @@
     "<b>LAND AFTER</b> (the preceding aircraft) is not a landing clearance: the pilot decides whether separation is sufficient",
     "At aerodromes with a FISO the pilot hears information such as <b>LAND AT YOUR DISCRETION</b>, not clearances, and states their intentions",
     "After landing, stay on the tower frequency until the runway is vacated, then report <i>runway vacated</i> if asked"
-   ]
+   ],
+   "st5m1m8"
   ],
   [
    "Emergencies and failures",
@@ -95,7 +102,8 @@
     "With a suspected communication failure check frequency, volume, headset and range, then try another frequency",
     "If still unable, transmit your message twice, preceded by <b>TRANSMITTING BLIND</b>, or <b>TRANSMITTING BLIND DUE TO RECEIVER FAILURE</b> if your receiver has failed",
     "A radio check uses the format: station callsign, your callsign, RADIO CHECK, frequency. Readability is 1 (unreadable) to 5 (perfectly readable)"
-   ]
+   ],
+   "stzkup5"
   ]
  ],
  "sum": {
@@ -109,6 +117,7 @@
  },
  "cards": [
   {
+   "id": "c7pxufp",
    "q": "What is the maximum rate of speech on the radio?",
    "a": "No more than 100 words per minute.",
    "ref": {
@@ -116,6 +125,7 @@
    }
   },
   {
+   "id": "chqew1w",
    "q": "How long should you wait before making a second call?",
    "a": "At least 10 seconds.",
    "ref": {
@@ -123,6 +133,7 @@
    }
   },
   {
+   "id": "c4dhiqd",
    "q": "How is the digit 9 said on the radio?",
    "a": "NINER.",
    "ref": {
@@ -130,6 +141,7 @@
    }
   },
   {
+   "id": "cnafqs5",
    "q": "How are the digits 3, 4 and 5 said?",
    "a": "TREE, FOWER, FIFE.",
    "ref": {
@@ -137,6 +149,7 @@
    }
   },
   {
+   "id": "c31pzcj",
    "q": "How is a decimal point said?",
    "a": "DAYSEEMAL.",
    "ref": {
@@ -144,6 +157,7 @@
    }
   },
   {
+   "id": "ce9zuxa",
    "q": "How is 2,500 ft said?",
    "a": "TOO TOUSAND FIFE HUNDRED.",
    "ref": {
@@ -151,6 +165,7 @@
    }
   },
   {
+   "id": "cmpatfp",
    "q": "How is QNH 1000 said?",
    "a": "WUN TOUSAND.",
    "ref": {
@@ -158,6 +173,7 @@
    }
   },
   {
+   "id": "ck1m71b",
    "q": "How is frequency 118.000 said?",
    "a": "WUN WUN AIT DAYSEEMAL ZERO. If the last two digits are zero, only the first four digits are given.",
    "ref": {
@@ -165,6 +181,7 @@
    }
   },
   {
+   "id": "ckee3lj",
    "q": "Which time standard is used on the radio?",
    "a": "UTC.",
    "ref": {
@@ -172,6 +189,7 @@
    }
   },
   {
+   "id": "c6c5bet",
    "q": "What does ROGER mean?",
    "a": "I have received your last transmission. It does not mean you will comply.",
    "ref": {
@@ -179,6 +197,7 @@
    }
   },
   {
+   "id": "cghtr24",
    "q": "What does WILCO mean?",
    "a": "I understand your message and will comply with it.",
    "ref": {
@@ -186,6 +205,7 @@
    }
   },
   {
+   "id": "c0v38ud",
    "q": "What does AFFIRM mean?",
    "a": "Yes.",
    "ref": {
@@ -193,6 +213,7 @@
    }
   },
   {
+   "id": "crqd6ch",
    "q": "What does NEGATIVE mean?",
    "a": "No, permission not granted, or that is not correct.",
    "ref": {
@@ -200,6 +221,7 @@
    }
   },
   {
+   "id": "c61gqf5",
    "q": "What does UNABLE mean?",
    "a": "I cannot comply with your request, instruction or clearance. It is normally followed by a reason.",
    "ref": {
@@ -207,6 +229,7 @@
    }
   },
   {
+   "id": "c4klok7",
    "q": "What does STANDBY mean?",
    "a": "Wait and I will call you. It is not an approval or a denial.",
    "ref": {
@@ -214,6 +237,7 @@
    }
   },
   {
+   "id": "cv5vi6n",
    "q": "What is the difference between CONTACT and FREECALL?",
    "a": "CONTACT: your details have been passed. FREECALL: they have not, so give full details.",
    "ref": {
@@ -221,6 +245,7 @@
    }
   },
   {
+   "id": "cgis0gn",
    "q": "When may you shorten G-ABCD to G-CD?",
    "a": "Only after the ground station has abbreviated it first.",
    "ref": {
@@ -228,6 +253,7 @@
    }
   },
   {
+   "id": "cbda6vv",
    "q": "Which services do not use the word CLEARED?",
    "a": "Air/ground radio operators and flight information service officers (FISOs).",
    "ref": {
@@ -235,6 +261,7 @@
    }
   },
   {
+   "id": "cevcsol",
    "q": "Which clearances must be read back in full?",
    "a": "Taxi, level, heading, speed, route and approach clearances, and runway entry, landing, take-off, crossing and hold-short clearances.",
    "ref": {
@@ -242,6 +269,7 @@
    }
   },
   {
+   "id": "chngrog",
    "q": "Besides clearances, what else must be read back in full?",
    "a": "Runway in use, SSR codes, altimeter settings, frequency changes, type of service and transition levels.",
    "ref": {
@@ -249,6 +277,7 @@
    }
   },
   {
+   "id": "ccnaixv",
    "q": "How do you end a readback?",
    "a": "With your callsign.",
    "ref": {
@@ -256,6 +285,7 @@
    }
   },
   {
+   "id": "ctumovp",
    "q": "What does a controller say if your readback is wrong?",
    "a": "NEGATIVE, followed by the correct version.",
    "ref": {
@@ -263,6 +293,7 @@
    }
   },
   {
+   "id": "cmwy8sc",
    "q": "Which word is used in a departure clearance that is not a take-off clearance?",
    "a": "DEPARTURE. TAKE-OFF is used only when cleared for take-off or when that clearance is cancelled.",
    "ref": {
@@ -270,6 +301,7 @@
    }
   },
   {
+   "id": "c0od1ao",
    "q": "At what distance is a 'long final' report made?",
    "a": "When turning onto final more than 4 NM from touchdown.",
    "ref": {
@@ -277,6 +309,7 @@
    }
   },
   {
+   "id": "cgynsnr",
    "q": "Is CONTINUE APPROACH an invitation to land?",
    "a": "No. You must wait for a landing clearance or go around.",
    "ref": {
@@ -284,6 +317,7 @@
    }
   },
   {
+   "id": "ccqgd4w",
    "q": "What does the radio check format contain?",
    "a": "Station callsign, your callsign, RADIO CHECK, and the frequency.",
    "ref": {
@@ -291,6 +325,7 @@
    }
   },
   {
+   "id": "cozhbep",
    "q": "What does readability 3 mean?",
    "a": "Readable but with difficulty.",
    "ref": {
@@ -298,6 +333,7 @@
    }
   },
   {
+   "id": "cjxny4d",
    "q": "Which prefix declares distress?",
    "a": "MAYDAY, MAYDAY, MAYDAY.",
    "ref": {
@@ -305,6 +341,7 @@
    }
   },
   {
+   "id": "crd7cpn",
    "q": "Which prefix declares urgency?",
    "a": "PAN PAN, PAN PAN, PAN PAN.",
    "ref": {
@@ -312,6 +349,7 @@
    }
   },
   {
+   "id": "ceatao8",
    "q": "Which frequency is used for emergency calls and who do you address?",
    "a": "121.5 MHz, addressed to London Centre.",
    "ref": {
@@ -319,6 +357,7 @@
    }
   },
   {
+   "id": "c3mu14v",
    "q": "Which transponder code means emergency?",
    "a": "7700. Radio failure is 7600 and hijack is 7500.",
    "ref": {
@@ -326,6 +365,7 @@
    }
   },
   {
+   "id": "c8maxxf",
    "q": "What do you say if you cannot make contact and must transmit blind?",
    "a": "TRANSMITTING BLIND, then the message twice. If your receiver has failed: TRANSMITTING BLIND DUE TO RECEIVER FAILURE.",
    "ref": {
@@ -335,6 +375,7 @@
  ],
  "quiz": [
   {
+   "id": "q4dhiqd",
    "q": "How is the digit 9 said on the radio?",
    "o": [
     "Nine",
@@ -349,6 +390,7 @@
    }
   },
   {
+   "id": "qulrhgm",
    "q": "How is QNH 1000 hPa said?",
    "o": [
     "Wun zero zero zero",
@@ -363,6 +405,7 @@
    }
   },
   {
+   "id": "qlohlj0",
    "q": "How is an altitude of 2,500 ft said?",
    "o": [
     "Too fife zero zero",
@@ -377,6 +420,7 @@
    }
   },
   {
+   "id": "q5smsqg",
    "q": "Which word means you have received the message and will comply?",
    "o": [
     "Roger",
@@ -391,6 +435,7 @@
    }
   },
   {
+   "id": "qzbgbf4",
    "q": "Which word do you use for yes?",
    "o": [
     "Yes",
@@ -405,6 +450,7 @@
    }
   },
   {
+   "id": "qcipylk",
    "q": "What is the maximum rate of speech?",
    "o": [
     "60 words per minute",
@@ -419,6 +465,7 @@
    }
   },
   {
+   "id": "qhaz87p",
    "q": "How long should you wait before a second call?",
    "o": [
     "2 seconds",
@@ -433,6 +480,7 @@
    }
   },
   {
+   "id": "qww5o72",
    "q": "Which of these must be read back in full?",
    "o": [
     "Time check",
@@ -447,6 +495,7 @@
    }
   },
   {
+   "id": "qo1alin",
    "q": "A controller says NEGATIVE after your readback. What does it mean?",
    "o": [
     "Your readback was incorrect and the correct version follows",
@@ -461,6 +510,7 @@
    }
   },
   {
+   "id": "ql1355y",
    "q": "How may G-ABCD be shortened?",
    "o": [
     "G-AB",
@@ -475,6 +525,7 @@
    }
   },
   {
+   "id": "q2ci4mt",
    "q": "Which word replaces TAKE-OFF in a departure instruction that is not a take-off clearance?",
    "o": [
     "DEPARTURE",
@@ -489,6 +540,7 @@
    }
   },
   {
+   "id": "qh5c33p",
    "q": "Which call prefix declares distress?",
    "o": [
     "PAN PAN",
@@ -503,6 +555,7 @@
    }
   },
   {
+   "id": "qt3nmu6",
    "q": "Which frequency is used for emergency calls when not talking to a unit?",
    "o": [
     "118.0",
@@ -517,6 +570,7 @@
    }
   },
   {
+   "id": "q8foieq",
    "q": "Which transponder code indicates an emergency?",
    "o": [
     "7000",
@@ -531,6 +585,7 @@
    }
   },
   {
+   "id": "qui87g1",
    "q": "Which callsign suffix is used for a flight information service?",
    "o": [
     "Larkfield INFORMATION",
@@ -545,6 +600,7 @@
    }
   },
   {
+   "id": "qxcqrom",
    "q": "A radio check reply says READABILITY 3. What does it mean?",
    "o": [
     "Readable but with difficulty",
@@ -559,6 +615,7 @@
    }
   },
   {
+   "id": "q2crplf",
    "q": "What do you say if you suspect your receiver has failed?",
    "o": [
     "Transmitting blind due to receiver failure, then the message twice",
@@ -573,6 +630,7 @@
    }
   },
   {
+   "id": "qgynsnr",
    "q": "Is CONTINUE APPROACH an invitation to land?",
    "o": [
     "No, you need a landing clearance or must go around",

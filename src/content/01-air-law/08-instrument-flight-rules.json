@@ -1,5 +1,6 @@
 {
  "seq": 8,
+ "id": "instrument-flight-rules",
  "s": 0,
  "topic": "Instrument Flight Rules",
  "num": 9,
@@ -17,7 +18,8 @@
    [
     "VFR is too restrictive for regular air services, so properly trained pilots with suitable instruments can fly in cloud and other non-visual conditions under the <b class=\"k\">Instrument Flight Rules (IFR)</b>.",
     "Only two flight categories exist: <b class=\"k\">VFR</b> or <b class=\"k\">IFR</b>."
-   ]
+   ],
+   "s5gpej5"
   ],
   [
    "The minimum height rule",
@@ -26,7 +28,8 @@
     "– over <b class=\"k\">high terrain or mountainous areas</b>: at least <code>2,000 ft</code> above the highest obstacle within <code>8 km</code> of the aircraft's estimated position",
     "– <code>elsewhere</code>: at least <code>1,000 ft</code> above the highest obstacle within <code>8 km</code>",
     "<b>Exam trap</b> The distance is <code>8 km</code> of the aircraft's position, not <code>600 m</code> (that is the congested-area low-flying rule) and not nautical miles."
-   ]
+   ],
+   "s56psu6"
   ],
   [
    "Cruising levels: the semicircular rule (SERA.5015, Appendix 3)",
@@ -38,7 +41,8 @@
     "Above FL290 the steps change (FL300, 310 ... with 1,000 ft RVSM spacing up to FL410).",
     "An IFR aircraft may cruise at another level when <b class=\"k\">ATC instructs</b> it or in a notified <b class=\"k\">holding procedure</b>.",
     "<b>Memory aid</b> <b class=\"k\">East is odd</b> (\"Every Odd Day\"), west is even."
-   ]
+   ],
+   "s4wq757"
   ],
   [
    "Flight plan and ATC clearance (SERA.5020)",
@@ -50,7 +54,8 @@
     "You may <b class=\"k\">cancel IFR</b> and continue VFR if you can <b class=\"k\">stay in VMC</b> while in controlled airspace and you <b class=\"k\">tell ATC</b>, asking them to cancel your IFR flight plan.",
     "If you have to depart from these rules to <b class=\"k\">avoid immediate danger</b>, tell ATC <b class=\"k\">as soon as possible</b>.",
     "Unless the flight plan has been cancelled, tell ATC when you <b class=\"k\">land within</b> or <b class=\"k\">leave</b> controlled airspace."
-   ]
+   ],
+   "s4mqlg8"
   ],
   [
    "Position reports (SERA.5025)",
@@ -58,7 +63,8 @@
     "An IFR flight in, or about to enter, controlled airspace reports <b class=\"k\">time, position and level</b> at notified reporting points or intervals, or when ATC asks.",
     "Order: <b class=\"k\">aircraft callsign</b>, <b class=\"k\">position</b>, <b class=\"k\">time</b>, <b class=\"k\">level</b>, <b class=\"k\">next position and estimate</b>.",
     "Example: \"G-ABCD, Wicken four seven, flight level four zero, Marlow five seven\"."
-   ]
+   ],
+   "s6kntb1"
   ]
  ],
  "sum": {
@@ -70,6 +76,7 @@
  },
  "cards": [
   {
+   "id": "c2yp4xj",
    "q": "IFR minimum height, ordinary terrain?",
    "a": "1,000 ft above the highest obstacle within 8 km of the aircraft.",
    "ref": {
@@ -77,6 +84,7 @@
    }
   },
   {
+   "id": "cqpf55y",
    "q": "IFR minimum height over high or mountainous terrain?",
    "a": "2,000 ft above the highest obstacle within 8 km.",
    "ref": {
@@ -84,6 +92,7 @@
    }
   },
   {
+   "id": "c0c3afl",
    "q": "When does the semicircular rule apply?",
    "a": "In level flight above 3,000 ft amsl or the transition altitude, whichever is higher.",
    "ref": {
@@ -92,6 +101,7 @@
    }
   },
   {
+   "id": "ccy9lic",
    "q": "IFR level for magnetic track 090°?",
    "a": "Odd thousands: FL30, 50, 70 ...",
    "ref": {
@@ -100,6 +110,7 @@
    }
   },
   {
+   "id": "col88z0",
    "q": "IFR level for magnetic track 270°?",
    "a": "Even thousands: FL40, 60, 80 ...",
    "ref": {
@@ -108,6 +119,7 @@
    }
   },
   {
+   "id": "c2p8lci",
    "q": "VFR semicircular level for track 045°?",
    "a": "Odd plus 500 ft: FL35, 55, 75 ...",
    "ref": {
@@ -116,6 +128,7 @@
    }
   },
   {
+   "id": "csi21q7",
    "q": "What two things must an IFR flight have in controlled airspace?",
    "a": "A filed flight plan and an ATC clearance.",
    "ref": {
@@ -124,6 +137,7 @@
    }
   },
   {
+   "id": "c18s241",
    "q": "Can an IFR flight switch to VFR in CAS?",
    "a": "Yes, if it can stay in VMC and tells ATC to cancel its IFR flight plan.",
    "ref": {
@@ -132,6 +146,7 @@
    }
   },
   {
+   "id": "cs8o3zm",
    "q": "Order of an IFR position report?",
    "a": "Callsign, position, time, level, next position and estimate.",
    "ref": {
@@ -140,6 +155,7 @@
    }
   },
   {
+   "id": "ckez6km",
    "q": "Is the semicircular rule based on true or magnetic track?",
    "a": "Magnetic track.",
    "ref": {
@@ -150,6 +166,7 @@
  ],
  "quiz": [
   {
+   "id": "q59s6g0",
    "q": "The minimum height for IFR flight over non-mountainous terrain is:",
    "o": [
     "1,000 ft above the highest obstacle within 8 km of the aircraft",
@@ -164,6 +181,7 @@
    }
   },
   {
+   "id": "qdhz86i",
    "q": "Over mountainous terrain an IFR flight must be at least:",
    "o": [
     "2,000 ft above the highest obstacle within 8 km",
@@ -178,6 +196,7 @@
    }
   },
   {
+   "id": "q3387l3",
    "q": "An IFR flight on a magnetic track of 175° should cruise at:",
    "o": [
     "FL70",
@@ -193,6 +212,7 @@
    }
   },
   {
+   "id": "qh6ugen",
    "q": "A VFR flight on a magnetic track of 260° following the semicircular rule would choose:",
    "o": [
     "FL65",
@@ -208,6 +228,7 @@
    }
   },
   {
+   "id": "q2qsx4m",
    "q": "Above which level does the semicircular rule apply in level flight?",
    "o": [
     "3,000 ft amsl or the transition altitude, whichever is higher",
@@ -223,6 +244,7 @@
    }
   },
   {
+   "id": "qvzl4p6",
    "q": "Before an IFR flight in controlled airspace in VMC, the commander must:",
    "o": [
     "File a flight plan and obtain an ATC clearance based on it",
@@ -238,6 +260,7 @@
    }
   },
   {
+   "id": "qauhoho",
    "q": "The correct order for an IFR position report is:",
    "o": [
     "Callsign, position, time, level, next position and estimate",
@@ -253,6 +276,7 @@
    }
   },
   {
+   "id": "qefj35c",
    "q": "An IFR flight in controlled airspace in VMC wishes to continue VFR. It must:",
    "o": [
     "Stay in VMC and tell ATC, asking them to cancel its IFR flight plan",

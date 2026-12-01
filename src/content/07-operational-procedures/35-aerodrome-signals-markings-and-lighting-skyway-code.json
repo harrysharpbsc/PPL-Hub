@@ -1,5 +1,6 @@
 {
  "seq": 35,
+ "id": "aerodrome-signals-markings-and-lighting",
  "s": 6,
  "topic": "Aerodrome signals, markings and lighting (Skyway Code)",
  "order": 40,
@@ -25,7 +26,8 @@
     "<b>Double white cross</b>: gliding operations in progress",
     "<b>Cross on the surface</b>: area unfit for aircraft (white on a runway, yellow on a taxiway)",
     "<b>Black C on yellow</b>: where a pilot reports to ATC or the person in charge. Visiting pilots usually report here"
-   ]
+   ],
+   "srqnre7"
   ],
   [
    "Runway lighting and PAPI",
@@ -34,7 +36,8 @@
     "A simple approach lighting system is a single white T-bar to help acquire the runway in poor visibility",
     "<b>PAPI</b> shows whether you are on the correct approach angle, normally between <code>3° and 4°</code>",
     "Most GA aerodromes have a two-light <b>APAPI</b>: on the correct slope one light is white and one is red. Larger aerodromes typically use four lights"
-   ]
+   ],
+   "srgo5p8"
   ],
   [
    "Taxiway signs and holding points",
@@ -45,7 +48,8 @@
     "Guard lights are pairs of alternately flashing yellow lights at the holding point",
     "<b>Stop bars</b> at larger controlled aerodromes are red lights across the taxiway. Never cross a red stop bar. ATC switches it off and the green lights beyond come on after clearance to cross or enter",
     "Hot spots on charts are holding points prone to runway incursions"
-   ]
+   ],
+   "ssamys5"
   ],
   [
    "Marshalling",
@@ -53,7 +57,8 @@
     "A marshaller may direct you to park at larger aerodromes. Details are in Appendix 1 of SERA and CAP 637",
     "Normal stop: arms and wands extended at 90° moved slowly above the head until they cross. Emergency stop: abruptly extend arms and wands to the top of the head, crossing wands",
     "Wands pointing up with arms raised means identify gate"
-   ]
+   ],
+   "ss0nd36"
   ]
  ],
  "sum": {
@@ -64,6 +69,7 @@
  },
  "cards": [
   {
+   "id": "c58dh4d",
    "q": "What does a white or orange T mean?",
    "a": "Land and take off parallel to the shaft towards the cross arm.",
    "ref": {
@@ -71,6 +77,7 @@
    }
   },
   {
+   "id": "cd5tr5p",
    "q": "What does a right-hand arrow in the signal square mean?",
    "a": "Right-hand circuits. Left-hand is the norm otherwise.",
    "ref": {
@@ -78,6 +85,7 @@
    }
   },
   {
+   "id": "cvi6v9f",
    "q": "Red square with one yellow diagonal?",
    "a": "Take special precautions in approaching or landing.",
    "ref": {
@@ -85,6 +93,7 @@
    }
   },
   {
+   "id": "clwa4e6",
    "q": "Red square with two yellow diagonals?",
    "a": "Landings are prohibited.",
    "ref": {
@@ -92,6 +101,7 @@
    }
   },
   {
+   "id": "ch2lzdr",
    "q": "Horizontal white dumb-bell?",
    "a": "Land, take off and taxi on runways and taxiways only.",
    "ref": {
@@ -99,6 +109,7 @@
    }
   },
   {
+   "id": "ci7njo6",
    "q": "Double white cross?",
    "a": "Gliding operations in progress.",
    "ref": {
@@ -106,6 +117,7 @@
    }
   },
   {
+   "id": "c8btm4n",
    "q": "Cross on the surface, and its colours?",
    "a": "Area unfit for movement: white on runways, yellow on taxiways.",
    "ref": {
@@ -113,6 +125,7 @@
    }
   },
   {
+   "id": "co3x6xf",
    "q": "Black letter C on yellow?",
    "a": "Where to report to ATC or the person in charge.",
    "ref": {
@@ -120,6 +133,7 @@
    }
   },
   {
+   "id": "c6in0bb",
    "q": "GA runway light colours?",
    "a": "Green threshold, white edge, red end.",
    "ref": {
@@ -127,6 +141,7 @@
    }
   },
   {
+   "id": "c7s87ig",
    "q": "Normal approach angle indicated by PAPI?",
    "a": "Between 3° and 4°.",
    "ref": {
@@ -134,6 +149,7 @@
    }
   },
   {
+   "id": "cvgofx8",
    "q": "APAPI on the correct slope?",
    "a": "One white light and one red light.",
    "ref": {
@@ -141,6 +157,7 @@
    }
   },
   {
+   "id": "cheqyjp",
    "q": "Mandatory instruction sign colours?",
    "a": "White letters on a red background.",
    "ref": {
@@ -148,6 +165,7 @@
    }
   },
   {
+   "id": "catshll",
    "q": "Holding position marking?",
    "a": "Two solid yellow lines then two dashed lines on the runway side.",
    "ref": {
@@ -155,6 +173,7 @@
    }
   },
   {
+   "id": "cg4qx4o",
    "q": "Can you cross a red stop bar?",
    "a": "Never. Wait for ATC to switch it off.",
    "ref": {
@@ -164,6 +183,7 @@
  ],
  "quiz": [
   {
+   "id": "qnz6q65",
    "q": "A red square with two yellow diagonals in the signal square means:",
    "o": [
     "Special precautions",
@@ -178,6 +198,7 @@
    }
   },
   {
+   "id": "qb64q67",
    "q": "On the correct slope a two-light APAPI shows:",
    "o": [
     "One white and one red",
@@ -192,6 +213,7 @@
    }
   },
   {
+   "id": "q9d0xe2",
    "q": "Mandatory instruction signs are:",
    "o": [
     "Black on yellow",
@@ -206,6 +228,7 @@
    }
   },
   {
+   "id": "q5sd9pj",
    "q": "You are approaching a red stop bar. You should:",
    "o": [
     "Stop and wait for ATC to switch it off",
@@ -220,6 +243,7 @@
    }
   },
   {
+   "id": "qi5fatc",
    "q": "A white or orange T shows:",
    "o": [
     "The direction for landing and take-off",
@@ -234,6 +258,7 @@
    }
   },
   {
+   "id": "qramde0",
    "q": "A double white cross means:",
    "o": [
     "Landing prohibited",

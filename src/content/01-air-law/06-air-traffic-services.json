@@ -1,5 +1,6 @@
 {
  "seq": 6,
+ "id": "air-traffic-services",
  "s": 0,
  "topic": "Air Traffic Services",
  "num": 7,
@@ -20,7 +21,8 @@
     "ATS are <b>not solely</b> responsible for preventing collisions: pilots and vehicle drivers keep their own responsibilities",
     "The need for ATS depends on the types of traffic, its density and the weather",
     "ATC is provided to all <b>IFR</b> flights in A to E; all <b>VFR</b> flights in B, C and D; all <b>Special VFR</b>; and all aerodrome traffic at controlled aerodromes (the book lists A for VFR too, but VFR is not allowed in Class A)"
-   ]
+   ],
+   "s5liqya"
   ],
   [
    "Services in each airspace class",
@@ -32,7 +34,8 @@
     "<b>E</b>: only <b>IFR</b> needs a clearance; IFR separated from IFR; traffic information as far as practical",
     "<b>F</b>: advisory service for participating IFR; <b>G</b>: services on request only",
     "Trap: in Class D, VFR are <b>not</b> separated from anyone; they get traffic information"
-   ]
+   ],
+   "s5vicn9"
   ],
   [
    "ATS units in the UK",
@@ -45,7 +48,8 @@
     "In a radar-equipped CTR you get a <b>Radar Control Service</b>: comply with the clearance, or ask for an alternative <b>before</b> deviating",
     "Non-radio aircraft: light signals (also from a runway control van) and ground signals",
     "Near aerodromes separation may be reduced if the controller can see both aircraft, or the pilots can see each other and say they will keep their own separation, or a following pilot has the one ahead in sight"
-   ]
+   ],
+   "s51jjkc"
   ],
   [
    "AFIS, A/G radio and Safetycom",
@@ -54,7 +58,8 @@
     "<b>A/G radio</b> (\"Radio\"): neither ATC nor AFIS; usually staff without ATC qualifications",
     "<b>Safetycom <code>135.480 MHz</code></b>: shared by airfields without their own frequency. Expect congestion; keep calls short",
     "Use Safetycom only <b>below <code>2,000 ft</code> aal</b> (or 1,000 ft above circuit height) and <b>within <code>10 nm</code></b> of your landing aerodrome"
-   ]
+   ],
+   "s5bj59b"
   ],
   [
    "Lower Airspace Radar Service (LARS)",
@@ -63,7 +68,8 @@
     "Provides a Basic, <b>Traffic</b> or <b>Deconfliction</b> Service on request",
     "Three unanswered calls: assume the unit is closed",
     "LARS frequencies are on the 1:500,000 and 1:250,000 charts"
-   ]
+   ],
+   "s4hkc6e"
   ],
   [
    "UK Flight Information Services (CAP 774)",
@@ -76,7 +82,8 @@
     "The controller tells you when the service is <b>reduced</b> (high workload or traffic, SSR only, edge of radar cover)",
     "Instructions outside controlled airspace are <b>not mandatory</b>, but follow them where you can",
     "<b>Agreements</b> (with a controller, not a FISO, under a Basic or Traffic Service) on route, heading, level or area: don't break one without telling the controller and getting a reply, unless safety requires it"
-   ]
+   ],
+   "s4rjxvd"
   ],
   [
    "Basic Service",
@@ -87,7 +94,8 @@
     "You may be identified, but nobody is <b>monitoring</b> your flight",
     "You may change heading, route or level <b>without telling</b> the controller, unless you have an agreement",
     "You avoid other traffic <b>unaided</b>"
-   ]
+   ],
+   "s3xl4sg"
   ],
   [
    "Traffic Service",
@@ -98,7 +106,8 @@
     "Headings and levels may be given for positioning or sequencing, but <b>not to deconflict</b>",
     "Don't change an assigned heading or level without telling ATC and getting a response, unless safety requires it",
     "Still your job to avoid traffic and terrain. Want avoiding action? <b>Ask for a Deconfliction Service</b>"
-   ]
+   ],
+   "s47kqhf"
   ],
   [
    "Deconfliction Service",
@@ -109,7 +118,8 @@
     "For <b>IFR</b>: expect headings or levels that may put you in IMC",
     "Traffic avoidance is <b>still ultimately the pilot's</b>. Ignore an instruction and the avoidance of that aircraft is on you",
     "Only <b>at or above the unit's terrain safe level</b>; below it you get a Traffic Service instead"
-   ]
+   ],
+   "s7tfki2"
   ],
   [
    "Procedural Service",
@@ -119,7 +129,8 @@
     "Common at aerodromes with instrument procedures but no radar. For <b>IFR</b>, possibly in IMC",
     "You need not be identified; accurate <b>position reports</b> are essential",
     "Traffic information is given on aircraft receiving a Basic Service from that unit, but no deconfliction advice on them"
-   ]
+   ],
+   "s83f671"
   ],
   [
    "Flight plans",
@@ -133,7 +144,8 @@
     "No ATSU at the destination: leave a <b>responsible person</b> who knows your ETA",
     "Not arrived <b><code>30 minutes</code> after ETA</b>: overdue action and search and rescue begin. <b>Close</b> the plan on arrival",
     "Delayed more than <code>60 minutes</code> (<code>30</code> if any of it is in controlled airspace): cancel and re-file"
-   ]
+   ],
+   "s2wkmb3"
   ],
   [
    "Briefing, weather and facilitation",
@@ -145,7 +157,8 @@
     "Airfields: <b>designated</b>; non-designated with a <b>Certificate of Agreement</b>; others (police permission, 12 hours' notice)",
     "Common Travel Area: GB, Channel Islands, Isle of Man, Northern Ireland, Republic of Ireland",
     "Eurocontrol charges exempt: entirely VFR flights, flights returning to the same aerodrome, MTOW under 2,000 kg"
-   ]
+   ],
+   "s2ml0m4"
   ]
  ],
  "sum": {
@@ -164,6 +177,7 @@
  },
  "cards": [
   {
+   "id": "crg1dhg",
    "q": "Annex covering ATS?",
    "a": "ICAO Annex 11.",
    "ref": {
@@ -172,6 +186,7 @@
    }
   },
   {
+   "id": "ca58eey",
    "q": "Five objectives of ATS?",
    "a": "Prevent collisions in the air and on the manoeuvring area, expedite flow, give advice and information, alert SAR.",
    "ref": {
@@ -180,6 +195,7 @@
    }
   },
   {
+   "id": "ctrw65s",
    "q": "Which VFR flights receive an ATC service?",
    "a": "VFR in Classes B, C and D, and all Special VFR.",
    "ref": {
@@ -188,6 +204,7 @@
    }
   },
   {
+   "id": "cy6i7ok",
    "q": "Class D: are VFR separated?",
    "a": "No: they get traffic information on all other flights.",
    "ref": {
@@ -195,6 +212,7 @@
    }
   },
   {
+   "id": "cifqhwa",
    "q": "Class C: IFR separated from?",
    "a": "Other IFR and VFR.",
    "ref": {
@@ -202,6 +220,7 @@
    }
   },
   {
+   "id": "cavej3e",
    "q": "Class E: who needs a clearance?",
    "a": "IFR only.",
    "ref": {
@@ -209,6 +228,7 @@
    }
   },
   {
+   "id": "c08c50q",
    "q": "ACC services?",
    "a": "ATC on airways, FIS and alerting, Distress and Diversion.",
    "ref": {
@@ -216,6 +236,7 @@
    }
   },
   {
+   "id": "c7fb3rx",
    "q": "Arriving aircraft normally call?",
    "a": "Approach first.",
    "ref": {
@@ -223,6 +244,7 @@
    }
   },
   {
+   "id": "cd8tr3b",
    "q": "Departing aircraft normally call?",
    "a": "Aerodrome Control (Ground or Tower) first.",
    "ref": {
@@ -230,6 +252,7 @@
    }
   },
   {
+   "id": "cg5fx0z",
    "q": "Unsuitable clearance?",
    "a": "Request an alternative before deviating.",
    "ref": {
@@ -237,6 +260,7 @@
    }
   },
   {
+   "id": "c34x8bs",
    "q": "AFIS callsign suffix?",
    "a": "Information.",
    "ref": {
@@ -244,6 +268,7 @@
    }
   },
   {
+   "id": "clut4up",
    "q": "Can AFIS instruct an aircraft in the air?",
    "a": "No: information only (instructions on the ground).",
    "ref": {
@@ -251,6 +276,7 @@
    }
   },
   {
+   "id": "cofmek6",
    "q": "A/G callsign suffix?",
    "a": "Radio.",
    "ref": {
@@ -258,6 +284,7 @@
    }
   },
   {
+   "id": "ciafxmc",
    "q": "Safetycom frequency?",
    "a": "135.480 MHz.",
    "ref": {
@@ -265,6 +292,7 @@
    }
   },
   {
+   "id": "c1hupuc",
    "q": "When to use Safetycom?",
    "a": "Below 2,000 ft aal (or 1,000 ft above circuit height) and within 10 nm.",
    "ref": {
@@ -272,6 +300,7 @@
    }
   },
   {
+   "id": "ccquzsv",
    "q": "LARS limits?",
    "a": "Up to FL100, within about 30 nm of the unit.",
    "ref": {
@@ -279,6 +308,7 @@
    }
   },
   {
+   "id": "c3yuvg4",
    "q": "LARS: no answer after how many calls?",
    "a": "Three: assume it is closed.",
    "ref": {
@@ -286,6 +316,7 @@
    }
   },
   {
+   "id": "c23m1dk",
    "q": "The four UK FIS?",
    "a": "Basic, Traffic, Deconfliction, Procedural.",
    "ref": {
@@ -294,6 +325,7 @@
    }
   },
   {
+   "id": "cc60aet",
    "q": "Who can give a Traffic Service?",
    "a": "Only a controller with radar.",
    "ref": {
@@ -302,6 +334,7 @@
    }
   },
   {
+   "id": "c61sev6",
    "q": "Which service can a FISO give?",
    "a": "Only a Basic Service.",
    "ref": {
@@ -310,6 +343,7 @@
    }
   },
   {
+   "id": "cm305x5",
    "q": "Basic Service: traffic information?",
    "a": "Not to be expected.",
    "ref": {
@@ -317,6 +351,7 @@
    }
   },
   {
+   "id": "czs8qav",
    "q": "Traffic Service: headings given to deconflict?",
    "a": "No: only for positioning or sequencing.",
    "ref": {
@@ -324,6 +359,7 @@
    }
   },
   {
+   "id": "cp2ml6d",
    "q": "Deconfliction minima vs unknown traffic?",
    "a": "5 nm laterally or 3,000 ft vertically.",
    "ref": {
@@ -331,6 +367,7 @@
    }
   },
   {
+   "id": "cni86v3",
    "q": "Deconfliction minima, same controller?",
    "a": "3 nm and 1,000 ft.",
    "ref": {
@@ -338,6 +375,7 @@
    }
   },
   {
+   "id": "catpfpc",
    "q": "Deconfliction below the terrain safe level?",
    "a": "Not given: expect a Traffic Service.",
    "ref": {
@@ -345,6 +383,7 @@
    }
   },
   {
+   "id": "c6rl3w2",
    "q": "Procedural Service: needs radar?",
    "a": "No.",
    "ref": {
@@ -352,6 +391,7 @@
    }
   },
   {
+   "id": "c5kjrb6",
    "q": "Who avoids collisions in Class G?",
    "a": "The pilot, whatever the service.",
    "ref": {
@@ -360,6 +400,7 @@
    }
   },
   {
+   "id": "co4dbn4",
    "q": "Flight plan form?",
    "a": "CA48 (or online via AFPEx).",
    "ref": {
@@ -367,6 +408,7 @@
    }
   },
   {
+   "id": "cv76s81",
    "q": "Does a flight plan count as PPR?",
    "a": "No.",
    "ref": {
@@ -374,6 +416,7 @@
    }
   },
   {
+   "id": "chhxnem",
    "q": "When is a flight plan advisable?",
    "a": "More than 10 nm from the coast, or over sparsely populated or mountainous areas.",
    "ref": {
@@ -381,6 +424,7 @@
    }
   },
   {
+   "id": "c96utwc",
    "q": "Overdue action starts when?",
    "a": "30 minutes after ETA.",
    "ref": {
@@ -388,6 +432,7 @@
    }
   },
   {
+   "id": "c5aiemz",
    "q": "Departure delayed: when must you re-file?",
    "a": "Over 60 minutes (30 if in controlled airspace).",
    "ref": {
@@ -395,6 +440,7 @@
    }
   },
   {
+   "id": "c80wfqx",
    "q": "Flight plan required for MTOW over?",
    "a": "5,700 kg with a destination over 40 km away.",
    "ref": {
@@ -402,6 +448,7 @@
    }
   },
   {
+   "id": "c79b6a2",
    "q": "What is ATIS?",
    "a": "Recorded aerodrome information on a dedicated frequency.",
    "ref": {
@@ -409,6 +456,7 @@
    }
   },
   {
+   "id": "c3rnvba",
    "q": "What is a GAR?",
    "a": "General Aviation Report for the Police and Border Force.",
    "ref": {
@@ -416,6 +464,7 @@
    }
   },
   {
+   "id": "chdfesl",
    "q": "Eurocontrol charge exemptions?",
    "a": "All-VFR flights, same aerodrome out and back, MTOW under 2,000 kg.",
    "ref": {
@@ -425,6 +474,7 @@
  ],
  "quiz": [
   {
+   "id": "qspky3p",
    "q": "What is an alerting service?",
    "o": [
     "A service to notify organisations of aircraft in need of search and rescue aid, and assist them",
@@ -440,6 +490,7 @@
    }
   },
   {
+   "id": "qsh6jsk",
    "q": "LARS is available outside controlled airspace:",
    "o": [
     "Up to FL100, within about 30 nm, giving Traffic and Deconfliction Services",
@@ -454,6 +505,7 @@
    }
   },
   {
+   "id": "q6hidfe",
    "q": "An aerodrome Flight Information Service provides:",
    "o": [
     "Information useful for safe and efficient flight within the ATZ",
@@ -468,6 +520,7 @@
    }
   },
   {
+   "id": "qtu85kz",
    "q": "You receive an ATC clearance you consider unsuitable. You should:",
    "o": [
     "Request an alternative clearance",
@@ -482,6 +535,7 @@
    }
   },
   {
+   "id": "qptmh4j",
    "q": "The purpose of a Basic Service is to:",
    "o": [
     "Provide information useful for the safe and efficient conduct of flight",
@@ -496,6 +550,7 @@
    }
   },
   {
+   "id": "qe1ylt3",
    "q": "A flight plan was filed for a flight in controlled airspace and departure is delayed. After how long must a delay message be sent?",
    "o": [
     "30 minutes",
@@ -510,6 +565,7 @@
    }
   },
   {
+   "id": "qch23hu",
    "q": "Apart from when it is required, a flight plan is advisable when flying:",
    "o": [
     "More than 10 nm from the coast, or over sparsely populated or mountainous areas",
@@ -524,6 +580,7 @@
    }
   },
   {
+   "id": "qra5m4s",
    "q": "In Class D airspace, VFR flights:",
    "o": [
     "Get traffic information on all other flights but are not separated",
@@ -538,6 +595,7 @@
    }
   },
   {
+   "id": "qu4xidd",
    "q": "In Class C airspace, IFR flights are separated from:",
    "o": [
     "Other IFR flights and VFR flights",
@@ -552,6 +610,7 @@
    }
   },
   {
+   "id": "q7sq4rt",
    "q": "In Class E airspace, an ATC clearance is needed for:",
    "o": [
     "IFR flights only",
@@ -566,6 +625,7 @@
    }
   },
   {
+   "id": "q2ph9fe",
    "q": "ATC provides an air traffic control service to all VFR flights in Classes:",
    "o": [
     "B, C and D",
@@ -581,6 +641,7 @@
    }
   },
   {
+   "id": "q2ubnng",
    "q": "At an AFIS aerodrome, an aircraft in the air may receive:",
    "o": [
     "Information only",
@@ -595,6 +656,7 @@
    }
   },
   {
+   "id": "qwx5dum",
    "q": "A station calling itself \"Nottingham Radio\" provides:",
    "o": [
     "An air/ground communication service",
@@ -609,6 +671,7 @@
    }
   },
   {
+   "id": "qrxrwkj",
    "q": "Safetycom (135.480 MHz) should only be used:",
    "o": [
     "Below 2,000 ft aal (or 1,000 ft above circuit height) and within 10 nm of the landing aerodrome",
@@ -623,6 +686,7 @@
    }
   },
   {
+   "id": "q5g5h5y",
    "q": "Which service can a FISO provide?",
    "o": [
     "Basic Service only",
@@ -638,6 +702,7 @@
    }
   },
   {
+   "id": "q9zawox",
    "q": "Under a Traffic Service, the controller may give headings:",
    "o": [
     "For positioning or sequencing, not to deconflict",
@@ -652,6 +717,7 @@
    }
   },
   {
+   "id": "quqyu5z",
    "q": "The deconfliction minima against unknown traffic are:",
    "o": [
     "5 nm laterally or 3,000 ft vertically",
@@ -666,6 +732,7 @@
    }
   },
   {
+   "id": "qpeotr8",
    "q": "Under a Deconfliction Service you decide not to follow an avoiding action instruction. Then:",
    "o": [
     "You become responsible for avoiding that conflicting aircraft",
@@ -680,6 +747,7 @@
    }
   },
   {
+   "id": "qh6r3oa",
    "q": "You ask to descend below the unit's terrain safe level while under a Deconfliction Service. Expect:",
    "o": [
     "A Traffic Service instead",
@@ -694,6 +762,7 @@
    }
   },
   {
+   "id": "q5cmurl",
    "q": "Under a Procedural Service:",
    "o": [
     "You are deconflicted only from other aircraft taking part in it",
@@ -708,6 +777,7 @@
    }
   },
   {
+   "id": "qi3f0k7",
    "q": "Who is ultimately responsible for collision avoidance in Class G when receiving a Deconfliction Service?",
    "o": [
     "The pilot",
@@ -723,6 +793,7 @@
    }
   },
   {
+   "id": "qjr2v26",
    "q": "Under a Basic Service with no agreement, may you change level without telling the controller?",
    "o": [
     "Yes",
@@ -737,6 +808,7 @@
    }
   },
   {
+   "id": "q2yox7w",
    "q": "Normally, an arriving aircraft first contacts:",
    "o": [
     "Approach Control",
@@ -751,6 +823,7 @@
    }
   },
   {
+   "id": "q2xvqa1",
    "q": "Which flight must file a flight plan?",
    "o": [
     "Any flight crossing the UK FIR boundary",
@@ -765,6 +838,7 @@
    }
   },
   {
+   "id": "qaw8in5",
    "q": "You land somewhere other than your flight-plan destination. You must:",
    "o": [
     "Tell your original destination (or parent ATSU) so overdue action is not started",
@@ -779,6 +853,7 @@
    }
   },
   {
+   "id": "q9bq9ui",
    "q": "Does filing a flight plan give you prior permission to land at a PPR aerodrome?",
    "o": [
     "No",
@@ -793,6 +868,7 @@
    }
   },
   {
+   "id": "qlkh6rn",
    "q": "Overdue action begins if you have not arrived within:",
    "o": [
     "30 minutes of your ETA",
@@ -807,6 +883,7 @@
    }
   },
   {
+   "id": "qod0o2m",
    "q": "Which flights are exempt from Eurocontrol en-route charges?",
    "o": [
     "Flights made entirely under VFR",
@@ -821,6 +898,7 @@
    }
   },
   {
+   "id": "qjukual",
    "q": "ATIS is:",
    "o": [
     "Recorded aerodrome information broadcast on its own frequency",

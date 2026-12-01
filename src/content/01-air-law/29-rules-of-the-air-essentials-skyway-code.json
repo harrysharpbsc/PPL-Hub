@@ -1,5 +1,6 @@
 {
  "seq": 29,
+ "id": "rules-of-the-air-essentials-skyway-code",
  "s": 0,
  "topic": "Rules of the Air essentials (Skyway Code)",
  "order": 30,
@@ -18,7 +19,8 @@
    [
     "UK Standardised Rules of the Air (UK SERA), the UK Rules of the Air Regulations 2015 and general permissions (see ORS4)",
     "In another state comply with both your state of registry's rules and the state you are in, whichever is more limiting. If they conflict the rules of the state you are in take precedence"
-   ]
+   ],
+   "s98um9z"
   ],
   [
    "Pilot in command",
@@ -27,7 +29,8 @@
     "May depart from the rules only if absolutely necessary for safety",
     "Must be familiar with all available information and study weather and fuel and an alternative course of action for flights away from the aerodrome",
     "Must not act while under the influence of a psychoactive substance that impairs performance"
-   ]
+   ],
+   "s8yv0l0"
   ],
   [
    "Low flying and congested areas",
@@ -37,7 +40,8 @@
     "UK exceptions include practice approaches, published low-level routes, Special VFR, hill soaring gliders and permitted events",
     "Do not take off or land in a congested area except at an aerodrome, or within 1,000 m of an open-air assembly of more than 1,000 people",
     "Aerobatics over congested areas are not allowed. Single-engine pilots should be able to glide clear of congested areas"
-   ]
+   ],
+   "s9sttnx"
   ],
   [
    "Right of way in the air",
@@ -49,7 +53,8 @@
     "Priority order when converging: balloons, gliders, airships, then aircraft towing, then powered aircraft last (powered aircraft give way to all others)",
     "Landing aircraft have priority. The lower aircraft has priority when two approach to land, but do not cut in front of one already on final. An aircraft compelled to land has priority",
     "Following a line feature on the right side is good practice but no longer mandatory"
-   ]
+   ],
+   "s9iu7yy"
   ],
   [
    "Right of way on the ground",
@@ -59,7 +64,8 @@
     "Overtaking: the overtaken aircraft has right of way and the overtaker may pass left or right",
     "Taxiing aircraft give way to aircraft taking off or about to take off",
     "Aircraft have priority over vehicles. Emergency vehicles have priority over all surface traffic"
-   ]
+   ],
+   "s84w7i3"
   ]
  ],
  "sum": {
@@ -71,6 +77,7 @@
  },
  "cards": [
   {
+   "id": "c4w4dng",
    "q": "Who has final authority over the aircraft?",
    "a": "The pilot in command.",
    "ref": {
@@ -78,6 +85,7 @@
    }
   },
   {
+   "id": "cnne1sm",
    "q": "Closest approach allowed to any person, vessel, vehicle or structure (not taking off or landing)?",
    "a": "500 ft.",
    "ref": {
@@ -85,6 +93,7 @@
    }
   },
   {
+   "id": "cj4tp01",
    "q": "Minimum height over congested areas?",
    "a": "1,000 ft above the highest obstacle within 600 m.",
    "ref": {
@@ -92,6 +101,7 @@
    }
   },
   {
+   "id": "c480jte",
    "q": "Head-on in the air?",
    "a": "Both turn right.",
    "ref": {
@@ -99,6 +109,7 @@
    }
   },
   {
+   "id": "cew5xtb",
    "q": "Converging aircraft: who gives way?",
    "a": "The one that has the other on its right.",
    "ref": {
@@ -106,6 +117,7 @@
    }
   },
   {
+   "id": "cnehe38",
    "q": "Overtaking aircraft pass on which side?",
    "a": "The right (sailplanes may pass either side).",
    "ref": {
@@ -113,6 +125,7 @@
    }
   },
   {
+   "id": "cs3h2pp",
    "q": "Overtaking sector angle?",
    "a": "Within 70° either side of the extended centreline.",
    "ref": {
@@ -120,6 +133,7 @@
    }
   },
   {
+   "id": "ctaqvfn",
    "q": "Who gives way, a powered aircraft or a glider?",
    "a": "The powered aircraft.",
    "ref": {
@@ -127,6 +141,7 @@
    }
   },
   {
+   "id": "c8kntqi",
    "q": "Who has priority when two aircraft approach to land?",
    "a": "The lower one, but do not cut in front of one on final.",
    "ref": {
@@ -134,6 +149,7 @@
    }
   },
   {
+   "id": "crh745f",
    "q": "Head-on on the ground?",
    "a": "Both stop and turn right.",
    "ref": {
@@ -141,6 +157,7 @@
    }
   },
   {
+   "id": "c2jjc8k",
    "q": "Which aircraft taxiing give way to?",
    "a": "Aircraft taking off or about to take off.",
    "ref": {
@@ -148,6 +165,7 @@
    }
   },
   {
+   "id": "c7u33p9",
    "q": "Which vehicles have priority over all surface traffic?",
    "a": "Emergency vehicles assisting an aircraft in distress.",
    "ref": {
@@ -157,6 +175,7 @@
  ],
  "quiz": [
   {
+   "id": "qfzk70b",
    "q": "Two aeroplanes approach head-on. Each should:",
    "o": [
     "Each turns right",
@@ -171,6 +190,7 @@
    }
   },
   {
+   "id": "qw2dat5",
    "q": "You are converging with an aircraft on your right. You should:",
    "o": [
     "Maintain course",
@@ -185,6 +205,7 @@
    }
   },
   {
+   "id": "qub79v7",
    "q": "Over a congested area your minimum height is:",
    "o": [
     "1,000 ft above the highest obstacle within 600 m",
@@ -199,6 +220,7 @@
    }
   },
   {
+   "id": "qekf8cj",
    "q": "Who has priority among these in the air?",
    "o": [
     "A glider over a powered aeroplane",
@@ -213,6 +235,7 @@
    }
   },
   {
+   "id": "qlmeuy5",
    "q": "An aircraft is being overtaken. It has:",
    "o": [
     "No right of way",
@@ -227,6 +250,7 @@
    }
   },
   {
+   "id": "qymj6da",
    "q": "Where may you not take off or land in the UK without special permission?",
    "o": [
     "A congested area (outside an aerodrome)",

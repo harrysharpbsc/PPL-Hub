@@ -1,5 +1,6 @@
 {
  "seq": 2,
+ "id": "rules-of-the-air",
  "s": 0,
  "topic": "Rules of the Air",
  "num": 3,
@@ -25,7 +26,8 @@
     "SERA does not cover every aspect, so states may keep supplementary rules",
     "UK rules assimilated under <b>Article 249 of the ANO</b> sit in a separate Statutory Instrument, usually bound with the ANO in <b>CAP 393</b>",
     "Many permissions and exemptions last only a short period, so check they are still valid on the CAA website (<b>ORS4</b>, Official Record Series 4)"
-   ]
+   ],
+   "sl2x0xm"
   ],
   [
    "Scope and departures from the rules",
@@ -33,7 +35,8 @@
     "The rules apply to all aircraft in the UK (including near offshore installations, where low flying is concerned) and to all UK-registered aircraft wherever they are",
     "SERA may be departed from as far as necessary to avoid immediate danger, or to comply with the law of the country the aircraft is in",
     "A departure for safety reasons must be reported in writing to the competent authority within <code>10 days</code>"
-   ]
+   ],
+   "slcwmml"
   ],
   [
    "Collision avoidance (SERA.3201)",
@@ -45,7 +48,8 @@
     "An aircraft that must give way avoids passing over, under or crossing ahead of the other, unless passing well clear",
     "An aircraft with right of way maintains its heading and speed",
     "A glider and its tug count as one aircraft under the command of the tug; aeroplanes and helicopters must give way to aircraft towing gliders"
-   ]
+   ],
+   "skixtjo"
   ],
   [
    "Right of way (SERA.3210)",
@@ -56,7 +60,8 @@
     "<b>Converging, by category:</b> power-driven heavier-than-air aircraft give way to airships, sailplanes and balloons; airships give way to sailplanes and balloons; sailplanes give way to balloons",
     "<b>Converging, same category at about the same altitude:</b> the aircraft with the other on its <b>right</b> gives way",
     "Power-driven aircraft give way to those towing other aircraft or objects such as banners"
-   ]
+   ],
+   "sksxf8n"
   ],
   [
    "Flights near an aerodrome (SERA.3225)",
@@ -64,7 +69,8 @@
     "Unless ATC authorises otherwise, conform to the pattern formed by other landing aircraft or keep clear of the airspace where it is formed",
     "Make all turns to the <b>left</b> unless ground signals direct otherwise",
     "If ATC approves a straight-in approach, the pilot normally reports <b>long final</b> at <code>8 nm</code> and <b>final</b> at <code>4 nm</code> from the runway"
-   ]
+   ],
+   "sjyym5q"
   ],
   [
    "Order of landing and take-off (Rules 9 and 10)",
@@ -79,7 +85,8 @@
     "When taxiing on a landing area, turn left once you are satisfied it will not interfere with other traffic",
     "A flying machine about to take off leaves clear on its left any aircraft which has taken off or is about to",
     "After landing, move clear of the landing area as soon as possible unless ATC authorises otherwise"
-   ]
+   ],
+   "sk8y7up"
   ],
   [
    "Radio in the ATZ and the right-hand traffic rule",
@@ -87,7 +94,8 @@
     "In an <b>Aerodrome Traffic Zone (ATZ)</b>, maintain appropriate radio or other communication with the aerodrome authority (ATC, Aerodrome Flight Information Service or Air/Ground Radio)",
     "Before SERA, an aircraft following a road, railway, canal, coast or other line feature in sight of the ground had to keep it on its left, except in controlled airspace or when told otherwise",
     "This is <b>no longer</b> a legal requirement, but the CAA strongly recommends it to keep separation from aircraft flying the opposite way along the same feature"
-   ]
+   ],
+   "sjezers"
   ],
   [
    "Lights on aircraft (Rule 14, SERA.3215)",
@@ -102,7 +110,8 @@
     "Red and green both visible: the other aircraft is heading straight at you. White visible: it is flying away from you",
     "Airships also show a white nose light through <code>110°</code> either side of dead ahead; gliders show the basic flying machine lights or a steady red light in all directions; free balloons show a steady red light in all directions",
     "In the UK, night runs from <code>30 minutes after sunset</code> to <code>30 minutes before sunrise</code>"
-   ]
+   ],
+   "sjoz0gr"
   ],
   [
    "Low flying prohibitions (SERA.3105 and .5005(f))",
@@ -113,7 +122,8 @@
     "<b>UK, day only:</b> not closer than <code>500 ft</code> to any person, vehicle, vessel or structure",
     "<b>UK, at night:</b> not below 500 ft above the ground or water, or 500 ft above the highest obstacle within 150 m",
     "Exempt from the 500 ft and congested area rules when landing or taking off by normal aviation practice; the UK also exempts practising approaches to land or checking navigation aids or procedures at an aerodrome (under EASA a state authority may grant that exemption)"
-   ]
+   ],
+   "siv07du"
   ],
   [
    "Open-air assemblies",
@@ -121,7 +131,8 @@
     "<b>EASA:</b> except for take-off or landing, or with permission, do not fly over an organised open-air assembly of persons below the higher of 1,000 ft above the highest obstacle within 600 m, or a height that allows a landing without undue hazard if an emergency arises",
     "<b>UK:</b> the same heights apply over assemblies of more than <code>1,000</code> persons, and flying lower needs written permission from the CAA",
     "<b>UK:</b> do not land or take off within <code>1,000 m</code> of an assembly of more than 1,000 persons, except at an aerodrome using CAA-notified procedures, or at another landing site using notified procedures and the organiser's written permission"
-   ]
+   ],
+   "sj4zt2t"
   ],
   [
    "Exceptions to the low flying prohibitions",
@@ -135,7 +146,8 @@
     "<b>Glider hill-soaring:</b> exempt from the 500 ft rule",
     "<b>Picking up or dropping tow ropes, banners or similar at an aerodrome:</b> exempt from the 500 ft rule",
     "<b>Manoeuvring helicopters:</b> exempt from the 500 ft rule within a licensed or government aerodrome (or elsewhere with written CAA permission), but not closer than <code>60 m</code> to persons, vessels, vehicles or structures outside the site"
-   ]
+   ],
+   "sbuf347"
   ],
   [
    "Other rules: hazards, aerobatics and instrument practice",
@@ -147,7 +159,8 @@
     "<b>Simulated instrument flight</b> (SERA.3220): fully working dual controls and a qualified <b>safety pilot</b> in the other control seat. A student pilot cannot be the safety pilot. Carry a third person as observer if needed for an adequate lookout",
     "<b>Practice instrument approaches</b> in VMC: inform ATC and carry a <b>competent observer</b>",
     "<b>Misuse of signals</b> (Rule 18): use specified signals and markings only for their meaning; never make signals that could be confused with them, and use military signals only with lawful authority"
-   ]
+   ],
+   "sbkfhf8"
   ],
   [
    "Interception: what to do (AIP ENR 1.12)",
@@ -160,7 +173,8 @@
     "If another source (for example ATC) contradicts the interceptor, ask for clarification at once but <b>obey the interceptor's visual instructions</b>",
     "Avoid hand signals: they are easily misread",
     "If you are ever intercepted abroad, report it to the CAA"
-   ]
+   ],
+   "sceeai5"
   ],
   [
    "Interception signals",
@@ -173,7 +187,8 @@
     "<b>\"I cannot comply\"</b> (from you): switch all lights on and off at <b>regular</b> intervals, distinct from flashing lights",
     "<b>\"I am in distress\"</b> (from you): switch all lights on and off at <b>irregular</b> intervals",
     "The interceptor answers \"cannot comply\" and \"distress\" with an abrupt break-away climbing turn, meaning \"understood\""
-   ]
+   ],
+   "sc4eot6"
   ],
   [
    "Interception radio phrases and ground signals",
@@ -181,7 +196,8 @@
     "Without a common language, use the standard phrases. From you: <b>CALLSIGN</b> (my callsign is), <b>WILCO</b> (will comply), <b>CAN NOT</b> (unable to comply), <b>REPEAT</b>, <b>AM LOST</b> (position unknown), <b>MAYDAY</b>, <b>HIJACK</b>, <b>LAND</b> (place) (I request to land at), <b>DESCEND</b> (I require descent)",
     "From the interceptor: <b>FOLLOW</b> (follow me), <b>YOU LAND</b> (land at this aerodrome), <b>PROCEED</b> (you may proceed)",
     "<b>Warning from the ground</b>: projectiles fired every <code>10 seconds</code>, each bursting into <b>red and green</b> lights or stars, by day or night. You are in, or about to enter, a restricted, prohibited or danger area: take remedial action"
-   ]
+   ],
+   "saqgocb"
   ]
  ],
  "sum": {
@@ -203,6 +219,7 @@
  },
  "cards": [
   {
+   "id": "cg947p3",
    "q": "Which regulation introduced SERA, and when?",
    "a": "Regulation (EU) No 923/2012 of 26 September 2012, as amended.",
    "ref": {
@@ -210,6 +227,7 @@
    }
   },
   {
+   "id": "c7plmz9",
    "q": "What happened to EASA rules in the UK on 1 January 2021?",
    "a": "They passed into UK law as retained EU law, now called assimilated law.",
    "ref": {
@@ -217,6 +235,7 @@
    }
   },
   {
+   "id": "cfengmn",
    "q": "Which ICAO Annex sets the international rules of the air?",
    "a": "Annex 2.",
    "ref": {
@@ -224,6 +243,7 @@
    }
   },
   {
+   "id": "cwf8j9r",
    "q": "Where are the UK-assimilated rules of the air found?",
    "a": "Under Article 249 of the ANO, in a separate Statutory Instrument usually bound with the ANO as CAP 393.",
    "ref": {
@@ -231,6 +251,7 @@
    }
   },
   {
+   "id": "cgowdub",
    "q": "Where do you check that a permission or exemption is still valid?",
    "a": "The CAA website, ORS4 (Official Record Series 4).",
    "ref": {
@@ -238,6 +259,7 @@
    }
   },
   {
+   "id": "c0dk6em",
    "q": "Which aircraft do the UK rules of the air apply to?",
    "a": "All aircraft in the UK, and all UK-registered aircraft wherever they are.",
    "ref": {
@@ -245,6 +267,7 @@
    }
   },
   {
+   "id": "c4h7v61",
    "q": "When may you depart from the rules of the air?",
    "a": "As far as necessary to avoid immediate danger, or to comply with the law of the country you are in.",
    "ref": {
@@ -252,6 +275,7 @@
    }
   },
   {
+   "id": "cahsl72",
    "q": "How soon must a safety departure from the rules be reported?",
    "a": "In writing to the competent authority within 10 days.",
    "m": "Ten days, in writing.",
@@ -260,6 +284,7 @@
    }
   },
   {
+   "id": "cspu3bd",
    "q": "When does a collision risk exist?",
    "a": "Another aircraft is at the same level or approaching, its range is decreasing and its relative bearing stays constant.",
    "ref": {
@@ -268,6 +293,7 @@
    }
   },
   {
+   "id": "cjj8jfc",
    "q": "Who must avoid collisions, whatever ATC has cleared?",
    "a": "The commander (pilot in command).",
    "ref": {
@@ -276,6 +302,7 @@
    }
   },
   {
+   "id": "c1gdyse",
    "q": "What should an aircraft with right of way do?",
    "a": "Maintain its heading and speed.",
    "ref": {
@@ -284,6 +311,7 @@
    }
   },
   {
+   "id": "crruep9",
    "q": "How are a glider and its tug treated?",
    "a": "As one aircraft under the command of the tug. Aeroplanes and helicopters give way to aircraft towing gliders.",
    "ref": {
@@ -292,6 +320,7 @@
    }
   },
   {
+   "id": "cecqdw1",
    "q": "Head-on with a risk of collision: what does each aircraft do?",
    "a": "Turn right.",
    "m": "Everyone turns right in the air.",
@@ -301,6 +330,7 @@
    }
   },
   {
+   "id": "cnlv2v8",
    "q": "Overtaking: who has right of way, and what does the overtaker do?",
    "a": "The aircraft being overtaken. The overtaker keeps clear by turning right.",
    "ref": {
@@ -309,6 +339,7 @@
    }
   },
   {
+   "id": "ced5ioo",
    "q": "What counts as an overtaking situation?",
    "a": "Approaching from within 70° of the other aircraft's centreline.",
    "ref": {
@@ -317,6 +348,7 @@
    }
   },
   {
+   "id": "cwv0g1v",
    "q": "Converging: who gives way, by category?",
    "a": "Power-driven heavier-than-air aircraft give way to airships, sailplanes and balloons; airships to sailplanes and balloons; sailplanes to balloons.",
    "ref": {
@@ -325,6 +357,7 @@
    }
   },
   {
+   "id": "cag7yuh",
    "q": "Converging in the same category at about the same altitude: who gives way?",
    "a": "The aircraft that has the other on its right.",
    "m": "Give way to the right.",
@@ -334,6 +367,7 @@
    }
   },
   {
+   "id": "ck8p6mx",
    "q": "Near an aerodrome, which way do you turn?",
    "a": "Left, unless ground signals direct otherwise.",
    "ref": {
@@ -342,6 +376,7 @@
    }
   },
   {
+   "id": "cxgq6l8",
    "q": "On a straight-in approach, where are 'long final' and 'final' reported?",
    "a": "Long final at 8 nm, final at 4 nm from the runway.",
    "m": "8 then 4: long final is twice final.",
@@ -351,6 +386,7 @@
    }
   },
   {
+   "id": "c4u32d7",
    "q": "Two aircraft approach to land: who has priority?",
    "a": "The lower aircraft, but it must not cut in front of or overtake one on final. An aircraft on final has right of way over others.",
    "ref": {
@@ -358,6 +394,7 @@
    }
   },
   {
+   "id": "cnz95ou",
    "q": "What does ATC's 'land after' mean?",
    "a": "It is not a clearance to land. You decide whether separation is sufficient. It is never given at night.",
    "m": "Land after is a heads-up, never a clearance.",
@@ -366,6 +403,7 @@
    }
   },
   {
+   "id": "cd990v8",
    "q": "Is the right-hand traffic rule still a legal requirement?",
    "a": "No. Keeping a line feature on your left is only strongly recommended by the CAA.",
    "ref": {
@@ -373,6 +411,7 @@
    }
   },
   {
+   "id": "cmnylrt",
    "q": "Which colour navigation light is on which wing?",
    "a": "Green on the right (starboard) wing, red on the left (port) wing, each showing 110° from dead ahead.",
    "m": "Port wine is red: port is left, so red is on the left wing.",
@@ -382,6 +421,7 @@
    }
   },
   {
+   "id": "c3i7x0x",
    "q": "How much of the sky does the white tail light cover?",
    "a": "70° either side of dead astern.",
    "ref": {
@@ -390,6 +430,7 @@
    }
   },
   {
+   "id": "cg92qzd",
    "q": "Red to red, green to green: safe or unsafe?",
    "a": "Safe. Red to green and green to red are unsafe.",
    "m": "Red to red, green to green: safe to go on. Mixed colours means take care.",
@@ -399,6 +440,7 @@
    }
   },
   {
+   "id": "cfrz0zl",
    "q": "You see both red and green lights on another aircraft. What does it mean?",
    "a": "It is heading straight at you. A white light means it is flying away.",
    "ref": {
@@ -407,6 +449,7 @@
    }
   },
   {
+   "id": "c07r2s9",
    "q": "What must you do if a required light fails in flight?",
    "a": "Land as soon as it is safe, unless ATC authorises continuing.",
    "ref": {
@@ -415,6 +458,7 @@
    }
   },
   {
+   "id": "cx4jmge",
    "q": "When does night start and end in the UK?",
    "a": "From 30 minutes after sunset to 30 minutes before sunrise.",
    "m": "Sunset plus 30, sunrise minus 30.",
@@ -424,6 +468,7 @@
    }
   },
   {
+   "id": "cqm775m",
    "q": "Minimum height over a congested area?",
    "a": "1,000 ft above the highest fixed object within 600 m, and able to land clear in an emergency. Landing clear is the pilot's responsibility.",
    "ref": {
@@ -432,6 +477,7 @@
    }
   },
   {
+   "id": "cx7ql1p",
    "q": "UK 500 ft rule by day?",
    "a": "Not closer than 500 ft to any person, vehicle, vessel or structure.",
    "ref": {
@@ -440,6 +486,7 @@
    }
   },
   {
+   "id": "cz4t6z0",
    "q": "EASA 500 ft rule?",
    "a": "Not below 500 ft above the ground or water, or 500 ft above the highest obstacle within 150 m.",
    "ref": {
@@ -448,6 +495,7 @@
    }
   },
   {
+   "id": "ccy7xjw",
    "q": "How close may you take off or land to an open-air assembly of more than 1,000 persons?",
    "a": "Not within 1,000 m, except at an aerodrome using CAA procedures or at an approved site with the organiser's written permission.",
    "ref": {
@@ -455,6 +503,7 @@
    }
   },
   {
+   "id": "cf5zuk4",
    "q": "Do the low flying prohibitions apply to captive balloons and kites?",
    "a": "No.",
    "ref": {
@@ -462,6 +511,7 @@
    }
   },
   {
+   "id": "c65zu6o",
    "q": "How close may a manoeuvring helicopter under the exemption get to people and property outside the site?",
    "a": "Not closer than 60 m.",
    "ref": {
@@ -469,6 +519,7 @@
    }
   },
   {
+   "id": "c46skja",
    "q": "Which low flying exemption covers crop spraying and similar work?",
    "a": "Dropping articles with CAA permission, or under a CAA aerial application certificate (exempt from the 500 ft rule).",
    "ref": {
@@ -476,6 +527,7 @@
    }
   },
   {
+   "id": "c685xj1",
    "q": "Which hazardous conditions must you report to ATC, and when?",
    "a": "As soon as possible: things like severe windshear or turbulence, rapidly worsening visibility, or an unserviceable runway.",
    "ref": {
@@ -483,6 +535,7 @@
    }
   },
   {
+   "id": "c4a2vu5",
    "q": "Where may you not fly aerobatics?",
    "a": "Over a congested area. In controlled airspace only with the controlling authority's approval.",
    "ref": {
@@ -490,6 +543,7 @@
    }
   },
   {
+   "id": "c98jplz",
    "q": "What do you need for simulated instrument flight?",
    "a": "Working dual controls and a qualified safety pilot in the other control seat (not a student pilot), plus an observer if needed for lookout.",
    "ref": {
@@ -497,6 +551,7 @@
    }
   },
   {
+   "id": "cwnjorb",
    "q": "Practising instrument approaches in VMC: what two things are required?",
    "a": "Inform ATC and carry a competent observer.",
    "ref": {
@@ -504,6 +559,7 @@
    }
   },
   {
+   "id": "cf4vm3p",
    "q": "Where are the interception procedures published?",
    "a": "AIP ENR 1.12.",
    "ref": {
@@ -511,6 +567,7 @@
    }
   },
   {
+   "id": "cg6fky7",
    "q": "Intercepted: which frequency and which squawk?",
    "a": "Call on 121.50 MHz with your callsign and nature of flight; squawk 7700 unless the ATS unit says otherwise.",
    "ref": {
@@ -518,6 +575,7 @@
    }
   },
   {
+   "id": "cpct0kr",
    "q": "ATC and the interceptor give conflicting instructions. What do you do?",
    "a": "Ask for clarification at once, but obey the interceptor's visual instructions.",
    "ref": {
@@ -525,6 +583,7 @@
    }
   },
   {
+   "id": "clhbka2",
    "q": "Interceptor rocks its wings from ahead, then turns slowly left. Meaning and your reply?",
    "a": "\"Follow me.\" Rock your wings and follow immediately (at night, also flash navigation lights at irregular intervals).",
    "ref": {
@@ -532,6 +591,7 @@
    }
   },
   {
+   "id": "cgu7fnn",
    "q": "Interceptor makes an abrupt climbing turn of 90° or more without crossing your path. Meaning?",
    "a": "\"You may proceed.\" Reply by rocking your wings.",
    "ref": {
@@ -539,6 +599,7 @@
    }
   },
   {
+   "id": "c2bh65w",
    "q": "Interceptor lowers its gear and overflies the runway. Meaning and reply?",
    "a": "\"Land at this aerodrome.\" Lower gear if possible, follow, and land if it looks safe.",
    "ref": {
@@ -546,6 +607,7 @@
    }
   },
   {
+   "id": "c6crzbs",
    "q": "How do you signal \"this aerodrome is inadequate\"?",
    "a": "Raise gear (if possible) while passing over the runway between 1,000 and 2,000 ft above aerodrome level, and keep circling.",
    "ref": {
@@ -553,6 +615,7 @@
    }
   },
   {
+   "id": "c9oduhn",
    "q": "Lights switched on and off at regular vs irregular intervals?",
    "a": "Regular = I cannot comply. Irregular = I am in distress.",
    "ref": {
@@ -560,6 +623,7 @@
    }
   },
   {
+   "id": "c8cgkdk",
    "q": "What do WILCO, CAN NOT and AM LOST mean in interception phrases?",
    "a": "Will comply; unable to comply; position unknown.",
    "ref": {
@@ -567,6 +631,7 @@
    }
   },
   {
+   "id": "cj52iby",
    "q": "Red and green stars fired from the ground every 10 seconds?",
    "a": "You are in, or about to enter, a restricted, prohibited or danger area. Take remedial action.",
    "ref": {
@@ -574,6 +639,7 @@
    }
   },
   {
+   "id": "cmmahzi",
    "q": "Night, steady relative bearing of 330°, you see the other aircraft's green light. What now?",
    "a": "Collision risk (green to red). It has you on its right so it must give way: you hold heading and speed.",
    "ref": {
@@ -584,6 +650,7 @@
  ],
  "quiz": [
   {
+   "id": "qu6u4ux",
    "q": "Which ICAO Annex sets the international standards for the rules of the air?",
    "o": [
     "Annex 1",
@@ -598,6 +665,7 @@
    }
   },
   {
+   "id": "qjs60c1",
    "q": "Which CAA publication usually binds the ANO with the assimilated rules of the air?",
    "o": [
     "CAP 393",
@@ -612,6 +680,7 @@
    }
   },
   {
+   "id": "qcnwqy3",
    "q": "Within how many days must a safety departure from the rules be reported in writing?",
    "o": [
     "24 hours",
@@ -626,6 +695,7 @@
    }
   },
   {
+   "id": "qntj96p",
    "q": "Two aircraft approach head-on with a danger of collision. What does each do?",
    "o": [
     "Each turns right",
@@ -641,6 +711,7 @@
    }
   },
   {
+   "id": "qj6e1h4",
    "q": "An aircraft is being overtaken. Who has right of way?",
    "o": [
     "The aircraft being overtaken",
@@ -656,6 +727,7 @@
    }
   },
   {
+   "id": "qqlcs2y",
    "q": "Two aeroplanes converge at about the same altitude. Who gives way?",
    "o": [
     "The one with the other on its right",
@@ -671,6 +743,7 @@
    }
   },
   {
+   "id": "qmet8r6",
    "q": "A power-driven aeroplane converges with a balloon. Who gives way?",
    "o": [
     "The balloon",
@@ -686,6 +759,7 @@
    }
   },
   {
+   "id": "qstluec",
    "q": "Within what angle of the other aircraft's centreline is an approach treated as overtaking?",
    "o": [
     "30°",
@@ -701,6 +775,7 @@
    }
   },
   {
+   "id": "qppq3cw",
    "q": "Which way do you turn near an aerodrome, unless told otherwise?",
    "o": [
     "Right",
@@ -716,6 +791,7 @@
    }
   },
   {
+   "id": "qvl22gt",
    "q": "Where is 'long final' reported on a straight-in approach?",
    "o": [
     "2 nm",
@@ -731,6 +807,7 @@
    }
   },
   {
+   "id": "ql8upqu",
    "q": "ATC says 'land after'. What does this mean?",
    "o": [
     "You decide whether separation is sufficient",
@@ -745,6 +822,7 @@
    }
   },
   {
+   "id": "qefay0p",
    "q": "Which main navigation light is on the left (port) wing?",
    "o": [
     "Green",
@@ -760,6 +838,7 @@
    }
   },
   {
+   "id": "q56o0z5",
    "q": "Through what angle does the white tail light show?",
    "o": [
     "70° either side of dead astern",
@@ -775,6 +854,7 @@
    }
   },
   {
+   "id": "qg2n9lh",
    "q": "You see an approaching aircraft's red light out to your left. What does this suggest?",
    "o": [
     "Your paths will not cross",
@@ -790,6 +870,7 @@
    }
   },
   {
+   "id": "qe4sqql",
    "q": "A required light fails in flight and cannot be repaired. What must you do?",
    "o": [
     "Land as soon as it is safe, unless ATC authorises continuing",
@@ -805,6 +886,7 @@
    }
   },
   {
+   "id": "qau9m75",
    "q": "When does night begin in the UK?",
    "o": [
     "At sunset",
@@ -820,6 +902,7 @@
    }
   },
   {
+   "id": "qvn98xr",
    "q": "What is the minimum height over a congested area?",
    "o": [
     "1,000 ft above the highest fixed object within 600 m",
@@ -835,6 +918,7 @@
    }
   },
   {
+   "id": "ql0qut6",
    "q": "Who is responsible for being able to land clear over a congested area?",
    "o": [
     "ATC",
@@ -850,6 +934,7 @@
    }
   },
   {
+   "id": "qzt6vtm",
    "q": "What is the UK daytime 500 ft rule?",
    "o": [
     "Not closer than 500 ft to any person, vehicle, vessel or structure",
@@ -865,6 +950,7 @@
    }
   },
   {
+   "id": "qjz98hu",
    "q": "How close may you take off or land to an open-air assembly of more than 1,000 persons, outside an approved procedure?",
    "o": [
     "Not within 150 m",
@@ -879,6 +965,7 @@
    }
   },
   {
+   "id": "qkx2m19",
    "q": "Which of these is exempt from the low flying prohibitions?",
    "o": [
     "A captive balloon or kite",
@@ -893,6 +980,7 @@
    }
   },
   {
+   "id": "q9g1jay",
    "q": "How close may a manoeuvring helicopter under the exemption get to people outside the site?",
    "o": [
     "20 m",
@@ -907,6 +995,7 @@
    }
   },
   {
+   "id": "qkbog9z",
    "q": "Who is ultimately responsible for taking every possible measure to avoid a collision?",
    "o": [
     "Air traffic control",
@@ -922,6 +1011,7 @@
    }
   },
   {
+   "id": "qdssvao",
    "q": "When converging, what must the aircraft with right of way do?",
    "o": [
     "Maintain heading and height",
@@ -937,6 +1027,7 @@
    }
   },
   {
+   "id": "q7nmf1g",
    "q": "What is the minimum height over a congested area of a city, town or settlement?",
    "o": [
     "300 m (1,000 ft) above the highest obstacle within 300 m",
@@ -952,6 +1043,7 @@
    }
   },
   {
+   "id": "qdn49gf",
    "q": "Two aircraft approach to land at the same place. Neither has an emergency and ATC has set no order. Who has priority?",
    "o": [
     "The lower aircraft, but it must not cut in front of or overtake one on final",
@@ -966,6 +1058,7 @@
    }
   },
   {
+   "id": "qcwyi4b",
    "q": "Which right-of-way order for converging aircraft is correct?",
    "o": [
     "Balloons give way to airships and sailplanes",
@@ -981,6 +1074,7 @@
    }
   },
   {
+   "id": "qj8u70r",
    "q": "At night you see another aircraft's green light on a steady relative bearing of 330°, at a similar level. What should you do?",
    "o": [
     "Collision risk: hold your heading and speed",
@@ -996,6 +1090,7 @@
    }
   },
   {
+   "id": "q7odpio",
    "q": "At night you see another aircraft's red light on a steady relative bearing of 030°, at a similar level. What should you do?",
    "o": [
     "Collision risk: you give way, normally by turning right to pass behind it",
@@ -1011,6 +1106,7 @@
    }
   },
   {
+   "id": "qrtludv",
    "q": "At night you see only a steady white light ahead of you, getting closer at your level. What is happening?",
    "o": [
     "You are overtaking it, so you must keep clear by turning right",
@@ -1026,6 +1122,7 @@
    }
   },
   {
+   "id": "qmdbm18",
    "q": "At night you see both the red and the green light of another aircraft, dead ahead at your level. What do you do?",
    "o": [
     "Turn left",
@@ -1041,6 +1138,7 @@
    }
   },
   {
+   "id": "q21qg41",
    "q": "You are flying an aeroplane and converging with a tug that is towing a glider. Who gives way?",
    "o": [
     "You, because aircraft towing gliders have priority",
@@ -1056,6 +1154,7 @@
    }
   },
   {
+   "id": "qt8y98y",
    "q": "A helicopter and an aeroplane converge at about the same altitude, with the aeroplane on the helicopter's right. Who gives way?",
    "o": [
     "The aeroplane, because helicopters are more manoeuvrable",
@@ -1071,6 +1170,7 @@
    }
   },
   {
+   "id": "qwd6ql3",
    "q": "An aircraft is landing on final, and you are lower but on base leg. What should you do?",
    "o": [
     "Let it land first; do not cut in front of an aircraft on final",
@@ -1085,6 +1185,7 @@
    }
   },
   {
+   "id": "qrhfx0l",
    "q": "Who may act as the safety pilot during simulated instrument flight?",
    "o": [
     "A qualified pilot in a control seat with working dual controls",
@@ -1099,6 +1200,7 @@
    }
   },
   {
+   "id": "q40auyj",
    "q": "You want to practise an instrument approach in VMC, without screens. What is required?",
    "o": [
     "Inform ATC and carry a competent observer",
@@ -1113,6 +1215,7 @@
    }
   },
   {
+   "id": "qnqpk4s",
    "q": "Where may aerobatics not be flown?",
    "o": [
     "Over a congested area",
@@ -1127,6 +1230,7 @@
    }
   },
   {
+   "id": "qox0apk",
    "q": "You meet severe windshear on approach. What must you do?",
    "o": [
     "Note it in the tech log after landing",
@@ -1141,6 +1245,7 @@
    }
   },
   {
+   "id": "qsfhoa9",
    "q": "You are being intercepted. Which squawk do you select?",
    "o": [
     "7000",
@@ -1155,6 +1260,7 @@
    }
   },
   {
+   "id": "qg94az8",
    "q": "On which frequency do you try to contact the intercepting aircraft?",
    "o": [
     "121.50 MHz",
@@ -1169,6 +1275,7 @@
    }
   },
   {
+   "id": "qp9uue4",
    "q": "The interceptor rocks its wings from slightly above and ahead, then makes a slow level turn to the left. What does it mean, and how do you reply?",
    "o": [
     "You may proceed; rock your wings",
@@ -1183,6 +1290,7 @@
    }
   },
   {
+   "id": "qdn4m98",
    "q": "The interceptor makes an abrupt break-away climbing turn of 90° or more without crossing your flight path. What does it mean?",
    "o": [
     "Follow me",
@@ -1197,6 +1305,7 @@
    }
   },
   {
+   "id": "qyr2nwo",
    "q": "The interceptor circles an aerodrome, lowers its gear and overflies the runway. What should you do?",
    "o": [
     "Lower your gear if possible, follow it and land if it looks safe",
@@ -1211,6 +1320,7 @@
    }
   },
   {
+   "id": "qdqtxlm",
    "q": "How do you tell an interceptor that the aerodrome it has chosen is inadequate?",
    "o": [
     "Raise your gear over the runway at 1,000-2,000 ft above aerodrome level and keep circling",
@@ -1225,6 +1335,7 @@
    }
   },
   {
+   "id": "qopz15h",
    "q": "You switch all your lights on and off at regular intervals. What are you telling the interceptor?",
    "o": [
     "I am in distress",
@@ -1239,6 +1350,7 @@
    }
   },
   {
+   "id": "qlmi1w8",
    "q": "ATC tells you to turn right, but the intercepting aircraft is signalling you to follow it left. What do you do?",
    "o": [
     "Follow the interceptor's visual instructions and ask for clarification",
@@ -1253,6 +1365,7 @@
    }
   },
   {
+   "id": "q29ngc4",
    "q": "In the interception phrases, what does \"CAN NOT\" mean?",
    "o": [
     "Repeat your instruction",
@@ -1267,6 +1380,7 @@
    }
   },
   {
+   "id": "q5j04gk",
    "q": "By day you see projectiles fired from the ground every 10 seconds, bursting into red and green stars. What does it mean?",
    "o": [
     "You are in or about to enter a restricted, prohibited or danger area",
@@ -1281,6 +1395,7 @@
    }
   },
   {
+   "id": "qmg770s",
    "q": "Where are the interception procedures you must carry on international flights published?",
    "o": [
     "AIP ENR 1.12",

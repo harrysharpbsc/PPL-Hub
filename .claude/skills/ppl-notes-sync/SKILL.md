@@ -55,12 +55,12 @@ Give him a short summary: which notes changed, what changed in a line each, how 
 and the vault housekeeping (duplicates, notes at the vault root). Housekeeping is his to do in Obsidian.
 
 When he says go, on the session branch:
-1. Update the topic file: replace changed sections with the `md2sec.conv` output (keep the existing heading
-   text and order where a section still exists: per-section progress uses the index; append new sections at
-   the end), add a `sum` line for every new heading, drop `sum` entries for removed headings.
+1. Update the topic file: replace changed sections' bullets with the `md2sec.conv` output, **keeping each
+   existing section's id** (third element); new sections get ids from `--assign-ids`, add a `sum` line for every new heading, drop `sum` entries for removed headings.
 2. Re-check every listed card and question against the new text and UK rules (see `ppl-content-review`);
-   reword answers, options and `why` freely, but **don't change a question's text** unless the fact itself
-   changed (that resets its progress); add items for new facts, each with a `ref`.
+   reword questions, answers, options and `why` freely (progress is keyed on ids; never edit an `id`);
+   add items for new facts, each with a `ref`, then `python3 content.py --assign-ids`. A section the note
+   dropped keeps its id in `retired_ids.json`; new sections get ids from `--assign-ids`.
 3. Record the import: `drift.py LISTING.json --notes SCRATCH/notes --record` (writes `note.modified` and `sha`).
 4. `python3 build.py` and the tests in CLAUDE.md, plus `python3 ../tests/t_content.py` and `t_drift.py`.
 5. Review page of the changed items (`ppl-content-review` step 4), then ship on his say-so.

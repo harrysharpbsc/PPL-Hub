@@ -1,5 +1,6 @@
 {
  "seq": 34,
+ "id": "decision-making-and-threat-and-error",
  "s": 3,
  "topic": "Decision making and threat and error management (Skyway Code)",
  "order": 30,
@@ -21,7 +22,8 @@
     "Gather NOTAMs and weather, think about how it will evolve and identify diversion aerodromes, not just a return to the start",
     "Always ask 'what if?' and take positive decisions: do not wait 'hoping it will be OK'",
     "Match the flight to your recent experience. Arrive in good time and remove distractions. Check the weather and NOTAMs the evening before for an early flight, then again on the day"
-   ]
+   ],
+   "svvi5z3"
   ],
   [
    "Stress and in-flight decisions",
@@ -31,7 +33,8 @@
     "Think a few minutes ahead of the aircraft and use quiet periods for routine checks",
     "Monitor the wider weather: if you are being forced lower, a new plan is needed",
     "In most non-normal situations pause and assess before reacting, unless the aircraft is in immediate danger. Emergencies such as engine failure need rehearsed procedures"
-   ]
+   ],
+   "svlika4"
   ],
   [
    "Threat and error management",
@@ -42,7 +45,8 @@
     "<b>Errors</b> are actions or inactions that reduce safety: <b>aircraft handling</b>, <b>procedural</b> or <b>communication</b>",
     "Handling errors reflect low recency. Procedural and communication errors often come from poor checklist discipline or RT proficiency",
     "A common cause of all error types is <b>distraction and overload</b>. Mitigate with planning, anticipation, task prioritisation and removing distractions"
-   ]
+   ],
+   "swfhdd1"
   ]
  ],
  "sum": {
@@ -52,6 +56,7 @@
  },
  "cards": [
   {
+   "id": "cwt6j1m",
    "q": "What does PAVE stand for?",
    "a": "Pilot, Aircraft, EnVironment, External pressures.",
    "ref": {
@@ -59,6 +64,7 @@
    }
   },
   {
+   "id": "ceosrna",
    "q": "What does TEM stand for?",
    "a": "Threat and error management.",
    "ref": {
@@ -66,6 +72,7 @@
    }
   },
   {
+   "id": "cpcmjqz",
    "q": "What are the three elements of TEM?",
    "a": "Threats, errors and undesired aircraft states.",
    "ref": {
@@ -73,6 +80,7 @@
    }
   },
   {
+   "id": "cbv38tv",
    "q": "What is an undesired aircraft state?",
    "a": "An unsafe attitude, configuration or location.",
    "ref": {
@@ -80,6 +88,7 @@
    }
   },
   {
+   "id": "c68k562",
    "q": "Name the three categories of threat.",
    "a": "Anticipated, unanticipated and latent.",
    "ref": {
@@ -87,6 +96,7 @@
    }
   },
   {
+   "id": "cu8wr33",
    "q": "Give an example of a latent threat.",
    "a": "Time pressure, fatigue, insufficient skill or poor safety attitude.",
    "ref": {
@@ -94,6 +104,7 @@
    }
   },
   {
+   "id": "ci13ek8",
    "q": "Name three types of error.",
    "a": "Aircraft handling, procedural and communication.",
    "ref": {
@@ -101,6 +112,7 @@
    }
   },
   {
+   "id": "c8ohjdq",
    "q": "What is a common cause of all error types?",
    "a": "Distraction and mental overload.",
    "ref": {
@@ -108,6 +120,7 @@
    }
   },
   {
+   "id": "cb2wyje",
    "q": "What should you avoid when deciding to fly?",
    "a": "Waiting 'to see what happens' or 'hoping it will be OK'.",
    "ref": {
@@ -115,6 +128,7 @@
    }
   },
   {
+   "id": "cni3eze",
    "q": "What does TEM aim to do?",
    "a": "Manage threats and errors, not eliminate them.",
    "ref": {
@@ -122,6 +136,7 @@
    }
   },
   {
+   "id": "c93tl77",
    "q": "What should you do in most non-normal situations?",
    "a": "Pause and assess before reacting, unless in immediate danger.",
    "ref": {
@@ -129,6 +144,7 @@
    }
   },
   {
+   "id": "c3ssgln",
    "q": "What should you do if stressed or fatigued?",
    "a": "Defer the flight or fly with an instructor.",
    "ref": {
@@ -138,6 +154,7 @@
  ],
  "quiz": [
   {
+   "id": "qfld8wv",
    "q": "In PAVE, the E for External pressures includes:",
    "o": [
     "Time pressure and passengers",
@@ -152,6 +169,7 @@
    }
   },
   {
+   "id": "qgrwbxd",
    "q": "A forecast of poor weather is which kind of threat?",
    "o": [
     "Latent",
@@ -166,6 +184,7 @@
    }
   },
   {
+   "id": "q7a8ae9",
    "q": "Fatigue and time pressure are examples of:",
    "o": [
     "Unanticipated threats",
@@ -180,6 +199,7 @@
    }
   },
   {
+   "id": "qcnr28q",
    "q": "A procedural error often comes from:",
    "o": [
     "Insufficient checklist discipline",
@@ -194,6 +214,7 @@
    }
   },
   {
+   "id": "qcaiuum",
    "q": "TEM is best described as:",
    "o": [
     "Defensive flying that manages threats and errors",

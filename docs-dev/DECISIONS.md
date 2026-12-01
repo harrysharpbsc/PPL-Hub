@@ -64,7 +64,9 @@ Dates come from the commit log. A decision without a date was made before the hi
 ## Practice and progress
 - **Harry.** Mock exams use numbered question tiles. "Show right or wrong" (as I go / at the end) is a setting on the Practice page.
 - **Default.** Progress is stored in browser storage per site. Progress → Save backup file / Restore from file. A restore *merges* progress and *replaces* settings.
-- **Default.** Progress is keyed on topic name + question text. Renaming a topic, rewording a question or reordering sections resets progress, so warn Harry before doing any of these.
+- **2026-12-01 · Harry.** Progress is keyed on stable ids (`topicId/itemId`), not text. Ids are frozen; deleted items' ids are retired, never reused. Item ids = prefix + hash of the old text key (FNV-1a, low-order 6 base-36 digits), so the app computes the migration itself from a frozen 39-entry topic map instead of shipping a 50–80 KB table (Harry asked for this to be evaluated; chosen for size and because it stays correct for a device updated months later).
+- **2026-12-01 · Harry.** Migration merges an old and a new copy of the same record without adding them up: cards with more reviews win, mistakes and cloze take the higher count, quiz/blurt histories keep each record max(count in either copy) times (records carry only a day, so a genuine same-day repeat looks identical). New quiz/blurt records carry `t` (ms) and match by `t`. Untouched progress is kept once in `ppl-hub-v1-premig` (not synced).
+- **(until 2026-12-01) Default.** Progress was keyed on topic name + question text, so renaming or rewording reset progress.
 
 ## Sync between devices
 - **Harry.** Sync uses a Google Drive `appDataFolder` file, `ppl-hub-sync.json`, through the Google Identity Services token flow. There is no backend, so a token lasts 1 hour; "Tap to sync" reconnects.

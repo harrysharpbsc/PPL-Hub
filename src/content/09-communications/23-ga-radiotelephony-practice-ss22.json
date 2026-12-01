@@ -1,5 +1,6 @@
 {
  "seq": 23,
+ "id": "ga-radiotelephony-practice-ss22",
  "s": 8,
  "topic": "GA radiotelephony practice (SS22)",
  "order": 30,
@@ -23,7 +24,8 @@
     "<code>7700</code> emergency",
     "<code>0030</code> lost (UK procedure). Press IDENT only when asked",
     "Select ALT unless told otherwise"
-   ]
+   ],
+   "sjl9rls"
   ],
   [
    "Equipment and technique",
@@ -33,7 +35,8 @@
     "Initial call: station name then your callsign. Later: callsign only",
     "Answer with the response then your callsign. Avoid fillers like 'this is' and do not use voice inflection to ask questions",
     "Press PTT before speaking and hold until finished"
-   ]
+   ],
+   "sjv9dar"
   ],
   [
    "Items to read back",
@@ -44,7 +47,8 @@
     "Transponder instructions and altimeter settings",
     "Frequency changes, type of ATS service and transition levels",
     "Simple reporting instructions need only <b>wilco</b>"
-   ]
+   ],
+   "sk58yzq"
   ],
   [
    "Circuit and aerodrome calls",
@@ -55,7 +59,8 @@
     "<b>AFIS</b> uses the suffix 'Information' and may issue ground instructions up to a holding point. 'Land at your discretion' is not a clearance",
     "<b>AGCS</b> uses 'Radio' and cannot give clearances or instructions",
     "Unattended aerodromes: use <b>SAFETYCOM 135.480 MHz</b> within 10 NM and up to 1,000 ft above circuit height"
-   ]
+   ],
+   "skf8kop"
   ],
   [
    "Flight information services and transits",
@@ -64,7 +69,8 @@
     "Request a CAS transit about <b>10 minutes</b> before the boundary and stay clear until cleared. Read back altitude limits",
     "Pass-your-message order: callsign, type, departure, destination, position, altitude and altimeter setting, VFR or IFR, intentions",
     "MATZ is not controlled airspace for civil aircraft, but contact the unit before entering"
-   ]
+   ],
+   "skp86do"
   ],
   [
    "MAYDAY and PAN PAN",
@@ -73,7 +79,8 @@
     "Order: MAYDAY or PAN PAN x3, station, callsign, type, nature, intentions, position (height and heading), pilot qualification, other information (POB, endurance)",
     "Call the unit you are talking to, or <b>London Centre D&amp;D on 121.5</b>. Select <code>7700</code>",
     "'Mayday out' closes the call. Make a PAN PAN early if things may get worse"
-   ]
+   ],
+   "skz7s2n"
   ],
   [
    "Radio failure and lost procedures",
@@ -83,7 +90,8 @@
     "Set <code>7600</code>. If only receive failed, make blind transmissions. If only transmit failed, keep listening",
     "Over an aerodrome, observe the signal square, join the circuit and watch for light signals",
     "If lost, seek help early, squawk <code>0030</code> with ALT and call London Centre on 121.5. Do not ask for training fixes in a real emergency"
-   ]
+   ],
+   "sl97drm"
   ]
  ],
  "sum": {
@@ -97,6 +105,7 @@
  },
  "cards": [
   {
+   "id": "catkak4",
    "q": "What does squawk 7600 mean?",
    "a": "Radio failure.",
    "ref": {
@@ -104,6 +113,7 @@
    }
   },
   {
+   "id": "cn5s7mf",
    "q": "What does squawk 7700 mean?",
    "a": "Emergency.",
    "ref": {
@@ -111,6 +121,7 @@
    }
   },
   {
+   "id": "cspdqpl",
    "q": "What does squawk 7500 mean?",
    "a": "Unlawful interference.",
    "ref": {
@@ -118,6 +129,7 @@
    }
   },
   {
+   "id": "cb03ot5",
    "q": "VFR conspicuity squawk?",
    "a": "7000.",
    "ref": {
@@ -125,6 +137,7 @@
    }
   },
   {
+   "id": "clfeqci",
    "q": "UK lost procedure squawk?",
    "a": "0030.",
    "ref": {
@@ -132,6 +145,7 @@
    }
   },
   {
+   "id": "c31463w",
    "q": "Frequency for the London Centre D&D cell?",
    "a": "121.5 MHz.",
    "ref": {
@@ -139,6 +153,7 @@
    }
   },
   {
+   "id": "c9jfnpm",
    "q": "SAFETYCOM frequency?",
    "a": "135.480 MHz.",
    "ref": {
@@ -146,6 +161,7 @@
    }
   },
   {
+   "id": "cine38m",
    "q": "How far from the aerodrome is SAFETYCOM usable?",
    "a": "Within 10 NM and up to 1,000 ft above circuit height.",
    "ref": {
@@ -153,6 +169,7 @@
    }
   },
   {
+   "id": "cper49p",
    "q": "What does AFIS suffix say?",
    "a": "Information.",
    "ref": {
@@ -160,6 +177,7 @@
    }
   },
   {
+   "id": "cszna24",
    "q": "What does AGCS suffix say?",
    "a": "Radio.",
    "ref": {
@@ -167,6 +185,7 @@
    }
   },
   {
+   "id": "cr07vcw",
    "q": "Long final range?",
    "a": "4 to 8 NM.",
    "ref": {
@@ -174,6 +193,7 @@
    }
   },
   {
+   "id": "cultdv4",
    "q": "When do you press IDENT?",
    "a": "Only when ATC says squawk IDENT.",
    "ref": {
@@ -181,6 +201,7 @@
    }
   },
   {
+   "id": "c4ug3d8",
    "q": "Who may be unable to give clearances at AGCS?",
    "a": "The radio operator, since it is not a formal ATC service.",
    "ref": {
@@ -188,6 +209,7 @@
    }
   },
   {
+   "id": "csrhzij",
    "q": "How early should a CAS transit be requested?",
    "a": "About 10 minutes before the boundary.",
    "ref": {
@@ -197,6 +219,7 @@
  ],
  "quiz": [
   {
+   "id": "qxl7ko8",
    "q": "Which code do you set after radio failure?",
    "o": [
     "7000",
@@ -211,6 +234,7 @@
    }
   },
   {
+   "id": "qdjagez",
    "q": "What is the UK lost procedure squawk?",
    "o": [
     "0030",
@@ -225,6 +249,7 @@
    }
   },
   {
+   "id": "qcms47t",
    "q": "SAFETYCOM 135.480 MHz is used at unattended aerodromes within:",
    "o": [
     "10 NM and 1,000 ft above circuit height",
@@ -239,6 +264,7 @@
    }
   },
   {
+   "id": "qt9v3ll",
    "q": "An AFIS says 'land at your discretion'. This is:",
    "o": [
     "Not a clearance, so make sure the runway is clear",
@@ -253,6 +279,7 @@
    }
   },
   {
+   "id": "qdxy7kf",
    "q": "Where should you call if you are not in contact with anyone and need emergency help?",
    "o": [
     "London Centre D&D on 121.5",
@@ -267,6 +294,7 @@
    }
   },
   {
+   "id": "que5j3z",
    "q": "There is no 'short final' call. Instead you should:",
    "o": [
     "State the distance, such as 'half-mile final'",

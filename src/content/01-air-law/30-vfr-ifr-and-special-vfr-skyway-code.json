@@ -1,5 +1,6 @@
 {
  "seq": 30,
+ "id": "vfr-ifr-and-special-vfr-skyway-code",
  "s": 0,
  "topic": "VFR, IFR and Special VFR (Skyway Code)",
  "order": 35,
@@ -23,7 +24,8 @@
     "<b>Class G exception (UK)</b>: 5 km may reduce to 1,500 m by day in sight of the surface at 140 kt IAS or less",
     "VFR is not permitted in class A",
     "VMC minima exist to avoid other traffic (e.g. class E cloud rules keep VFR from IFR traffic)"
-   ]
+   ],
+   "sfjnc58"
   ],
   [
    "Other VFR requirements",
@@ -31,7 +33,8 @@
     "A VFR flight may not take off or land in a CTR, or enter the ATZ or circuit, if the reported cloud ceiling is under <code>1,500 ft</code> or ground visibility under <code>5 km</code>. Request Special VFR instead",
     "VFR flights may not operate above <code>FL195</code> unless authorised",
     "SERA VFR cruising levels are not mandatory in the UK"
-   ]
+   ],
+   "sftmxu7"
   ],
   [
    "VFR at night (UK)",
@@ -42,7 +45,8 @@
     "Never fly lower than 500 ft above ground or water, or 500 ft above the highest obstacle within 150 m. Over congested areas stay 1,000 ft above the highest obstacle within 600 m",
     "Submit a flight plan if leaving the vicinity of the aerodrome, and use an air traffic service if available",
     "En-route obstacles 150 m (490 ft) or more AGL are lit at night"
-   ]
+   ],
+   "sg3mjj6"
   ],
   [
    "Special VFR (SVFR)",
@@ -51,7 +55,8 @@
     "Minimum to accept a clearance: clear of cloud, in sight of the surface, flight visibility not less than <code>1,500 m</code> (<code>800 m</code> helicopters) and <code>140 kt</code> IAS or less",
     "For take-off or landing in the CTR, reported ground visibility must be at least 1,500 m (800 m helicopter) or a cloud ceiling of <code>600 ft</code>",
     "SVFR at night is permitted in the UK. Some aerodromes have local flying areas with standard SVFR arrangements"
-   ]
+   ],
+   "sgdm585"
   ],
   [
    "IFR",
@@ -60,7 +65,8 @@
     "IFR requires a valid instrument qualification",
     "IFR flights fly at least 1,000 ft (2,000 ft in mountainous areas) above the highest obstacle within 8 km (5 NM), except for take-off or landing",
     "Outside CAS, IFR cruising levels apply above 3,000 ft AMSL in the UK"
-   ]
+   ],
+   "sefoxdc"
   ]
  ],
  "sum": {
@@ -72,6 +78,7 @@
  },
  "cards": [
   {
+   "id": "cvtqryf",
    "q": "VMC visibility at and above FL100?",
    "a": "8 km.",
    "ref": {
@@ -79,6 +86,7 @@
    }
   },
   {
+   "id": "c3spjvh",
    "q": "Horizontal and vertical cloud clearance in SERA VMC?",
    "a": "1,500 m horizontally and 1,000 ft vertically.",
    "ref": {
@@ -86,6 +94,7 @@
    }
   },
   {
+   "id": "c4j0s2m",
    "q": "Class D exception conditions?",
    "a": "By day at or below 3,000 ft AMSL, in sight of the surface at 140 kt IAS or less.",
    "ref": {
@@ -93,6 +102,7 @@
    }
   },
   {
+   "id": "c069vzj",
    "q": "Class G visibility reduction in the UK?",
    "a": "5 km to 1,500 m by day, in sight of the surface at 140 kt IAS or less.",
    "ref": {
@@ -100,6 +110,7 @@
    }
   },
   {
+   "id": "cplguur",
    "q": "Is VFR permitted in class A?",
    "a": "No.",
    "ref": {
@@ -107,6 +118,7 @@
    }
   },
   {
+   "id": "cy1153g",
    "q": "Cloud ceiling needed to take off or land in a CTR under VFR?",
    "a": "At least 1,500 ft, with 5 km ground visibility.",
    "ref": {
@@ -114,6 +126,7 @@
    }
   },
   {
+   "id": "c0ctc5m",
    "q": "Upper limit for VFR flights unless authorised?",
    "a": "FL195.",
    "ref": {
@@ -121,6 +134,7 @@
    }
   },
   {
+   "id": "cq5e9va",
    "q": "Cloud ceiling needed for VFR at night?",
    "a": "At least 1,500 ft.",
    "ref": {
@@ -128,6 +142,7 @@
    }
   },
   {
+   "id": "ciasq1d",
    "q": "Minimum visibility for SVFR (aeroplane)?",
    "a": "1,500 m, clear of cloud and in sight of the surface.",
    "ref": {
@@ -135,6 +150,7 @@
    }
   },
   {
+   "id": "coodf3g",
    "q": "Maximum speed for SVFR?",
    "a": "140 kt IAS.",
    "ref": {
@@ -142,6 +158,7 @@
    }
   },
   {
+   "id": "crggc8b",
    "q": "Minimum reported ceiling to take off or land under SVFR?",
    "a": "600 ft (or ground visibility 1,500 m).",
    "ref": {
@@ -149,6 +166,7 @@
    }
   },
   {
+   "id": "c48mgry",
    "q": "IFR terrain clearance outside mountainous areas?",
    "a": "1,000 ft above highest obstacle within 8 km.",
    "ref": {
@@ -158,6 +176,7 @@
  ],
  "quiz": [
   {
+   "id": "qrflos9",
    "q": "In Class E at FL100 or above the VFR visibility minimum is:",
    "o": [
     "5 km",
@@ -172,6 +191,7 @@
    }
   },
   {
+   "id": "qt8k1xv",
    "q": "In class G by day at 120 kt IAS and in sight of the surface, the UK visibility minimum can reduce to:",
    "o": [
     "1,500 m",
@@ -186,6 +206,7 @@
    }
   },
   {
+   "id": "q3wc2i3",
    "q": "The reported ceiling below which VFR cannot be used to land in a CTR is:",
    "o": [
     "600 ft",
@@ -200,6 +221,7 @@
    }
   },
   {
+   "id": "qdqmmg1",
    "q": "Special VFR minima for an aeroplane include:",
    "o": [
     "1,500 m visibility and 140 kt IAS or less",
@@ -214,6 +236,7 @@
    }
   },
   {
+   "id": "q5eti8u",
    "q": "Which statement is true about night VFR in the UK?",
    "o": [
     "Minima are the same as by day, except no 1,500 m reduction",

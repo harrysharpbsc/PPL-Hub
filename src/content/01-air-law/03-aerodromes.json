@@ -1,5 +1,6 @@
 {
  "seq": 3,
+ "id": "aerodromes",
  "s": 0,
  "topic": "Aerodromes",
  "num": 4,
@@ -18,7 +19,8 @@
     "An <b>aerodrome</b> is any area of land or water used for aircraft to take off and land",
     "Aerodromes fall into categories depending on their use",
     "The <b>AD</b> (Aerodromes) section of the UK <b>AIP</b> holds the aerodrome directory: physical characteristics, local hazards and flying restrictions"
-   ]
+   ],
+   "sm7psue"
   ],
   [
    "Prior permission (PPR) and limits on use",
@@ -31,7 +33,8 @@
     "Military aerodromes: PPR always before departure, and expect to need higher insurance cover",
     "Civil use of military aerodromes is limited to their <b>normal hours of watch</b> and to aircraft on <b>inland</b> flights; some also limit the class of traffic (scheduled, charter or private)",
     "None of these restrictions apply in an <b>in-flight emergency</b>. Aerodromes not listed in AIP AD may be used in an emergency or with the owner's or operator's permission"
-   ]
+   ],
+   "smhpejd"
   ],
   [
    "ANO rules at aerodromes: instruction, fuel, arrival and customs",
@@ -42,7 +45,8 @@
     "<b>Arrival</b>: if you are expected somewhere, tell that aerodrome as soon as possible if you change destination or will be <code>45 minutes</code> or more late, to avoid needless overdue action",
     "Where possible, report to the aerodrome authority on arrival and before departure",
     "<b>Customs</b> airports for international flights, with hours and special requirements, are listed in the <b>GEN</b> section of the AIP"
-   ]
+   ],
+   "slnqlgg"
   ],
   [
    "Security (ICAO Annex 17)",
@@ -50,7 +54,8 @@
     "<b>Annex 17</b> covers aviation security",
     "Aims: prevent unlawful interference with civil aviation, keep people safe, protect passengers and staff, and respond rapidly to any increased threat",
     "Know the local security arrangements where you fly. Security is everyone's responsibility"
-   ]
+   ],
+   "slxq75f"
   ],
   [
    "Aeronautical light beacons",
@@ -59,7 +64,8 @@
     "<b>Identification beacon</b>: flashes a two-letter Morse group every <code>12 seconds</code>, <b>green</b> at civil aerodromes and <b>red</b> at military ones",
     "<b>Aerodrome beacon</b>: alternating flashes, usually <b>white/white</b>, less often <b>white/green</b>",
     "An aerodrome beacon is not normally provided as well as an identification beacon"
-   ]
+   ],
+   "snbo7ma"
   ],
   [
    "Moving on the aerodrome (Rules 12 and 13)",
@@ -68,7 +74,8 @@
     "<b>Manoeuvring area</b>: the part used for take-off, landing and taxiing, <b>excluding</b> aprons and maintenance areas",
     "<b>Apron</b>: the paved area for loading and unloading, turn-rounds, maintenance and repair, and other approved uses that are not flight operations",
     "Nobody may go onto any part of an aerodrome provided for aircraft without permission, unless it is a public right of way"
-   ]
+   ],
+   "snlntb9"
   ],
   [
    "Right of way on the ground (SERA.3210)",
@@ -79,7 +86,8 @@
     "<b>Head-on</b>: each turns <b>right</b>",
     "<b>Converging</b>: the aircraft with the other on its <b>right</b> gives way, and does not cross ahead unless well clear (stop, or pass behind)",
     "<b>Overtaking</b>: the aircraft being overtaken has right of way; the overtaker keeps out of the way until past and well clear (your textbook: keep clear on the <b>left</b> of it, so its pilot can see you)"
-   ]
+   ],
+   "smrp08c"
   ],
   [
    "Aerodrome Traffic Zones (ATZs)",
@@ -87,7 +95,8 @@
     "Airspace around most UK aerodromes is designated an <b>Aerodrome Traffic Zone</b>, usually because of the amount of flying there",
     "In an ATZ, keep radio (or other) contact with the aerodrome unit: ATC, AFIS or Air/Ground (see Rules of the Air)",
     "The dimensions of an ATZ and the airspace around it are in the Airspace topic"
-   ]
+   ],
+   "sn1olxb"
   ],
   [
    "Declared distances (TORA, TODA, ASDA, LDA)",
@@ -98,7 +107,8 @@
     "<b>ASDA</b> (accelerate-stop distance available): TORA <b>plus the stopway</b>, if there is one. No stopway: ASDA = TORA",
     "<b>LDA</b> (landing distance available): the runway length declared available and suitable for the ground run of an aeroplane <b>landing</b>. A displaced threshold shortens it",
     "Trap: clearway goes with TODA (it is airspace you climb over), stopway goes with ASDA (it is ground you can stop on)"
-   ]
+   ],
+   "sofmme6"
   ],
   [
    "Aerodrome standards (ICAO Annex 14)",
@@ -106,7 +116,8 @@
     "<b>Annex 14</b> sets ICAO's standards and recommended practices for aerodromes: physical characteristics, layout, equipment, people and procedures",
     "Contracting states try to conform to them under the <b>Chicago Convention</b>",
     "Worth reading: <b>CAP 637</b> (Visual Aids Handbook) and <b>CAP 1535</b> (the Skyway Code)"
-   ]
+   ],
+   "sopm835"
   ],
   [
    "Runway surface condition (GRF and SNOWTAM)",
@@ -120,7 +131,8 @@
     "For each third: a <b>runway condition code</b> from <code>0</code> (worst) to <code>6</code> (best), coverage (<code>25</code>, <code>50</code>, <code>75</code> or <code>100</code>%), depth in mm, and a description",
     "Used <b>all year</b>: a <b>SNOWTAM</b> (a special NOTAM) reports or cancels hazardous snow, ice, slush <b>or standing water</b>, even with no winter weather",
     "Reading a SNOWTAM, e.g. <code>EGGP 03150045 09 2/5/5 50/75/75 04/NR/NR SLUSH/WET/WET</code>: aerodrome; assessed 15 March 00:45 (MMDDhhmm); the <b>lower</b> runway number (09, so the report also covers 27 in use); codes, coverage %, depth (NR = not reported) and description for each third"
-   ]
+   ],
+   "sild22z"
   ],
   [
    "Indicators, markings and signs (Annex 14 ch. 5)",
@@ -129,7 +141,8 @@
     "A <b>landing direction indicator</b>, if provided, sits in a conspicuous place",
     "Runway markings are <b>white</b>. Taxiway and aircraft stand markings are <b>yellow</b>",
     "<b>Mandatory instruction signs</b> are <b>white on a red background</b>"
-   ]
+   ],
+   "sibdge0"
   ],
   [
    "Runway lights (Annex 14 5.3)",
@@ -139,7 +152,8 @@
     "End lights sit at right angles to the runway, as near the end as possible and no more than <code>3 m</code> outside it",
     "End lights are fixed, unidirectional, showing <b>red</b> along the runway (towards an aircraft rolling towards them)",
     "Trap: green threshold lights face the <b>approach</b>, not the runway; the red end lights face the runway"
-   ]
+   ],
+   "sj5c9gx"
   ],
   [
    "Obstacle lights and marking (Annex 14 6.3)",
@@ -149,7 +163,8 @@
     "Obstacles within <code>15 km</code> of an aerodrome are normally lit at night",
     "A fixed obstacle <code>45 m</code> or less in height, width and length: a single <b>steady red</b> light on its highest point. Larger ones get extra red lights outlining them",
     "Obstacles hard to see by day are painted in alternating bands or a chequered pattern of <b>red or orange and white</b>"
-   ]
+   ],
+   "sivcnry"
   ],
   [
    "Signals area: direction and surfaces",
@@ -160,7 +175,8 @@
     "<b>White dumb-bell</b>: on the ground, keep to paved, metalled or similar hard surfaces",
     "Dumb-bell with a <b>black strip</b> across each disc: take off and land <b>on a runway</b>, but other ground movement is not confined to hard surfaces",
     "Dumb-bell with a <b>red L</b>: light aircraft may take off and land on a runway or on the area marked by a <b>white L</b>"
-   ]
+   ],
+   "sjpbguv"
   ],
   [
    "Signals area: circuit direction and warnings",
@@ -172,7 +188,8 @@
     "<b>White H</b>: helicopters take off and land only in the designated area (marked by a much larger white H)",
     "<b>Double white cross</b> and/or <b>two red balls</b> on the mast, one above the other: <b>glider flying</b> is taking place. A much larger double cross marks an area for gliders only",
     "<b>Yellow cross</b>: the tow-rope dropping area. Tow-ropes, banners and the like are picked up or dropped only at an aerodrome, as the aerodrome authority directs, or in that area flying in the landing direction"
-   ]
+   ],
+   "sjfbv5w"
   ],
   [
    "Signals on paved runways and taxiways",
@@ -182,7 +199,8 @@
     "<b>Holding point</b>: parallel yellow lines across the taxiway, usually two continuous and two broken. No part of an aircraft or vehicle goes beyond them towards the runway without <b>ATC permission</b>",
     "The <b>broken</b> lines are on the <b>runway side</b>. Coming off the runway you meet the broken lines first, and need no clearance to cross",
     "Older holding points may be white, or one continuous and one broken line"
-   ]
+   ],
+   "sk9ao8t"
   ],
   [
    "Markers on unpaved manoeuvring areas",
@@ -195,7 +213,8 @@
     "<b>White T</b> on the <b>left</b> of a runway (seen from the landing direction): the runway to be used. With no runway, it gives the take-off and landing direction",
     "<b>White cross at each end</b> of a runway: landing is dangerous and the aerodrome is for <b>storage only</b>",
     "<b>White cross and a single white bar</b> at each end, at a <b>disused</b> aerodrome: fit for <b>emergency use only</b>. Such runways are not safeguarded and may be obstructed"
-   ]
+   ],
+   "sjzb2ju"
   ],
   [
    "Displaced thresholds",
@@ -206,7 +225,8 @@
     "Permanent, <b>crosses</b> before the threshold: the area is <b>unfit</b> for any aircraft movement and unsuitable as a stopway",
     "Temporary: <b>chevrons</b> are added, with arrows (taxi and take-off, not landing) or crosses (unfit)",
     "Rule of thumb: arrows = you may roll on it; crosses = keep off it; never land short of the threshold bar"
-   ]
+   ],
+   "sgdg8j7"
   ],
   [
    "Signals seen only on the ground",
@@ -216,7 +236,8 @@
     "Rectangular <b>red and yellow chequered</b> flag or board: aircraft may move on the manoeuvring area and apron <b>only with ATC permission</b>",
     "Variable circuit: <b>red flag</b> = left-hand, <b>green flag</b> = right-hand",
     "Away from the signals area: a <b>black C on a yellow board</b> marks where to <b>report to ATC</b> or the aerodrome authority"
-   ]
+   ],
+   "sg3gmu8"
   ],
   [
    "Light signals from ATC",
@@ -229,7 +250,8 @@
     "<b>Red flare</b> (from the ground): do not land for the time being, wait for permission, whatever earlier instructions said",
     "<b>Flashing white</b>: in flight, land here after a steady green, then await further instructions; on the ground, return to your starting point on the aerodrome",
     "Trap: a steady green on the ground is take-off, not taxi; a flashing green is taxi"
-   ]
+   ],
+   "se2pmb4"
   ],
   [
    "Light signals from aircraft",
@@ -238,7 +260,8 @@
     "<b>Flashing landing and/or navigation lights</b>: I am compelled to land",
     "<b>Red flare</b>: immediate assistance required",
     "<b>Green flare</b>: by night, may I land? By day, may I land in a different direction from the one the landing T shows?"
-   ]
+   ],
+   "secp803"
   ],
   [
    "Marshalling signals: marshaller to pilot",
@@ -254,7 +277,8 @@
     "<b>This bay</b>: arms vertical above the head. <b>Proceed to the next marshaller</b>: one arm down, the other across the body pointing to them",
     "<b>All clear, marshalling finished</b>: right arm raised at the elbow, palm forward",
     "<b>Back the tail</b> to starboard or port: one arm pointing down, the other repeatedly brought down from overhead to horizontal forward"
-   ]
+   ],
+   "semotp2"
   ],
   [
    "Marshalling signals: helicopters",
@@ -265,7 +289,8 @@
     "<b>Move horizontally</b>: one arm out to the side, the other swept across the body towards it, repeated",
     "<b>Move back</b>: arms down, palms forward, swept up to shoulder level and back down",
     "<b>Release load</b>: left arm forward horizontally, right arm slicing horizontally below it"
-   ]
+   ],
+   "sewofe1"
   ],
   [
    "Signals from pilot to marshaller",
@@ -274,7 +299,8 @@
     "<b>Insert chocks</b>: arms out, palms out, hands moved in to cross in front of the face. <b>Remove chocks</b>: hands crossed in front of the face, moved outwards",
     "<b>Ready to start</b>: hold up the number of fingers for the engine to be started",
     "Engines are numbered from the <b>marshaller's right to left</b> as they face the aircraft: No. 1 port outer, No. 2 port inner, No. 3 starboard inner, No. 4 starboard outer"
-   ]
+   ],
+   "sf6o130"
   ],
   [
    "Emergency hand signals",
@@ -284,7 +310,8 @@
     "<b>Recommend stop</b> (halt the evacuation or movement): arms in front of the head, crossed at the wrists",
     "<b>Emergency contained</b> (all clear, nothing dangerous seen outside): arms out and down at 45°, brought in to cross below the waist, then out again",
     "<b>Fire</b>: right hand fanning from shoulder to knee while the left hand points at the fire"
-   ]
+   ],
+   "sfgnmrz"
   ]
  ],
  "sum": {
@@ -317,6 +344,7 @@
  },
  "cards": [
   {
+   "id": "c8wdryh",
    "q": "Which AIP section is the aerodrome directory?",
    "a": "AD (Aerodromes): characteristics, local hazards and restrictions.",
    "ref": {
@@ -324,6 +352,7 @@
    }
   },
   {
+   "id": "cpu5ou2",
    "q": "Who gives permission to land at a military or ordinary-licence aerodrome?",
    "a": "The aerodrome authority (prior permission, PPR).",
    "ref": {
@@ -331,6 +360,7 @@
    }
   },
   {
+   "id": "cu5lwk4",
    "q": "Who gives permission to land at an unlicensed aerodrome?",
    "a": "The owner or person in charge.",
    "ref": {
@@ -338,6 +368,7 @@
    }
   },
   {
+   "id": "cysi89l",
    "q": "When should you get PPR?",
    "a": "Before departure, especially if no radio frequency is published.",
    "ref": {
@@ -345,6 +376,7 @@
    }
   },
   {
+   "id": "c3p371r",
    "q": "Two consequences of landing without PPR?",
    "a": "It is trespass, and an insurer may refuse a claim because you breached the ANO (plus you miss safety information).",
    "ref": {
@@ -352,6 +384,7 @@
    }
   },
   {
+   "id": "cqof14o",
    "q": "What limits civil use of military aerodromes?",
    "a": "Normal hours of watch and inland flights only; some limit the class of traffic. Not in an emergency.",
    "ref": {
@@ -359,6 +392,7 @@
    }
   },
   {
+   "id": "cw4yxhq",
    "q": "Can you land at an aerodrome not in AIP AD?",
    "a": "Yes, in an emergency or with the owner's or operator's permission.",
    "ref": {
@@ -366,6 +400,7 @@
    }
   },
   {
+   "id": "ckke6re",
    "q": "Flying instruction at an unlicensed aerodrome: who must be satisfied?",
    "a": "The operator that the facilities are adequate, and the commander before take-off (Article 209).",
    "ref": {
@@ -373,6 +408,7 @@
    }
   },
   {
+   "id": "cyhuhho",
    "q": "What does Article 220 say about fuel?",
    "a": "Do not use fuel you know or suspect is unfit; it must be stored and sampled as required.",
    "ref": {
@@ -380,6 +416,7 @@
    }
   },
   {
+   "id": "cg3a6zz",
    "q": "What colour marks Avgas equipment?",
    "a": "Red, usually.",
    "ref": {
@@ -387,6 +424,7 @@
    }
   },
   {
+   "id": "cyy30ka",
    "q": "When must you tell your destination you are late?",
    "a": "As soon as possible if you will be 45 minutes or more late, or change destination.",
    "ref": {
@@ -394,6 +432,7 @@
    }
   },
   {
+   "id": "c3y3ooz",
    "q": "Where are customs airports listed?",
    "a": "AIP GEN, with hours and special requirements.",
    "ref": {
@@ -401,6 +440,7 @@
    }
   },
   {
+   "id": "c9ewin2",
    "q": "Which ICAO Annex covers security?",
    "a": "Annex 17.",
    "ref": {
@@ -409,6 +449,7 @@
    }
   },
   {
+   "id": "cgtzohi",
    "q": "Green Morse identification beacon?",
    "a": "Civil aerodrome: two-letter group every 12 seconds.",
    "ref": {
@@ -416,6 +457,7 @@
    }
   },
   {
+   "id": "c2b8lpu",
    "q": "Red Morse identification beacon?",
    "a": "Military aerodrome: two-letter group every 12 seconds.",
    "ref": {
@@ -423,6 +465,7 @@
    }
   },
   {
+   "id": "cd7z3zr",
    "q": "Alternating white/white or white/green flashes?",
    "a": "An aerodrome beacon (civil).",
    "ref": {
@@ -430,6 +473,7 @@
    }
   },
   {
+   "id": "cw6hjlu",
    "q": "When are light beacons usually on?",
    "a": "At night, and by day in poor visibility, while the aerodrome is operating.",
    "ref": {
@@ -437,6 +481,7 @@
    }
   },
   {
+   "id": "cezedo4",
    "q": "Manoeuvring area vs apron?",
    "a": "Manoeuvring area: take-off, landing and taxiing (no aprons). Apron: loading, turn-rounds and maintenance.",
    "ref": {
@@ -444,6 +489,7 @@
    }
   },
   {
+   "id": "c4mig4p",
    "q": "What do you need before taxiing on the apron or manoeuvring area?",
    "a": "The aerodrome authority's permission.",
    "ref": {
@@ -451,6 +497,7 @@
    }
   },
   {
+   "id": "c8w20e5",
    "q": "On the ground, who gives way to aircraft taking off or landing?",
    "a": "Everyone on the ground.",
    "ref": {
@@ -459,6 +506,7 @@
    }
   },
   {
+   "id": "cicdfnq",
    "q": "Two aircraft taxi head-on. What does each do?",
    "a": "Turn right.",
    "ref": {
@@ -467,6 +515,7 @@
    }
   },
   {
+   "id": "c2mdxdt",
    "q": "Converging while taxiing: who gives way?",
    "a": "The one with the other on its right: stop or pass behind.",
    "ref": {
@@ -475,6 +524,7 @@
    }
   },
   {
+   "id": "cy72dm8",
    "q": "Overtaking while taxiing: who has right of way?",
    "a": "The aircraft being overtaken. The overtaker keeps clear until past and well clear.",
    "ref": {
@@ -483,6 +533,7 @@
    }
   },
   {
+   "id": "crdlagx",
    "q": "Why is an ATZ established?",
    "a": "Usually because of the amount of flying around the aerodrome.",
    "ref": {
@@ -490,6 +541,7 @@
    }
   },
   {
+   "id": "ckbr0v1",
    "q": "What does TORA mean?",
    "a": "Take-off run available: runway declared suitable for the ground run of a take-off.",
    "ref": {
@@ -497,6 +549,7 @@
    }
   },
   {
+   "id": "cvzj0c6",
    "q": "TODA = ?",
    "a": "TORA plus clearway (if provided).",
    "ref": {
@@ -504,6 +557,7 @@
    }
   },
   {
+   "id": "c1fonvj",
    "q": "ASDA = ?",
    "a": "TORA plus stopway (if provided). No stopway: ASDA = TORA.",
    "ref": {
@@ -511,6 +565,7 @@
    }
   },
   {
+   "id": "crlvuo4",
    "q": "What is LDA?",
    "a": "Landing distance available: runway declared suitable for the landing ground run.",
    "ref": {
@@ -518,6 +573,7 @@
    }
   },
   {
+   "id": "c5oct5x",
    "q": "What is a stopway?",
    "a": "A prepared area beyond the runway end, in the take-off direction, for stopping after an abandoned take-off.",
    "ref": {
@@ -525,6 +581,7 @@
    }
   },
   {
+   "id": "c2mr7v3",
    "q": "Which Annex covers aerodromes?",
    "a": "ICAO Annex 14.",
    "ref": {
@@ -533,6 +590,7 @@
    }
   },
   {
+   "id": "c0s1k6g",
    "q": "Wet runway: how deep can the water be?",
    "a": "Up to and including 3 mm.",
    "ref": {
@@ -540,6 +598,7 @@
    }
   },
   {
+   "id": "ci4u4vd",
    "q": "When is a runway third reported as contaminated?",
    "a": "When more than 25% of it is covered by a contaminant.",
    "ref": {
@@ -547,6 +606,7 @@
    }
   },
   {
+   "id": "crk3ds6",
    "q": "Runway condition code range?",
    "a": "0 (worst) to 6 (best), one for each runway third.",
    "ref": {
@@ -554,6 +614,7 @@
    }
   },
   {
+   "id": "c8mi006",
    "q": "What carries GRF runway reports, even for standing water?",
    "a": "A SNOWTAM.",
    "ref": {
@@ -561,6 +622,7 @@
    }
   },
   {
+   "id": "chieitp",
    "q": "Which runway number does a SNOWTAM give?",
    "a": "The lower one (09 for runway 09/27).",
    "ref": {
@@ -568,6 +630,7 @@
    }
   },
   {
+   "id": "cwdcfvi",
    "q": "Colour of runway and taxiway markings?",
    "a": "Runway white, taxiway and stand markings yellow.",
    "ref": {
@@ -575,6 +638,7 @@
    }
   },
   {
+   "id": "cvcq5vb",
    "q": "Colour of mandatory instruction signs?",
    "a": "White on a red background.",
    "ref": {
@@ -582,6 +646,7 @@
    }
   },
   {
+   "id": "cehos5n",
    "q": "Threshold lights?",
    "a": "Fixed, unidirectional, green towards the approach.",
    "ref": {
@@ -589,6 +654,7 @@
    }
   },
   {
+   "id": "cvwqu1h",
    "q": "Runway end lights?",
    "a": "Fixed, unidirectional, red towards the runway; ideally at least six, no more than 3 m beyond the end.",
    "ref": {
@@ -596,6 +662,7 @@
    }
   },
   {
+   "id": "crdb5yh",
    "q": "Obstacle light on a vehicle (not emergency)?",
    "a": "Flashing yellow (low intensity).",
    "ref": {
@@ -603,6 +670,7 @@
    }
   },
   {
+   "id": "cl9idmd",
    "q": "Small obstacle (45 m or less) lit how?",
    "a": "A single steady red light on its highest point.",
    "ref": {
@@ -610,6 +678,7 @@
    }
   },
   {
+   "id": "c6khbom",
    "q": "White T in the signals area?",
    "a": "Take off and land parallel with the shaft, towards the cross-arm.",
    "ref": {
@@ -617,6 +686,7 @@
    }
   },
   {
+   "id": "cgb08n6",
    "q": "White disc at the head of the T (or black ball on the mast)?",
    "a": "Landing and take-off directions do not necessarily coincide.",
    "ref": {
@@ -624,6 +694,7 @@
    }
   },
   {
+   "id": "c4zph4q",
    "q": "White dumb-bell?",
    "a": "Keep to hard surfaces on the ground.",
    "ref": {
@@ -631,6 +702,7 @@
    }
   },
   {
+   "id": "c328kgb",
    "q": "Dumb-bell with black strips across the discs?",
    "a": "Take off and land on a runway; other ground movement need not be on hard surfaces.",
    "ref": {
@@ -638,6 +710,7 @@
    }
   },
   {
+   "id": "cgsc2dc",
    "q": "Red and yellow striped arrow bent clockwise?",
    "a": "Right-hand circuit.",
    "ref": {
@@ -645,6 +718,7 @@
    }
   },
   {
+   "id": "cs3nwzg",
    "q": "Red flag / green flag on the signals mast?",
    "a": "Left-hand circuit / right-hand circuit.",
    "ref": {
@@ -652,6 +726,7 @@
    }
   },
   {
+   "id": "c6qrs0s",
    "q": "Red square, one yellow diagonal?",
    "a": "Manoeuvring area in poor state: take special care landing.",
    "ref": {
@@ -659,6 +734,7 @@
    }
   },
   {
+   "id": "c2mz3l8",
    "q": "Red square, yellow diagonal cross?",
    "a": "Landing prohibited, likely for a long time.",
    "ref": {
@@ -666,6 +742,7 @@
    }
   },
   {
+   "id": "csqmjn9",
    "q": "Double white cross or two red balls?",
    "a": "Glider flying in progress.",
    "ref": {
@@ -673,6 +750,7 @@
    }
   },
   {
+   "id": "cy9wopj",
    "q": "Yellow cross on the aerodrome?",
    "a": "Tow-rope dropping area.",
    "ref": {
@@ -680,6 +758,7 @@
    }
   },
   {
+   "id": "cf57jfi",
    "q": "Crosses on a runway (white) or taxiway (yellow)?",
    "a": "That section is unfit for aircraft; crosses no more than 300 m apart.",
    "ref": {
@@ -687,6 +766,7 @@
    }
   },
   {
+   "id": "cc9ynok",
    "q": "Holding point: which lines face the runway?",
    "a": "The broken lines.",
    "ref": {
@@ -694,6 +774,7 @@
    }
   },
   {
+   "id": "cikd0se",
    "q": "Orange and white wedges 45 m apart?",
    "a": "Aerodrome boundary (unpaved).",
    "ref": {
@@ -701,6 +782,7 @@
    }
   },
   {
+   "id": "cdpqu43",
    "q": "Flat white rectangles 90 m apart?",
    "a": "Boundary of an unpaved runway or stopway.",
    "ref": {
@@ -708,6 +790,7 @@
    }
   },
   {
+   "id": "c5acnvf",
    "q": "White cross at each end of a runway?",
    "a": "Landing dangerous; storage only.",
    "ref": {
@@ -715,6 +798,7 @@
    }
   },
   {
+   "id": "ck8apte",
    "q": "White cross plus a white bar at each end?",
    "a": "Disused aerodrome: emergency use only.",
    "ref": {
@@ -722,6 +806,7 @@
    }
   },
   {
+   "id": "c7hr8hj",
    "q": "Arrows before a displaced threshold?",
    "a": "Pre-threshold area usable for taxi and take-off, not landing.",
    "ref": {
@@ -729,6 +814,7 @@
    }
   },
   {
+   "id": "cignezp",
    "q": "Crosses before a displaced threshold?",
    "a": "Pre-threshold area unfit for any movement.",
    "ref": {
@@ -736,6 +822,7 @@
    }
   },
   {
+   "id": "ct7hbka",
    "q": "Red and yellow chequered flag or board?",
    "a": "Move on the manoeuvring area and apron only with ATC permission.",
    "ref": {
@@ -743,6 +830,7 @@
    }
   },
   {
+   "id": "cvki8pb",
    "q": "Black C on a yellow board?",
    "a": "Where to report to ATC or the aerodrome authority.",
    "ref": {
@@ -750,6 +838,7 @@
    }
   },
   {
+   "id": "cg01f4t",
    "q": "Steady green: in flight / on the ground?",
    "a": "Cleared to land / cleared to take off.",
    "ref": {
@@ -757,6 +846,7 @@
    }
   },
   {
+   "id": "cx72izd",
    "q": "Flashing green: in flight / on the ground?",
    "a": "Return and wait for permission to land / cleared to taxi.",
    "ref": {
@@ -764,6 +854,7 @@
    }
   },
   {
+   "id": "cjmzeo1",
    "q": "Steady red: in flight / on the ground?",
    "a": "Give way and keep circling / stop.",
    "ref": {
@@ -771,6 +862,7 @@
    }
   },
   {
+   "id": "cnrgee5",
    "q": "Flashing red: in flight / on the ground?",
    "a": "Do not land, aerodrome not available / move clear of the landing area.",
    "ref": {
@@ -778,6 +870,7 @@
    }
   },
   {
+   "id": "ch476pv",
    "q": "Flashing white: in flight / on the ground?",
    "a": "Land here after a steady green, then await instructions / return to starting point.",
    "ref": {
@@ -785,6 +878,7 @@
    }
   },
   {
+   "id": "cfke7gv",
    "q": "Aircraft flashing its landing or nav lights?",
    "a": "I am compelled to land.",
    "ref": {
@@ -792,6 +886,7 @@
    }
   },
   {
+   "id": "cu8ciqg",
    "q": "Green flare from an aircraft by day?",
    "a": "May I land in a different direction from the landing T?",
    "ref": {
@@ -799,6 +894,7 @@
    }
   },
   {
+   "id": "co8at4r",
    "q": "Marshaller: arms repeatedly crossed above the head?",
    "a": "Stop (speed shows urgency).",
    "ref": {
@@ -806,6 +902,7 @@
    }
   },
   {
+   "id": "ceqwsfk",
    "q": "Marshaller: right arm raised at the elbow, palm forward?",
    "a": "All clear, marshalling finished.",
    "ref": {
@@ -813,6 +910,7 @@
    }
   },
   {
+   "id": "cy08fn1",
    "q": "How are engines numbered for the marshaller?",
    "a": "From the marshaller's right to left: No. 1 port outer to No. 4 starboard outer.",
    "ref": {
@@ -820,6 +918,7 @@
    }
   },
   {
+   "id": "cicbtwy",
    "q": "Emergency signal: arms crossed at the wrists in front of the head?",
    "a": "Recommend stop.",
    "ref": {
@@ -829,6 +928,7 @@
  ],
  "quiz": [
   {
+   "id": "qqtvymb",
    "q": "At a civil aerodrome, what does the identification beacon show?",
    "o": [
     "A green two-letter Morse group every 12 seconds",
@@ -843,6 +943,7 @@
    }
   },
   {
+   "id": "qqfh76v",
    "q": "You see a red two-letter Morse group flashed from the ground. What is it?",
    "o": [
     "A civil aerodrome identification beacon",
@@ -857,6 +958,7 @@
    }
   },
   {
+   "id": "q9xhyw9",
    "q": "What does an aerodrome beacon usually show?",
    "o": [
     "Alternating white/white or white/green flashes",
@@ -871,6 +973,7 @@
    }
   },
   {
+   "id": "qtnf8ts",
    "q": "How often does an identification beacon flash its Morse group?",
    "o": [
     "Every 6 seconds",
@@ -885,6 +988,7 @@
    }
   },
   {
+   "id": "q97ti69",
    "q": "You are expected at another aerodrome. When must you tell them you are running late?",
    "o": [
     "If you will be 15 minutes or more late",
@@ -899,6 +1003,7 @@
    }
   },
   {
+   "id": "qu5lwk4",
    "q": "Who gives permission to land at an unlicensed aerodrome?",
    "o": [
     "The owner or person in charge of the aerodrome",
@@ -913,6 +1018,7 @@
    }
   },
   {
+   "id": "qysi89l",
    "q": "When should you get PPR?",
    "o": [
     "On first radio contact",
@@ -927,6 +1033,7 @@
    }
   },
   {
+   "id": "q8nq6hf",
    "q": "Civil use of a military aerodrome is normally restricted to:",
    "o": [
     "Its normal hours of watch and aircraft on inland flights",
@@ -941,6 +1048,7 @@
    }
   },
   {
+   "id": "qr9a5u8",
    "q": "Can you land at an aerodrome that is not listed in AIP AD?",
    "o": [
     "In an emergency, or with the owner's or operator's permission",
@@ -955,6 +1063,7 @@
    }
   },
   {
+   "id": "q0wet78",
    "q": "Before flying instruction towards a licence at an unlicensed aerodrome, who must be satisfied that the facilities are adequate?",
    "o": [
     "Both the aerodrome operator and the commander",
@@ -969,6 +1078,7 @@
    }
   },
   {
+   "id": "qtlidgw",
    "q": "What colour is Avgas equipment at aerodromes usually marked?",
    "o": [
     "Black",
@@ -983,6 +1093,7 @@
    }
   },
   {
+   "id": "qn8988m",
    "q": "Where are the UK customs airports for international flights listed?",
    "o": [
     "AIP AD",
@@ -997,6 +1108,7 @@
    }
   },
   {
+   "id": "qcm2he3",
    "q": "Which ICAO Annex covers aviation security?",
    "o": [
     "Annex 2",
@@ -1012,6 +1124,7 @@
    }
   },
   {
+   "id": "ql96vni",
    "q": "What is the manoeuvring area of an aerodrome?",
    "o": [
     "The take-off, landing and taxiing areas, excluding the aprons",
@@ -1026,6 +1139,7 @@
    }
   },
   {
+   "id": "qxora4k",
    "q": "What is an apron used for?",
    "o": [
     "Loading, unloading, turn-rounds and maintenance",
@@ -1040,6 +1154,7 @@
    }
   },
   {
+   "id": "qir6bd8",
    "q": "You are taxiing and an aircraft is landing. Who gives way?",
    "o": [
     "The landing aircraft",
@@ -1055,6 +1170,7 @@
    }
   },
   {
+   "id": "qgygggk",
    "q": "Two aircraft are taxiing head-on. What does each do?",
    "o": [
     "Stop",
@@ -1070,6 +1186,7 @@
    }
   },
   {
+   "id": "q02fs6q",
    "q": "You are taxiing and another aircraft converges from your right. What do you do?",
    "o": [
     "Give way, stopping or passing behind it",
@@ -1085,6 +1202,7 @@
    }
   },
   {
+   "id": "qw6aagh",
    "q": "You are taxiing faster than an aircraft ahead of you on the same taxiway. Who has right of way?",
    "o": [
     "The aircraft being overtaken",
@@ -1100,6 +1218,7 @@
    }
   },
   {
+   "id": "qn5kd8i",
    "q": "ATC has cleared you to taxi, but a vehicle pulls out ahead. Whose duty is it to avoid a collision?",
    "o": [
     "ATC's, because they cleared you",
@@ -1115,6 +1234,7 @@
    }
   },
   {
+   "id": "qph0e61",
    "q": "Whose permission do you need to taxi on an apron?",
    "o": [
     "The aerodrome authority's",
@@ -1129,6 +1249,7 @@
    }
   },
   {
+   "id": "qt2f9qa",
    "q": "Apart from trespass, what risk do you run by landing without PPR?",
    "o": [
     "Your insurer may refuse a claim because you breached the ANO",
@@ -1143,6 +1264,7 @@
    }
   },
   {
+   "id": "q186ys6",
    "q": "You told your destination you were coming. You are now running 50 minutes late. What must you do?",
    "o": [
     "Tell that aerodrome as soon as possible",
@@ -1157,6 +1279,7 @@
    }
   },
   {
+   "id": "qp6xcvj",
    "q": "Which is the take-off run available (TORA)?",
    "o": [
     "The runway declared suitable for the ground run of an aeroplane taking off",
@@ -1171,6 +1294,7 @@
    }
   },
   {
+   "id": "qi8v8ht",
    "q": "Which declared distance includes the clearway?",
    "o": [
     "TORA",
@@ -1185,6 +1309,7 @@
    }
   },
   {
+   "id": "q9vw1dh",
    "q": "A runway has no stopway. What is its ASDA?",
    "o": [
     "Equal to the TORA",
@@ -1199,6 +1324,7 @@
    }
   },
   {
+   "id": "qce77ur",
    "q": "A runway third has standing water covering 20% of it. How is that third reported?",
    "o": [
     "Not contaminated: coverage must be more than 25%",
@@ -1213,6 +1339,7 @@
    }
   },
   {
+   "id": "qloa2lw",
    "q": "Up to what depth of water is a runway reported as wet rather than contaminated?",
    "o": [
     "Up to and including 3 mm",
@@ -1227,6 +1354,7 @@
    }
   },
   {
+   "id": "qquraan",
    "q": "In the GRF, a runway condition code of 0 means:",
    "o": [
     "The worst conditions",
@@ -1241,6 +1369,7 @@
    }
   },
   {
+   "id": "qsg6x0l",
    "q": "Standing water is reported on a runway in July. How is it notified?",
    "o": [
     "By SNOWTAM",
@@ -1255,6 +1384,7 @@
    }
   },
   {
+   "id": "qvhz3ep",
    "q": "A SNOWTAM shows 09 for runway 09/27 with 27 in use. Why?",
    "o": [
     "SNOWTAMs give the lower runway number",
@@ -1269,6 +1399,7 @@
    }
   },
   {
+   "id": "qt26vx7",
    "q": "ICAO recommends which marking colours?",
    "o": [
     "White on runways, yellow on taxiways",
@@ -1283,6 +1414,7 @@
    }
   },
   {
+   "id": "q5m3kvi",
    "q": "Runway threshold lights are:",
    "o": [
     "Fixed green, showing towards the approach",
@@ -1297,6 +1429,7 @@
    }
   },
   {
+   "id": "qf77p9t",
    "q": "Runway end lights show:",
    "o": [
     "Fixed red, towards the runway",
@@ -1311,6 +1444,7 @@
    }
   },
   {
+   "id": "qashejh",
    "q": "A mandatory instruction sign is:",
    "o": [
     "White on red",
@@ -1325,6 +1459,7 @@
    }
   },
   {
+   "id": "q72bo4l",
    "q": "A tug towing an airliner shows a low-intensity obstacle light. What colour?",
    "o": [
     "Flashing yellow",
@@ -1339,6 +1474,7 @@
    }
   },
   {
+   "id": "qf4yx31",
    "q": "How is a 40 m mast near an aerodrome normally lit at night?",
    "o": [
     "A single steady red light at the top",
@@ -1353,6 +1489,7 @@
    }
   },
   {
+   "id": "q5qujg6",
    "q": "In the signals area you see a white T with a white disc at the head. It means:",
    "o": [
     "Landing and take-off directions do not necessarily coincide",
@@ -1367,6 +1504,7 @@
    }
   },
   {
+   "id": "qr1ftvm",
    "q": "You land using the white T in the signals area. Which way do you land?",
    "o": [
     "Parallel with the shaft, towards the cross-arm",
@@ -1381,6 +1519,7 @@
    }
   },
   {
+   "id": "qnlbb45",
    "q": "A white dumb-bell with a black strip across each disc means:",
    "o": [
     "Take off and land on a runway, but ground movement need not be on hard surfaces",
@@ -1395,6 +1534,7 @@
    }
   },
   {
+   "id": "qnylzke",
    "q": "A red and yellow striped arrow, bent clockwise round the edge of the signals area, means:",
    "o": [
     "Right-hand circuit",
@@ -1409,6 +1549,7 @@
    }
   },
   {
+   "id": "q5cqkuq",
    "q": "A green rectangular flag flies from the signals mast. The circuit is:",
    "o": [
     "Right-hand",
@@ -1423,6 +1564,7 @@
    }
   },
   {
+   "id": "quklxs5",
    "q": "A red square with a single yellow diagonal means:",
    "o": [
     "The manoeuvring area is poor: take special care when landing",
@@ -1437,6 +1579,7 @@
    }
   },
   {
+   "id": "qkis8yl",
    "q": "A red square with a yellow diagonal cross means:",
    "o": [
     "Landing prohibited, likely to be prolonged",
@@ -1451,6 +1594,7 @@
    }
   },
   {
+   "id": "qyxzak3",
    "q": "Two red balls hang one above the other on the signals mast. This means:",
    "o": [
     "Glider flying is taking place",
@@ -1465,6 +1609,7 @@
    }
   },
   {
+   "id": "qjrfvik",
    "q": "Crosses with arms at 45° to the centreline appear on a taxiway. What colour are they and what do they mean?",
    "o": [
     "Yellow; that section is unfit for aircraft",
@@ -1479,6 +1624,7 @@
    }
   },
   {
+   "id": "qufg7c0",
    "q": "You have landed and are vacating the runway. You meet two broken yellow lines, then two continuous ones. Do you need a clearance to cross?",
    "o": [
     "No: you meet the broken lines first, so you are leaving the runway side",
@@ -1493,6 +1639,7 @@
    }
   },
   {
+   "id": "qoamty3",
    "q": "Taxiing out towards the runway, you reach a holding point with continuous lines on your side. What applies?",
    "o": [
     "Do not cross without ATC permission",
@@ -1507,6 +1654,7 @@
    }
   },
   {
+   "id": "q9xu2k9",
    "q": "Orange and white wedge-shaped markers no more than 45 m apart show:",
    "o": [
     "The aerodrome boundary",
@@ -1521,6 +1669,7 @@
    }
   },
   {
+   "id": "qtght14",
    "q": "Flat white rectangles flush with the ground, no more than 90 m apart, mark:",
    "o": [
     "The boundary of an unpaved runway or stopway",
@@ -1535,6 +1684,7 @@
    }
   },
   {
+   "id": "qgs9i3g",
    "q": "A white cross and a single white bar at each end of a runway at a disused aerodrome means:",
    "o": [
     "Fit for emergency use only",
@@ -1549,6 +1699,7 @@
    }
   },
   {
+   "id": "qb3hjya",
    "q": "Before a permanently displaced threshold there are white arrows. The area may be used for:",
    "o": [
     "Taxi and take-off, not landing",
@@ -1563,6 +1714,7 @@
    }
   },
   {
+   "id": "qhyxl19",
    "q": "On the ground you see a red and yellow chequered board. It means:",
    "o": [
     "Move on the manoeuvring area and apron only with ATC permission",
@@ -1577,6 +1729,7 @@
    }
   },
   {
+   "id": "qmkj265",
    "q": "A steady red light is aimed at you (i) in flight and (ii) on the ground. It means:",
    "o": [
     "(i) Give way to other aircraft and continue circling (ii) stop",
@@ -1591,6 +1744,7 @@
    }
   },
   {
+   "id": "qkkruu7",
    "q": "Holding at the runway, you get a steady green light. It means:",
    "o": [
     "Cleared to take off, if no collision risk",
@@ -1605,6 +1759,7 @@
    }
   },
   {
+   "id": "qukd4oy",
    "q": "Flying near the aerodrome with a radio failure, you see green flashes from the tower. They mean:",
    "o": [
     "Come back and wait for permission to land",
@@ -1619,6 +1774,7 @@
    }
   },
   {
+   "id": "quh11ih",
    "q": "You are taxiing and receive a series of white flashes. You should:",
    "o": [
     "Return to your starting point on the aerodrome",
@@ -1633,6 +1789,7 @@
    }
   },
   {
+   "id": "q3ezeij",
    "q": "In flight you see a flashing red light from the tower. You should:",
    "o": [
     "Not land: the aerodrome is not available",
@@ -1647,6 +1804,7 @@
    }
   },
   {
+   "id": "q787d95",
    "q": "At night, a pilot flashes the landing lights on and off over the aerodrome. This means:",
    "o": [
     "I am compelled to land",
@@ -1661,6 +1819,7 @@
    }
   },
   {
+   "id": "qs0571i",
    "q": "By day, an aircraft fires a green flare. It asks:",
    "o": [
     "May I land in a different direction from the landing T?",
@@ -1675,6 +1834,7 @@
    }
   },
   {
+   "id": "qhgr50q",
    "q": "A marshaller holds the right arm down and repeatedly beckons with the left arm. You should:",
    "o": [
     "Turn to port",
@@ -1689,6 +1849,7 @@
    }
   },
   {
+   "id": "qhm6qsq",
    "q": "A marshaller raises the right arm at the elbow, palm facing forwards. It means:",
    "o": [
     "All clear: marshalling finished",
@@ -1703,6 +1864,7 @@
    }
   },
   {
+   "id": "qi9xuzi",
    "q": "The marshaller faces a four-engined aircraft. Which is No. 1 engine?",
    "o": [
     "Port outer",
@@ -1717,6 +1879,7 @@
    }
   },
   {
+   "id": "qiyc3jj",
    "q": "A fire crew member crosses both arms at the wrists in front of the head. It means:",
    "o": [
     "Recommend stop",
@@ -1731,6 +1894,7 @@
    }
   },
   {
+   "id": "qs353l2",
    "q": "Which ICAO Annex sets the standards for aerodromes?",
    "o": [
     "Annex 14",
@@ -1746,6 +1910,7 @@
    }
   },
   {
+   "id": "qtivwdu",
    "q": "Taxiing on the manoeuvring area, ATC have cleared you along a taxiway and another aircraft approaches head-on. Who must avoid the collision?",
    "o": [
     "You, as commander, whatever the clearance",

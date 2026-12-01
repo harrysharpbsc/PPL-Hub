@@ -1,5 +1,6 @@
 {
  "seq": 24,
+ "id": "vfr-flight-planning-and-vmc-minima-ss05",
  "s": 5,
  "topic": "VFR flight planning and VMC minima (SS05)",
  "order": 20,
@@ -21,7 +22,8 @@
     "Get NOTAMs and check airspace and temporary restrictions",
     "Check weight and balance and performance for the actual load and runway",
     "Carry a paper chart as backup. A Maximum Elevation Figure leaves no margin by itself"
-   ]
+   ],
+   "stzaagy"
   ],
   [
    "Fuel reserves",
@@ -29,7 +31,8 @@
     "Part-21 aeroplanes: <code>10 minutes</code> by day in sight of the aerodrome, <code>30 minutes</code> by day otherwise, <code>45 minutes</code> by night",
     "Helicopters: <code>20 minutes</code>",
     "These are minima: plan to land with more"
-   ]
+   ],
+   "su99w5x"
   ],
   [
    "VMC minima in the UK",
@@ -40,7 +43,8 @@
     "Class F or G at or below 3,000 ft: 5 km, clear of cloud and the surface in sight",
     "UK reduction for Class F or G at or below 140 kt IAS by day with the surface in sight: <code>1,500 m</code> visibility",
     "UK Class D exemption at or below 3,000 ft amsl by day at 140 kt IAS or less, clear of cloud, surface in sight"
-   ]
+   ],
+   "stfb330"
   ],
   [
    "In-flight monitoring",
@@ -50,14 +54,16 @@
     "The regional pressure setting often reads low, so allow for it",
     "Know your ATS: <b>Basic Service</b> versus <b>Traffic Service</b>",
     "Use <b>Take 2</b>: keep 2 NM or 200 ft clear of controlled airspace edges"
-   ]
+   ],
+   "stpaorz"
   ],
   [
    "Arrival and review",
    [
     "Call the destination about 10 minutes before arrival and plan an overhead join where appropriate",
     "Review the flight afterwards: what went well and what to improve"
-   ]
+   ],
+   "ssvbvp2"
   ]
  ],
  "sum": {
@@ -69,6 +75,7 @@
  },
  "cards": [
   {
+   "id": "cg545wu",
    "q": "Fuel reserve for a Part-21 aeroplane at night?",
    "a": "45 minutes.",
    "ref": {
@@ -76,6 +83,7 @@
    }
   },
   {
+   "id": "cxsba79",
    "q": "Fuel reserve by day not in sight of an aerodrome?",
    "a": "30 minutes.",
    "ref": {
@@ -83,6 +91,7 @@
    }
   },
   {
+   "id": "cbhkvio",
    "q": "Fuel reserve by day in sight of the aerodrome?",
    "a": "10 minutes.",
    "ref": {
@@ -90,6 +99,7 @@
    }
   },
   {
+   "id": "cas86yc",
    "q": "Fuel reserve for helicopters?",
    "a": "20 minutes.",
    "ref": {
@@ -97,6 +107,7 @@
    }
   },
   {
+   "id": "cx59e0p",
    "q": "Visibility at or above FL100?",
    "a": "8 km.",
    "ref": {
@@ -104,6 +115,7 @@
    }
   },
   {
+   "id": "c6ab6cm",
    "q": "Visibility below FL100, above 3,000 ft amsl?",
    "a": "5 km.",
    "ref": {
@@ -111,6 +123,7 @@
    }
   },
   {
+   "id": "c3trwq9",
    "q": "Horizontal and vertical distance from cloud in controlled-airspace VMC minima?",
    "a": "1,500 m horizontal, 1,000 ft vertical.",
    "ref": {
@@ -118,6 +131,7 @@
    }
   },
   {
+   "id": "cc3mdc3",
    "q": "What does FREDA stand for?",
    "a": "Fuel, Radio, Engine, Direction, Altimeter.",
    "ref": {
@@ -125,6 +139,7 @@
    }
   },
   {
+   "id": "cjez59g",
    "q": "How often to do FREDA checks?",
    "a": "About every 10 minutes.",
    "ref": {
@@ -132,6 +147,7 @@
    }
   },
   {
+   "id": "chcunni",
    "q": "What is Take 2?",
    "a": "Keep 2 NM or 200 ft clear of controlled airspace.",
    "ref": {
@@ -139,6 +155,7 @@
    }
   },
   {
+   "id": "c5xrrtd",
    "q": "How much time should be spent looking outside?",
    "a": "About 80%.",
    "ref": {
@@ -146,6 +163,7 @@
    }
   },
   {
+   "id": "cgg5v0c",
    "q": "Recommended minimum en-route height under VFR?",
    "a": "Avoid below 1,500 ft AGL.",
    "ref": {
@@ -155,6 +173,7 @@
  ],
  "quiz": [
   {
+   "id": "qgxurev",
    "q": "You are flying a Part-21 aeroplane by night. The minimum final reserve is:",
    "o": [
     "10 minutes",
@@ -169,6 +188,7 @@
    }
   },
   {
+   "id": "qf009zm",
    "q": "VMC visibility at FL100 and above:",
    "o": [
     "5 km",
@@ -183,6 +203,7 @@
    }
   },
   {
+   "id": "q5xoad6",
    "q": "FREDA stands for:",
    "o": [
     "Fuel Radio Engine Direction Altimeter",
@@ -197,6 +218,7 @@
    }
   },
   {
+   "id": "qkxg5qg",
    "q": "What does 'Take 2' mean?",
    "o": [
     "Keep 2 NM or 200 ft from controlled airspace",
@@ -211,6 +233,7 @@
    }
   },
   {
+   "id": "qol7vnw",
    "q": "About how much of your time should you spend looking outside?",
    "o": [
     "20%",

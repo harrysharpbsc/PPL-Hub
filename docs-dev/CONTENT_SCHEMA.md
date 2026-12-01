@@ -18,38 +18,39 @@ format; the radio and lab formats are not linted yet (BACKLOG "Now" item 7).
 | Key | Required | Meaning |
 |---|---|---|
 | `seq` | yes | Position in `NOTES`. **Never renumber** existing topics. New topics take the next free number. |
+| `id` | yes | Stable topic id (lowercase slug). Part of every progress key. **Never edit or reuse.** |
 | `s` | yes | Subject index in `SUBJECTS` (`src/data.js`): 0 Air Law, 1 AGK, 2 FPP, 3 HPL, 4 Met, 5 Nav, 6 Ops, 7 PoF, 8 Comms. |
-| `topic` | yes | Display name. **Part of every progress key: never rename.** |
+| `topic` | yes | Display name. Can be renamed (progress is keyed on `id`). |
 | `num` | from notes | Number of Harry's Obsidian note (`03 Rules of the Air.md` → 3). Absent for CAA-guidance topics. |
 | `order` | yes | Sort order on the subject page (`num*10` for note topics). |
 | `conf`, `status` | yes | Legacy metadata; every topic is `weak` / `draft` and nothing varies them (BACKLOG "Later"). |
 | `summary` | yes | 3–5 sentences: the rules to know, with the numbers. |
 | `src` | CAA topics | `[[title, url], ...]` for topics paraphrased from CAA guidance. |
 | `note` | from notes | `{file, modified, sha}` of the Obsidian note it came from (used by `ppl-notes-sync`). |
-| `sections` | yes | `[[heading, [bullet, ...]], ...]`. **Keep the order**: per-section progress uses the index. |
+| `sections` | yes | `[[heading, [bullet, ...], sid], ...]`; `sid` is the section's stable id (`s` + 6 chars). Sections can be reordered. |
 | `sum` | yes | `{heading: one-line summary}` for every heading. Headings must be unique across all topics (`SUM` is global). |
 | `cards` | yes | List of cards (below). |
 | `quiz` | yes | List of MCQs (below). |
 
 ### Card
 ```json
-{"q": "Which ICAO Annex covers the rules of the air?", "a": "Annex 2.", "m": "optional memory aid",
+{"id": "c1x9k2a", "q": "Which ICAO Annex covers the rules of the air?", "a": "Annex 2.", "m": "optional memory aid",
  "ref": {"sec": "SERA and the UK rules of the air", "rule": "ICAO Annex 2"}}
 ```
-- `q` is the progress key (`topic + "|" + q`): **don't reword an existing one** without warning Harry.
+- `id` (`c` + 6 chars) is the progress key with the topic id; `q` can be reworded freely.
 - `a`: one fact, under about 160 characters (lint warns above that, or with 3+ `;` clauses).
 
 ### MCQ
 ```json
-{"q": "Which code do you set after radio failure?",
+{"id": "q0m4zt7", "q": "Which code do you set after radio failure?",
  "o": ["7000", "7500", "7600", "7700"], "a": 2,
  "why": "7600 is radio failure. 7700 is emergency, 7500 unlawful interference, 7000 the UK conspicuity code.",
  "ref": {"sec": "Radio failure and lost procedures"}}
 ```
 - Exactly 4 options; `a` is the index of the right one. Options are shuffled at run time.
-- `q` is the progress key; options, `a`, `why` and `ref` can be reworded freely.
+- `id` (`q` + 6 chars) is the progress key; everything else can be reworded freely.
 - Writing standards: `QUESTION_WRITING_GUIDE.md`.
-- The generated JS (`content.to_js`) turns cards into `[q, a, ref]` and MCQs into `[q, o, a, why, ref]`
+- The generated JS (`content.to_js`) turns cards into `[q, a, ref, id]` and MCQs into `[q, o, a, why, ref, id]`
   arrays inside `NOTES`. That is build output: never edit it.
 
 ### `ref`
@@ -91,12 +92,22 @@ Not linted and no `ref` yet. Formats:
 Callsigns, frequencies, squawks and airfields are random (`csign`, `freq`, `AIRF`, `TYPES`). Every flight
 ends with a transcript. Rules for writing them: `ppl-rt-scenario` skill.
 
-## What resets progress
-| Change | Resets |
-|---|---|
-| Rename a topic | All its cards and quiz history |
-| Reword a card `q` or MCQ `q` | That item |
-| Reorder, insert before or delete sections | Per-section progress for that topic |
-| Reword `a`, options, `why`, `ref`, summaries, bullets | Nothing |
-| Append new sections, cards or MCQs | Nothing |
-Warn Harry before any change in the first three rows. Stable item IDs (BACKLOG "Now") will remove this.
+## Stable ids (Dec 2026)
+Progress is keyed on `topicId/itemId`, so renaming a topic, rewording a question or card front, and
+reordering sections no longer reset anything.
+- **Never edit or reuse an id.** New topics, sections and items get ids from
+  `cd src && python3 content.py --assign-ids` (`assemble.py` runs it). The lint fails on missing, malformed or
+  duplicate ids.
+- **Deleting an item, section or topic:** add its id (`topicId/itemId`, or the bare topic id) to
+  `src/content/retired_ids.json`. A retired id is never reused (the lint checks).
+- **Files** (all in `src/content/`):
+  - `ids_lock.json`: `migrated` = every old text key → id at migration (1 Dec 2026), `added` = ids given
+    since. Every locked id must exist or be retired.
+  - `topic_map.json`: old topic name → topic id, **frozen at migration**; used only by the app's one-off
+    migration of old-format progress. Never regenerate it.
+  - `id_exceptions.json`: hash collisions resolved at assignment (empty today).
+- **How ids were made:** item id = `c`/`q`/`s` + `H("Topic name|question")` (or `|sectionIndex`), where `H` is
+  FNV-1a 32-bit over UTF-8, low-order 6 base-36 digits. Computed once and frozen, so the app can turn any
+  old-format key into its id with the same hash (`idH` in `hub.html`).
+- **Changing only this item's progress:** none of the above. Ids are permanent; there is no way (and no
+  need) to reset one item's progress from the content.

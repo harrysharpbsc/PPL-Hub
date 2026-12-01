@@ -1,5 +1,6 @@
 {
  "seq": 5,
+ "id": "airspace",
  "s": 0,
  "topic": "Airspace",
  "num": 6,
@@ -19,7 +20,8 @@
     "The FIRs run from the <b>surface to FL245</b>. Above that is upper airspace: the London and Scottish <b>UIRs</b>, <code>FL245</code> to <code>FL660</code> (in Europe the UIR starts at FL195)",
     "On the 1:500,000 chart the boundary is labelled SCOTTISH FIR EGPX / LONDON FIR EGTT, near <code>55°N</code> in the east",
     "Airspace is subdivided by the amount and type of flying: tightly regulated round London, little regulation over the Outer Hebrides"
-   ]
+   ],
+   "s8ef0ev"
   ],
   [
    "Controlled and uncontrolled airspace",
@@ -29,7 +31,8 @@
     "Each class has its own VMC minima and level of air traffic service",
     "In controlled airspace <b>ATC is provided to all flights</b>. UK controlled airspace is made of CTRs, TMAs, CTAs and Airways",
     "Class A is closed to VFR and Class B is not used in the UK, so UK VFR in controlled airspace is usually in <b>C, D or E</b>"
-   ]
+   ],
+   "s84fepw"
   ],
   [
    "Control Zones, TMAs, CTAs and Airways",
@@ -39,7 +42,8 @@
     "<b>Terminal Control Area (TMA)</b>: a CTA at the <b>confluence of ATS routes</b> near one or more major aerodromes. Four in the UK: <b>London, Manchester, Scottish, Belfast</b> (Class A, C, D or E). TCA is another abbreviation; TMA comes from Terminal Manoeuvring Area",
     "<b>Airway</b>: a CTA shaped as a corridor, <code>5 nm</code> each side of the centreline, with set vertical limits, e.g. A25 (Alpha Two Five), R8 (Romeo Eight). Class A, E or C. The base steps down near aerodromes",
     "Trap: surface upwards = <b>Control Zone</b>; from a base upwards = <b>Control Area</b>"
-   ]
+   ],
+   "s8ye7st"
   ],
   [
    "Controlled airspace on charts",
@@ -49,7 +53,8 @@
     "Class D boundaries are blue dashed lines. A <b>+</b> after a limit (e.g. FL55+) means up to FL195",
     "Examples: Leeds Bradford CTR, Class D, surface to FL85; London TMA, Class A, 5,500 ft to FL195; Southampton CTR, Class D, surface to 2,000 ft; Solent CTA, Class D, 2,000 ft to FL55; Airway R37, Class A, FL115 to FL195",
     "Full descriptions in AIP ENR; Pooley's lists controlling units and frequencies"
-   ]
+   ],
+   "s8oem3u"
   ],
   [
    "Special VFR",
@@ -61,7 +66,8 @@
     "Under ATC instruction the 1,000 ft congested-area rule may be relaxed, but you must be able to <b>glide clear</b>, stay <code>500 ft</code> from people, vessels, vehicles and structures, and land only at a licensed or Government aerodrome (unless the CAA agrees)",
     "Only in Control Zones. May be requested to transit a Class A CTR (none in the UK), never other Class A",
     "<b>No flight plan</b> needed, but <b>ATC approval</b> is. ATC separate you from other SVFR and IFR traffic; their instructions must be followed"
-   ]
+   ],
+   "s7aglmz"
   ],
   [
    "Crossing an airway",
@@ -70,7 +76,8 @@
     "E.g. Airway B1, base <b>FL75</b>: cross beneath it, north or south, not above FL75",
     "With a valid <b>Instrument Rating</b> you may <b>cross through</b> an airway in VMC by day if you file a flight plan and request a crossing clearance at least <code>10 minutes</code> before the crossing point, and receive it before crossing",
     "Cross by the shortest route (normally at right angles), in level flight at the cleared level"
-   ]
+   ],
+   "s70gzy0"
   ],
   [
    "Uncontrolled airspace: the Open-FIR",
@@ -80,7 +87,8 @@
     "<b>Radar services</b> (Traffic or Deconfliction) from ATSUs, including <b>LARS</b> units",
     "ATZs and MATZs have their own frequencies",
     "Flight in an ATZ is regulated by <b>Rule 11</b>, so ATZs, like controlled airspace, are <b>regulated airspace</b>"
-   ]
+   ],
+   "s7uft0x"
   ],
   [
    "Aerodrome Traffic Zones (ATZ)",
@@ -90,7 +98,8 @@
     "Radius <b><code>2 nm</code></b> if the longest runway is <code>1,850 m</code> or less; <b><code>2.5 nm</code></b> if it is longer",
     "Some 2 nm ATZs are enlarged to 2.5 nm to give at least <code>1.5 nm</code> beyond every runway end",
     "Listed in AIP AD 2 and on 1:500,000 and 1:250,000 charts, plus an ATZ list on the 1:500,000. ATZs wholly inside regulated airspace (e.g. Birmingham) are not drawn on the 1:500,000"
-   ]
+   ],
+   "s7kg7by"
   ],
   [
    "Rule 11: flying in an ATZ",
@@ -101,7 +110,8 @@
     "Applies at a <b>Government</b> aerodrome at notified times (usually H24); at an aerodrome with <b>ATC or AFIS</b> during its hours of watch; at a <b>licensed</b> aerodrome with A/G radio during its notified hours",
     "If the ATZ is inside stricter airspace (e.g. Class D), the <b>stricter rules</b> apply",
     "Trap: the report is position and <b>height</b>, not heading or intentions"
-   ]
+   ],
+   "s66i6v3"
   ],
   [
    "Military Aerodrome Traffic Zones (MATZ)",
@@ -110,7 +120,8 @@
     "Usually one or more <b>stubs</b> along the final approach of the main instrument runway(s): <code>4 nm</code> <b>wide</b>, extending a further <code>5 nm</code>, from <code>1,000 ft</code> to <code>3,000 ft</code> aal",
     "Civil pilots are <b>strongly advised</b> to enter under the control of the MATZ unit (AIP ENR 2.2, Pooley's)",
     "A MATZ is not regulated airspace, but the <b>ATZ inside it must always be observed</b> (most are H24)"
-   ]
+   ],
+   "s5wil64"
   ],
   [
    "UK airspace classes",
@@ -122,7 +133,8 @@
     "<b>Class E</b>: below FL195, e.g. parts of the Scottish TMA below 6,000 ft, parts of the Farnborough CTA, Doncaster Sheffield CTA 13, Holyhead CTAs 15 and 16, Argyll and Moray CTAs, some airways",
     "<b>Class F</b>: not allocated in the UK. <b>Class G</b>: everything else (the Open-FIR)",
     "VFR in <b>Class C and D</b> needs flight notification and an <b>ATC clearance</b>"
-   ]
+   ],
+   "sk11db0"
   ],
   [
    "Prohibited, Restricted and Danger Areas",
@@ -135,7 +147,8 @@
     "<b>DACS</b> (Danger Area Crossing Service) and <b>DAAIS</b> (Danger Area Activity Information Service) are listed on the 1:500,000 chart",
     "<b>Weapon Range Danger Areas</b>: get a radar service near them. <b>Pilotless aircraft</b> (orange or red, up to 60,000 ft, mainly West Wales): avoid the recovery part of their areas",
     "All of these are on the AIP's Chart of UK Airspace Restrictions and Hazardous Areas; changes by NOTAM and AIC"
-   ]
+   ],
+   "skb0yzz"
   ],
   [
    "Obstructions",
@@ -144,7 +157,8 @@
     "Beyond <code>15 km</code> of an aerodrome, obstacles over <code>150 m</code> are en-route obstacles: <b>steady red</b> lights at night, some with high-intensity <b>flashing white</b> lights",
     "Obstructions may or may not be lit; windfarms are often unlit. Charts show amsl with agl in brackets, e.g. 840 (380)",
     "Aerodrome obstructions: AIP AD and instrument approach charts"
-   ]
+   ],
+   "skl0koy"
   ],
   [
    "Other hazards",
@@ -158,7 +172,8 @@
     "<b>Target towing</b>: up to 2,000 ft of cable, by day in VMC, up to 10,000 ft",
     "<b>Birds</b>: keep above the effective altitude over sanctuaries and above <code>1,500 ft</code> agl over other concentrations. Strike risk rises with speed",
     "<b>HIRTA</b> (High Intensity Radio Transmission Areas): interference with radios and nav equipment; some can endanger health"
-   ]
+   ],
+   "skv06dx"
   ],
   [
    "Royal Flights",
@@ -168,7 +183,8 @@
     "Enter CAS-T only with an <b>ATC clearance</b>, whatever the weather",
     "Temporary Control Zones: radius <code>5</code> to <code>10 nm</code>, active from 15 minutes before to 30 minutes after ETD and ETA. Temporary airways: 5 nm each side of track",
     "Helicopters: no CAS-T normally; a Royal Low-Level Corridor is notified by NOTAM"
-   ]
+   ],
+   "six2yj4"
   ]
  ],
  "sum": {
@@ -190,6 +206,7 @@
  },
  "cards": [
   {
+   "id": "cbdqhpj",
    "q": "How many UK FIRs?",
    "a": "Two: London and Scottish.",
    "ref": {
@@ -197,6 +214,7 @@
    }
   },
   {
+   "id": "cx88zyo",
    "q": "Vertical extent of the UK FIRs?",
    "a": "Surface to FL245.",
    "ref": {
@@ -204,6 +222,7 @@
    }
   },
   {
+   "id": "cwoaj2j",
    "q": "UK UIRs?",
    "a": "FL245 to FL660.",
    "ref": {
@@ -211,6 +230,7 @@
    }
   },
   {
+   "id": "crudg05",
    "q": "Which classes are controlled airspace?",
    "a": "A, B, C, D and E.",
    "ref": {
@@ -218,6 +238,7 @@
    }
   },
   {
+   "id": "c9kc5xy",
    "q": "Which classes are uncontrolled?",
    "a": "F and G.",
    "ref": {
@@ -225,6 +246,7 @@
    }
   },
   {
+   "id": "cl7gfg6",
    "q": "Which UK classes can VFR flights use in controlled airspace?",
    "a": "Usually C, D and E (A is closed to VFR; B is not used).",
    "ref": {
@@ -232,6 +254,7 @@
    }
   },
   {
+   "id": "c8pb6ot",
    "q": "Control Zone: lower limit?",
    "a": "The surface.",
    "ref": {
@@ -239,6 +262,7 @@
    }
   },
   {
+   "id": "clzcvhy",
    "q": "Control Area: lower limit?",
    "a": "A specified base altitude or flight level.",
    "ref": {
@@ -246,6 +270,7 @@
    }
   },
   {
+   "id": "cvv2t91",
    "q": "What is a TMA?",
    "a": "A Control Area at the confluence of ATS routes near one or more major aerodromes.",
    "ref": {
@@ -253,6 +278,7 @@
    }
   },
   {
+   "id": "cnj3204",
    "q": "The four UK TMAs?",
    "a": "London, Manchester, Scottish, Belfast.",
    "ref": {
@@ -260,6 +286,7 @@
    }
   },
   {
+   "id": "cqxwa5v",
    "q": "Airway width?",
    "a": "5 nm each side of the centreline.",
    "ref": {
@@ -267,6 +294,7 @@
    }
   },
   {
+   "id": "ch3rxku",
    "q": "Most UK CTRs are which class?",
    "a": "Class D.",
    "ref": {
@@ -274,6 +302,7 @@
    }
   },
   {
+   "id": "cuyihmq",
    "q": "1:500,000 chart shows controlled airspace up to?",
    "a": "FL195.",
    "ref": {
@@ -281,6 +310,7 @@
    }
   },
   {
+   "id": "c7boe15",
    "q": "1:250,000 chart shows controlled airspace with a base at or below?",
    "a": "3,000 ft amsl.",
    "ref": {
@@ -288,6 +318,7 @@
    }
   },
   {
+   "id": "cbckwub",
    "q": "SVFR flight visibility?",
    "a": "At least 1,500 m.",
    "ref": {
@@ -295,6 +326,7 @@
    }
   },
   {
+   "id": "cib7spl",
    "q": "SVFR speed limit?",
    "a": "140 kt.",
    "ref": {
@@ -302,6 +334,7 @@
    }
   },
   {
+   "id": "cf4pjfn",
    "q": "SVFR: no take-off or landing if ground visibility is below / ceiling below?",
    "a": "1,500 m / 600 ft.",
    "ref": {
@@ -309,6 +342,7 @@
    }
   },
   {
+   "id": "cdqqkee",
    "q": "Where does SVFR exist?",
    "a": "Only in Control Zones.",
    "ref": {
@@ -316,6 +350,7 @@
    }
   },
   {
+   "id": "cc38fgw",
    "q": "SVFR: flight plan?",
    "a": "Not required, but ATC approval is.",
    "ref": {
@@ -323,6 +358,7 @@
    }
   },
   {
+   "id": "c9mxnd1",
    "q": "Crossing an airway without an instrument rating?",
    "a": "Only beneath its base (where the base is a FL), at right angles, in VMC.",
    "ref": {
@@ -330,6 +366,7 @@
    }
   },
   {
+   "id": "c99nlkw",
    "q": "Airway crossing with an IR: how early to request clearance?",
    "a": "At least 10 minutes before the crossing point.",
    "ref": {
@@ -337,6 +374,7 @@
    }
   },
   {
+   "id": "cmukbma",
    "q": "Share of UK airspace that is Class G?",
    "a": "About 50%.",
    "ref": {
@@ -344,6 +382,7 @@
    }
   },
   {
+   "id": "c2n5cn1",
    "q": "ATZ vertical extent?",
    "a": "Surface to 2,000 ft aal.",
    "ref": {
@@ -351,6 +390,7 @@
    }
   },
   {
+   "id": "cn1bj2m",
    "q": "ATZ radius, longest runway 1,850 m or less?",
    "a": "2 nm.",
    "ref": {
@@ -358,6 +398,7 @@
    }
   },
   {
+   "id": "cy36y36",
    "q": "ATZ radius, longest runway over 1,850 m?",
    "a": "2.5 nm.",
    "ref": {
@@ -365,6 +406,7 @@
    }
   },
   {
+   "id": "cr91vca",
    "q": "ATZ centre?",
    "a": "The mid-point of the longest runway.",
    "ref": {
@@ -372,6 +414,7 @@
    }
   },
   {
+   "id": "c5ej9jz",
    "q": "ATZ class?",
    "a": "None of its own: it takes the class of the surrounding airspace.",
    "ref": {
@@ -379,6 +422,7 @@
    }
   },
   {
+   "id": "cvezfea",
    "q": "Radio report in an ATZ?",
    "a": "Position and height, entering and leaving.",
    "ref": {
@@ -387,6 +431,7 @@
    }
   },
   {
+   "id": "c9buc8f",
    "q": "Rule 11 with no ATC or AFIS?",
    "a": "Get enough information from the A/G station to fly safely.",
    "ref": {
@@ -395,6 +440,7 @@
    }
   },
   {
+   "id": "c77cosx",
    "q": "MATZ vertical extent and radius?",
    "a": "Surface to 3,000 ft aal, 5 nm radius.",
    "ref": {
@@ -402,6 +448,7 @@
    }
   },
   {
+   "id": "cmm8a0l",
    "q": "MATZ stub dimensions?",
    "a": "4 nm wide, 5 nm long, 1,000 to 3,000 ft aal.",
    "ref": {
@@ -409,6 +456,7 @@
    }
   },
   {
+   "id": "chjs1l2",
    "q": "Is a MATZ regulated airspace?",
    "a": "No, but the ATZ inside it is.",
    "ref": {
@@ -416,6 +464,7 @@
    }
   },
   {
+   "id": "cu3uzcn",
    "q": "Class C in the UK?",
    "a": "All airspace above FL195, plus certain CTAs.",
    "ref": {
@@ -423,6 +472,7 @@
    }
   },
   {
+   "id": "cpseojm",
    "q": "Solid red Danger Area outline?",
    "a": "Active in published hours.",
    "ref": {
@@ -430,6 +480,7 @@
    }
   },
   {
+   "id": "cunlbrt",
    "q": "Pecked red Danger Area outline?",
    "a": "Inactive unless notified by NOTAM.",
    "ref": {
@@ -437,6 +488,7 @@
    }
   },
   {
+   "id": "coikoch",
    "q": "D129/1.75: what does 1.75 mean?",
    "a": "Upper limit 1,750 ft amsl.",
    "ref": {
@@ -444,6 +496,7 @@
    }
   },
   {
+   "id": "c936v6d",
    "q": "Asterisk before a Danger Area number?",
    "a": "By-laws prohibit entry while active.",
    "ref": {
@@ -451,6 +504,7 @@
    }
   },
   {
+   "id": "cd3w9o1",
    "q": "P611/2.2?",
    "a": "Prohibited Area, surface to 2,200 ft.",
    "ref": {
@@ -458,6 +512,7 @@
    }
   },
   {
+   "id": "c6acoy0",
    "q": "Glider winch cable height?",
    "a": "Up to 2,000 ft agl.",
    "ref": {
@@ -465,6 +520,7 @@
    }
   },
   {
+   "id": "cyk26lo",
    "q": "Free-fall parachuting: height and radius?",
    "a": "Up to FL150, within 1.5 nm of the drop zone.",
    "ref": {
@@ -472,6 +528,7 @@
    }
   },
   {
+   "id": "cjvhokw",
    "q": "Military low flying busiest band?",
    "a": "250 to 500 ft agl.",
    "ref": {
@@ -479,6 +536,7 @@
    }
   },
   {
+   "id": "c80fdxz",
    "q": "Birds: minimum height over concentrations?",
    "a": "1,500 ft agl (above the effective altitude over sanctuaries).",
    "ref": {
@@ -486,6 +544,7 @@
    }
   },
   {
+   "id": "cmr8zn6",
    "q": "Structures listed as air navigation obstructions?",
    "a": "100 m agl or more.",
    "ref": {
@@ -493,6 +552,7 @@
    }
   },
   {
+   "id": "chg6njq",
    "q": "Royal Flight temporary airspace?",
    "a": "CAS-T, Class D, notified by NOTAM; enter only with a clearance.",
    "ref": {
@@ -502,6 +562,7 @@
  ],
  "quiz": [
   {
+   "id": "q9jp2nx",
    "q": "A Danger Area on the 1:500,000 chart has a pecked red outline. It is:",
    "o": [
     "Inactive unless notified by NOTAM",
@@ -516,6 +577,7 @@
    }
   },
   {
+   "id": "qzbtgx3",
    "q": "Controlled airspace from the surface to a specified upper limit is a:",
    "o": [
     "Control Zone",
@@ -530,6 +592,7 @@
    }
   },
   {
+   "id": "qtn16no",
    "q": "A Terminal Control Area is:",
    "o": [
     "A Control Area at the confluence of ATS routes near one or more major aerodromes",
@@ -544,6 +607,7 @@
    }
   },
   {
+   "id": "q7cmblm",
    "q": "\"P611/2.2\" on a chart is:",
    "o": [
     "A Prohibited Area, surface to 2,200 ft",
@@ -558,6 +622,7 @@
    }
   },
   {
+   "id": "qn0sfm7",
    "q": "The dimensions of a MATZ stub are:",
    "o": [
     "1,000 to 3,000 ft aal, 4 nm wide, extending 5 nm",
@@ -572,6 +637,7 @@
    }
   },
   {
+   "id": "q4dpsdw",
    "q": "An aerodrome's longest runway is 2,000 m. Its ATZ is:",
    "o": [
     "2.5 nm radius, surface to 2,000 ft aal",
@@ -586,6 +652,7 @@
    }
   },
   {
+   "id": "qnxy7cv",
    "q": "Flying in an ATZ with a radio, you must:",
    "o": [
     "Keep a continuous listening watch and report position and height entering and leaving",
@@ -601,6 +668,7 @@
    }
   },
   {
+   "id": "qi8plcb",
    "q": "A Special VFR flight is:",
    "o": [
     "A VFR flight cleared by ATC to operate in a Control Zone in conditions below VMC",
@@ -615,6 +683,7 @@
    }
   },
   {
+   "id": "q7f9lyy",
    "q": "Under SVFR, which minimum flight visibility applies?",
    "o": [
     "1,500 m",
@@ -629,6 +698,7 @@
    }
   },
   {
+   "id": "qc56310",
    "q": "You may not take off under SVFR if the reported conditions at the aerodrome are:",
    "o": [
     "Ground visibility below 1,500 m or cloud ceiling below 600 ft",
@@ -643,6 +713,7 @@
    }
   },
   {
+   "id": "qxm4cu0",
    "q": "Which statement about SVFR is correct?",
    "o": [
     "No flight plan is needed, but ATC approval is",
@@ -657,6 +728,7 @@
    }
   },
   {
+   "id": "qnkgepp",
    "q": "The speed limit under SVFR is:",
    "o": [
     "140 kt",
@@ -671,6 +743,7 @@
    }
   },
   {
+   "id": "qqix1lm",
    "q": "Without an instrument rating, how may you cross an airway whose base is FL75?",
    "o": [
     "Beneath it, at right angles, not above FL75, in VMC",
@@ -685,6 +758,7 @@
    }
   },
   {
+   "id": "q1rbq4i",
    "q": "With an instrument rating, a crossing clearance for an airway should be requested at least:",
    "o": [
     "10 minutes before the crossing point",
@@ -699,6 +773,7 @@
    }
   },
   {
+   "id": "qagd34z",
    "q": "Which UK airspace class is NOT available to VFR flights?",
    "o": [
     "Class A",
@@ -713,6 +788,7 @@
    }
   },
   {
+   "id": "q2il5qy",
    "q": "All UK airspace above FL195 is:",
    "o": [
     "Class C",
@@ -727,6 +803,7 @@
    }
   },
   {
+   "id": "qu3luyl",
    "q": "Most UK Control Zones, including Heathrow's, are:",
    "o": [
     "Class D",
@@ -741,6 +818,7 @@
    }
   },
   {
+   "id": "qj7ajgi",
    "q": "What class is an ATZ?",
    "o": [
     "It has the class of the airspace around it",
@@ -755,6 +833,7 @@
    }
   },
   {
+   "id": "qobi46o",
    "q": "Where is the centre of an ATZ?",
    "o": [
     "The mid-point of the longest runway",
@@ -769,6 +848,7 @@
    }
   },
   {
+   "id": "qvz1fpj",
    "q": "At an aerodrome with no ATC or AFIS, Rule 11 lets you fly in the ATZ if you have:",
    "o": [
     "Enough information from the A/G radio station to fly safely",
@@ -784,6 +864,7 @@
    }
   },
   {
+   "id": "qg7e680",
    "q": "Where an ATZ lies within Class D airspace:",
    "o": [
     "The stricter Class D rules apply",
@@ -799,6 +880,7 @@
    }
   },
   {
+   "id": "qjxt887",
    "q": "A Danger Area is labelled D129/1.75. It lies:",
    "o": [
     "Between 51°N and 52°N, from the surface to 1,750 ft amsl",
@@ -813,6 +895,7 @@
    }
   },
   {
+   "id": "q7ikpfl",
    "q": "An asterisk before a Danger Area number means:",
    "o": [
     "By-laws prohibit entry while it is active",
@@ -827,6 +910,7 @@
    }
   },
   {
+   "id": "qujansb",
    "q": "The 1:250,000 chart shows all controlled airspace with a base:",
    "o": [
     "At or below 3,000 ft amsl",
@@ -841,6 +925,7 @@
    }
   },
   {
+   "id": "quebpsi",
    "q": "Free-fall parachuting can be expected up to:",
    "o": [
     "FL150, within 1.5 nm of the drop zone",
@@ -855,6 +940,7 @@
    }
   },
   {
+   "id": "q7fvzk8",
    "q": "Winch-launched gliders may carry the cable up to about:",
    "o": [
     "2,000 ft agl",
@@ -869,6 +955,7 @@
    }
   },
   {
+   "id": "q6mz29n",
    "q": "Military low flying is concentrated between:",
    "o": [
     "250 and 500 ft agl",
@@ -883,6 +970,7 @@
    }
   },
   {
+   "id": "qvgb4wv",
    "q": "Over areas where birds concentrate (not sanctuaries) you should avoid flying below:",
    "o": [
     "1,500 ft agl",
@@ -897,6 +985,7 @@
    }
   },
   {
+   "id": "qhjs1l2",
    "q": "Is a MATZ regulated airspace?",
    "o": [
     "No, but the ATZ within it must always be observed",
@@ -911,6 +1000,7 @@
    }
   },
   {
+   "id": "qpdktof",
    "q": "The upper limit of the UK FIRs is:",
    "o": [
     "FL245",
@@ -925,6 +1015,7 @@
    }
   },
   {
+   "id": "qpruiqo",
    "q": "CAS-T for a Royal Flight is:",
    "o": [
     "Temporary Class D airspace; enter only with an ATC clearance",

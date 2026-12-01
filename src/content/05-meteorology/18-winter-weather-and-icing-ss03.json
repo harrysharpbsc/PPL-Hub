@@ -1,5 +1,6 @@
 {
  "seq": 18,
+ "id": "winter-weather-and-icing-ss03",
  "s": 4,
  "topic": "Winter weather and icing (SS03)",
  "order": 20,
@@ -21,7 +22,8 @@
     "Runway state is reported in the <b>Global Reporting Format</b> (GRF) through SNOWTAM or ATIS, not the METAR. It is rated <code>0 to 6</code>, where 6 is a normal dry runway and 0 is minimal braking action",
     "A SNOWTAM is a special NOTAM about snow, ice, slush or standing water",
     "The Met Office is the UK regulated aviation weather provider. Use regulated products as a minimum, plus the F215 low-level chart"
-   ]
+   ],
+   "stsctzx"
   ],
   [
    "Radiation fog and high pressure",
@@ -31,7 +33,8 @@
     "It clears slowly, often most of the morning, and unevenly across short distances",
     "Anticyclones give stability and inversions, so fog and low stratus can persist",
     "After several days haze and smog build and the low sun badly reduces visibility"
-   ]
+   ],
+   "stid8ay"
   ],
   [
    "Fronts and depressions",
@@ -40,7 +43,8 @@
     "<b>Warm front</b>: stratus and rain, with cloud base and visibility falling as the leading edge passes",
     "<b>Depression</b>: warm front first (falling pressure, lowering cloud), then cold front (showers, gusts)",
     "<b>Occlusions</b> move slowly and bring low cloud and precipitation"
-   ]
+   ],
+   "st8dmlz"
   ],
   [
    "Frost, snow and de-icing",
@@ -51,7 +55,8 @@
     "Type I has little or no hold-over time",
     "Hot water works but dry the aircraft and check hinges and gaps",
     "Check pitot and static covers off, drains clear and pitot heat working"
-   ]
+   ],
+   "ssye0x0"
   ],
   [
    "Surface performance factors",
@@ -61,7 +66,8 @@
     "Multiply factors together when more than one applies",
     "Check with the operator about runway condition before going to a strip. Frost, thaw, mud and refreezing change through the day",
     "Low winter sun causes glare accidents and daylight ends early, so keep a time margin"
-   ]
+   ],
+   "ssoef81"
   ],
   [
    "Carb ice and airframe ice",
@@ -71,7 +77,8 @@
     "Airframe ice needs visible moisture and <code>0°C</code> or below. Most forms between <code>0°C and -10°C</code>",
     "<b>Clear ice</b>: large supercooled drops in towering cloud, builds fast and is hard to see. <b>Rime ice</b>: milky, powdery on leading edges in stable cloud. <b>Freezing rain</b>: can be extremely severe, avoid it",
     "Only aircraft approved for known icing should enter it, and the AFM must state this"
-   ]
+   ],
+   "sseetj2"
   ],
   [
    "If you pick up ice",
@@ -82,7 +89,8 @@
     "Tail ice cuts elevator authority and can stall the tailplane",
     "On approach add <code>20%</code> or more to speed and consider less flap, and divert to a long runway",
     "If you cannot shed ice, tell ATC and consider a Mayday"
-   ]
+   ],
+   "ss4f7u3"
   ],
   [
    "Winter ground handling",
@@ -92,7 +100,8 @@
     "Avoid long idling and over-priming. Below 0°C preheat with a light-aircraft system",
     "Check the oil breather pipe for ice, and keep tanks full to reduce condensation",
     "Carry survival kit: warm clothing, torch, whistle. A PLB is a wise precaution"
-   ]
+   ],
+   "srufm54"
   ]
  ],
  "sum": {
@@ -107,6 +116,7 @@
  },
  "cards": [
   {
+   "id": "cbg0gp5",
    "q": "Define fog and mist by visibility.",
    "a": "Fog is below 1,000 m. Mist is 1,000 to 5,000 m.",
    "ref": {
@@ -114,6 +124,7 @@
    }
   },
   {
+   "id": "c638gm2",
    "q": "How is runway condition reported now?",
    "a": "Global Reporting Format (rated 0 to 6) via SNOWTAM or ATIS, not the METAR.",
    "ref": {
@@ -121,6 +132,7 @@
    }
   },
   {
+   "id": "c85tufz",
    "q": "What does GRF 6 mean? And 0?",
    "a": "6 is a normal dry runway. 0 means minimal braking action, such as wet ice.",
    "ref": {
@@ -128,6 +140,7 @@
    }
   },
   {
+   "id": "c3e19l4",
    "q": "Main warning sign of radiation fog?",
    "a": "Temperature and dew point converging, with clear skies and light wind.",
    "ref": {
@@ -135,6 +148,7 @@
    }
   },
   {
+   "id": "cl7senp",
    "q": "How much can light frost reduce lift and increase drag?",
    "a": "Lift down by up to 30%, drag up by up to 40%.",
    "ref": {
@@ -142,6 +156,7 @@
    }
   },
   {
+   "id": "caou8hr",
    "q": "Which de-icing fluid type suits light aircraft?",
    "a": "Type I. Types II and IV are for larger aircraft.",
    "ref": {
@@ -149,6 +164,7 @@
    }
   },
   {
+   "id": "csn6hyj",
    "q": "Take-off factors for wet grass and general safety?",
    "a": "x1.3 for wet grass, then x1.33 general.",
    "ref": {
@@ -156,6 +172,7 @@
    }
   },
   {
+   "id": "ckg92ll",
    "q": "Landing factors for wet grass and general safety?",
    "a": "x1.35 for wet grass, then x1.43 general.",
    "ref": {
@@ -163,6 +180,7 @@
    }
   },
   {
+   "id": "c17pwak",
    "q": "Temperature range of most airframe icing?",
    "a": "0°C to -10°C.",
    "ref": {
@@ -170,6 +188,7 @@
    }
   },
   {
+   "id": "c2mercq",
    "q": "Clear ice versus rime ice?",
    "a": "Clear ice is from large drops, builds fast and is hard to see. Rime is milky and powdery on leading edges in stable cloud.",
    "ref": {
@@ -177,6 +196,7 @@
    }
   },
   {
+   "id": "cj5bkdx",
    "q": "Approach speed change with significant ice?",
    "a": "Add 20% or more.",
    "ref": {
@@ -184,6 +204,7 @@
    }
   },
   {
+   "id": "cesotxv",
    "q": "Routine carb heat in cruise in icing conditions?",
    "a": "About 15 seconds every 10 to 15 minutes.",
    "ref": {
@@ -193,6 +214,7 @@
  ],
  "quiz": [
   {
+   "id": "qsk6jpq",
    "q": "Visibility is 800 m. The METAR code would describe it as:",
    "o": [
     "BR",
@@ -207,6 +229,7 @@
    }
   },
   {
+   "id": "q4k5wbq",
    "q": "Which fluid is appropriate for de-icing a light aircraft?",
    "o": [
     "Type II",
@@ -221,6 +244,7 @@
    }
   },
   {
+   "id": "qkko3wb",
    "q": "How much can light frost on the wing reduce lift?",
    "o": [
     "Up to 3%",
@@ -235,6 +259,7 @@
    }
   },
   {
+   "id": "q1pfuq9",
    "q": "A take-off from wet grass: which factor applies before the general safety factor?",
    "o": [
     "x1.1",
@@ -249,6 +274,7 @@
    }
   },
   {
+   "id": "qfj5f4v",
    "q": "You encounter airframe ice. The best first option is usually to:",
    "o": [
     "Descend towards warmer air if terrain allows, keeping speed up",
@@ -263,6 +289,7 @@
    }
   },
   {
+   "id": "qyvxz2l",
    "q": "Which is the likely fog type on a clear, calm, cold winter night inland?",
    "o": [
     "Advection fog",
@@ -277,6 +304,7 @@
    }
   },
   {
+   "id": "qypeg2w",
    "q": "The GRF runway condition code of 0 indicates:",
    "o": [
     "Minimal braking action, such as wet ice",
