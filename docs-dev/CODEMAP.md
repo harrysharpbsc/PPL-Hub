@@ -23,8 +23,9 @@ Because labs load in filename order, a file can only use globals from files befo
 | `data.js` | `SUBJECTS` (the nine subject names). |
 | `radio.js` | `RB`: radio phraseology data (facts, read-backs, numbers, spelling). |
 | `content.py` | Loads, checks and lints `content/`. Writes `NOTES`/`SUM`/`MN`. `load()`, `gate()`, `to_js()`. |
-| `content/` | One JSON per topic, `<NN-subject>/<seq>-<slug>.json`. Format: `content/README.md`. Also `errata.json` (known wrong facts) and `lint_baseline.json` (old lint debt, now empty). |
+| `content/` | One JSON per topic, `<NN-subject>/<seq>-<slug>.json`. Format: `docs-dev/CONTENT_SCHEMA.md` (`content/README.md` is a short pointer). Also `errata.json` (known wrong facts) and `lint_baseline.json` (old lint debt, now empty). |
 | `build.py` | The build (see above). |
+| `syllabus.py` | Coverage report per subject/topic: topics, sections, cards, MCQs, topics with diagrams. `--topics`, `--md`, `--write` (refreshes `docs-dev/SYLLABUS.md`). Stdlib only; also used by the SessionStart hook. |
 | `mini.js` | Minifier (terser + csso), run by `build.py`. |
 | `packdata.py` | Packs the airspace coordinates in `labs50data.js`. |
 | `labs1.js` | Lab framework: `addLab`, `startLab`, `labOn`, `RND`/`LABS`/`LABLIST`/`QGEN`. Flight framework `flightLab`. Voice marking (`vnorm`, `vGradeBuild`, `vGradeMcq`). Flight settings `FS` (localStorage `ppl-fs`). Map/chart drawing (`mapBase`, `chartPaper`, `airShape`). Labs `xc`, `circ` (their scenarios come from `labs62.js`) and `inf`. |
@@ -119,12 +120,15 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
   - Also here: `sw.js` (network-first offline cache), `manifest.webmanifest` and the icons.
 - **`index.html` (root):** redirects to `docs/`.
 - **`mockups/route/`:** the "Plotted route" design mock-up (`DESIGN.md`, `src.html`, `build.py`, fonts, shots).
-- **`.claude/skills/`:**
-  - `ppl-scans`: scripts `md2sec.py`, `assemble.py`, `review.py`, `figs.js`
-  - `ppl-notes-sync`: `drift.py`
-  - `ppl-content-review`: `review_quiz.py`, `suggest_refs.py`
-  - `ppl-diagram`
-- **`docs-dev/`:** these development notes. They are not published.
+- **`.claude/`:**
+  - `settings.json`: SessionStart hook, command allowlist, deny rules for direct pushes to `main`
+  - `hooks/session_start.py`: the session brief (branch, unmerged `claude/*` branches, last 3 log entries, BACKLOG "Now", coverage, skills); stdlib, < 3 s, always exits 0
+  - `agents/aviation-reviewer.md`: read-only fact-check agent (CONFIRMED / UNSURE / WRONG per item)
+  - `skills/ppl-scans`: scripts `md2sec.py`, `assemble.py`, `review.py`, `figs.js`
+  - `skills/ppl-notes-sync`: `drift.py`
+  - `skills/ppl-content-review`: `review_quiz.py`, `suggest_refs.py`
+  - `skills/ppl-diagram`, `skills/ppl-questions`, `skills/ppl-rt-scenario`, `skills/ppl-ship`
+- **`docs-dev/`:** these development notes (not published): `SESSION_LOG.md` (+ `SESSION_LOG_ARCHIVE.md`), `DECISIONS.md`, `CODEMAP.md`, `ARCHITECTURE.md`, `CONTENT_SCHEMA.md`, `QUESTION_WRITING_GUIDE.md`, `GUIDELINES.md`, `TESTING.md`, `SYLLABUS.md`, `BACKLOG.md` (roadmap), `AUDIT.md`.
 
 ## tests/
 Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.html`. `_srv.py` starts a local server for the tests that need one. Which test to run for which change: see `TESTING.md`.

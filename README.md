@@ -13,13 +13,19 @@ UK CAA PPL(A) revision app: notes, quizzes, labs, radio practice with spoken ATC
 - `docs/`: the published site (GitHub Pages serves this folder). `index.html` is generated; don't edit it by hand.
 - `tests/`: Playwright checks, run from `src/`.
 - `docs-dev/`: development notes (not published):
+  - [architecture](docs-dev/ARCHITECTURE.md)
   - [code map](docs-dev/CODEMAP.md)
+  - [content schema](docs-dev/CONTENT_SCHEMA.md)
+  - [question writing guide](docs-dev/QUESTION_WRITING_GUIDE.md)
+  - [syllabus coverage](docs-dev/SYLLABUS.md)
   - [decisions](docs-dev/DECISIONS.md)
   - [guidelines](docs-dev/GUIDELINES.md)
   - [testing](docs-dev/TESTING.md)
-  - [backlog](docs-dev/BACKLOG.md)
+  - [backlog and roadmap](docs-dev/BACKLOG.md)
+  - [audit, 1 Dec 2026](docs-dev/AUDIT.md)
   - [session log](docs-dev/SESSION_LOG.md)
 - `mockups/`: design mock-ups.
+- `.claude/`: Claude Code settings, the session-start hook, skills and the fact-check agent.
 
 ## Build
 ```

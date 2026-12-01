@@ -1,91 +1,107 @@
 # PPL Study Hub — instructions for Claude
 
-UK CAA PPL(A) revision app for Harry (student pilot). One self-contained web page, served by GitHub Pages at
-**https://harrysharpbsc.github.io/PPL-Hub/** and installed on his Samsung Galaxy Tab (Chrome) as a home-screen app.
+UK CAA PPL(A) revision app for Harry (student pilot): notes, flashcards, quizzes, mock exams, radio practice
+with spoken ATC, labs and diagrams, for all 9 theory subjects. One self-contained web page, served by GitHub
+Pages at **https://harrysharpbsc.github.io/PPL-Hub/** and installed on his Samsung Galaxy Tab (Chrome).
+
+## Memory: the repo is the only memory
+- Cloud sessions start from a fresh clone. **Don't rely on `~/.claude`, `CLAUDE.local.md` or auto-memory**:
+  anything a later session needs goes in a committed file.
+- Project memory = `docs-dev/SESSION_LOG.md` (what happened, what's left) + `docs-dev/DECISIONS.md` (what was decided and why).
+- The SessionStart hook (`.claude/hooks/session_start.py`) prints a brief: branch, unmerged `claude/*`
+  branches, the last 3 log entries, BACKLOG "Now", coverage, skills.
 
 ## Start and end of every session
-- **Start:** read "Current state" and the latest entry in `docs-dev/SESSION_LOG.md`, and skim `docs-dev/BACKLOG.md`.
-- **End (before the final push):**
-  - add an entry to `SESSION_LOG.md` and update its "Current state"
-  - record new decisions in `docs-dev/DECISIONS.md`
-  - update `docs-dev/CODEMAP.md` if files were added, renamed or removed (`t_codemap.py` checks)
-  - move finished or new items in `BACKLOG.md`
-
-## Development notes (`docs-dev/`, not published)
-- `SESSION_LOG.md`: memory between sessions. What was done, what is left, open questions.
-- `DECISIONS.md`: every product and design decision, with date, reason and who made it. **Read it before changing behaviour.**
-- `CODEMAP.md`: every file, key function, global, storage key, lab id and test.
-- `GUIDELINES.md`: the full rules for UI, content, diagrams, code and shipping.
-- `TESTING.md`: which tests to run for which change, and how to write tests.
-- `BACKLOG.md`: things waiting for Harry, unfinished work, shelved items.
+- **Start:**
+  - read the brief, then "Current state" and the latest entry in `docs-dev/SESSION_LOG.md`
+  - **check for unmerged `claude/*` branches before starting new work**: one may be unfinished work
+    waiting for Harry. Ask him rather than redoing or overwriting it.
+  - skim BACKLOG "Now"; read `DECISIONS.md` before changing behaviour
+- **End:** follow the **`ppl-ship`** skill. It writes the session log entry (keeping the last 10 entries,
+  older ones summarised into `SESSION_LOG_ARCHIVE.md`), records decisions, moves BACKLOG items, updates
+  CODEMAP, runs the tests and opens the PR.
 
 ## Working with Harry
-- British English, plain language. He usually works on the tablet in portrait, sometimes with a Book Cover keyboard; check layouts at ~800 px and ~430 px wide as well as desktop.
-- Make the change, test it, push it, then say briefly what changed. He reviews on the live site, so pushing to `main` = shipping.
-- If he says "just check" or "don't apply", investigate and report only. Changes not yet approved go on a branch, not `main`.
-- Aviation content must match UK practice: check radio phraseology against **CAP 413** and the CAA's guidance (Safety Sense 22, the CAP 413 supplement), air law against the UK ANO / SERA / ICAO. Cite sources when he asks "is this right?".
-- Keep generous spacing between all buttons and tiles; nothing may overflow its card. Decisions that are not radio calls use option tiles, not the speech box.
-- Randomised scenarios stay inside their original lab entry (no separate "random" entries).
-- Don't put real brands (Piper, Cessna names/logos) in the app's branding.
-- Monetisation is shelved until the notes are finished.
+- British English, plain language, short reports: what changed and what he should look at.
+- He works on the tablet in portrait (~800 px), sometimes a phone (~430 px), sometimes desktop. Check all three.
+- **Shipping is a pull request to `main`.** Work on a branch, push it, open a PR; Harry reviews and it
+  merges on his say-so (Pages redeploys in a minute or two). Never push to `main` directly
+  (`.claude/settings.json` denies it).
+- "Just check" or "don't apply" = investigate and report only.
+- **Never invent aviation facts.** If unsure, flag it ("TBC — needs source") rather than guess. Where he
+  has promised material (CAA syllabus, mock exam figures), wait for it.
+- "Is this right?" → cite the source: CAP 413 / Safety Sense 22 (radio), UK ANO, SERA, ICAO (air law).
+  Point out UK vs ICAO differences.
 
-## New scans
-When Harry adds textbook scans to Drive ("PPL book scans"), follow the `ppl-scans` skill: find chapters without a note, write Obsidian notes in his format, add app topics and style B diagrams, review page, then ship on his say-so.
+## Key decisions (all of them, with dates and reasons: [docs-dev/DECISIONS.md](docs-dev/DECISIONS.md))
+1. **Progress is keyed on topic name + question text** (and section index). Never rename a topic, reword a
+   question or card front, or reorder sections without warning Harry that progress resets. Options,
+   answers and `why` can be reworded freely. (Stable IDs are planned: BACKLOG "Now".)
+2. **Radio calls (CAP 413):** full callsign on first contact; circuit calls = callsign + position +
+   intention; aircraft type only in the details call to a new unit, transit/joining requests and
+   emergencies. Exception for now: the Ground taxi request and Circuits line-up keep the type (Harry,
+   30 Nov, until checked against CAP 413).
+3. **Pressure:** 30 ft per hPa everywhere, "(27 ft more precisely)" in brackets where it helps. Calculations use 30.
+4. **Every card and question has a `ref`** (note section + rule); the app shows "From your note NN" after each answer.
+5. **Diagrams: style B only** (signed off 27 Nov), drawn with the `ppl-diagram` skill, reviewed on a branch first.
+6. **Spacing:** 8 px or more between buttons and tiles; nothing overflows its card. Decisions that are not
+   radio calls use option tiles, not the speech box.
+7. **Never copy textbook text or practice questions word for word** (the repo is public). Write your own in the same style.
+8. **Voices:** natural UK voices only, varied per station. Every flight ends with a transcript.
+9. **Sync:** only progress (`ppl-hub-v1`) syncs, via Google Drive `appDataFolder`. Settings don't.
+10. **Don'ts:** no real aircraft brands in the app's branding; monetisation is shelved; randomised scenarios
+    stay inside their lab entry; never overwrite the old claude.ai artifact "PPL(A) Revision".
 
-## Notes changed in Obsidian
-When Harry says he has edited his notes, or before a scans batch, follow the `ppl-notes-sync` skill: list the vault, run `drift.py`, diff the changed notes, re-import on his say-so. After writing or changing any cards or questions, follow `ppl-content-review` (rule check, refs, distractors, review page).
+## Rules for every change (imported)
+@docs-dev/GUIDELINES.md
 
-## Writing quiz questions
-Harry's Obsidian notes (synced to Google Drive, folder `PPL`, one folder per subject) may end with a **Practice Questions** section copied from his textbooks, with an answer key. Use them as the model for exam-style questions, but don't paste them into the app word for word (the repo is public): write your own in the same style.
-- Check the textbook answer key before relying on it (the Rules of the Air key said ATC for "ultimately responsible for avoiding collisions"; it is the pilot in command).
-- Copy the exam's habits: distractors that differ by one element ("heading and speed" vs "heading and height"), the right rule with and without its caveat ("lower aircraft has priority" vs "... but must not cut in on final"), metric/imperial pairs ("300 m (1,000 ft) within 600 m"), and scenarios (relative bearing plus which light you can see).
-- Every explanation says why the answer is right and, where there is an obvious trap, why the tempting option is wrong.
-- Quiz items are `[question, [4 options], correctIndex, why]`; options are shuffled at run time, so don't write "all of the above".
+## Content format (imported)
+@docs-dev/CONTENT_SCHEMA.md
 
-## Layout in brief (full map: `docs-dev/CODEMAP.md`)
-- `src/hub.html`:
-  - the shell: all CSS, plus the core app (Today, Subjects, Practice, Radio, Labs, Progress), the quiz/mock engine, backup/restore and sync, all inside one IIFE
-  - design "Plotted route": mock-up in `mockups/route/`
-- `src/content/<NN-subject>/<seq>-<slug>.json`:
-  - one file per topic; format in `src/content/README.md`
-  - `src/content.py` loads and lints them and writes `NOTES`/`SUM`/`MN` at `/*DATA*/`
-  - topics from Harry's notes carry `num` and `note`
-  - every card and question carries `ref` = `{sec, rule?, p?}`
-  - **Progress is keyed on topic name + question text** (and section index): never rename a topic, reword an existing question or reorder sections without saying progress resets
-  - the build fails on any lint error not in `src/content/lint_baseline.json` (now empty), and on the known wrong facts in `src/content/errata.json`
-- `src/labs*.js`:
-  - the interactive labs, concatenated in sorted filename order at `/*LABS*/`
-  - each calls `addLab({id,name,sub,grp,init,on,view})`; buttons use `data-a="lx" data-k=... data-v=...`
-  - diagrams are style B: library `labs80b.js`, figures in `labs84*.js`, `labs85sky.js` and `labs86al.js`; each sets `DSEC[topic]`; how to draw: skill `ppl-diagram`
-- `docs/`: the published site (Pages serves `main` → `/docs`). `docs/index.html` is generated: never edit it by hand.
-- `index.html` at the root only redirects to `docs/`.
-- `tests/`: Playwright scripts (run from `src/`).
+Quiz items in the JSON source are objects: `{"q", "o": [4 options], "a": index, "why", "ref"}`. (The
+generated JS turns them into `[q, o, a, why, ref]` arrays; never edit the generated arrays.) Options are
+shuffled at run time, so never write "all of the above". How to write good ones:
+[docs-dev/QUESTION_WRITING_GUIDE.md](docs-dev/QUESTION_WRITING_GUIDE.md).
 
-## Build, test, publish
+## Skills (`.claude/skills/`) and when to use them
+| Skill | Use when |
+|---|---|
+| `ppl-scans` | Harry adds textbook scans to Drive ("PPL book scans"): notes, topics, diagrams, review. Also adding a topic by hand. |
+| `ppl-notes-sync` | Harry says he edited his Obsidian notes, or before a scans batch. |
+| `ppl-questions` | Writing new cards or MCQs for an existing topic or section. |
+| `ppl-content-review` | After any card/question change, or when Harry says a question is wrong, unfair or guessable. |
+| `ppl-diagram` | Any diagram work. |
+| `ppl-rt-scenario` | Adding or changing a radio drill, fly-and-talk flight or `radio.js` item. |
+| `ppl-ship` | End of every session: tests, docs, session log, PR. |
+
+Agent `.claude/agents/aviation-reviewer.md`: independent, read-only fact check of cards and questions
+against UK sources (used by `ppl-content-review`).
+
+## Where things are (details: [CODEMAP](docs-dev/CODEMAP.md), [ARCHITECTURE](docs-dev/ARCHITECTURE.md))
+- `src/hub.html`: shell, all CSS, core app (Today, Subjects, Practice, Radio, Labs, Progress), quiz/mock
+  engine, backup and sync, in one IIFE.
+- `src/content/<NN-subject>/<seq>-<slug>.json`: one topic per file; linted on every build.
+- `src/labs*.js`: labs and diagrams, concatenated in filename order (a file can only use earlier files' globals).
+- `src/radio.js`: radio drill bank (`RB`). `src/syllabus.py`: coverage report.
+- `docs/` = **the published site**. `docs/index.html` is generated: never edit it. **Never put dev docs in
+  `docs/`**: they would be public. Dev docs live in `docs-dev/`.
+- `tests/`: Playwright and lint scripts, run from `src/`. Which to run: [TESTING](docs-dev/TESTING.md).
+- Coverage and gaps: [SYLLABUS](docs-dev/SYLLABUS.md). Roadmap: [BACKLOG](docs-dev/BACKLOG.md).
+  Audit (1 Dec 2026): [AUDIT](docs-dev/AUDIT.md).
+
+## Build and test
 ```
-npm install                 # terser + csso
-cd src && python3 build.py  # writes ../docs/index.html (minified) + hub_built/hub_download/hub_test.html in src/
-python3 ../tests/t_smoke.py # opens every subject and lab, reports page errors
-python3 ../tests/t_content.py   # content lint (--all lists everything, --rebaseline after fixing old debt)
-python3 ../tests/t_codemap.py   # docs-dev/CODEMAP.md lists every file
+npm install                       # terser + csso
+cd src && python3 build.py        # ../docs/index.html + hub_built/hub_download/hub_test.html
+python3 ../tests/t_content.py     # content lint (no browser)
+python3 ../tests/t_codemap.py     # CODEMAP lists every file
+python3 ../tests/t_smoke.py       # every subject and lab; reports page errors
+python3 syllabus.py               # coverage per subject
 ```
-- If `from playwright.sync_api import ...` fails:
-  - `pip install playwright==<the version of the pre-installed node playwright>` (1.63.0 in Nov 2026)
-  - `export PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`
-- Which tests to run for a change, and how to write tests (`window.__T`, shuffled options): `docs-dev/TESTING.md`.
-- Then commit and `git push origin main`; Pages redeploys in a minute or two.
+If `from playwright.sync_api import ...` fails: `pip install playwright==1.63.0` (match the pre-installed
+Node Playwright) and `export PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`.
 
-Sandbox note: cdn.jsdelivr.net, huggingface.co, fonts and github.io are blocked from the workspace, so real voice/speech models can't be heard or tested here. Test the plumbing with Playwright route mocks and say so honestly.
-
-## Key product decisions (full list with dates and reasons: `docs-dev/DECISIONS.md`)
-- **Radio calls (CAP 413):**
-  - full callsign on first contact
-  - circuit calls = callsign + position + intention
-  - aircraft type only in the details call to a new unit, transit/joining requests and emergencies
-  - the Ground taxi request and Circuits line-up still require type (Harry: keep for now, until checked against CAP 413)
-- **Pressure:** **30 ft per hPa** everywhere, with 27 ft in brackets where it helps. Calculations use 30.
-- **Diagrams:** style B only (signed off 27 Nov 2026), through the `ppl-diagram` skill and a review page on a branch before `main`.
-- **Voices:** natural UK voices only, varied per station.
-- **Transcripts:** every flight ends with a transcript of its radio exchanges.
-- **Sync:** only progress (`ppl-hub-v1`) syncs, via Google Drive `appDataFolder`. Settings don't.
-- The older claude.ai artifact "PPL(A) Revision" must not be overwritten.
+## Sandbox limits
+`cdn.jsdelivr.net`, `huggingface.co`, font sites, `github.io` and `www.caa.co.uk` are blocked from cloud
+sessions. Voice/speech models can't be heard here: test the plumbing with Playwright route mocks and say
+so. CAP 413 can't be read until the CAA site is allowed or the PDF is in Drive.

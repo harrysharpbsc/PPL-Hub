@@ -3,7 +3,8 @@
 This is memory between Claude sessions.
 - **At the start of a session,** read "Current state" and the latest entry.
 - **Before the final push,** add an entry at the top of "Entries" and update "Current state".
-- **When there are more than about 30 entries,** move the oldest to `SESSION_LOG_ARCHIVE.md`.
+- **Keep the last 10 entries in full.** Summarise older ones into `SESSION_LOG_ARCHIVE.md` (newest first). The `ppl-ship` skill does this.
+- This file and `DECISIONS.md` are the project memory: cloud sessions start fresh, so nothing else carries over.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
@@ -48,22 +49,4 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Left:** nothing. Harry approved, and it was merged to `main` the same day.
 - **Questions:** none left (see the later entry).
 
-### Before this log (summary of the git history)
-- **2026-11-28:**
-  - Content moved to one JSON file per topic, checked by a lint.
-  - Every card and question got a source `ref` and a "From your note" line.
-  - Notes converter and vault drift check.
-  - `ppl-content-review` skill.
-- **2026-11-27:**
-  - Every diagram converted to style B and signed off by Harry.
-  - Air Law notes 08–16 imported.
-  - `ppl-scans` skill.
-- **2026-11-26:**
-  - "Plotted route" design applied.
-  - 30 ft per hPa rule.
-  - Test suite fixed to run from `src/`.
-- **2026-11-24:** Air Law 05 Altimeter Setting Procedures, 06 Airspace and 07 ATS added; Aerodromes and altimeter figures redrawn.
-- **2026-11-06 to 2026-11-07:**
-  - Aerodromes topic added.
-  - Diagrams placed inside their note sections.
-  - Topics ordered by note number.
+Older history: `SESSION_LOG_ARCHIVE.md`.

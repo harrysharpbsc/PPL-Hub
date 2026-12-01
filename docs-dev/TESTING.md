@@ -18,7 +18,7 @@ Run every test from `src/`, for example `python3 ../tests/t_smoke.py`. A test pr
 | You changed | Run |
 |---|---|
 | Anything | `t_smoke.py` (every subject and lab, page errors), `t_codemap.py` |
-| Topic content (cards, questions, sections) | `t_content.py`, `t_ref.py` |
+| Topic content (cards, questions, sections) | `t_content.py`, `t_ref.py`; then `python3 syllabus.py --write` |
 | Notes import / scans scripts | `t_md2sec.py`, `t_drift.py`, `t_assemble.py` |
 | A diagram | `t_dgsize.py`, `t_dgtext.py`, `t_secdg.py` |
 | Layout, buttons, cards | `t_scan.py`, `t_scan2.py`, `t_sp.py`, `t_mock.py`, `t_dark.py` |
@@ -32,6 +32,7 @@ Run every test from `src/`, for example `python3 ../tests/t_smoke.py`. A test pr
 | Progress, backup, sync | `t_prog.py`, `t_backup.py`, `t_sync.py` |
 | UK airspace map | `t_uk.py`, `t_ukc.py`, `t_tiles.py` |
 | Build / minifier | `t_min.py` |
+| `.claude/hooks/session_start.py` | Run it by hand from the repo root (`python3 .claude/hooks/session_start.py`): under 3 s, exit 0, and in a fresh `git clone` |
 
 What each test checks: `CODEMAP.md`.
 

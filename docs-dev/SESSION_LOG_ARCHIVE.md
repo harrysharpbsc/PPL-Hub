@@ -1,0 +1,27 @@
+# Session log archive
+
+Summaries of session log entries older than the last 10, newest first. `SESSION_LOG.md` keeps the last 10
+in full; the `ppl-ship` skill moves older ones here as 1–3 line summaries (date · branch · what was done,
+any decision).
+
+## Summaries
+
+### Before the session log (summary of the git history)
+- **2026-11-28:**
+  - Content moved to one JSON file per topic, checked by a lint.
+  - Every card and question got a source `ref` and a "From your note" line.
+  - Notes converter and vault drift check.
+  - `ppl-content-review` skill.
+- **2026-11-27:**
+  - Every diagram converted to style B and signed off by Harry.
+  - Air Law notes 08–16 imported.
+  - `ppl-scans` skill.
+- **2026-11-26:**
+  - "Plotted route" design applied.
+  - 30 ft per hPa rule.
+  - Test suite fixed to run from `src/`.
+- **2026-11-24:** Air Law 05 Altimeter Setting Procedures, 06 Airspace and 07 ATS added; Aerodromes and altimeter figures redrawn.
+- **2026-11-06 to 2026-11-07:**
+  - Aerodromes topic added.
+  - Diagrams placed inside their note sections.
+  - Topics ordered by note number.
