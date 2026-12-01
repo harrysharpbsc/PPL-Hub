@@ -31,7 +31,7 @@ These are the rules for every change. The skills in `.claude/skills/` add detail
   - a subject with over 35% of its right answers being the longest option
   - "all of the above"
   - known wrong facts listed in `src/content/errata.json`
-- **Progress resets** if you rename a topic, reword a question or reorder sections. Say so before doing it. Options, answers and `why` can be reworded freely.
+- **Progress is keyed on stable ids**, so topics, sections and questions can be renamed, reworded and reordered. Never edit or reuse an `id`. Give new items ids with `cd src && python3 content.py --assign-ids`. When deleting an item, add `topicId/itemId` to `src/content/retired_ids.json`.
 - Use 30 ft per hPa, with 27 ft in brackets where it helps.
 - Content must follow UK practice:
   - radio: CAP 413

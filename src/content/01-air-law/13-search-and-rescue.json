@@ -1,5 +1,6 @@
 {
  "seq": 13,
+ "id": "search-and-rescue",
  "s": 0,
  "topic": "Search and Rescue",
  "num": 14,
@@ -17,25 +18,29 @@
    [
     "SAR is controlled by a <b class=\"k\">Rescue Coordination Centre (RCC)</b>, acting on reports from any source; the response may be joint civil and military. Details: <b class=\"k\">AIP GEN 3.6</b>.",
     "A <b class=\"k\">continuous listening watch</b> is kept on <code>121.5 MHz</code>. If you can't make a Mayday, Pan or \"lost\" call on the frequency in use, call on 121.5."
-   ]
+   ],
+   "stdifwx"
   ],
   [
    "Alerting service",
    [
     "Available to <b class=\"k\">all aircraft known to ATS</b> in the UK FIRs. Action is normally started by the <b class=\"k\">ATSU last in contact</b> with the aircraft, or the one that receives the information."
-   ]
+   ],
+   "st3iu7y"
   ],
   [
    "Position fixing on 121.5 MHz",
    [
     "The book describes <b class=\"k\">autotriangulation</b> (direction-finding fixes) on 121.5 MHz over much of England south and east of Manchester above <code>3,000 ft</code> (down to <code>2,000 ft</code> near London), triggered just by calling. The D&amp;D cell can also use radar; check AIP GEN 3.6 for what's available now."
-   ]
+   ],
+   "sstj8iz"
   ],
   [
    "Transponder in an emergency",
    [
     "<code>7700</code> emergency (keep an assigned code if already with a unit), <code>7600</code> radio failure, <code>7500</code> unlawful interference, with <b class=\"k\">Mode C</b>."
-   ]
+   ],
+   "ssjjmu0"
   ],
   [
    "SAR watch",
@@ -48,7 +53,8 @@
     "– any <b class=\"k\">change of destination</b>",
     "– any expected delay of <code>30 minutes</code> or more",
     "Diverting en route: tell the <b class=\"k\">original destination</b> (or ask ATC to) before your ETA plus <code>30 minutes</code>, or <b class=\"k\">SAR action will begin</b>."
-   ]
+   ],
+   "suhguot"
   ],
   [
    "ICAO Annex 12",
@@ -56,7 +62,8 @@
     "States provide SAR <b class=\"k\">24 hours a day</b> in their territory, <b class=\"k\">whatever the nationality</b> of the aircraft or occupants.",
     "Each State defines <b class=\"k\">SAR regions</b> (not overlapping) with a <b class=\"k\">rescue coordination centre</b> in each, coordinates with <b class=\"k\">neighbouring States</b>, and arranges for aircraft, ships and local services outside the SAR organisation to help.",
     "Anyone who believes an aircraft is in an emergency passes <b class=\"k\">all available information</b> to the RCC <b class=\"k\">immediately</b>."
-   ]
+   ],
+   "su7h8zu"
   ],
   [
    "Emergency phases",
@@ -71,7 +78,8 @@
     "– asks <b class=\"k\">aircraft, ships and coastal stations</b> to listen for the aircraft or its <b class=\"k\">ELT</b>, help it and report",
     "– makes and updates a <b class=\"k\">SAR plan</b>",
     "– notifies the <b class=\"k\">State of Registry</b> and the <b class=\"k\">accident investigation</b> authorities"
-   ]
+   ],
+   "stxhnav"
   ],
   [
    "If you see an aircraft or vessel in distress (5.8)",
@@ -83,13 +91,15 @@
     "– <b class=\"k\">act as instructed</b>",
     "The <b class=\"k\">first aircraft on scene</b>, if not a SAR aircraft, takes <b class=\"k\">charge of on-scene activity</b> until the first SAR aircraft arrives (or hands over to a capable aircraft if it can't talk to the RCC).",
     "Directing a <b class=\"k\">surface craft</b> to the scene: give precise instructions by any means available."
-   ]
+   ],
+   "stni1lw"
   ],
   [
    "If you intercept a distress call (5.9)",
    [
     "<b class=\"k\">Record</b> the aircraft's position if given; <b class=\"k\">take a bearing</b> if you can; <b class=\"k\">inform</b> the RCC or ATSU with all the information; at your discretion, <b class=\"k\">head for the position</b> while awaiting instructions."
-   ]
+   ],
+   "sr5lmd5"
   ],
   [
    "Signals from survivors",
@@ -103,7 +113,8 @@
     "<b>N</b>: <b class=\"k\">No</b> (negative)",
     "<b class=\"k\">Aircraft reply</b> that the signal is <b class=\"k\">understood</b>: by <b class=\"k\">day</b>, <b class=\"k\">rock the wings</b>; at <b class=\"k\">night</b>, <b class=\"k\">flash the landing lights on and off twice</b> (or the navigation lights). No reply = <b class=\"k\">not understood</b>.",
     "<b>Memory aid</b> V for \"Very much need help\", X marks a doctor's cross."
-   ]
+   ],
+   "sqvm0o6"
   ]
  ],
  "sum": {
@@ -120,6 +131,7 @@
  },
  "cards": [
   {
+   "id": "c2u2ezo",
    "q": "Who controls SAR in the UK?",
    "a": "A Rescue Coordination Centre (RCC).",
    "ref": {
@@ -127,6 +139,7 @@
    }
   },
   {
+   "id": "c6byx0l",
    "q": "Emergency frequency watched continuously?",
    "a": "121.5 MHz.",
    "ref": {
@@ -134,6 +147,7 @@
    }
   },
   {
+   "id": "cc0q6k9",
    "q": "Who normally starts alerting action?",
    "a": "The ATSU last in contact with the aircraft.",
    "ref": {
@@ -141,6 +155,7 @@
    }
   },
   {
+   "id": "cag5abq",
    "q": "How do you get a SAR watch?",
    "a": "File a flight plan.",
    "ref": {
@@ -148,6 +163,7 @@
    }
   },
   {
+   "id": "ctfkl40",
    "q": "When is a flight plan advisable for SAR?",
    "a": "More than 10 nm from the coast, over remote or hazardous areas, or without a suitable radio.",
    "ref": {
@@ -155,6 +171,7 @@
    }
   },
   {
+   "id": "cvw5304",
    "q": "Diverting en route: deadline to tell the original destination?",
    "a": "Before ETA plus 30 minutes, or SAR action starts.",
    "ref": {
@@ -162,6 +179,7 @@
    }
   },
   {
+   "id": "cqh5ire",
    "q": "The three emergency phases?",
    "a": "Uncertainty, alert, distress.",
    "ref": {
@@ -169,6 +187,7 @@
    }
   },
   {
+   "id": "cxqokti",
    "q": "Distress phase means?",
    "a": "Reasonably certain the aircraft needs immediate help or faces grave and imminent danger.",
    "ref": {
@@ -176,6 +195,7 @@
    }
   },
   {
+   "id": "crw8fyg",
    "q": "First non-SAR aircraft at a scene?",
    "a": "Takes charge on scene until the first SAR aircraft arrives.",
    "ref": {
@@ -183,6 +203,7 @@
    }
   },
   {
+   "id": "clbh80v",
    "q": "Ground signal V?",
    "a": "Require assistance.",
    "ref": {
@@ -190,6 +211,7 @@
    }
   },
   {
+   "id": "cla4ntp",
    "q": "Ground signal X?",
    "a": "Require medical assistance.",
    "ref": {
@@ -197,6 +219,7 @@
    }
   },
   {
+   "id": "clxwqwq",
    "q": "Ground signal arrow?",
    "a": "Proceeding in this direction.",
    "ref": {
@@ -204,6 +227,7 @@
    }
   },
   {
+   "id": "cgbrnsm",
    "q": "Ground signals Y and N?",
    "a": "Yes and No.",
    "ref": {
@@ -211,6 +235,7 @@
    }
   },
   {
+   "id": "c1ufx7g",
    "q": "Aircraft acknowledging a ground signal by day?",
    "a": "Rocks its wings.",
    "ref": {
@@ -218,6 +243,7 @@
    }
   },
   {
+   "id": "cl3cmxt",
    "q": "By night?",
    "a": "Flashes its landing lights (or nav lights) on and off twice.",
    "ref": {
@@ -227,6 +253,7 @@
  ],
  "quiz": [
   {
+   "id": "qv3toyj",
    "q": "A survivor lays out a large 'X' on the ground. It means:",
    "o": [
     "Require medical assistance",
@@ -241,6 +268,7 @@
    }
   },
   {
+   "id": "q0yx7wj",
    "q": "A survivor lays out a 'V'. It means:",
    "o": [
     "Require assistance",
@@ -255,6 +283,7 @@
    }
   },
   {
+   "id": "qi2dcys",
    "q": "By day, a pilot shows that a ground signal has been understood by:",
    "o": [
     "Rocking the wings",
@@ -269,6 +298,7 @@
    }
   },
   {
+   "id": "qo8zz2k",
    "q": "To get a constant SAR watch, a pilot should:",
    "o": [
     "File a flight plan",
@@ -283,6 +313,7 @@
    }
   },
   {
+   "id": "qbk2scj",
    "q": "A flight plan is advisable for SAR purposes when flying:",
    "o": [
     "More than 10 nm from the coast, over remote areas, or without a suitable radio",
@@ -297,6 +328,7 @@
    }
   },
   {
+   "id": "q2alg5n",
    "q": "You decide en route to land somewhere other than your flight-planned destination. You must tell the original destination:",
    "o": [
     "Before your ETA there plus 30 minutes",
@@ -311,6 +343,7 @@
    }
   },
   {
+   "id": "q3py0an",
    "q": "Which emergency phase is declared when there is concern for an aircraft's safety?",
    "o": [
     "The alert phase",
@@ -325,6 +358,7 @@
    }
   },
   {
+   "id": "q3pnkfn",
    "q": "You see a boat sinking and you are the first aircraft on scene. You should:",
    "o": [
     "Keep it in sight, fix your position and report to the RCC or ATSU",
@@ -339,6 +373,7 @@
    }
   },
   {
+   "id": "qxmrfqk",
    "q": "An alerting service is provided by ATS to:",
    "o": [
     "All aircraft known to ATS in the UK FIRs",

@@ -1,5 +1,6 @@
 {
  "seq": 20,
+ "id": "pilot-health-and-performance-ss24",
  "s": 3,
  "topic": "Pilot health and performance (SS24)",
  "order": 20,
@@ -21,7 +22,8 @@
     "<b>Dehydration</b> causes fatigue and headaches, worsened by hot cabins. Skipping meals gives low energy and mood swings",
     "<b>Alcohol</b>: UK flying limit is <code>20 mg per 100 ml</code> blood, stricter than driving. Alcohol in the last 24 hours can still give a positive result",
     "Persistent low mood or anxiety harms concentration and decisions: pause and seek advice"
-   ]
+   ],
+   "s6l9zb9"
   ],
   [
    "I AM SAFE",
@@ -31,7 +33,8 @@
     "No flying within <code>8 hours</code> of drinking, and up to <code>24 hours</code> after a lot",
     "Eat a moderate, healthy meal within a few hours of flight",
     "Use it like a weather or NOTAM check before going to the aircraft"
-   ]
+   ],
+   "s6badma"
   ],
   [
    "Medical certificates and the PMD",
@@ -42,7 +45,8 @@
     "<b>Class 2</b> covers PPL flying and is done by an AME. A <b>LAPL</b> medical can usually be done by a GP",
     "Both systems rely on honesty. Seek aeromedical advice after surgery, regular medication, serious illness or injury, pregnancy, hospital admission, or needing glasses for the first time",
     "Withdraw a PMD as soon as you stop meeting DVLA Group 1 standards"
-   ]
+   ],
+   "s61arxb"
   ],
   [
    "Medication, illness and incapacitation",
@@ -52,7 +56,8 @@
     "Heart, blood vessel and brain conditions are the most critical causes of sudden incapacitation",
     "Severe pain, vertigo, sudden vision loss and severe gastroenteritis can incapacitate",
     "Minor colds and earache can become serious in flight"
-   ]
+   ],
+   "s5rb68c"
   ],
   [
    "Vision and hearing",
@@ -60,7 +65,8 @@
     "Eye checks at least every <code>two years</code>. Cataracts often affect night vision first",
     "Carry a spare pair of glasses or lenses. The CAA advises against <b>polarised</b> and <b>photochromic</b> lenses",
     "Hearing loss, especially of high frequencies, makes radio speech harder. A good aviation headset helps"
-   ]
+   ],
+   "s5hbkjd"
   ],
   [
    "Altitude and gas effects",
@@ -70,7 +76,8 @@
     "Above <code>10,000 ft</code>: confusion, clumsiness, drowsiness, alcohol-like effects",
     "Without oxygen or pressurisation stay below <code>10,000 ft</code>, and above that use supplementary oxygen per NCO.OP.190",
     "If hypoxia is suspected, descend. Hyperventilation can be a sign of hypoxia or stress"
-   ]
+   ],
+   "s57byue"
   ],
   [
    "Heat, cold, CO and G",
@@ -79,7 +86,8 @@
     "Cold reduces dexterity and slows reactions",
     "<b>Carbon monoxide</b> is colourless and odourless from exhaust and cabin heaters, and its symptoms resemble hypoxia",
     "G-forces change blood flow to eyes and brain: aerobatic training covers the anti-G straining manoeuvre"
-   ]
+   ],
+   "s4xcd5f"
   ],
   [
    "Spatial disorientation and motion sickness",
@@ -88,7 +96,8 @@
     "Risk is highest at night, in cloud, or with false horizons such as sloping cloud banks",
     "If you enter cloud: trust the instruments, level the wings, stabilise, then look for visual references. Non-instrument pilots must never enter cloud deliberately",
     "Motion sickness is a mismatch between vision and balance. If it starts, be ready to return early"
-   ]
+   ],
+   "s4ncrgg"
   ],
   [
    "Staying healthy",
@@ -97,7 +106,8 @@
     "Alcohol: not more than <code>14 units</code> a week, spread over 3 or more days",
     "NHS Health Check every five years for ages <code>40 to 74</code> in England",
     "Smoking and e-cigarettes raise heart disease risk"
-   ]
+   ],
+   "s8t6sv1"
   ]
  ],
  "sum": {
@@ -113,6 +123,7 @@
  },
  "cards": [
   {
+   "id": "cyzst37",
    "q": "What is the UK flying alcohol limit?",
    "a": "20 mg per 100 ml of blood.",
    "ref": {
@@ -120,6 +131,7 @@
    }
   },
   {
+   "id": "ckqivqm",
    "q": "What does I AM SAFE stand for?",
    "a": "Illness, Attitude, Medication, Stress, Alcohol, Fatigue, Eating.",
    "ref": {
@@ -127,6 +139,7 @@
    }
   },
   {
+   "id": "cflas5a",
    "q": "Minimum recommended sleep before a flight day?",
    "a": "At least 8 hours.",
    "ref": {
@@ -134,6 +147,7 @@
    }
   },
   {
+   "id": "cse0ko6",
    "q": "No flying within how long of drinking alcohol?",
    "a": "8 hours, and up to 24 hours after a lot.",
    "ref": {
@@ -141,6 +155,7 @@
    }
   },
   {
+   "id": "cvnd30g",
    "q": "PMD basis standard?",
    "a": "DVLA Group 1 (car) medical standards.",
    "ref": {
@@ -148,6 +163,7 @@
    }
   },
   {
+   "id": "cb87jhi",
    "q": "What kind of examiner performs Part-MED exams?",
    "a": "A CAA-authorised AME.",
    "ref": {
@@ -155,6 +171,7 @@
    }
   },
   {
+   "id": "cub2b9m",
    "q": "Altitude where contrast sensitivity falls?",
    "a": "Above 8,000 ft.",
    "ref": {
@@ -162,6 +179,7 @@
    }
   },
   {
+   "id": "cs4vg8w",
    "q": "Altitude where confusion and drowsiness appear?",
    "a": "Above 10,000 ft.",
    "ref": {
@@ -169,6 +187,7 @@
    }
   },
   {
+   "id": "c2s7j2c",
    "q": "Technique to clear the ears?",
    "a": "Valsalva.",
    "ref": {
@@ -176,6 +195,7 @@
    }
   },
   {
+   "id": "cvblb4h",
    "q": "How often should eyes be checked?",
    "a": "At least every two years.",
    "ref": {
@@ -183,6 +203,7 @@
    }
   },
   {
+   "id": "cfqd51x",
    "q": "Which lenses does the CAA advise against?",
    "a": "Polarised and photochromic.",
    "ref": {
@@ -190,6 +211,7 @@
    }
   },
   {
+   "id": "ckktwoe",
    "q": "Why is CO dangerous?",
    "a": "Colourless and odourless, with symptoms like hypoxia.",
    "ref": {
@@ -197,6 +219,7 @@
    }
   },
   {
+   "id": "cvcr46f",
    "q": "What is the weekly activity guideline?",
    "a": "150 minutes moderate or 75 vigorous.",
    "ref": {
@@ -204,6 +227,7 @@
    }
   },
   {
+   "id": "c3wmn2z",
    "q": "If you suspect hypoxia?",
    "a": "Descend.",
    "ref": {
@@ -213,6 +237,7 @@
  ],
  "quiz": [
   {
+   "id": "qg738ps",
    "q": "Which describes the alcohol rule for pilots?",
    "o": [
     "Same as driving limit",
@@ -227,6 +252,7 @@
    }
   },
   {
+   "id": "qceca0h",
    "q": "In I AM SAFE, what does the second A stand for?",
    "o": [
     "Altitude",
@@ -241,6 +267,7 @@
    }
   },
   {
+   "id": "qt2s248",
    "q": "You start a new medication. What does the leaflet suggest?",
    "o": [
     "Leave a few days before flying to see how it affects you",
@@ -255,6 +282,7 @@
    }
   },
   {
+   "id": "qunp448",
    "q": "A Pilot Medical Declaration is based on meeting:",
    "o": [
     "DVLA Group 1 standards",
@@ -269,6 +297,7 @@
    }
   },
   {
+   "id": "qdxehf2",
    "q": "Without oxygen or pressurisation, which ceiling applies?",
    "o": [
     "Below 10,000 ft",
@@ -283,6 +312,7 @@
    }
   },
   {
+   "id": "q55ehk3",
    "q": "Carbon monoxide poisoning is hard to spot because:",
    "o": [
     "It is colourless, odourless and mimics hypoxia",
@@ -297,6 +327,7 @@
    }
   },
   {
+   "id": "qki412v",
    "q": "Who is responsible for fitness to fly before each flight?",
    "o": [
     "The pilot, whichever medical system applies",

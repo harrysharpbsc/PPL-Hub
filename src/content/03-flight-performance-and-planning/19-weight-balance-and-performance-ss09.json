@@ -1,5 +1,6 @@
 {
  "seq": 19,
+ "id": "weight-balance-and-performance-ss09",
  "s": 2,
  "topic": "Weight, balance and performance (SS09)",
  "order": 20,
@@ -20,7 +21,8 @@
     "Use the schedule for your own airframe, not a generic type schedule",
     "Basic empty weight normally includes oil, unusable fuel and fitted equipment",
     "If you might exceed MTOW, find real passenger and baggage weights (include lifejackets, coats and bags). Check baggage compartment and seat limits"
-   ]
+   ],
+   "svjl1xg"
   ],
   [
    "Fuel weight",
@@ -28,7 +30,8 @@
     "Check tank quantities against the schedule with a dipstick, because gauges can be wrong",
     "For weight and balance assume fuel is on the high side, for fuel planning assume low",
     "AVGAS is about <code>0.72 kg/L</code>, Jet A-1 about <code>0.8 kg/L</code>. MOGAS varies, so weigh a litre"
-   ]
+   ],
+   "svtknmf"
   ],
   [
    "Effects of overloading",
@@ -38,7 +41,8 @@
     "Reduced range and poorer controllability",
     "Higher stall and landing speeds, longer landing roll and reduced braking",
     "Smaller structural margins, and performance beyond limits cannot be predicted"
-   ]
+   ],
+   "sw3k9be"
   ],
   [
    "Balance and the centre of gravity",
@@ -49,7 +53,8 @@
     "Aft CG: hard to trim, less pitch stability, pitch-up at low speed and high power, degraded stall and unknown spin behaviour",
     "CG can move as fuel burns, so calculate for take-off and landing",
     "Heavy small items (tool box) matter. Load evenly side to side and respect fuel imbalance limits"
-   ]
+   ],
+   "swdjv0d"
   ],
   [
    "Worked CG example",
@@ -58,7 +63,8 @@
     "Baggage 15 kg at 3.63 m = 54.45. Fuel 100 kg at 2.41 m = 241",
     "Total weight 1,045 kg, total moment 2,386.05",
     "CG = 2,386.05 / 1,045 = <code>2.28 m</code> aft of datum, then check it sits inside the envelope limits"
-   ]
+   ],
+   "sufmn5k"
   ],
   [
    "Performance principles and definitions",
@@ -68,7 +74,8 @@
     "<b>TORA</b> take-off run available. <b>TODA</b> = TORA plus clearway. <b>ASDA</b> = TORA plus stopway. <b>LDA</b> landing distance available",
     "Standard reference is <code>1013 hPa</code> and <code>15°C</code>. Pressure altitude is the altimeter reading with 1013 set. Density altitude is pressure altitude corrected for temperature",
     "Rule of thumb: <code>30 ft per hPa</code> (the leaflet gives the more precise 27 ft)"
-   ]
+   ],
+   "supm8uj"
   ],
   [
    "Rule-of-thumb multipliers",
@@ -79,7 +86,8 @@
     "Tailwind of 10% of lift-off speed: x1.2 for both",
     "2% uphill slope: take-off x1.1. 2% downhill slope: landing x1.1",
     "Multiply multiple factors together"
-   ]
+   ],
+   "suzluji"
   ],
   [
    "Safety factors",
@@ -90,7 +98,8 @@
     "Soft ground or snow: x1.25 both",
     "General factor applied last: take-off <code>x1.33</code>, landing <code>x1.43</code>",
     "Do not operate if factored distances exceed those available"
-   ]
+   ],
+   "sv9lg8h"
   ],
   [
    "Rejected take-off and climb",
@@ -101,7 +110,8 @@
     "Minimum climb rates: single-engine <code>500 ft/min</code>, multi-engine with one engine out <code>150 ft/min</code>",
     "Required rate of climb = (ground speed / 60) x gradient in ft per NM. Example: 500 ft in 2 NM is 250 ft/NM. At 70 kt that needs about 291 ft/min",
     "Non-turbo piston aircraft lose a lot of climb above 5,000 ft density altitude"
-   ]
+   ],
+   "stbo8do"
   ],
   [
    "Units and conversions",
@@ -109,7 +119,8 @@
     "1 kg = 2.205 lb. 1 ft = 0.305 m. 1 Imperial gal = 4.546 L. 1 US gal = 3.785 L",
     "1 Imperial gal = 1.205 US gal",
     "Mixed units have caused accidents: check every document and match the specific gravity to the volume unit"
-   ]
+   ],
+   "stlnu2n"
   ]
  ],
  "sum": {
@@ -126,6 +137,7 @@
  },
  "cards": [
   {
+   "id": "cp16ah0",
    "q": "What is a moment?",
    "a": "Weight x arm (distance from the datum).",
    "ref": {
@@ -133,6 +145,7 @@
    }
   },
   {
+   "id": "c28f5qo",
    "q": "How do you calculate the CG?",
    "a": "Total moment divided by total weight.",
    "ref": {
@@ -140,6 +153,7 @@
    }
   },
   {
+   "id": "cgt7scv",
    "q": "Effect of a forward CG on stall speed?",
    "a": "Stall speed rises.",
    "ref": {
@@ -147,6 +161,7 @@
    }
   },
   {
+   "id": "crzhon5",
    "q": "Effect of an aft CG on stability?",
    "a": "Pitch stability reduces, so it is harder to trim and recover.",
    "ref": {
@@ -154,6 +169,7 @@
    }
   },
   {
+   "id": "cd1vi74",
    "q": "General safety factor for take-off and landing?",
    "a": "Take-off x1.33, landing x1.43.",
    "ref": {
@@ -161,6 +177,7 @@
    }
   },
   {
+   "id": "cxpynx0",
    "q": "What does TODA equal?",
    "a": "TORA plus clearway.",
    "ref": {
@@ -168,6 +185,7 @@
    }
   },
   {
+   "id": "cpzpw03",
    "q": "What does ASDA equal?",
    "a": "TORA plus stopway.",
    "ref": {
@@ -175,6 +193,7 @@
    }
   },
   {
+   "id": "c5dzhc7",
    "q": "Take-off distance is measured to what height?",
    "a": "50 ft.",
    "ref": {
@@ -182,6 +201,7 @@
    }
   },
   {
+   "id": "c8uiize",
    "q": "What is pressure altitude?",
    "a": "The altimeter reading with 1013 hPa set.",
    "ref": {
@@ -189,6 +209,7 @@
    }
   },
   {
+   "id": "cwg58s7",
    "q": "Effect of +10% weight on take-off distance?",
    "a": "About x1.2.",
    "ref": {
@@ -196,6 +217,7 @@
    }
   },
   {
+   "id": "cz76vcy",
    "q": "Effect of a tailwind of 10% of lift-off speed?",
    "a": "About x1.2 on distance.",
    "ref": {
@@ -203,6 +225,7 @@
    }
   },
   {
+   "id": "cjzq3bz",
    "q": "Minimum single-engine climb rate?",
    "a": "500 ft/min.",
    "ref": {
@@ -210,6 +233,7 @@
    }
   },
   {
+   "id": "cw33tnr",
    "q": "Weight of AVGAS per litre?",
    "a": "About 0.72 kg/L.",
    "ref": {
@@ -217,6 +241,7 @@
    }
   },
   {
+   "id": "cxoq5vn",
    "q": "Convert 1 US gallon to litres.",
    "a": "3.785 L.",
    "ref": {
@@ -226,6 +251,7 @@
  ],
  "quiz": [
   {
+   "id": "q877tc0",
    "q": "A 160 kg load at 2.05 m arm creates a moment of:",
    "o": [
     "78",
@@ -240,6 +266,7 @@
    }
   },
   {
+   "id": "q5m92oh",
    "q": "An aircraft with 1,045 kg total weight and 2,386.05 total moment has a CG of about:",
    "o": [
     "2.10 m",
@@ -254,6 +281,7 @@
    }
   },
   {
+   "id": "qmi4cz3",
    "q": "Which is a result of an aft CG?",
    "o": [
     "Higher stall speed",
@@ -268,6 +296,7 @@
    }
   },
   {
+   "id": "qi1sngx",
    "q": "You calculate a 400 m take-off on dry grass. Applying x1.2 for grass then x1.33 gives about:",
    "o": [
     "480 m",
@@ -282,6 +311,7 @@
    }
   },
   {
+   "id": "qin185s",
    "q": "Which describes TODA?",
    "o": [
     "TORA plus stopway",
@@ -296,6 +326,7 @@
    }
   },
   {
+   "id": "q28q0dz",
    "q": "You must clear 500 ft in 2 NM at 70 kt ground speed. Roughly what rate of climb is needed?",
    "o": [
     "150 ft/min",
@@ -310,6 +341,7 @@
    }
   },
   {
+   "id": "q1q8ntb",
    "q": "Which statement about AFM performance figures is correct?",
    "o": [
     "They are unfactored, for a new aircraft and a proficient pilot",

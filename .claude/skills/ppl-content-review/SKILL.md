@@ -37,7 +37,8 @@ For each card and question:
 5. **Explanation.** `why` says why the answer is right and why the tempting option is wrong.
 6. **Cards.** One fact per answer, under about 160 characters; split a card that lists several (keep the old
    question for the first fact so its progress survives).
-7. **Progress keys.** Progress is keyed on topic name + question text. Rewording options, answers and `why`
+7. **Progress keys.** Progress is keyed on stable ids, so the question text can be reworded too; never
+   edit an `id`. (Before Dec 2026 it was keyed on text.) Rewording options, answers and `why`
    is free; **don't change a question's text** unless the fact changed, and never rename a topic.
 
 Record every change you make: old item, new item, and the reason (one line), for the review page.

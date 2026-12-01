@@ -1,6 +1,6 @@
 ---
 name: ppl-questions
-description: Write new flashcards and exam-style multiple-choice questions for an existing topic or note section in Harry's PPL Study Hub (UK CAA PPL(A) revision app) - from the facts in his note section only, in the CAA exam's style (one-element distractors, rule with and without its caveat, unit pairs, scenarios), each with a source ref and an explanation of the trap, without changing existing questions' wording (progress keys). Use when Harry asks for more questions or cards on a topic, says a section has too few questions or none ("Radio in the ATZ has no questions"), wants harder or scenario questions, wants a topic's quiz topped up before a mock, or when the lint warns that a section has no items pointing at it - even if he doesn't name this skill. Not for new topics from scans (ppl-scans) or fixing existing items (ppl-content-review).
+description: Write new flashcards and exam-style multiple-choice questions for an existing topic or note section in Harry's PPL Study Hub (UK CAA PPL(A) revision app) - from the facts in his note section only, in the CAA exam's style (one-element distractors, rule with and without its caveat, unit pairs, scenarios), each with a source ref and an explanation of the trap, with stable ids from content.py --assign-ids. Use when Harry asks for more questions or cards on a topic, says a section has too few questions or none ("Radio in the ATZ has no questions"), wants harder or scenario questions, wants a topic's quiz topped up before a mock, or when the lint warns that a section has no items pointing at it - even if he doesn't name this skill. Not for new topics from scans (ppl-scans) or fixing existing items (ppl-content-review).
 ---
 
 # Writing new cards and questions for an existing topic
@@ -29,8 +29,8 @@ session branch, in British English.
 - **MCQ:** `{"q", "o": [4], "a": index, "why", "ref"}`. Distractors as long and specific as the right
   answer, differing by one element; the `why` covers the right answer and the main trap.
 - **`ref`:** `{"sec": "<start of the section heading>", "rule": "<regulation, when one exists>"}`.
-- **Append** new items to `cards` / `quiz`. Never reword an existing `q` (it is the progress key) and
-  never reorder `sections`.
+- **Append** new items to `cards` / `quiz` without an `id`, then `cd src && python3 content.py --assign-ids`.
+  Never edit an existing `id`.
 
 ## 4. Check and hand over
 ```
@@ -47,6 +47,6 @@ agent, review page). Ship only through **`ppl-ship`**, on Harry's say-so.
 | Right answer is the longest or the only precise one | Give the wrong options the same detail and caveats |
 | "Why" restates the answer | Name the tempting wrong option and why it's wrong |
 | Fact from memory, not in the note | Leave it out; tell Harry the note is missing it |
-| Rewording an old question to "improve" it | Leave `q`; reword options, answer and `why` only |
+| Hand-made or copied ids | Leave `id` out; `--assign-ids` makes a frozen one |
 | ICAO value where the UK differs | Test the UK rule; mention ICAO in the `why` |
 | 27 ft per hPa | 30 ft per hPa (27 ft in brackets) |

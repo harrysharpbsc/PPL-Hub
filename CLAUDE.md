@@ -34,9 +34,9 @@ Pages at **https://harrysharpbsc.github.io/PPL-Hub/** and installed on his Samsu
   Point out UK vs ICAO differences.
 
 ## Key decisions (all of them, with dates and reasons: [docs-dev/DECISIONS.md](docs-dev/DECISIONS.md))
-1. **Progress is keyed on topic name + question text** (and section index). Never rename a topic, reword a
-   question or card front, or reorder sections without warning Harry that progress resets. Options,
-   answers and `why` can be reworded freely. (Stable IDs are planned: BACKLOG "Now".)
+1. **Progress is keyed on stable ids** (`topicId/itemId`, Dec 2026). Topics, sections, questions and card
+   fronts can be renamed, reworded and reordered freely. **Never edit or reuse an `id`**; new items get one
+   from `python3 content.py --assign-ids`; a deleted item's id goes in `retired_ids.json`.
 2. **Radio calls (CAP 413):** full callsign on first contact; circuit calls = callsign + position +
    intention; aircraft type only in the details call to a new unit, transit/joining requests and
    emergencies. Exception for now: the Ground taxi request and Circuits line-up keep the type (Harry,

@@ -7,26 +7,153 @@ to_js(ts)    -> the NOTES / SUM / MN block build.py inserts at /*DATA*/
 gate()       -> what build.py runs: schema + lint, fails on any error not in lint_baseline.json
 
 Shape of a topic file (see content/schema.md):
-  seq, s, topic, [num], order, conf, status, summary, [src], [note], sections, sum, cards, quiz
-  card = {q, a, [m], [ref]}   quiz = {q, o:[4 options, correct one usually first], a, why, [ref]}
+  seq, id, s, topic, [num], order, conf, status, summary, [src], [note], sections, sum, cards, quiz
+  section = [heading, [bullets], sid]
+  card = {id, q, a, [m], [ref]}   quiz = {id, q, o:[4 options, correct one usually first], a, why, [ref]}
   ref  = {sec: heading prefix in this topic, [rule]: "SERA.3210", [p]: "p.46"}
-Progress is keyed on topic name + question text, so never change those for an existing item.
+Progress is keyed on topicId/itemId (stable ids, Dec 2026). Ids are frozen: never edit or reuse one.
+  H(text)          -> 6-char base-36 hash (FNV-1a 32-bit over UTF-8, low-order 6 digits); same in hub.html
+  assign_ids()     -> fill missing ids (python3 content.py --assign-ids), recording them in ids_lock.json
 """
 import json, os, re, sys, glob
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.environ.get('PPL_CONTENT') or os.path.join(HERE, 'content')  # override for tests
 
-TOPIC_KEYS = {'seq': int, 's': int, 'topic': str, 'num': int, 'order': int, 'conf': str, 'status': str,
+TOPIC_KEYS = {'seq': int, 'id': str, 's': int, 'topic': str, 'num': int, 'order': int, 'conf': str, 'status': str,
               'summary': str, 'src': list, 'note': dict, 'sections': list, 'sum': dict, 'cards': list, 'quiz': list}
-REQUIRED = ['seq', 's', 'topic', 'order', 'conf', 'status', 'summary', 'sections', 'sum', 'cards', 'quiz']
+REQUIRED = ['seq', 'id', 's', 'topic', 'order', 'conf', 'status', 'summary', 'sections', 'sum', 'cards', 'quiz']
 LONG_RATIO = 1.3        # correct option this much longer than the average wrong one gives the answer away
 SUBJECT_LONGEST = 0.35  # at most this share of a subject's questions may have the correct option longest
 SUBJECT_LONGEST_MIN = 0.15  # below this, 'never pick the longest' becomes the trick (chance is 25%)
 CARD_MAX = 160          # longer card answers are rarely one fact
+TOPIC_ID = re.compile(r'^[a-z0-9][a-z0-9-]{1,47}$')
+ITEM_ID = {'c': re.compile(r'^c[0-9a-z]{6}$'), 'q': re.compile(r'^q[0-9a-z]{6}$'), 's': re.compile(r'^s[0-9a-z]{6}$')}
+KEY_ORDER = ['seq', 'id', 's', 'topic', 'num', 'order', 'conf', 'status', 'summary', 'src', 'note', 'sections', 'sum',
+             'cards', 'quiz']
 
 
-def load(root=ROOT):
+# ---------- stable ids ----------
+def H(text):
+    """FNV-1a 32-bit over the UTF-8 bytes, then the low-order 6 base-36 digits (H mod 36**6), zero-padded.
+    hub.html has the same function (idH); tests/t_ids.py checks both agree on every old key."""
+    h = 0x811c9dc5
+    for b in text.encode('utf-8'):
+        h ^= b
+        h = (h * 0x01000193) & 0xffffffff
+    v, d = h % 36 ** 6, ''
+    for _ in range(6):
+        v, r = divmod(v, 36)
+        d = '0123456789abcdefghijklmnopqrstuvwxyz'[r] + d
+    return d
+
+
+def _jload(name, default):
+    f = os.path.join(ROOT, name)
+    return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else default
+
+
+def _jsave(name, v):
+    open(os.path.join(ROOT, name), 'w', encoding='utf-8').write(json.dumps(v, ensure_ascii=False, indent=1) + '\n')
+
+
+def lock():        return _jload('ids_lock.json', {'migrated': {}, 'added': []})
+def retired():     return set(_jload('retired_ids.json', []))
+def exceptions():  return _jload('id_exceptions.json', {})
+def topic_map():   return _jload('topic_map.json', {})
+
+
+def write_topic(t):
+    tt = {k: v for k, v in t.items() if not k.startswith('_')}
+    tt = {k: tt[k] for k in KEY_ORDER if k in tt}
+    open(os.path.join(ROOT, t['_file']), 'w', encoding='utf-8').write(json.dumps(tt, ensure_ascii=False, indent=1) + '\n')
+
+
+def _item_id(kind, old, used, exc):
+    """kind c/q/s; old = the old progress key ('Topic|question' or 'Topic|sectionIndex').
+    Collisions in a topic retry with old+'#1', '#2'... and are recorded in id_exceptions.json."""
+    i, cand = 0, kind + H(old)
+    while cand in used:
+        i += 1; cand = kind + H(old + '#%d' % i)
+    if i: exc[kind + '|' + old] = cand
+    return cand
+
+
+def assign_ids(ts=None, migrate=False):
+    """Give every topic, section, card and MCQ without an id a frozen one.
+    migrate=True (used once, Dec 2026) also writes topic_map.json and records every old key -> id in
+    ids_lock.json 'migrated'. Later runs only append new ids to ids_lock.json 'added'."""
+    ts = ts or load()
+    L, ret, exc, tmap = lock(), retired(), exceptions(), topic_map()
+    tids = {t.get('id') for t in ts} | {r for r in ret if '/' not in r}
+    changed = 0
+    for t in ts:
+        dirty = False
+        name = t['topic']
+        if not t.get('id'):
+            base = re.sub(r'^\d+-', '', os.path.splitext(os.path.basename(t['_file']))[0])
+            if len(base) > 40: base = base[:41].rsplit('-', 1)[0]   # cut at a word boundary
+            cand, i = base, 1
+            while cand in tids: i += 1; cand = '%s-%d' % (base, i)
+            t['id'] = cand; tids.add(cand); dirty = True
+            if migrate: tmap[name] = cand; L['migrated']['t|' + name] = cand
+            else: L['added'].append(cand)
+        tid = t['id']
+        used = {x.get('id') for x in t['cards'] + t['quiz'] if isinstance(x, dict)}
+        used |= {s[2] for s in t['sections'] if len(s) > 2}
+        used |= {r.split('/', 1)[1] for r in ret if r.startswith(tid + '/')}
+        for i, sec in enumerate(t['sections']):
+            if len(sec) < 3:
+                sid = _item_id('s', '%s|%d' % (name, i), used, exc); used.add(sid); sec.append(sid); dirty = True
+                (L['migrated'].__setitem__('s|%s|%d' % (name, i), tid + '/' + sid) if migrate else L['added'].append(tid + '/' + sid))
+        for kind, items in (('c', t['cards']), ('q', t['quiz'])):
+            for x in items:
+                if not x.get('id'):
+                    iid = _item_id(kind, name + '|' + x['q'], used, exc); used.add(iid)
+                    x2 = {'id': iid}; x2.update(x); x.clear(); x.update(x2); dirty = True
+                    (L['migrated'].__setitem__(kind + '|' + name + '|' + x['q'], tid + '/' + iid) if migrate
+                     else L['added'].append(tid + '/' + iid))
+        if dirty: write_topic(t); changed += 1
+    _jsave('ids_lock.json', L); _jsave('id_exceptions.json', exc)
+    if migrate: _jsave('topic_map.json', tmap)
+    if not os.path.exists(os.path.join(ROOT, 'retired_ids.json')): _jsave('retired_ids.json', [])
+    return changed
+
+
+def check_ids(ts):
+    """Id errors (never baselined): missing/malformed/duplicate ids, retired ids reused, the lock broken."""
+    E = []
+    ret, exc, L = retired(), exceptions(), lock()
+    tids, have = {}, set()
+    for t in ts:
+        w = t.get('_file', '?'); tid = t.get('id', '')
+        if not TOPIC_ID.match(tid): E.append(('id', w, 'topic id missing or malformed (run python3 content.py --assign-ids)')); continue
+        if tid in tids: E.append(('id', w, 'topic id %s also used by %s' % (tid, tids[tid])))
+        if tid in ret: E.append(('id', w, 'topic id %s is retired and must not be reused' % tid))
+        tids[tid] = w; have.add(tid)
+        seen = set()
+        for kind, xs in (('s', [{'id': s[2] if len(s) > 2 else ''} for s in t['sections']]), ('c', t['cards']), ('q', t['quiz'])):
+            for x in xs:
+                iid = x.get('id', '')
+                if not ITEM_ID[kind].match(iid): E.append(('id', w, '%s item without a valid id (run python3 content.py --assign-ids): %r' % (kind, x.get('q', iid)))); continue
+                if iid in seen: E.append(('id', w, 'id %s used twice in this topic' % iid))
+                if tid + '/' + iid in ret: E.append(('id', w, 'id %s/%s is retired and must not be reused' % (tid, iid)))
+                seen.add(iid); have.add(tid + '/' + iid)
+    for old, new in L.get('migrated', {}).items():
+        if new not in have and new not in ret: E.append(('id-lock', old[:80], 'locked id %s is missing: restore it, or add it to retired_ids.json if the item was deleted' % new))
+        kind, rest = old.split('|', 1)
+        if kind in 'cqs':
+            want = exc.get(old) or kind + H(rest)
+            if new.split('/', 1)[1] != want: E.append(('id-lock', old[:80], 'id %s should be %s (H of its old key)' % (new, want)))
+    for new in L.get('added', []):
+        if new not in have and new not in ret: E.append(('id-lock', new, 'locked id is missing: restore it, or add it to retired_ids.json'))
+    for name, tid in topic_map().items():
+        if tid not in have and tid not in ret: E.append(('id-lock', name, 'topic_map target %s is missing' % tid))
+    return E
+
+
+def load(root=None):
+    root = root or ROOT   # read ROOT at call time, so tests can point it at a copy
     ts = []
     for f in sorted(glob.glob(os.path.join(root, '*', '*.json'))):
         t = json.load(open(f, encoding='utf-8'))
@@ -57,18 +184,18 @@ def check(ts):
         if t['seq'] in seqs: P.append(('schema', w, 'seq %d also used by %s' % (t['seq'], seqs[t['seq']])))
         seqs[t['seq']] = w
         for s in t['sections']:
-            if not (isinstance(s, list) and len(s) == 2 and isinstance(s[0], str) and isinstance(s[1], list)
+            if not (isinstance(s, list) and len(s) in (2, 3) and isinstance(s[0], str) and isinstance(s[1], list)
                     and all(isinstance(b, str) for b in s[1])):
                 P.append(('schema', w, 'bad section %r' % (s[:1],)))
         for i, c in enumerate(t['cards']):
             if not (isinstance(c, dict) and isinstance(c.get('q'), str) and isinstance(c.get('a'), str)
-                    and set(c) <= {'q', 'a', 'm', 'ref'}):
+                    and set(c) <= {'id', 'q', 'a', 'm', 'ref'}):
                 P.append(('schema', w, 'bad card %d' % i))
             elif 'ref' in c: P += _check_ref(c['ref'], w, 'card %d' % i)
         for i, q in enumerate(t['quiz']):
             if not (isinstance(q, dict) and isinstance(q.get('q'), str) and isinstance(q.get('o'), list)
                     and isinstance(q.get('a'), int) and isinstance(q.get('why'), str)
-                    and set(q) <= {'q', 'o', 'a', 'why', 'ref'}):
+                    and set(q) <= {'id', 'q', 'o', 'a', 'why', 'ref'}):
                 P.append(('schema', w, 'bad quiz item %d' % i))
             elif 'ref' in q: P += _check_ref(q['ref'], w, 'quiz %d' % i)
         if 'src' in t and not all(isinstance(x, list) and len(x) == 2 for x in t['src']):
@@ -171,17 +298,23 @@ def lint(ts):
 
 
 def _card(c):
-    return [c['q'], c['a']] + ([c['ref']] if c.get('ref') else [])
+    return [c['q'], c['a'], c.get('ref'), c.get('id')]
 
 
 def _quiz(q):
-    return [q['q'], q['o'], q['a'], q['why']] + ([q['ref']] if q.get('ref') else [])
+    return [q['q'], q['o'], q['a'], q['why'], q.get('ref'), q.get('id')]
 
 
 def to_js(ts):
-    out = ['var NOTES=[],SUM={},MN={};']
+    """NOTES (each topic: tid = topic id; card [q, a, ref, id]; quiz [q, o, a, why, ref, id]; section
+    [heading, bullets, sid]), SUM, MN, and for the one-off progress migration in hub.html: IDTMAP (frozen
+    old topic name -> topic id) and IDEXC (hash collision exceptions)."""
+    out = ['var NOTES=[],SUM={},MN={};',
+           'var IDTMAP=' + json.dumps(topic_map(), ensure_ascii=False, separators=(',', ':')) + ',IDEXC='
+           + json.dumps(exceptions(), ensure_ascii=False, separators=(',', ':')) + ';']
     for t in ts:
         n = {k: t[k] for k in ['s', 'topic', 'num', 'order', 'conf', 'status', 'summary', 'sections'] if k in t}
+        n['tid'] = t.get('id')
         n['cards'] = [_card(c) for c in t['cards']]
         n['quiz'] = [_quiz(q) for q in t['quiz']]
         if 'src' in t: n['src'] = t['src']
@@ -201,6 +334,7 @@ def gate(ts=None, verbose=False):
     """Fail (SystemExit) on schema problems or lint errors not listed in lint_baseline.json."""
     ts = ts if ts is not None else load()
     P = check(ts)
+    P += check_ids(ts) if not P else []
     if P:
         for p in P: print('SCHEMA', *p, file=sys.stderr)
         sys.exit('content: %d schema problem(s)' % len(P))
@@ -215,5 +349,8 @@ def gate(ts=None, verbose=False):
 
 
 if __name__ == '__main__':
+    if '--migrate-ids' in sys.argv or '--assign-ids' in sys.argv:
+        n = assign_ids(migrate='--migrate-ids' in sys.argv)
+        print('ids assigned in', n, 'topic file(s)')
     E, W = gate(verbose=True)
     print(len(E), 'known errors (baseline),', len(W), 'warnings')

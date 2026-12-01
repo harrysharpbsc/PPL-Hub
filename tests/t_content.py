@@ -10,6 +10,8 @@ import content
 ts = content.load()
 P = content.check(ts)
 assert not P, P[:10]
+P = content.check_ids(ts)
+assert not P, P[:10]
 E, W = content.lint(ts)
 
 if '--rebaseline' in sys.argv:

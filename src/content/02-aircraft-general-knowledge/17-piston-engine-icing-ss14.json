@@ -1,5 +1,6 @@
 {
  "seq": 17,
+ "id": "piston-engine-icing-ss14",
  "s": 1,
  "topic": "Piston engine icing (SS14)",
  "order": 20,
@@ -20,7 +21,8 @@
     "<b>Impact (intake) ice</b>: ice builds on or in the air intake or blocks the filter. Needs visible moisture below <code>0°C</code>, and affects carburettor and injected engines alike",
     "<b>Fuel system ice</b>: water in tanks or lines freezes, often at bends or filters. Water can stop an engine even if it never freezes",
     "Car fuel (MOGAS) may be more prone to water problems than AVGAS"
-   ]
+   ],
+   "shetlwc"
   ],
   [
    "When it happens",
@@ -29,7 +31,8 @@
     "Tests showed serious ice at descent power with air above <code>25°C</code> and humidity as low as <code>30%</code>",
     "Clues for high humidity: temperature and dew point close together, wet ground, rain, fog or low cloud",
     "Descent power carries the greatest risk of serious carb ice"
-   ]
+   ],
+   "shot7lb"
   ],
   [
    "Recognising it",
@@ -40,7 +43,8 @@
     "With an autopilot holding height, airspeed can quietly decay, so watch it",
     "An EGT gauge often shows a drop before power is lost",
     "Fuel icing: power loss in cold, clear air where carb ice is not the cause"
-   ]
+   ],
+   "shystaa"
   ],
   [
    "Using carb heat and alternate air",
@@ -50,7 +54,8 @@
     "Select heat for at least <code>15 seconds</code>. Rough running at first is normal as ice melts: keep heat on",
     "If the engine fails and carb ice is suspected, keep heat hot as residual exhaust warmth may allow a restart",
     "Always follow the AFM. Do not use continuous carb heat at high power unless the AFM allows it"
-   ]
+   ],
+   "si8sez9"
   ],
   [
    "Procedures by phase of flight",
@@ -62,7 +67,8 @@
     "<b>Descent</b>: apply heat before reducing power and add power regularly to keep the engine warm",
     "<b>Landing</b>: heat on downwind, and many types go cold at around <code>300 ft</code> ready for a go-around",
     "<b>Go-around</b>: check carb heat is cold before and after applying power"
-   ]
+   ],
+   "sgav74g"
   ],
   [
    "Prevention on the ground",
@@ -71,7 +77,8 @@
     "Check fuel for water and check filler cap seals for deterioration",
     "Take extra care with MOGAS and barrel fuel",
     "Periodically check the carb heat or alternate air controls and seals"
-   ]
+   ],
+   "sgkustf"
   ]
  ],
  "sum": {
@@ -84,6 +91,7 @@
  },
  "cards": [
   {
+   "id": "cw5y9gu",
    "q": "What cools the carburettor enough to cause ice?",
    "a": "Fuel evaporating in the venturi, up to 35°C below the outside air.",
    "ref": {
@@ -91,6 +99,7 @@
    }
   },
   {
+   "id": "cnaa1m5",
    "q": "Which engines cannot get carb ice?",
    "a": "Fuel-injected engines. They can still get intake (impact) ice.",
    "ref": {
@@ -98,6 +107,7 @@
    }
   },
   {
+   "id": "cdvxdsj",
    "q": "Temperature band with the highest carb ice risk in humid air?",
    "a": "About 0°C to 10°C, but it can happen on warm days too.",
    "ref": {
@@ -105,6 +115,7 @@
    }
   },
   {
+   "id": "clobcek",
    "q": "First sign of carb ice in a fixed-pitch propeller aircraft?",
    "a": "A small RPM drop with falling airspeed or height.",
    "ref": {
@@ -112,6 +123,7 @@
    }
   },
   {
+   "id": "chgs3f8",
    "q": "First sign of carb ice with a constant-speed propeller?",
    "a": "Manifold pressure falls while RPM stays the same.",
    "ref": {
@@ -119,6 +131,7 @@
    }
   },
   {
+   "id": "cefp15b",
    "q": "How long should carb heat be selected to clear ice?",
    "a": "At least 15 seconds.",
    "ref": {
@@ -126,6 +139,7 @@
    }
   },
   {
+   "id": "cakpb30",
    "q": "Normal power-check drop with carb heat on?",
    "a": "About 75 to 100 RPM or 3 to 5 inches of MP.",
    "ref": {
@@ -133,6 +147,7 @@
    }
   },
   {
+   "id": "c4cekaq",
    "q": "When should carb heat be applied during a descent?",
    "a": "Before reducing power, then keep adding power regularly.",
    "ref": {
@@ -140,6 +155,7 @@
    }
   },
   {
+   "id": "cwcmes1",
    "q": "Why avoid carb heat while taxiing?",
    "a": "Heated air bypasses the filter, so it can draw in dust and debris.",
    "ref": {
@@ -147,6 +163,7 @@
    }
   },
   {
+   "id": "cg9dxid",
    "q": "What is impact icing?",
    "a": "Ice on the intake or filter from visible moisture below 0°C.",
    "ref": {
@@ -156,6 +173,7 @@
  ],
  "quiz": [
   {
+   "id": "q5z0msg",
    "q": "On a warm humid day you are descending at low power. Which statement is correct?",
    "o": [
     "Carb ice can still form and descent power is the highest-risk setting",
@@ -170,6 +188,7 @@
    }
   },
   {
+   "id": "qp009ti",
    "q": "Your fixed-pitch propeller RPM drops slightly and airspeed falls. What do you do first?",
    "o": [
     "Apply carb heat and accept some rough running while it clears",
@@ -184,6 +203,7 @@
    }
   },
   {
+   "id": "q0g29sj",
    "q": "At the power check, carb heat on gives a typical drop of:",
    "o": [
     "10 to 20 RPM",
@@ -198,6 +218,7 @@
    }
   },
   {
+   "id": "q7jhupy",
    "q": "Why should you apply carb heat before closing the throttle in the descent?",
    "o": [
     "Ice is much more likely at reduced power",
@@ -212,6 +233,7 @@
    }
   },
   {
+   "id": "qnwwwyn",
    "q": "Which engine type can suffer intake icing but not carb icing?",
    "o": [
     "Fuel-injected",
@@ -226,6 +248,7 @@
    }
   },
   {
+   "id": "q148p8e",
    "q": "At about 300 ft on final many aircraft call for carb heat to be:",
    "o": [
     "Selected cold ready for a go-around",

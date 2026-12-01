@@ -35,7 +35,12 @@ src/labs*.js (sorted by filename; labs50data packed) ───────┤ /*
   - `ui`: the current view (`view`, `sub`, `topic`).
   - `ses`: the running session (quiz, mock, flashcards, lab, flight), or `null`.
 - **Content:** `NOTES` (topics, built from JSON), `SUM` (section summaries), `MN` (memory aids), `RB` (radio bank).
-  On load each topic gets `n.cl`: its cards with progress key `topic + "|" + question`.
+  Each topic has `tid` (its stable id); cards are `[q, a, ref, id]`, MCQs `[q, o, a, why, ref, id]`, sections
+  `[heading, bullets, sid]`. Progress keys are `tid/id` (`n.cl` holds each card's key).
+- **Stable-id migration:** `idMigrate()` turns old text keys into id keys on load, on backup restore and on
+  every sync copy (local, remote, base). New ids come from `idH(old key)` (same hash as `content.py` `H`) and the
+  frozen `IDTMAP` (old topic name → id), so a device updated months later still migrates. Safety copy:
+  localStorage `ppl-hub-v1-premig`.
 - **Rendering:** `render()` rebuilds the main view as an HTML string from `ui`/`ses` (`vToday`, `vSubjects`,
   `vTopic`, `vPractice`, `vRadio`, `vProgress`, `vMock`, ...). `go(view, opts)` navigates.
 - **Events:** one delegated click listener: any element with `data-a` calls `act(action, dataset)`. Labs use
@@ -76,7 +81,6 @@ use `window.__T`. Content lint and code map checks need no browser. No CI yet (B
 for which change: `TESTING.md`.
 
 ## Known weak points (from `AUDIT.md`)
-- Progress keys are text, so rewording resets progress (stable IDs planned).
 - No global error handler: a JS error on the tablet is silent.
 - Radio and lab content is outside the lint.
 - No CI: nothing checks a push except the build's content gate.

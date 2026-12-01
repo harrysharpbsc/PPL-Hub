@@ -1,5 +1,6 @@
 {
  "seq": 25,
+ "id": "weather-charts-and-forecasts-skyway-code",
  "s": 4,
  "topic": "Weather charts and forecasts (Skyway Code)",
  "order": 30,
@@ -20,7 +21,8 @@
     "The F215 shows fronts and pressure centres at the chart time, zones lettered A, B, C with cloud amount, type and heights above mean sea level, visibility, ice and turbulence, and the freezing level (0°C isotherm). <code>XXX</code> means tops above the chart limit",
     "<b>F214</b> gives forecast upper winds and temperatures at 'spot' positions (columns: altitude in 1,000s of feet, wind direction, speed, temperature). F414 is near Europe",
     "<b>GAMET</b> is an abbreviated plain-text low-level forecast issued four times a day for four UK regions. It replaced AIRMETs and includes the synoptic summary, hazards, freezing level and zone forecasts"
-   ]
+   ],
+   "su0zd5b"
   ],
   [
    "Reading TAFs and METARs",
@@ -31,7 +33,8 @@
     "<b>TEMPO</b> is a temporary change within a period. <b>PROB30</b> and <b>PROB40</b> are the only probabilities used in the UK. If PROB30/40 or uncertain timings appear, look at the overall situation more thoroughly",
     "Cloud is given above the <b>aerodrome</b>, so compare with terrain on your route. A 1,500 ft ceiling can hide hill tops",
     "Viewing reports on a map helps build the weather picture. A <b>SIGMET</b> warns of severe weather such as thunderstorms, mountain waves, icing or turbulence"
-   ]
+   ],
+   "stqzrgc"
   ],
   [
    "Icing in the Skyway Code",
@@ -41,7 +44,8 @@
     "Carb ice comes from the pressure and temperature drop in the venturi. It often forms outside visible moisture with high humidity and is more likely at low power",
     "The carb icing risk chart plots dewpoint against air temperature and shows serious icing at any power or at descent power, so use carb heat per the AFM",
     "Fuel-injected engines can still ice at the air intake: use alternate air"
-   ]
+   ],
+   "sukykj9"
   ],
   [
    "Making the weather decision",
@@ -53,7 +57,8 @@
     "Surface visibility under <code>5 km</code> is not recommended for VFR: the horizon is unlikely to be clear. Haze towards the sun and low winter sun can reduce visibility",
     "Winds above about <code>35 kt</code> aloft often mean bumpy conditions, and strong headwinds affect fuel",
     "If you do not hold an IR or IMC rating, you must not enter cloud"
-   ]
+   ],
+   "suayyua"
   ]
  ],
  "sum": {
@@ -64,6 +69,7 @@
  },
  "cards": [
   {
+   "id": "cohyiee",
    "q": "What period does an F215 cover?",
    "a": "A 9-hour period centred on a fixed time, below 10,000 ft.",
    "ref": {
@@ -71,6 +77,7 @@
    }
   },
   {
+   "id": "c5acjk6",
    "q": "What does the F214 provide?",
    "a": "Forecast upper winds and temperatures.",
    "ref": {
@@ -78,6 +85,7 @@
    }
   },
   {
+   "id": "cdu2p0w",
    "q": "How often is a GAMET issued?",
    "a": "Four times a day for four UK regions.",
    "ref": {
@@ -85,6 +93,7 @@
    }
   },
   {
+   "id": "clwfl8u",
    "q": "What does XXX on the F215 mean?",
    "a": "Cloud tops above the chart upper limit.",
    "ref": {
@@ -92,6 +101,7 @@
    }
   },
   {
+   "id": "cknnmkn",
    "q": "What is the difference between a TAF and a METAR?",
    "a": "A TAF is a forecast, a METAR is a report of the actual weather.",
    "ref": {
@@ -99,6 +109,7 @@
    }
   },
   {
+   "id": "cv9svtp",
    "q": "What does 9999 mean in visibility?",
    "a": "10 km or more.",
    "ref": {
@@ -106,6 +117,7 @@
    }
   },
   {
+   "id": "c1kzvly",
    "q": "Cloud heights in TAFs and METARs are measured from where?",
    "a": "Above aerodrome level.",
    "ref": {
@@ -113,6 +125,7 @@
    }
   },
   {
+   "id": "cmgzqf1",
    "q": "What does TEMPO mean?",
    "a": "A temporary condition within the stated period.",
    "ref": {
@@ -120,6 +133,7 @@
    }
   },
   {
+   "id": "ckcjcao",
    "q": "Which probabilities are used in UK TAFs?",
    "a": "PROB30 and PROB40 only.",
    "ref": {
@@ -127,6 +141,7 @@
    }
   },
   {
+   "id": "cah2e88",
    "q": "What is a SIGMET?",
    "a": "A warning of severe weather such as thunderstorms, mountain waves, icing or turbulence.",
    "ref": {
@@ -134,6 +149,7 @@
    }
   },
   {
+   "id": "cddi9uu",
    "q": "Define cloud ceiling.",
    "a": "The lowest cloud covering more than half the sky (BKN or OVC).",
    "ref": {
@@ -141,6 +157,7 @@
    }
   },
   {
+   "id": "cxq3r2k",
    "q": "Worst airframe icing temperature range per the Skyway Code?",
    "a": "0°C to -15°C.",
    "ref": {
@@ -148,6 +165,7 @@
    }
   },
   {
+   "id": "c3pqkrm",
    "q": "Surface visibility threshold below which VFR is not recommended?",
    "a": "Less than 5 km.",
    "ref": {
@@ -155,6 +173,7 @@
    }
   },
   {
+   "id": "cz7mo12",
    "q": "Winds aloft above roughly what speed suggest bumpy conditions?",
    "a": "About 35 kt.",
    "ref": {
@@ -164,6 +183,7 @@
  ],
  "quiz": [
   {
+   "id": "qsttekl",
    "q": "Which chart forecasts weather below 10,000 ft over a 9-hour period?",
    "o": [
     "F214",
@@ -178,6 +198,7 @@
    }
   },
   {
+   "id": "qx1t1or",
    "q": "In a TAF, SCT025 means:",
    "o": [
     "3 to 4 oktas at 2,500 ft AAL",
@@ -192,6 +213,7 @@
    }
   },
   {
+   "id": "q1t4700",
    "q": "A cloud ceiling is:",
    "o": [
     "The lowest cloud covering more than half the sky",
@@ -206,6 +228,7 @@
    }
   },
   {
+   "id": "qaulue8",
    "q": "A METAR reports visibility as 9999. This means:",
    "o": [
     "999 m",
@@ -220,6 +243,7 @@
    }
   },
   {
+   "id": "qvd01an",
    "q": "The Skyway Code says legal VFR visibility minima should be regarded as:",
    "o": [
     "Limits, not targets",
@@ -234,6 +258,7 @@
    }
   },
   {
+   "id": "qcjpkmm",
    "q": "Which product is a plain-text forecast issued four times a day for low-level GA?",
    "o": [
     "GAMET",

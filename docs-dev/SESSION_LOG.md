@@ -8,21 +8,29 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-01)
+## Current state (updated 2026-12-01, late)
 - **Live on `main`:**
-  - Air Law notes 01–16 with style B diagrams
-  - "From your note" source lines after answers
-  - one JSON file per topic, with a content lint (no old lint debt)
-  - the "Plotted route" design
-  - Drive sync
-  - Piper/Kokoro voices and Moonshine speech recognition
-  - floating liquid-glass tab bar (1 Dec)
-- **On a branch, waiting for review:** `claude/magical-cray-h55fj3` (PR 1: audit, Claude context, docs, skills, session brief hook; no app code changed).
-- **Shipping is now a PR to `main`**, merged on Harry's say-so (decided 1 Dec).
-- **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` is blocked from the environment). Syllabus list and per-subject mock figures wait for Harry's CAA material.
-- **Next likely work:** PR 2 (BACKLOG "Now" 3–7): show Harry the stable-ID scheme and migration plan first.
+  - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
+  - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
+  - PR 1 (merged 1 Dec): audit, Claude context, docs, skills, SessionStart brief, PR-only shipping
+- **On a branch, waiting for review:** `claude/magical-cray-h55fj3` = PR 2a, stable ids + progress migration (draft PR).
+  **Blocker before merge:** run `tests/check_backup.py` on Harry's tablet and phone backups (scratchpad only) and report.
+- **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
+- **Next likely work:** PR 2b (CI, error handler, `tests/run.py`, `radio.js` lint).
 
 ## Entries
+
+### 2026-12-01 (late) · `claude/magical-cray-h55fj3` (restarted from `main` after PR 1 merged) → PR 2a (draft)
+- **Done:**
+  - Stable ids: every topic (`id`), section (`[heading, bullets, sid]`), card and MCQ (`id`) has a frozen id; progress keys are now `topicId/itemId`. No text changed in any topic file.
+  - `content.py`: `H` (FNV-1a → 6 base-36 chars), `assign_ids` (`--assign-ids`, one-off `--migrate-ids`), `check_ids` (missing/duplicate/retired/lock). Files: `ids_lock.json`, `topic_map.json` (frozen), `retired_ids.json`, `id_exceptions.json` (empty: no collisions).
+  - `hub.html`: `idMigrate` on load, backup restore and every sync copy; safety copy `ppl-hub-v1-premig`; new quiz/blurt records carry `t`; own cards get `u`+timestamp+random ids (migrated ones a deterministic id so two devices agree); mistakes list looks questions up by id.
+  - Tools: `drift.py` no longer unpacks sections as pairs (would have broken), `assemble.py` assigns ids, `content.load()` honours a changed `ROOT`.
+  - Tests: `t_ids.py`, `t_idsync.py` (old version from `origin/main` vs this one), `t_sec3.py`; helpers `_variant.py`, `check_backup.py`.
+  - Docs: CLAUDE decision 1, GUIDELINES, CONTENT_SCHEMA (stable ids section), ARCHITECTURE, CODEMAP, TESTING, DECISIONS, skills.
+- **Tests:** `t_ids` ALL PASS (1,505 old keys hash the same in Python and JS; every old key migrates; stats identical for all 39 topics; renamed topic; old backup), `t_idsync` ALL PASS, `t_sec3` ALL PASS (156 views × 3 shapes), `t_content`, `t_codemap`, `t_assemble`, `t_drift`, `t_md2sec`, `t_sync`, `t_backup`, `t_prog`, `t_ref`, `t_mock`, `t_caa`, `t_stb`, `t_secdg`, `t_kb`, `t_wx`, `t_scan`, `t_dark`: pass. `t_smoke`/`t_min`/`t_labs1`: only the blocked CDN errors. `t_sp`: the old 6 px Tapping/Speaking note.
+- **Left:** real-data check on Harry's backups (needed before merge); PR 2b.
+- **Questions:** Harry: upload the tablet and phone backup files (they weren't in Drive), then reopen the app on both devices after merge.
 
 ### 2026-12-01 · `claude/magical-cray-h55fj3` → PR 1
 - **Done:**

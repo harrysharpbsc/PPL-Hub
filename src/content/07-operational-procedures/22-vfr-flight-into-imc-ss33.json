@@ -1,5 +1,6 @@
 {
  "seq": 22,
+ "id": "vfr-flight-into-imc-ss33",
  "s": 6,
  "topic": "VFR flight into IMC (SS33)",
  "order": 20,
@@ -20,7 +21,8 @@
     "Weather deteriorating on the day, and pressure to continue (get-there-itis)",
     "Distraction from navigation or radio",
     "No instrument qualification: instrument flying is a separate perishable skill"
-   ]
+   ],
+   "sb49a5t"
   ],
   [
    "Spatial disorientation types",
@@ -30,7 +32,8 @@
     "<b>Somatogravic</b>: acceleration feels like a pitch-up",
     "<b>Coriolis</b>: head movement in a prolonged turn gives false rotation",
     "<b>Inversion</b>: abrupt level-off feels like tumbling"
-   ]
+   ],
+   "sau9ogu"
   ],
   [
    "Planning to avoid IMC",
@@ -41,7 +44,8 @@
     "Set a <b>minimum safe altitude</b>: add <code>500 ft or 1,000 ft</code> to the Maximum Elevation Figure (MEF) for each quadrangle",
     "En-route flight below <code>1,500 ft AGL</code> is not recommended",
     "Have a Plan B, identify diversion aerodromes, and brief passengers that weather may change the plan. Do not take off just to have a look"
-   ]
+   ],
+   "saka2rv"
   ],
   [
    "VFR on top",
@@ -50,7 +54,8 @@
     "Risks: no hole at the destination to get down, and an emergency above cloud",
     "Class G at or below 3,000 ft AMSL (or 1,000 ft above terrain, whichever is higher): remain in sight of the surface",
     "Above 3,000 ft AMSL: <code>5 km</code> visibility, <code>1,500 m</code> horizontal and <code>1,000 ft</code> vertical from cloud"
-   ]
+   ],
+   "saaah2w"
   ],
   [
    "In-flight decisions and warning signs",
@@ -60,7 +65,8 @@
     "High risk at night, over sea and over featureless terrain",
     "Start recovery when you recognise the risk, not after you enter cloud",
     "Never descend below MSA in IMC. If weather closes in on all sides, consider a precautionary field landing"
-   ]
+   ],
+   "sc87oxp"
   ],
   [
    "If you enter IMC",
@@ -69,7 +75,8 @@
     "Trust the instruments, focus on the attitude indicator, make small inputs and trim",
     "If control is difficult, hold straight and level and avoid power changes and turns",
     "Turn <code>180°</code> once stable, toward where you believe VMC lies"
-   ]
+   ],
+   "sby838q"
   ],
   [
    "The 180° turn",
@@ -79,7 +86,8 @@
     "Roll out near the target heading and hold it until visual references appear",
     "No attitude indicator: use altimeter and turn and slip, keeping the altimeter steady",
     "No heading indicator: rate 1 takes <code>2 minutes</code> for 360°, so <code>1 minute</code> for 180°. Do not trust the compass in the turn"
-   ]
+   ],
+   "sbo8hjr"
   ],
   [
    "Calling for help",
@@ -88,7 +96,8 @@
     "A <b>MAYDAY</b> is appropriate in VFR into IMC",
     "Be honest that you are not IMC qualified. Best help: units with radar, or the D&amp;D cell on <code>121.5 MHz</code>",
     "Landing below VFR minima is a last resort and a practised SRA can help"
-   ]
+   ],
+   "sbe8vus"
   ]
  ],
  "sum": {
@@ -103,6 +112,7 @@
  },
  "cards": [
   {
+   "id": "cjjguwq",
    "q": "What does the MEF stand for and how is it used?",
    "a": "Maximum Elevation Figure. Add 500 or 1,000 ft for a safe altitude margin.",
    "ref": {
@@ -110,6 +120,7 @@
    }
   },
   {
+   "id": "cy3lq75",
    "q": "Lowest recommended en-route height under VFR?",
    "a": "1,500 ft AGL.",
    "ref": {
@@ -117,6 +128,7 @@
    }
   },
   {
+   "id": "c6r9sxo",
    "q": "VMC minima above 3,000 ft AMSL in Class G?",
    "a": "5 km visibility, 1,500 m horizontal and 1,000 ft vertical from cloud.",
    "ref": {
@@ -124,6 +136,7 @@
    }
   },
   {
+   "id": "cumjbur",
    "q": "Priority order if you enter cloud?",
    "a": "Aviate, Navigate, Communicate.",
    "ref": {
@@ -131,6 +144,7 @@
    }
   },
   {
+   "id": "c8twjgi",
    "q": "Maximum bank for the 180° turn?",
    "a": "20° (rate 1).",
    "ref": {
@@ -138,6 +152,7 @@
    }
   },
   {
+   "id": "ch55iic",
    "q": "Time for a 180° rate 1 turn?",
    "a": "1 minute (2 minutes for 360°).",
    "ref": {
@@ -145,6 +160,7 @@
    }
   },
   {
+   "id": "cepgv4q",
    "q": "What is VFR on top?",
    "a": "VMC above cloud without sight of the surface.",
    "ref": {
@@ -152,6 +168,7 @@
    }
   },
   {
+   "id": "c31w7k9",
    "q": "What type of call should you make in VFR into IMC?",
    "a": "MAYDAY.",
    "ref": {
@@ -159,6 +176,7 @@
    }
   },
   {
+   "id": "ctsgtw5",
    "q": "Which frequency for the D&D cell?",
    "a": "121.5 MHz.",
    "ref": {
@@ -166,6 +184,7 @@
    }
   },
   {
+   "id": "ce6918u",
    "q": "Which illusion makes you feel banked the wrong way?",
    "a": "The leans (vestibular).",
    "ref": {
@@ -173,6 +192,7 @@
    }
   },
   {
+   "id": "cwgmkhy",
    "q": "What is somatogravic illusion?",
    "a": "Acceleration feels like a pitch-up.",
    "ref": {
@@ -180,6 +200,7 @@
    }
   },
   {
+   "id": "c1f74ef",
    "q": "Never do what in IMC?",
    "a": "Descend below MSA.",
    "ref": {
@@ -189,6 +210,7 @@
  ],
  "quiz": [
   {
+   "id": "qtgatv5",
    "q": "Which is the recommended priority order in IMC?",
    "o": [
     "Communicate, Navigate, Aviate",
@@ -203,6 +225,7 @@
    }
   },
   {
+   "id": "q0l6adh",
    "q": "Without a heading indicator, how long does a rate 1 turn through 180° take?",
    "o": [
     "30 seconds",
@@ -217,6 +240,7 @@
    }
   },
   {
+   "id": "qljkafy",
    "q": "A sensible minimum safe altitude margin above the MEF is:",
    "o": [
     "500 or 1,000 ft",
@@ -231,6 +255,7 @@
    }
   },
   {
+   "id": "qpzx5if",
    "q": "Maximum bank angle suggested for the 180° turn in IMC:",
    "o": [
     "10°",
@@ -245,6 +270,7 @@
    }
   },
   {
+   "id": "qylt5mp",
    "q": "Which illusion makes acceleration feel like a pitch-up?",
    "o": [
     "Somatogravic",
@@ -259,6 +285,7 @@
    }
   },
   {
+   "id": "qfqfa37",
    "q": "Which call is appropriate when you inadvertently enter IMC without a rating?",
    "o": [
     "No call needed",

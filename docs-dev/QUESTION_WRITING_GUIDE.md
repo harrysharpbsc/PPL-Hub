@@ -83,5 +83,5 @@ The trap is the number in the rule itself (19); the `why` names it.
 - [ ] Distractors differ by one element; caveat/no-caveat and unit pairs used where natural
 - [ ] `why` covers the right answer and the main trap
 - [ ] Own wording, not the textbook's
-- [ ] No existing question `q` reworded (progress) unless Harry agreed
+- [ ] Every new item has an `id` (`python3 content.py --assign-ids`); no existing `id` edited
 - [ ] `cd src && python3 ../tests/t_content.py` passes

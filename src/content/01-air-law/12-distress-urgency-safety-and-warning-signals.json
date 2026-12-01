@@ -1,5 +1,6 @@
 {
  "seq": 12,
+ "id": "distress-urgency-safety-and-warning",
  "s": 0,
  "topic": "Distress, Urgency, Safety and Warning Signals",
  "num": 13,
@@ -18,7 +19,8 @@
     "<code>Distress</code>: threatened by <b class=\"k\">grave and/or imminent danger</b>, needing <b class=\"k\">immediate assistance</b>. Prefix <b class=\"k\">\"MAYDAY MAYDAY MAYDAY\"</b>.",
     "<code>Urgency</code>: a condition concerning the safety of an aircraft, vehicle or person on board or in sight, <b class=\"k\">not</b> needing immediate assistance. Prefix <b class=\"k\">\"PAN PAN, PAN PAN, PAN PAN\"</b>.",
     "Transmit first on the <b class=\"k\">frequency in use</b>; if you're not in contact with anyone, or get no reply, use <code>121.5 MHz</code>."
-   ]
+   ],
+   "sw5p7bv"
   ],
   [
    "Distress signals",
@@ -33,7 +35,8 @@
     "<b class=\"k\">Student pilots</b> add <b class=\"k\">\"STUDENT\"</b> to their callsign when solo and in an emergency message on any frequency, so instructions are kept simple.",
     "<code>Visual</code>: <b class=\"k\">SOS</b> in Morse (· · · − − − · · ·) by light; a <b class=\"k\">succession of red pyrotechnics</b> at short intervals; a <b class=\"k\">red parachute flare</b>.",
     "<code>Sound</code>: SOS in Morse; a <b class=\"k\">continuous sound</b> from any apparatus."
-   ]
+   ],
+   "svvplmw"
   ],
   [
    "Urgency signals",
@@ -46,14 +49,16 @@
     "– <code>Radio</code>: \"PAN PAN\" ×3, e.g. reporting another aircraft that has force-landed and its occupants",
     "– <code>Visual or sound</code>: <b class=\"k\">XXX</b> in Morse (− · · − ×3)",
     "<b>Exam trap</b> Flashing landing lights or white flares mean <b class=\"k\">\"I must land, but don't need help now\"</b>; red flares mean distress."
-   ]
+   ],
+   "swpoept"
   ],
   [
    "Using the transponder",
    [
     "<code>7700</code> emergency, <code>7600</code> radio failure, <code>7500</code> unlawful interference, with <b class=\"k\">Mode C</b> selected.",
     "If you're already squawking a code given by a unit you're talking to, normally <b class=\"k\">keep it</b>."
-   ]
+   ],
+   "swfot0u"
   ],
   [
    "Danger areas",
@@ -62,14 +67,16 @@
     "<code>DAAIS</code> (Danger Area <b class=\"k\">Activity Information</b> Service): tells you whether an area is active, but is <b class=\"k\">not a clearance</b> to cross.",
     "Details: <b class=\"k\">AIP ENR 5</b>, the chart's list of danger areas and Pooley's.",
     "If you <b class=\"k\">inadvertently enter</b> a danger or prohibited area, <b class=\"k\">leave it as quickly as possible without descending</b>, even without a radio instruction."
-   ]
+   ],
+   "sx9nm3r"
   ],
   [
    "Low fuel",
    [
     "If the fuel state means you need <b class=\"k\">priority</b>, declare a <b class=\"k\">MAYDAY</b> (ICAO phraseology: \"MAYDAY MAYDAY MAYDAY FUEL\"), but only if you believe the aircraft is <b class=\"k\">in danger</b>, and make it match the real fuel state.",
     "The book recommends arriving over the destination with enough to <b class=\"k\">approach</b>, <b class=\"k\">go around</b>, fly to an <b class=\"k\">alternate</b>, land there and hold for <code>45 minutes</code>. For Part-NCO VFR flights the legal final reserve is <code>30 minutes</code> by day and <code>45 minutes</code> at night; plan for more."
-   ]
+   ],
+   "swzo0es"
   ]
  ],
  "sum": {
@@ -82,6 +89,7 @@
  },
  "cards": [
   {
+   "id": "crexxhd",
    "q": "The two states of emergency?",
    "a": "Distress and urgency.",
    "ref": {
@@ -89,6 +97,7 @@
    }
   },
   {
+   "id": "cdl1tht",
    "q": "Distress means?",
    "a": "Grave and/or imminent danger, needing immediate assistance.",
    "ref": {
@@ -96,6 +105,7 @@
    }
   },
   {
+   "id": "crkzvuj",
    "q": "Urgency means?",
    "a": "A safety concern for an aircraft, vehicle or person, not needing immediate assistance.",
    "ref": {
@@ -103,6 +113,7 @@
    }
   },
   {
+   "id": "ca01ocd",
    "q": "First frequency for a MAYDAY?",
    "a": "The frequency in use; 121.5 MHz if not in contact or no reply.",
    "ref": {
@@ -110,6 +121,7 @@
    }
   },
   {
+   "id": "cd976mi",
    "q": "Visual distress signals?",
    "a": "SOS by light, red pyrotechnics at short intervals, a red parachute flare.",
    "ref": {
@@ -117,6 +129,7 @@
    }
   },
   {
+   "id": "cxvpawm",
    "q": "Flashing landing lights or white flares mean?",
    "a": "Difficulties compel me to land, but I don't need immediate help.",
    "ref": {
@@ -124,6 +137,7 @@
    }
   },
   {
+   "id": "c7ioucv",
    "q": "XXX in Morse means?",
    "a": "An urgent message about the safety of a ship, aircraft, vehicle or person.",
    "ref": {
@@ -131,6 +145,7 @@
    }
   },
   {
+   "id": "c02xswo",
    "q": "Why say 'STUDENT'?",
    "a": "So the controller keeps instructions simple.",
    "ref": {
@@ -138,6 +153,7 @@
    }
   },
   {
+   "id": "c4h0nky",
    "q": "DACS vs DAAIS?",
    "a": "DACS: crossing service, may give a clearance. DAAIS: activity information only, not a clearance.",
    "ref": {
@@ -145,6 +161,7 @@
    }
   },
   {
+   "id": "cj91hzd",
    "q": "Strayed into a danger area?",
    "a": "Leave as quickly as possible without descending.",
    "ref": {
@@ -152,6 +169,7 @@
    }
   },
   {
+   "id": "c7s6n91",
    "q": "Low fuel and in danger?",
    "a": "Declare a MAYDAY (MAYDAY FUEL).",
    "ref": {
@@ -161,6 +179,7 @@
  ],
  "quiz": [
   {
+   "id": "q28wjss",
    "q": "The two states of emergency are:",
    "o": [
     "Distress and urgency",
@@ -175,6 +194,7 @@
    }
   },
   {
+   "id": "q63n7sj",
    "q": "A MAYDAY should first be transmitted on:",
    "o": [
     "The frequency in use",
@@ -189,6 +209,7 @@
    }
   },
   {
+   "id": "qh1xwg9",
    "q": "Distress is defined as:",
    "o": [
     "Threatened by grave and/or imminent danger and needing immediate assistance",
@@ -203,6 +224,7 @@
    }
   },
   {
+   "id": "qbjnh9z",
    "q": "You see an aircraft repeatedly switching its landing lights on and off. It means:",
    "o": [
     "It must land but does not need immediate assistance",
@@ -217,6 +239,7 @@
    }
   },
   {
+   "id": "q5i3ggn",
    "q": "XXX sent by light in Morse means:",
    "o": [
     "An urgent message about the safety of a ship, aircraft, vehicle or person",
@@ -231,6 +254,7 @@
    }
   },
   {
+   "id": "qyh0bf7",
    "q": "Which of these is a distress signal?",
    "o": [
     "A red parachute flare",
@@ -245,6 +269,7 @@
    }
   },
   {
+   "id": "qudwej0",
    "q": "DACS stands for:",
    "o": [
     "Danger Area Crossing Service",
@@ -259,6 +284,7 @@
    }
   },
   {
+   "id": "qmlibl0",
    "q": "You realise you have entered an active danger area. You should:",
    "o": [
     "Leave as quickly as possible without descending",
@@ -273,6 +299,7 @@
    }
   },
   {
+   "id": "q8brazu",
    "q": "Your fuel state means you will land with less than your final reserve. You should:",
    "o": [
     "Declare a MAYDAY to get priority",

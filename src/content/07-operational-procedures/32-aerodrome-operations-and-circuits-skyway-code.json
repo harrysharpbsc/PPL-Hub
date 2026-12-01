@@ -1,5 +1,6 @@
 {
  "seq": 32,
+ "id": "aerodrome-operations-and-circuits-skyway",
  "s": 6,
  "topic": "Aerodrome operations and circuits (Skyway Code)",
  "order": 30,
@@ -21,7 +22,8 @@
     "Land and take off <b>into wind</b> unless safety dictates otherwise",
     "On landing, leave clear to your left any other aircraft landing or about to take off, and move clear of the landing area as soon as possible",
     "When taking up position for take-off leave clear on your left any aircraft that has taken off or is about to"
-   ]
+   ],
+   "sjjkcb8"
   ],
   [
    "ATZ rules (Rule 11 and 12)",
@@ -30,7 +32,8 @@
     "Rule 11: during notified hours of ATC, AFIS or AGCS, do not operate within an ATZ unless you have permission (ATC) or have obtained information (AFIS or AGCS)",
     "Keep a continuous watch on the frequency or for visual signals and transmit position and height on entering or leaving the ATZ",
     "Rule 12: do not taxi on the manoeuvring area of an uncontrolled aerodrome without the permission of the person in charge or the AFIS unit"
-   ]
+   ],
+   "sjtjy07"
   ],
   [
    "The circuit",
@@ -40,7 +43,8 @@
     "Joining aircraft give way to traffic already established",
     "Always make position calls even if you know of no other traffic, with blind calls if no AGCS or AFIS. Non-radio aircraft are a possibility",
     "If in doubt on local procedure, ask by phone or radio. AFIS and AGCS will not give instructions to airborne aircraft"
-   ]
+   ],
+   "sk3jjp6"
   ],
   [
    "Departure procedures",
@@ -52,7 +56,8 @@
     "At an ATC aerodrome you must not enter the runway without clearance (take-off clearance or 'line up and wait')",
     "Stop at an angle at the holding point for a good view of the approach, particularly in a high-wing aircraft",
     "Report leaving the ATZ. At large aerodromes, moving-map aerodrome charts are helpful. <b>Hot spots</b> are circled in red on charts"
-   ]
+   ],
+   "skdj5e5"
   ]
  ],
  "sum": {
@@ -63,6 +68,7 @@
  },
  "cards": [
   {
+   "id": "cf05hz8",
    "q": "Which way do you turn in the circuit unless told otherwise?",
    "a": "Left.",
    "ref": {
@@ -71,6 +77,7 @@
    }
   },
   {
+   "id": "c7mkjad",
    "q": "Which direction do you land and take off?",
    "a": "Into wind unless safety dictates otherwise.",
    "ref": {
@@ -79,6 +86,7 @@
    }
   },
   {
+   "id": "c5lprp4",
    "q": "What does Rule 10 say about runways?",
    "a": "Do not land on an occupied runway unless authorised by ATC.",
    "ref": {
@@ -87,6 +95,7 @@
    }
   },
   {
+   "id": "c75nk6p",
    "q": "What does Rule 11 apply to?",
    "a": "Operating within an ATZ during notified hours of watch.",
    "ref": {
@@ -95,6 +104,7 @@
    }
   },
   {
+   "id": "cdrhdks",
    "q": "What does Rule 12 apply to?",
    "a": "Taxiing on the manoeuvring area of an uncontrolled aerodrome.",
    "ref": {
@@ -103,6 +113,7 @@
    }
   },
   {
+   "id": "cy590hg",
    "q": "Do you need a taxi clearance at an AGCS aerodrome?",
    "a": "No, but you need the permission of the person in charge.",
    "ref": {
@@ -110,6 +121,7 @@
    }
   },
   {
+   "id": "ck2s0ki",
    "q": "What do you request at an AFIS aerodrome before taxiing?",
    "a": "Taxi instructions.",
    "ref": {
@@ -117,6 +129,7 @@
    }
   },
   {
+   "id": "cwtctew",
    "q": "Who must you give way to when joining the circuit?",
    "a": "Traffic already established.",
    "ref": {
@@ -124,6 +137,7 @@
    }
   },
   {
+   "id": "cllog7m",
    "q": "What must be transmitted on entering or leaving an ATZ?",
    "a": "Aircraft position and height.",
    "ref": {
@@ -132,6 +146,7 @@
    }
   },
   {
+   "id": "cjiiru3",
    "q": "What are hot spots on aerodrome charts?",
    "a": "Holding points vulnerable to runway incursion, circled in red.",
    "ref": {
@@ -139,6 +154,7 @@
    }
   },
   {
+   "id": "cq6awme",
    "q": "Which clearance allows runway entry at an ATC aerodrome?",
    "a": "Take-off clearance or 'line up and wait'.",
    "ref": {
@@ -146,6 +162,7 @@
    }
   },
   {
+   "id": "cpkc0oz",
    "q": "What must you call after departing the ATZ?",
    "a": "Report leaving the ATZ.",
    "ref": {
@@ -155,6 +172,7 @@
  ],
  "quiz": [
   {
+   "id": "qcqe6c8",
    "q": "Unless told otherwise, circuit turns are:",
    "o": [
     "Right",
@@ -170,6 +188,7 @@
    }
   },
   {
+   "id": "qd6g346",
    "q": "At an AFIS aerodrome, when you report 'ready for departure':",
    "o": [
     "The service reverts to information only and you ensure it is safe",
@@ -184,6 +203,7 @@
    }
   },
   {
+   "id": "qsg6m1q",
    "q": "Rule 11 requires, in an ATZ with an AGCS, that you:",
    "o": [
     "Obtain appropriate information",
@@ -199,6 +219,7 @@
    }
   },
   {
+   "id": "q30hmw4",
    "q": "Joining traffic must:",
    "o": [
     "Give way to traffic already in the circuit",
@@ -213,6 +234,7 @@
    }
   },
   {
+   "id": "qwzf0f4",
    "q": "Before taxiing at an aerodrome with ATIS, you should quote:",
    "o": [
     "The information letter on first contact",

@@ -1,5 +1,6 @@
 {
  "seq": 21,
+ "id": "stalls-spins-and-loss-of-control-ss30",
  "s": 7,
  "topic": "Stalls, spins and loss of control (SS30)",
  "order": 20,
@@ -20,7 +21,8 @@
     "It can happen at any attitude or airspeed, including with high control forces",
     "A spin can follow if there is significant yaw during a stall. Recovery needs far more height than a stall",
     "Warning of an approaching stall may be reduced in turns or at higher g"
-   ]
+   ],
+   "sftca4h"
   ],
   [
    "Load factor and stall speed",
@@ -28,7 +30,8 @@
     "Stall speed rises with the <b>square root</b> of load factor",
     "60° bank in a level turn = <code>2 g</code>, so stall speed rises by <code>sqrt 2</code> (about 1.4)",
     "Example: <code>50 kt</code> becomes about <code>70 kt</code>"
-   ]
+   ],
+   "sfjcofi"
   ],
   [
    "Common causes",
@@ -37,14 +40,16 @@
     "<b>Engine failure on take-off</b>: speed decays quickly, so lower the nose at once. Turning back or stretching the glide often causes a stall",
     "<b>Go-around</b>: abrupt pitch and power changes, so watch airspeed even at full power",
     "<b>VFR into IMC</b>: spatial disorientation leads to loss of control"
-   ]
+   ],
+   "sf9d2qj"
   ],
   [
    "Symptoms",
    [
     "<b>Approaching stall</b>: rising nose attitude, falling airspeed, buffet, possible warning",
     "<b>Developed stall</b>: low airspeed, nose drop, strong buffet, roll or yaw, sloppy controls, high rate of descent even with a high nose attitude"
-   ]
+   ],
+   "sezdh1k"
   ],
   [
    "Recovery",
@@ -55,7 +60,8 @@
     "4. Accelerate and retract flap and gear as needed",
     "5. Balance with rudder",
     "Always follow the AFM stall and spin technique. Height loss is small if you act at the first stall warning"
-   ]
+   ],
+   "sgxaowd"
   ],
   [
    "Staying out of trouble",
@@ -64,7 +70,8 @@
     "Check attitude and airspeed regularly and re-check after any distraction",
     "Practise at safe altitudes and ask an instructor if unsure",
     "Read the AFM or POH for your aircraft"
-   ]
+   ],
+   "sgnb37e"
   ]
  ],
  "sum": {
@@ -77,6 +84,7 @@
  },
  "cards": [
   {
+   "id": "cnwvgh2",
    "q": "What controls whether a wing stalls?",
    "a": "Angle of attack.",
    "ref": {
@@ -84,6 +92,7 @@
    }
   },
   {
+   "id": "crvdhzh",
    "q": "Can a stall happen at high airspeed?",
    "a": "Yes, at any airspeed or attitude if the critical AoA is exceeded.",
    "ref": {
@@ -91,6 +100,7 @@
    }
   },
   {
+   "id": "ckfgphl",
    "q": "Stall speed in a 60° banked level turn?",
    "a": "Rises by about 1.4 times (2 g).",
    "ref": {
@@ -98,6 +108,7 @@
    }
   },
   {
+   "id": "csdcapj",
    "q": "Load factor in a 60° banked level turn?",
    "a": "2 g.",
    "ref": {
@@ -105,6 +116,7 @@
    }
   },
   {
+   "id": "c251vu4",
    "q": "First action in stall recovery?",
    "a": "Move the control column forward to reduce AoA.",
    "ref": {
@@ -112,6 +124,7 @@
    }
   },
   {
+   "id": "cn460lk",
    "q": "Why not use aileron first in a stall?",
    "a": "Aileron on a stalled wing can aggravate roll. Reduce AoA first.",
    "ref": {
@@ -119,6 +132,7 @@
    }
   },
   {
+   "id": "cixsv2k",
    "q": "What follows significant yaw in a stall?",
    "a": "A possible spin.",
    "ref": {
@@ -126,6 +140,7 @@
    }
   },
   {
+   "id": "csrf6po",
    "q": "Why is turning back after engine failure on take-off dangerous?",
    "a": "Speed decays and AoA rises, so a stall or spin is likely.",
    "ref": {
@@ -133,6 +148,7 @@
    }
   },
   {
+   "id": "c9kn1at",
    "q": "Does full power on a go-around guarantee safety?",
    "a": "No. Airspeed can still fall so lower the nose to accelerate.",
    "ref": {
@@ -140,6 +156,7 @@
    }
   },
   {
+   "id": "clf2a0u",
    "q": "Stall speed changes with what mathematical relationship?",
    "a": "The square root of load factor.",
    "ref": {
@@ -149,6 +166,7 @@
  ],
  "quiz": [
   {
+   "id": "qavwda4",
    "q": "A level turn at 60° bank has a stall speed of 50 kt in straight flight. The turning stall speed is about:",
    "o": [
     "50 kt",
@@ -163,6 +181,7 @@
    }
   },
   {
+   "id": "qrmr2k1",
    "q": "The first action to recover from a stall is to:",
    "o": [
     "Move the control column forward to reduce AoA",
@@ -177,6 +196,7 @@
    }
   },
   {
+   "id": "q8srpb0",
    "q": "A stall can occur:",
    "o": [
     "At any attitude or airspeed",
@@ -191,6 +211,7 @@
    }
   },
   {
+   "id": "q9bkqqw",
    "q": "After engine failure on take-off the leaflet advises you to:",
    "o": [
     "Lower the nose promptly",
@@ -205,6 +226,7 @@
    }
   },
   {
+   "id": "qevkder",
    "q": "Which is a developed stall symptom?",
    "o": [
     "Strong buffet with a high descent rate despite a high nose attitude",
@@ -219,6 +241,7 @@
    }
   },
   {
+   "id": "q2aprc2",
    "q": "Why is a spin more serious than a stall?",
    "o": [
     "It needs far more height to recover",

@@ -6,13 +6,11 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - The `ppl-ship` skill updates this file at the end of a session; the SessionStart hook prints "Now".
 
 ## Now
-1. **Fix the stale quiz format in `CLAUDE.md` and `GUIDELINES.md`.** (Audit, 1 Dec) Done in PR 1; remove once merged.
-2. **`.claude/settings.json`.** (Audit) Done in PR 1: SessionStart brief, allowlist, no direct pushes to `main`. Remove once merged.
-3. **Stable IDs for cards and questions, with a migration that keeps all existing progress.** (Audit; Harry: show the ID scheme and migration plan before building, plus a test proving progress survives.) PR 2.
-4. **GitHub Action:** build + `t_content` + `t_codemap` (+ `t_smoke` if feasible) on push and PR. (Audit) PR 2.
-5. **Global error handler** (`window.onerror` / `unhandledrejection`): toast + a short log in localStorage, so tablet errors are visible. (Audit) PR 2.
-6. **`tests/run.py`:** run the test groups from `TESTING.md` (`--quick`, `--content`, `--all`). (Audit) PR 2.
-7. **Bring `radio.js` under the content lint** (refs, errata, duplicates). (Audit) PR 2.
+1. **Stable ids (PR 2a, on a branch):** built and tested. **Before merging:** run `tests/check_backup.py` on Harry's tablet and phone backups (in the scratchpad, never committed) and report. After merging: open the app once on every device.
+2. **GitHub Action:** build + `t_content` + `t_codemap` (+ `t_smoke` if feasible) on push and PR. (Audit) PR 2b.
+3. **Global error handler** (`window.onerror` / `unhandledrejection`): toast + a short log in localStorage, so tablet errors are visible. (Audit) PR 2b.
+4. **`tests/run.py`:** run the test groups from `TESTING.md` (`--quick`, `--content`, `--all`). (Audit) PR 2b.
+5. **Bring `radio.js` under the content lint** (refs, errata, duplicates). (Audit) PR 2b.
 
 ## Next
 - **Search** across notes, cards and questions. (Audit)

@@ -1,5 +1,6 @@
 {
  "seq": 27,
+ "id": "altimeter-settings-skyway-code",
  "s": 5,
  "topic": "Altimeter settings (Skyway Code)",
  "order": 35,
@@ -21,7 +22,8 @@
     "<b>Regional pressure setting (RPS)</b>: the lowest forecast pressure in an altimeter setting region. The UK has <code>21</code> regions with geographic names such as Portland or Cotswold. It normally gives a lower reading than actual altitude",
     "<b>Standard 1013 hPa</b>: used above the transition altitude, giving flight levels and pressure altitude",
     "<code>1 hPa</code> is about <code>30 ft</code> (27 ft more precisely)"
-   ]
+   ],
+   "sda25w5"
   ],
   [
    "Transition altitude and level",
@@ -31,7 +33,8 @@
     "It is not mandatory for VFR flights in the UK to change to FLs, but it is for IFR",
     "The lowest VFR flight level is normally FL35. The transition level is always at least <code>1,000 ft</code> above the TA",
     "Example: QNH 1000 and 3,000 ft altitude: set 1013 and the altimeter reads about <code>3,390 ft</code> (13 hPa x 30 ft; 3,351 ft using 27 ft)"
-   ]
+   ],
+   "sd02k76"
   ],
   [
    "Recommended procedure",
@@ -40,7 +43,8 @@
     "When transiting below or near CAS defined by altitude, use the QNH applicable to the airspace",
     "When near CAS defined by flight level, use 1013 hPa",
     "Larger aerodromes use QNH for take-off and landing"
-   ]
+   ],
+   "scq2yi7"
   ]
  ],
  "sum": {
@@ -50,6 +54,7 @@
  },
  "cards": [
   {
+   "id": "cxu1u2f",
    "q": "What does QNH indicate?",
    "a": "Altitude above mean sea level.",
    "ref": {
@@ -57,6 +62,7 @@
    }
   },
   {
+   "id": "cj25mdk",
    "q": "What does QFE indicate?",
    "a": "Height above aerodrome level.",
    "ref": {
@@ -64,6 +70,7 @@
    }
   },
   {
+   "id": "cdihlvx",
    "q": "What is the standard pressure setting?",
    "a": "1013 hPa.",
    "ref": {
@@ -71,6 +78,7 @@
    }
   },
   {
+   "id": "cszpa1z",
    "q": "How many feet per hPa?",
    "a": "About 30 ft (27 ft more precisely).",
    "ref": {
@@ -78,6 +86,7 @@
    }
   },
   {
+   "id": "c85oys4",
    "q": "What is the RPS?",
    "a": "The lowest forecast pressure in an altimeter setting region.",
    "ref": {
@@ -85,6 +94,7 @@
    }
   },
   {
+   "id": "ck0wca1",
    "q": "How many altimeter setting regions does the UK have?",
    "a": "21.",
    "ref": {
@@ -92,6 +102,7 @@
    }
   },
   {
+   "id": "cw46z15",
    "q": "Why is the RPS a risk near CAS?",
    "a": "It normally under-reads, risking a vertical infringement.",
    "ref": {
@@ -99,6 +110,7 @@
    }
   },
   {
+   "id": "cdxymt3",
    "q": "UK transition altitude outside CAS?",
    "a": "Normally 3,000 ft.",
    "ref": {
@@ -106,6 +118,7 @@
    }
   },
   {
+   "id": "ck4rd23",
    "q": "Transition altitude in or below CAS?",
    "a": "Normally 5,000 or 6,000 ft.",
    "ref": {
@@ -113,6 +126,7 @@
    }
   },
   {
+   "id": "ceyu3a1",
    "q": "Minimum gap between transition altitude and transition level?",
    "a": "At least 1,000 ft.",
    "ref": {
@@ -120,6 +134,7 @@
    }
   },
   {
+   "id": "carewel",
    "q": "What is the lowest VFR flight level?",
    "a": "Normally FL35.",
    "ref": {
@@ -127,6 +142,7 @@
    }
   },
   {
+   "id": "c2zk4in",
    "q": "Is use of flight levels mandatory for VFR in the UK?",
    "a": "No, it is required for IFR.",
    "ref": {
@@ -136,6 +152,7 @@
  ],
  "quiz": [
   {
+   "id": "q8at8hi",
    "q": "With QNH 1000 and the altimeter on 1013 at 3,000 ft altitude, the reading is about:",
    "o": [
     "2,610 ft",
@@ -150,6 +167,7 @@
    }
   },
   {
+   "id": "q83rbw8",
    "q": "The regional pressure setting is:",
    "o": [
     "The lowest forecast pressure in the region",
@@ -164,6 +182,7 @@
    }
   },
   {
+   "id": "qjsm57l",
    "q": "The transition level must be:",
    "o": [
     "At least 1,000 ft above the TA",
@@ -178,6 +197,7 @@
    }
   },
   {
+   "id": "qtgs894",
    "q": "Near CAS defined as a flight level you should set:",
    "o": [
     "1013 hPa",
@@ -192,6 +212,7 @@
    }
   },
   {
+   "id": "qwsxaln",
    "q": "Which setting reads zero on the ground at an aerodrome?",
    "o": [
     "QNH",

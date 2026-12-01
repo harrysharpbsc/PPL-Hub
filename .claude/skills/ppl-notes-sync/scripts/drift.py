@@ -74,7 +74,7 @@ for t in ts:
         raw = open(p, 'rb').read()
         if old and f['modified'] > old or not old:
             secs = conv(p)
-            app = {h: b for h, b in t['sections']}
+            app = {sec[0]: sec[1] for sec in t['sections']}  # sections are [heading, bullets, sid]
             note = {h: b for h, b in secs}
             d = {'added_sections': [h for h in note if h not in app], 'removed_sections': [h for h in app if h not in note], 'changed': {}}
             for h in note:
@@ -90,10 +90,7 @@ for t in ts:
     if record:
         t['note'] = {'file': f['title'], 'modified': f['modified']}
         if raw is not None: t['note']['sha'] = hashlib.sha256(raw).hexdigest()[:16]
-        tt = {k: v for k, v in t.items() if not k.startswith('_')}
-        order = ['seq', 's', 'topic', 'num', 'order', 'conf', 'status', 'summary', 'src', 'note', 'sections', 'sum', 'cards', 'quiz']
-        tt = {k: tt[k] for k in order if k in tt}
-        open(os.path.join(content.ROOT, t['_file']), 'w', encoding='utf-8').write(json.dumps(tt, ensure_ascii=False, indent=1) + '\n')
+        content.write_topic(t)   # keeps ids and the key order
 for (s, n), fs in sorted(by_key.items()):
     R['no_topic'].append('%s (%s): no app topic yet; run the ppl-scans import' % (fs[0]['title'], SUBJ[s]))
 

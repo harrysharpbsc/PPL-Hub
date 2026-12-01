@@ -1,5 +1,6 @@
 {
  "seq": 38,
+ "id": "crosswind-component-skyway-code",
  "s": 2,
  "topic": "Crosswind component (Skyway Code)",
  "order": 40,
@@ -21,7 +22,8 @@
     "Chart example: <code>20 kt</code> at <code>60°</code> gives a crosswind of about <code>17 kt</code> and a headwind of <code>10 kt</code>",
     "Rules of thumb: 30° gives about half the speed as crosswind, 45° about 70%, 60° about 85%, 90° all of it",
     "If the wind comes from behind the runway direction (more than 90°) the headwind becomes a tailwind component"
-   ]
+   ],
+   "skerp5m"
   ],
   [
    "Using it",
@@ -29,7 +31,8 @@
     "If significant crosswind is expected be confident in the technique, or practise with an instructor",
     "Winds above about 35 kt aloft often mean bumpy conditions and strong headwinds raise fuel needs",
     "Tailwind of 10% of lift-off speed increases take-off and landing distances by about x1.2"
-   ]
+   ],
+   "skoraul"
   ]
  ],
  "sum": {
@@ -38,6 +41,7 @@
  },
  "cards": [
   {
+   "id": "cnju5gy",
    "q": "Crosswind component formula?",
    "a": "Wind speed x sin of the angle to the runway.",
    "ref": {
@@ -45,6 +49,7 @@
    }
   },
   {
+   "id": "cev3dtw",
    "q": "Headwind component formula?",
    "a": "Wind speed x cos of the angle to the runway.",
    "ref": {
@@ -52,6 +57,7 @@
    }
   },
   {
+   "id": "cjczovj",
    "q": "Crosswind from 20 kt at 60°?",
    "a": "About 17 kt.",
    "ref": {
@@ -59,6 +65,7 @@
    }
   },
   {
+   "id": "cqqiuoh",
    "q": "Headwind from 20 kt at 60°?",
    "a": "About 10 kt.",
    "ref": {
@@ -66,6 +73,7 @@
    }
   },
   {
+   "id": "cq4gxsu",
    "q": "Crosswind from 20 kt at 90°?",
    "a": "20 kt, the full speed.",
    "ref": {
@@ -73,6 +81,7 @@
    }
   },
   {
+   "id": "c5n2pa5",
    "q": "Crosswind from 30 kt at 30°?",
    "a": "About 15 kt.",
    "ref": {
@@ -80,6 +89,7 @@
    }
   },
   {
+   "id": "cmf7eok",
    "q": "Rule of thumb at 30°?",
    "a": "Crosswind is about half the wind speed.",
    "ref": {
@@ -87,6 +97,7 @@
    }
   },
   {
+   "id": "cyioyi8",
    "q": "Rule of thumb at 45°?",
    "a": "Crosswind is about 70% of the wind speed.",
    "ref": {
@@ -94,6 +105,7 @@
    }
   },
   {
+   "id": "ct7dei3",
    "q": "Rule of thumb at 60°?",
    "a": "Crosswind is about 85% of the wind speed.",
    "ref": {
@@ -101,6 +113,7 @@
    }
   },
   {
+   "id": "ca487tc",
    "q": "Effect of a tailwind of 10% of lift-off speed?",
    "a": "About x1.2 on distance.",
    "ref": {
@@ -110,6 +123,7 @@
  ],
  "quiz": [
   {
+   "id": "qs0y6u9",
    "q": "A 30 kt wind is 30° off the runway. The crosswind component is about:",
    "o": [
     "8 kt",
@@ -124,6 +138,7 @@
    }
   },
   {
+   "id": "qea0of0",
    "q": "A 20 kt wind straight across the runway gives a crosswind of:",
    "o": [
     "0 kt",
@@ -138,6 +153,7 @@
    }
   },
   {
+   "id": "qbpx99s",
    "q": "A 20 kt wind 60° off gives a headwind of about:",
    "o": [
     "10 kt",
@@ -152,6 +168,7 @@
    }
   },
   {
+   "id": "qmfpc3b",
    "q": "A 20 kt wind 45° off gives a crosswind of about:",
    "o": [
     "10 kt",
@@ -166,6 +183,7 @@
    }
   },
   {
+   "id": "qy8l8ky",
    "q": "Approximate crosswind for a 24 kt wind at 60°:",
    "o": [
     "12 kt",

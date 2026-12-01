@@ -1,5 +1,6 @@
 {
  "seq": 15,
+ "id": "icao-annex-terminology",
  "s": 0,
  "topic": "ICAO Annex Terminology",
  "num": 16,
@@ -16,7 +17,8 @@
    "ICAO Annex terminology",
    [
     "Terms used in the ICAO Annexes and in the PPL exams, grouped by theme. See also the Part-FCL terms in Pilots Licences."
-   ]
+   ],
+   "sazrm3k"
   ],
   [
    "Aircraft",
@@ -31,7 +33,8 @@
     "<code>Gyroplane</code>: lift from a <b class=\"k\">freely rotating</b> rotor, thrust from a propeller.",
     "<code>Airship</code>: power-driven lighter than air.",
     "<code>Balloon</code>: non-power-driven lighter than air."
-   ]
+   ],
+   "sb9r7sj"
   ],
   [
    "Aerodromes",
@@ -57,7 +60,8 @@
     "<code>Identification beacon</code>: flashes a code to identify the location.",
     "<code>Hazard beacon</code>: marks a danger.",
     "<code>Obstacle</code>: any fixed or mobile object on the movement area, or one that sticks up through a protected surface, above a defined height."
-   ]
+   ],
+   "sbjqthi"
   ],
   [
    "Declared distances",
@@ -69,7 +73,8 @@
     "<code>Clearway</code>: an area beyond the runway, under the aerodrome's control, suitable for the <b class=\"k\">initial climb</b>.",
     "<code>Stopway</code>: a prepared area beyond the runway for <b class=\"k\">stopping</b> after an abandoned take-off.",
     "The CAA agrees declared distances; they are published in <b class=\"k\">AIP AD</b>."
-   ]
+   ],
+   "sbtqf6h"
   ],
   [
    "Heights and levels",
@@ -84,7 +89,8 @@
     "<code>Transition level</code>: the <b class=\"k\">lowest flight level</b> usable above it.",
     "<code>Transition layer</code>: between the two.",
     "<code>Cruising level</code>: held for a large part of the flight."
-   ]
+   ],
+   "sc3q0vg"
   ],
   [
    "Weather and visibility",
@@ -104,7 +110,8 @@
     "<code>Dry snow</code>: blows when loose, falls apart when squeezed.",
     "<code>Wet snow</code>: sticks into a snowball.",
     "<code>Compacted snow</code>: pressed into a solid mass."
-   ]
+   ],
+   "scdpmkf"
   ],
   [
    "ATS and airspace",
@@ -134,7 +141,8 @@
     "<code>Holding fix</code> (the book calls it a \"<b class=\"k\">holding point</b>\"): a location around which an aircraft flies a standard holding pattern. In UK radio a holding point is the place you stop before a runway.",
     "<code>Expected approach time</code>: when ATC expects a holding aircraft to leave the hold for its approach.",
     "<code>Approach sequence</code>: the order of aircraft cleared to approach."
-   ]
+   ],
+   "scnp89e"
   ],
   [
    "Radar",
@@ -146,7 +154,8 @@
     "<code>Radar vectoring</code>: headings given from radar.",
     "<code>Radar monitoring</code>: radar used to tell aircraft about deviations from their route or clearance.",
     "<code>ACAS</code>: airborne collision avoidance from transponder signals, independent of the ground."
-   ]
+   ],
+   "scxotyd"
   ],
   [
    "Flight plans and times",
@@ -160,7 +169,8 @@
     "<code>Pilot-in-command</code>: responsible for the <b class=\"k\">operation and safety</b> of the aircraft during flight time.",
     "<code>Operator</code>: a person or organisation engaged in aircraft operation.",
     "<code>Alternate aerodrome</code>: where you can go if landing at the destination becomes impossible or inadvisable (en-route or destination alternate)."
-   ]
+   ],
+   "sd7ofnc"
   ],
   [
    "Emergencies, accidents and SAR",
@@ -175,7 +185,8 @@
     "<code>Rescue unit</code>: trained and equipped people.",
     "<code>Dangerous goods</code>: articles or substances that pose significant risk to health, safety or property when carried by air.",
     "<code>Fireproof material</code>: withstands heat <b class=\"k\">as well as or better than steel</b>."
-   ]
+   ],
+   "sdho1cb"
   ],
   [
    "States",
@@ -184,7 +195,8 @@
     "<code>State of the Operator</code>: the operator's principal place of business. <b class=\"k\">State of Design</b> and <b class=\"k\">State of Manufacture</b>: responsible for the type design and final assembly.",
     "<code>State of Occurrence</code>: where the accident or incident happens.",
     "<code>Appropriate authority</code>: over the high seas, the <b class=\"k\">State of Registry</b>; over a State's territory, <b class=\"k\">that State</b>."
-   ]
+   ],
+   "serfw6x"
   ],
   [
    "Communications",
@@ -195,7 +207,8 @@
     "<code>Aeronautical station</code>: a ground or sea station in the aeronautical mobile service.",
     "<code>Location indicator</code>: the four-letter code of an aeronautical fixed station (e.g. <b class=\"k\">EGKK</b>).",
     "<code>Air-taxiing</code>: a helicopter moving above an aerodrome surface, normally in ground effect, below <code>20 kt</code> groundspeed."
-   ]
+   ],
+   "sehgahy"
   ]
  ],
  "sum": {
@@ -214,6 +227,7 @@
  },
  "cards": [
   {
+   "id": "cvarl3v",
    "q": "Manoeuvring area?",
    "a": "For taxiing, take-off and landing, excluding aprons.",
    "ref": {
@@ -221,6 +235,7 @@
    }
   },
   {
+   "id": "cox95fb",
    "q": "Movement area?",
    "a": "The manoeuvring area plus aprons.",
    "ref": {
@@ -228,6 +243,7 @@
    }
   },
   {
+   "id": "c8gtpu6",
    "q": "Aerodrome elevation?",
    "a": "The elevation of the highest point of the landing area.",
    "ref": {
@@ -235,6 +251,7 @@
    }
   },
   {
+   "id": "cj4uih0",
    "q": "Aerodrome traffic?",
    "a": "All traffic on the manoeuvring area and all aircraft in the vicinity (in, entering or leaving the circuit).",
    "ref": {
@@ -242,6 +259,7 @@
    }
   },
   {
+   "id": "cdzs0jb",
    "q": "TODA?",
    "a": "TORA plus clearway.",
    "ref": {
@@ -249,6 +267,7 @@
    }
   },
   {
+   "id": "c4fq70o",
    "q": "ASDA?",
    "a": "TORA plus stopway.",
    "ref": {
@@ -256,6 +275,7 @@
    }
   },
   {
+   "id": "cs3m6yj",
    "q": "Altitude?",
    "a": "Vertical distance of a point from mean sea level.",
    "ref": {
@@ -263,6 +283,7 @@
    }
   },
   {
+   "id": "cwgs9ks",
    "q": "Height?",
    "a": "Vertical distance from a specified datum.",
    "ref": {
@@ -270,6 +291,7 @@
    }
   },
   {
+   "id": "cpdh260",
    "q": "Elevation?",
    "a": "Vertical distance of a point on the earth's surface from mean sea level.",
    "ref": {
@@ -277,6 +299,7 @@
    }
   },
   {
+   "id": "caekdi2",
    "q": "Transition level?",
    "a": "The lowest flight level available above the transition altitude.",
    "ref": {
@@ -284,6 +307,7 @@
    }
   },
   {
+   "id": "czzqt97",
    "q": "Cloud ceiling?",
    "a": "Base of the lowest layer below 20,000 ft covering more than half the sky.",
    "ref": {
@@ -291,6 +315,7 @@
    }
   },
   {
+   "id": "cdif66f",
    "q": "Control zone vs control area?",
    "a": "CTR from the surface up; CTA from a specified height above the surface.",
    "ref": {
@@ -298,6 +323,7 @@
    }
   },
   {
+   "id": "cebi1nw",
    "q": "ATC clearance vs instruction?",
    "a": "A clearance authorises you to proceed under conditions; an instruction directs a specific action.",
    "ref": {
@@ -305,6 +331,7 @@
    }
   },
   {
+   "id": "cod0zea",
    "q": "Special VFR flight?",
    "a": "A VFR flight cleared by ATC to operate in a CTR below VMC.",
    "ref": {
@@ -312,6 +339,7 @@
    }
   },
   {
+   "id": "cm90jvo",
    "q": "Flight time?",
    "a": "From first moving for the purpose of taking off until coming to rest after the flight.",
    "ref": {
@@ -319,6 +347,7 @@
    }
   },
   {
+   "id": "clhu4ar",
    "q": "The emergency phases?",
    "a": "Uncertainty, alert, distress.",
    "ref": {
@@ -326,6 +355,7 @@
    }
   },
   {
+   "id": "cgwf2d8",
    "q": "Fireproof material?",
    "a": "Withstands heat as well as or better than steel.",
    "ref": {
@@ -333,6 +363,7 @@
    }
   },
   {
+   "id": "c23p4ei",
    "q": "Air-taxiing?",
    "a": "Helicopter movement above an aerodrome surface, normally in ground effect, below 20 kt groundspeed.",
    "ref": {
@@ -342,6 +373,7 @@
  ],
  "quiz": [
   {
+   "id": "qygfu2d",
    "q": "The movement area of an aerodrome is:",
    "o": [
     "The manoeuvring area plus the aprons",
@@ -356,6 +388,7 @@
    }
   },
   {
+   "id": "q9xy5mo",
    "q": "TODA is:",
    "o": [
     "TORA plus clearway",
@@ -370,6 +403,7 @@
    }
   },
   {
+   "id": "qvi8cql",
    "q": "ASDA is:",
    "o": [
     "TORA plus stopway",
@@ -384,6 +418,7 @@
    }
   },
   {
+   "id": "qeq0ypa",
    "q": "Aerodrome elevation is the elevation of:",
    "o": [
     "The highest point of the landing area",
@@ -398,6 +433,7 @@
    }
   },
   {
+   "id": "q31tfb8",
    "q": "The vertical distance of an aircraft from mean sea level is its:",
    "o": [
     "Altitude",
@@ -412,6 +448,7 @@
    }
   },
   {
+   "id": "q5megya",
    "q": "A cloud ceiling is the height of the base of the lowest cloud layer:",
    "o": [
     "Below 20,000 ft covering more than half the sky",
@@ -426,6 +463,7 @@
    }
   },
   {
+   "id": "qmvrwx6",
    "q": "A control zone is controlled airspace extending:",
    "o": [
     "Upwards from the surface to a specified upper limit",
@@ -440,6 +478,7 @@
    }
   },
   {
+   "id": "q1vy1m7",
    "q": "Under ICAO and Part-FCL, flight time starts when the aircraft:",
    "o": [
     "First moves for the purpose of taking off",
@@ -454,6 +493,7 @@
    }
   },
   {
+   "id": "qsrln06",
    "q": "The transition level is:",
    "o": [
     "The lowest flight level available for use above the transition altitude",
@@ -468,6 +508,7 @@
    }
   },
   {
+   "id": "q29gu94",
    "q": "An area at the end of the runway prepared for stopping after an abandoned take-off is a:",
    "o": [
     "Stopway",

@@ -1,5 +1,6 @@
 {
  "seq": 37,
+ "id": "airspace-infringements-and-fmcs-skyway",
  "s": 5,
  "topic": "Airspace infringements and FMCs (Skyway Code)",
  "order": 40,
@@ -19,7 +20,8 @@
     "Unauthorised entry into notified airspace: controlled airspace, prohibited or restricted airspace, active danger areas, <b>ATZ</b>, <b>RMZ</b> (radio mandatory zone) and <b>TMZ</b> (transponder mandatory zone)",
     "Can be a serious safety incident and could lead to a mid-air collision",
     "In most infringements pilots were not using a moving map, or not using it correctly"
-   ]
+   ],
+   "s7klg46"
   ],
   [
    "Prevention",
@@ -31,7 +33,8 @@
     "Get a UK FIS from an ATSU, or use an FMC",
     "Apply TEM: threats include airspace, NOTAM, weather, distraction and equipment failure. Errors include misidentifying features, not holding altitude and inaccurate headings",
     "Recognise distraction and positively shift attention back to flying"
-   ]
+   ],
+   "s7ul1t5"
   ],
   [
    "Frequency Monitoring Codes (FMC)",
@@ -41,7 +44,8 @@
     "Return to <code>7000</code> (VFR) or <code>2000</code> (IFR) when you stop monitoring",
     "ATC will endeavour to warn you of a likely infringement but this is not guaranteed and depends on capacity",
     "Each FMC has a published frequency and area (AIP ENR 6-80)"
-   ]
+   ],
+   "s70m8q8"
   ],
   [
    "Transponder rules",
@@ -49,7 +53,8 @@
     "If you have a serviceable transponder, SERA requires it selected on with altitude reporting at all times",
     "Exceptions: ATC direction or local procedure, airspace where carriage is not required (turn off only to save power)",
     "Switching it off while infringing increases the likely sanction"
-   ]
+   ],
+   "s7aluf7"
   ]
  ],
  "sum": {
@@ -60,6 +65,7 @@
  },
  "cards": [
   {
+   "id": "c9ribwz",
    "q": "Which airspace types count for infringement?",
    "a": "CAS, prohibited and restricted airspace, active danger areas, ATZ, RMZ and TMZ.",
    "ref": {
@@ -67,6 +73,7 @@
    }
   },
   {
+   "id": "cq0oucs",
    "q": "What does RMZ stand for?",
    "a": "Radio mandatory zone.",
    "ref": {
@@ -74,6 +81,7 @@
    }
   },
   {
+   "id": "cjkly7i",
    "q": "What does TMZ stand for?",
    "a": "Transponder mandatory zone.",
    "ref": {
@@ -81,6 +89,7 @@
    }
   },
   {
+   "id": "c2lbzk6",
    "q": "Common factor in most infringements?",
    "a": "Not using a moving map or using it incorrectly.",
    "ref": {
@@ -88,6 +97,7 @@
    }
   },
   {
+   "id": "cvsip2z",
    "q": "Recommended vertical margin from CAS?",
    "a": "200 ft.",
    "ref": {
@@ -95,6 +105,7 @@
    }
   },
   {
+   "id": "cih5l3s",
    "q": "Recommended horizontal margin from notified airspace?",
    "a": "2 NM.",
    "ref": {
@@ -102,6 +113,7 @@
    }
   },
   {
+   "id": "cj7dbut",
    "q": "What does FMC stand for?",
    "a": "Frequency Monitoring Code.",
    "ref": {
@@ -109,6 +121,7 @@
    }
   },
   {
+   "id": "cit7y9u",
    "q": "What is an FMC used for?",
    "a": "Showing you monitor a frequency without a service.",
    "ref": {
@@ -116,6 +129,7 @@
    }
   },
   {
+   "id": "cqjp2hu",
    "q": "Mode to select an FMC with?",
    "a": "ALT (Mode C).",
    "ref": {
@@ -123,6 +137,7 @@
    }
   },
   {
+   "id": "cljzqeo",
    "q": "What to set after finishing with an FMC?",
    "a": "7000 (VFR) or 2000 (IFR).",
    "ref": {
@@ -130,6 +145,7 @@
    }
   },
   {
+   "id": "cqe7r62",
    "q": "Does an FMC guarantee a warning?",
    "a": "No, it depends on ATC capacity.",
    "ref": {
@@ -137,6 +153,7 @@
    }
   },
   {
+   "id": "cce5ng1",
    "q": "Is it recommended to use IFR waypoints for VFR?",
    "a": "No.",
    "ref": {
@@ -146,6 +163,7 @@
  ],
  "quiz": [
   {
+   "id": "qbglt0o",
    "q": "A Frequency Monitoring Code is used to:",
    "o": [
     "Show you are listening on a frequency without a service",
@@ -160,6 +178,7 @@
    }
   },
   {
+   "id": "qqjd2xa",
    "q": "The recommended margin from the base of CAS is:",
    "o": [
     "50 ft",
@@ -174,6 +193,7 @@
    }
   },
   {
+   "id": "qzzmcxo",
    "q": "When leaving the monitored frequency you should:",
    "o": [
     "Stay on the FMC",
@@ -188,6 +208,7 @@
    }
   },
   {
+   "id": "qhu5ky8",
    "q": "Which is NOT counted as an infringement?",
    "o": [
     "Entering an ATZ without permission",
@@ -202,6 +223,7 @@
    }
   },
   {
+   "id": "qyw4c7x",
    "q": "Most infringements occur when the pilot:",
    "o": [
     "Did not use or misused a moving map",
