@@ -14,7 +14,7 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
   - PR 1 (merged 1 Dec): audit, Claude context, docs, skills, SessionStart brief, PR-only shipping
 - **On a branch, waiting for review:** `claude/magical-cray-h55fj3` = PR 2a, stable ids + progress migration (draft PR).
-  **Blocker before merge:** run `tests/check_backup.py` on Harry's tablet and phone backups (scratchpad only) and report.
+  Real-data check done (tablet backup taken after a sync, so it holds the phone's progress too): clean. Ready for Harry to merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Next likely work:** PR 2b (CI, error handler, `tests/run.py`, `radio.js` lint).
 
@@ -29,8 +29,9 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - Tests: `t_ids.py`, `t_idsync.py` (old version from `origin/main` vs this one), `t_sec3.py`; helpers `_variant.py`, `check_backup.py`.
   - Docs: CLAUDE decision 1, GUIDELINES, CONTENT_SCHEMA (stable ids section), ARCHITECTURE, CODEMAP, TESTING, DECISIONS, skills.
 - **Tests:** `t_ids` ALL PASS (1,505 old keys hash the same in Python and JS; every old key migrates; stats identical for all 39 topics; renamed topic; old backup), `t_idsync` ALL PASS, `t_sec3` ALL PASS (156 views × 3 shapes), `t_content`, `t_codemap`, `t_assemble`, `t_drift`, `t_md2sec`, `t_sync`, `t_backup`, `t_prog`, `t_ref`, `t_mock`, `t_caa`, `t_stb`, `t_secdg`, `t_kb`, `t_wx`, `t_scan`, `t_dark`: pass. `t_smoke`/`t_min`/`t_labs1`: only the blocked CDN errors. `t_sp`: the old 6 px Tapping/Speaking note.
-- **Left:** real-data check on Harry's backups (needed before merge); PR 2b.
-- **Questions:** Harry: upload the tablet and phone backup files (they weren't in Drive), then reopen the app on both devices after merge.
+- **Real-data check:** Harry's tablet backup (synced first, so it includes the phone): cards 101→101, mistakes 4→4, quiz records 24→24, steps 8→8; per-topic stats identical for all 5 studied topics; same-day repeats kept. 14 orphaned cards (Aviation Law "Article N?" cards etc.), orphaned since the 28 Nov rewording (`2841dde`), not by this change; kept untouched. File read from the upload only, never stored or committed.
+- **Left:** PR 2b. Optional: recover the 14 orphaned cards' progress with a confirmed old→new wording table.
+- **Questions:** Harry: reopen the app on tablet and phone after merge; recover the 14 orphaned cards?
 
 ### 2026-12-01 · `claude/magical-cray-h55fj3` → PR 1
 - **Done:**
