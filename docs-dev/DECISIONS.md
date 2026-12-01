@@ -40,6 +40,10 @@ Dates come from the commit log. A decision without a date was made before the hi
 - **Harry.** Quiz questions are written in the style of his textbooks' practice questions, but never copied word for word, because the repo is public.
 
 ## Design
+- **2026-12-01 · Harry.** The bottom tab bar (tablet and phone) is a floating liquid-glass pill:
+  - frosted, with a lens edge that bends what scrolls under its rim (Chrome only, `glassBar()`); other browsers get plain frost, and "reduce transparency" makes it solid
+  - the current tab sits in a soft highlighted pill instead of the blue marker line
+  - nothing else gets glass for now: page background, side rail, toasts and the kneeboard button stay as they were (Harry tried them on a trial page and chose only the bar)
 - **2026-11-26 · Harry.** The app design is "Plotted route":
   - chart-paper greys, logo navy, airspace-blue accent
   - route magenta only for Today's route and the 75% pass mark

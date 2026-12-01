@@ -7,7 +7,7 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-11-30)
+## Current state (updated 2026-12-01)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams
   - "From your note" source lines after answers
@@ -15,11 +15,21 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - the "Plotted route" design
   - Drive sync
   - Piper/Kokoro voices and Moonshine speech recognition
+  - floating liquid-glass tab bar (1 Dec)
 - **On a branch, waiting for review:** nothing.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` is blocked from the environment).
-- **Next likely work:** new scans for the other subjects (`ppl-scans`). See `BACKLOG.md`.
+- **Next likely work:** the leg-based redesign (written design next, see `BACKLOG.md`), or new scans for the other subjects (`ppl-scans`).
 
 ## Entries
+
+### 2026-12-01 · `claude/nifty-bohr-jdwbqg` → `main`
+- **Done:**
+  - Redesign brainstorm with Harry: leg-based learning (read, questions, cards; unlock on learning) and a liquid-glass look. Mock-ups and a clickable prototype published as claude.ai artifacts (not in the repo). Harry chose "Daylight chart" by day, "dusk cockpit" at night.
+  - Trial pages of the live app with glass added; Harry chose only the bottom tab bar.
+  - Shipped the floating glass tab bar in `src/hub.html` (CSS plus `glassBar()`).
+- **Tests:** `t_smoke`, `t_codemap`, `t_scan`, `t_scan2`, `t_sp`, `t_mock`, `t_dark` run. Only errors: the blocked jsdelivr voice-model downloads (sandbox). `t_sp`'s "Tapping/Speaking 6 px" note was already there before this change.
+- **Left:** written design and plan for the leg-based redesign (see `BACKLOG.md`).
+- **Questions:** none.
 
 ### 2026-11-30 (later) · `main`
 - **Done:**

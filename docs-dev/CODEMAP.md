@@ -69,6 +69,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
 - **Sync:** the `sy*` functions (`syMerge`, `syncNow`, `syAuth`, `syFetch`, `syWrite`) and `SYNC_CID`.
 - **Backup:** `backupSave`, `backupLoad`.
 - **Theme:** `curTheme`, `setTheme`.
+- **Glass tab bar:** `glassBar()` adds the lens-edge SVG filter to `#tabbar` (Chromium only), redrawn on resize.
 
 ## Storage keys
 | Key | Kind | What |
