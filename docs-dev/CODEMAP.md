@@ -126,7 +126,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
 - **`.github/workflows/check.yml`:** CI on every PR and push to `main` (build, `docs/index.html` up to date, `run.py ci`).
 - **`mockups/route/`:** the "Plotted route" design mock-up (`DESIGN.md`, `src.html`, `build.py`, fonts, shots).
 - **`.claude/`:**
-  - `settings.json`: SessionStart hook, command allowlist, deny rules for direct pushes to `main`
+  - `settings.json`: SessionStart hook, command allowlist, deny rules for direct pushes to `main`, the `ui-ux-pro-max` plugin (marketplace `nextlevelbuilder/ui-ux-pro-max-skill`)
   - `hooks/session_start.py`: the session brief (branch, unmerged `claude/*` branches, last 3 log entries, BACKLOG "Now", coverage, skills); stdlib, < 3 s, always exits 0
   - `agents/aviation-reviewer.md`: read-only fact-check agent (CONFIRMED / UNSURE / WRONG per item)
   - `skills/ppl-scans`: scripts `md2sec.py`, `assemble.py`, `review.py`, `figs.js`

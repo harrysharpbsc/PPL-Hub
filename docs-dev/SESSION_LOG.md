@@ -38,6 +38,12 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Left:** branch protection (Harry, in GitHub settings); radio facts review; converting print-only tests.
 - **Questions:** PR #3 (ui-ux-pro-max plugin) is open from another session: Harry to review it. Whichever of #3 and PR 2b merges second needs `main` merged in.
 
+### 2026-12-02 · `claude/elegant-mayer-ryi9qv` → PR (see below)
+- **Done:** at Harry's request, added the `ui-ux-pro-max` plugin (UI/UX design guidance) and its marketplace (`nextlevelbuilder/ui-ux-pro-max-skill`) to `.claude/settings.json` (`extraKnownMarketplaces`, `enabledPlugins`), so future sessions load it. No app code changed.
+- **Tests:** `t_content` PASS, `t_codemap` PASS, settings JSON valid. Build and `t_smoke` not run (no source change). Plugin installed by hand in this session; that it loads from project settings in a fresh session is not yet seen.
+- **Left:** check the plugin's skills appear in the next session's skill list. PR 2a / 2b as before.
+- **Questions:** none.
+
 ### 2026-12-01 (late) · `claude/magical-cray-h55fj3` (restarted from `main` after PR 1 merged) → PR 2a (draft)
 - **Done:**
   - Stable ids: every topic (`id`), section (`[heading, bullets, sid]`), card and MCQ (`id`) has a frozen id; progress keys are now `topicId/itemId`. No text changed in any topic file.
