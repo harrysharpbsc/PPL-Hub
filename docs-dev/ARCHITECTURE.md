@@ -80,7 +80,14 @@ and never stored in the repo.
 use `window.__T`. Content lint and code map checks need no browser. No CI yet (BACKLOG "Now"). Which test
 for which change: `TESTING.md`.
 
+## Errors on the device
+A global handler (`errLog`, top of the IIFE) catches uncaught errors and rejected promises, ignores blocked
+model downloads and cross-origin noise, keeps the last 20 in localStorage `ppl-errlog` (device only, never
+synced), toasts at most once a minute, and shows them under Progress → Error log (5 newest; Copy / Clear).
+
+## CI
+`.github/workflows/check.yml`: build, `docs/index.html` up to date, `tests/run.py ci`. See `TESTING.md`.
+
 ## Known weak points (from `AUDIT.md`)
-- No global error handler: a JS error on the tablet is silent.
-- Radio and lab content is outside the lint.
-- No CI: nothing checks a push except the build's content gate.
+- About 50 tests only print, so they can't fail (BACKLOG "Next").
+- Lab content is outside the lint (radio is linted since Dec 2026).

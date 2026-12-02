@@ -325,6 +325,84 @@ def to_js(ts):
     return '\n'.join(out)
 
 
+# ---------- radio.js (RB): lint only, no refs (Harry, 2 Dec 2026) ----------
+RADIO = os.environ.get('PPL_RADIO') or os.path.join(HERE, 'radio.js')
+WHY_MIN = 40   # a why shorter than this rarely says why the tempting option is wrong
+
+
+def load_radio(path=None):
+    """RB from radio.js, evaluated with node (already needed by the build)."""
+    import subprocess
+    js = "var fs=require('fs');eval(fs.readFileSync(process.argv[1],'utf8')+';process.stdout.write(JSON.stringify(RB))')"
+    out = subprocess.run(['node', '-e', js, path or RADIO], capture_output=True, text=True, check=True).stdout
+    return json.loads(out)
+
+
+def lint_radio(RB):
+    """(errors, warnings) for the radio drill bank. Length is only checked on the RT facts MCQs: a complete
+    read-back or call is longer than the incomplete ones by design."""
+    E, W = [], []
+    errata = [(re.compile(e['re'], re.I), e.get('unless') and re.compile(e['unless'], re.I), e['msg']) for e in _errata()]
+    allabove = re.compile(r'\b(all|none|both) of the (above|these)\b', re.I)
+
+    def err_hit(where, right, ctx):
+        for rx, un, msg in errata:
+            if rx.search(_strip(right)) and not (un and un.search(_strip(right + ' ' + ctx))): E.append(('radio-errata', where, msg))
+
+    def dups(code, items, what):
+        seen = set()
+        for x in items:
+            if x in seen: E.append((code, 'radio | ' + x[:70], 'same %s twice' % what))
+            seen.add(x)
+
+    facts = RB.get('facts', [])
+    dups('radio-dup', [f[0] for f in facts if f], 'RT facts question')
+    for f in facts:
+        where = 'radio facts | ' + str(f[0] if f else '')[:70]
+        if not (isinstance(f, list) and len(f) == 4 and isinstance(f[1], list) and len(f[1]) == 4 and len(set(f[1])) == 4
+                and isinstance(f[2], int) and 0 <= f[2] < 4 and isinstance(f[3], str) and f[3].strip()):
+            E.append(('radio-shape', where, 'needs [question, 4 distinct options, answer index, why]')); continue
+        if any(allabove.search(o) for o in f[1]): E.append(('radio-all-above', where, 'options are shuffled, so "all/none of the above" breaks'))
+        if longest_tell({'o': f[1], 'a': f[2]}): W.append(('radio-longest', where, 'right option is clearly the longest (guessable)'))
+        if len(_strip(f[3])) < WHY_MIN: W.append(('radio-why-short', where, 'why is %d chars: say why the tempting option is wrong' % len(_strip(f[3]))))
+        err_hit(where, f[1][f[2]], f[3])
+    dups('radio-dup', [p[0] for p in RB.get('prow', []) if p], 'standard word')
+    for p in RB.get('prow', []):
+        if not (isinstance(p, list) and len(p) == 2 and all(isinstance(x, str) and x.strip() for x in p)):
+            E.append(('radio-shape', 'radio prow | ' + str(p)[:60], 'needs [word, meaning]'))
+    rbk = RB.get('rbk', [])
+    dups('radio-dup', [r.get('atc', '') for r in rbk], 'read-back ATC line')
+    for r in rbk:
+        where = 'radio rbk | ' + str(r.get('atc', ''))[:70]
+        bad = r.get('bad') or []
+        if not (r.get('atc') and r.get('ok') and len(bad) >= 2 and r.get('why')):
+            E.append(('radio-shape', where, 'needs atc, ok, 2+ bad and why')); continue
+        if r['ok'] in bad or len(set(bad)) != len(bad): E.append(('radio-rbk', where, 'correct read-back repeated among the wrong ones'))
+        if any(allabove.search(x) for x in bad + [r['ok']]): E.append(('radio-all-above', where, '"all/none of the above" in a read-back option'))
+        err_hit(where, r['ok'], r['why'])
+    for k in ('calls', 'emerg'):
+        for c in RB.get(k, []):
+            where = 'radio %s | %s' % (k, str(c.get('ctx', ''))[:60])
+            if not (c.get('ctx') and c.get('ans') and isinstance(c.get('dis'), list) and c.get('why')):
+                E.append(('radio-shape', where, 'needs ctx, ans pieces, dis pieces and why')); continue
+            both = set(c['ans']) & set(c['dis'])
+            if both: E.append(('radio-call', where, 'piece in both ans and dis: %s' % sorted(both)))
+            if len(set(c['ans'])) != len(c['ans']): E.append(('radio-call', where, 'same piece twice in ans'))
+            err_hit(where, ' '.join(c['ans']), c['why'])
+    ids = [s.get('id') for s in RB.get('scen', [])]
+    dups('radio-dup', [str(i) for i in ids], 'scenario id')
+    for s in RB.get('scen', []):
+        for i, st in enumerate(s.get('steps', [])):
+            where = 'radio scen %s step %d | %s' % (s.get('id'), i + 1, str(st.get('q', ''))[:50])
+            o, a = st.get('opts') or [], st.get('a')
+            if not (st.get('q') and len(o) >= 2 and isinstance(a, int) and 0 <= a < len(o) and st.get('why')):
+                E.append(('radio-shape', where, 'needs q, 2+ options, a valid answer index and why')); continue
+            if len(set(o)) != len(o): E.append(('radio-scen', where, 'same option twice'))
+            if any(allabove.search(x) for x in o): E.append(('radio-all-above', where, '"all/none of the above" in a scenario option'))
+            err_hit(where, o[a], st['why'])
+    return E, W
+
+
 def baseline():
     f = os.path.join(ROOT, 'lint_baseline.json')
     return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
@@ -339,6 +417,7 @@ def gate(ts=None, verbose=False):
         for p in P: print('SCHEMA', *p, file=sys.stderr)
         sys.exit('content: %d schema problem(s)' % len(P))
     E, W = lint(ts)
+    rE, rW = lint_radio(load_radio()); E += rE; W += rW
     base = baseline()
     new = [e for e in E if e[1] not in set(base.get(e[0], []))]
     if verbose or new:

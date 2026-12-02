@@ -82,3 +82,4 @@ for mode in ('plus', 'cut'):
     check('runtime: no page errors with %s sections' % mode, not e, e[:3])
     check('runtime: sentinel never shown', not any('SENTINEL' in x for x in s))
 print('ALL PASS' if not fails else 'FAILED: %s' % fails)
+sys.exit(1 if fails else 0)

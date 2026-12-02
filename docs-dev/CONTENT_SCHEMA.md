@@ -1,14 +1,14 @@
 # Content schema
 
 Every format the app's study content uses, as it is today (1 Dec 2026). `src/content.py` enforces the topic
-format; the radio and lab formats are not linted yet (BACKLOG "Now" item 7).
+format and lints `radio.js`; the lab formats are not linted yet.
 
 ## Where content lives
 | Content | File | Linted? |
 |---|---|---|
 | Topics: notes (sections), summaries, cards, MCQs | `src/content/<NN-subject>/<seq>-<slug>.json` | Yes, on every build |
 | Known wrong facts and house rules | `src/content/errata.json` | Used by the lint |
-| Radio drill bank (`RB`) | `src/radio.js` | No |
+| Radio drill bank (`RB`) | `src/radio.js` | Yes (no refs; see below) |
 | Fly-and-talk flights (random scenarios) | `src/labs62.js` (`RND.*`), run by `flightLab` in `labs1.js` | No (tests: `t_rnd*`, `t_grade`) |
 | Cheat sheets (`KEYS`) | `src/labs70.js` | No |
 | Lab questions, scenarios, checklists | `src/labs2.js`–`labs4.js`, `labs6*.js` | No |
@@ -72,7 +72,16 @@ format; the radio and lab formats are not linted yet (BACKLOG "Now" item 7).
 (e.g. a textbook answer key error), so it can't come back.
 
 ## Radio drill bank (`src/radio.js`, `var RB = {...}`)
-Not linted and no `ref` yet. Formats:
+Linted on every build (Dec 2026, `content.lint_radio`); no `ref`s (Harry: lint only for now).
+- **Errors:** bad shape; duplicate RT facts questions, standard words, read-back ATC lines or scenario ids;
+  "all/none of the above"; the correct read-back repeated among the wrong ones; a call piece in both `ans`
+  and `dis`; a scenario step with a bad answer index or a repeated option; `errata.json` hits.
+- **Warnings:** an RT facts question whose right option is clearly the longest; a `why` under 40 characters.
+  (9 and 7 today: BACKLOG "Next".)
+- **Not checked:** option length on read-backs, calls and scenarios: a complete read-back or call is longer
+  than the incomplete wrong ones by design.
+
+Formats:
 | Key | Shape | Used for |
 |---|---|---|
 | `facts` | `[question, [4 options], correctIndex, why]` | RT facts quiz |

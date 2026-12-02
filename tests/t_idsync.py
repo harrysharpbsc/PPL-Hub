@@ -6,7 +6,7 @@ text keys), built in a temp folder. Both sync through a mocked Google Drive, in 
 Checks: nothing lost or doubled (cards, mistakes, quiz history incl. a genuine same-day repeat); A's new
 records with the `t` field pass through the old device unchanged and are counted once; no record ends up under
 both an old and a new key on A.
-Set PPL_OLD_REF to build another ref as the old version (default origin/main)."""
+Set PPL_OLD_REF to build another ref as the old version (default 24b2600, the last main before stable ids)."""
 import json, re, os, sys, itertools
 sys.path.insert(0, os.getcwd()); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import content
@@ -18,7 +18,7 @@ def check(name, ok, info=''):
     print(('PASS ' if ok else 'FAIL ') + name + ('' if ok else '  ' + str(info)[:700]))
     if not ok: fails.append(name)
 
-OLD = variant('old', ref=os.environ.get('PPL_OLD_REF', 'origin/main'))
+OLD = variant('old', ref=os.environ.get('PPL_OLD_REF', '24b2600'))
 serve_dir(8781, os.path.join(OLD, 'src')); serve_dir(8782, os.getcwd())
 URL_B, URL_A = 'http://localhost:8781/hub_test.html', 'http://localhost:8782/hub_test.html'
 
@@ -110,3 +110,4 @@ with sync_playwright() as p:
     check('no page errors', not ea and not eb, ea + eb)
     br.close()
 print('ALL PASS' if not fails else 'FAILED: %s' % fails)
+sys.exit(1 if fails else 0)

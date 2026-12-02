@@ -56,5 +56,5 @@ These are the rules for every change. The skills in `.claude/skills/` add detail
 ## Shipping (the `ppl-ship` skill does all of this)
 1. Build, then run the tests for what you changed (see `TESTING.md`), then `t_smoke.py`.
 2. Add an entry to `SESSION_LOG.md`. Add new decisions to `DECISIONS.md`. Move `BACKLOG.md` items. Update `CODEMAP.md` if files changed.
-3. Commit with a plain, descriptive message, push the branch, and open a pull request to `main`.
+3. Commit with a plain, descriptive message, push the branch, and open a pull request to `main`. Its **Check** workflow (CI) must be green.
 4. Harry reviews; it merges on his say-so. Pages redeploys in a minute or two. Never push to `main` directly.
