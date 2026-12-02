@@ -22,7 +22,7 @@ Because labs load in filename order, a file can only use globals from files befo
 | `hub.html` | The shell: all CSS (light/dark tokens on `:root`) and the core app in one IIFE. See "Core app" below. |
 | `data.js` | `SUBJECTS` (the nine subject names). |
 | `radio.js` | `RB`: radio phraseology data (facts, read-backs, numbers, spelling). |
-| `content.py` | Loads, checks and lints `content/`. Writes `NOTES`/`SUM`/`MN` and `IDTMAP`/`IDEXC`. `load()`, `gate()`, `to_js()`; stable ids: `H()`, `assign_ids()` (`--assign-ids`), `check_ids()`, `write_topic()`. |
+| `content.py` | Loads, checks and lints `content/` and `radio.js` (`load_radio`, `lint_radio`). Writes `NOTES`/`SUM`/`MN` and `IDTMAP`/`IDEXC`. `load()`, `gate()`, `to_js()`; stable ids: `H()`, `assign_ids()` (`--assign-ids`), `check_ids()`, `write_topic()`. |
 | `content/` | One JSON per topic, `<NN-subject>/<seq>-<slug>.json`. Format: `docs-dev/CONTENT_SCHEMA.md` (`content/README.md` is a short pointer). Also `errata.json` (known wrong facts), `lint_baseline.json` (old lint debt, now empty) and the stable-id files `ids_lock.json`, `topic_map.json` (frozen), `retired_ids.json`, `id_exceptions.json` (see `CONTENT_SCHEMA.md`). |
 | `build.py` | The build (see above). |
 | `syllabus.py` | Coverage report per subject/topic: topics, sections, cards, MCQs, topics with diagrams. `--topics`, `--md`, `--write` (refreshes `docs-dev/SYLLABUS.md`). Stdlib only; also used by the SessionStart hook. |
@@ -70,6 +70,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
 - **Sync:** the `sy*` functions (`syMerge`, `syncNow`, `syAuth`, `syFetch`, `syWrite`) and `SYNC_CID`.
 - **Backup:** `backupSave`, `backupLoad`.
 - **Stable ids:** `idH` (same hash as `content.py` `H`), `idMigrate` (old text keys → `topicId/itemId`; run on load, restore and sync), `idKey`, `idJoin`, `idMulti`, `missWhat`.
+- **Error log:** `errLog`, `errList`, `errIgnore`, `errCard`, `errText`; handlers on `error` / `unhandledrejection` (top of the IIFE).
 - **Theme:** `curTheme`, `setTheme`.
 - **Glass tab bar:** `glassBar()` adds the lens-edge SVG filter to `#tabbar` (Chromium only), redrawn on resize.
 
@@ -85,6 +86,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
 | `ppl-fs` | localStorage | Flight settings `FS`. |
 | `ppl-voice`, `ppl-voice-kb` | localStorage | Voice settings. |
 | `ppl-kb` | localStorage | Kneeboard. |
+| `ppl-errlog` | localStorage | Last 20 uncaught errors on this device (Progress → Error log). Never synced. |
 | `ppl-tts` | IndexedDB | Cached voice models. |
 
 ## Lab ids
@@ -121,6 +123,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
   - `index.html` is generated. Don't edit it.
   - Also here: `sw.js` (network-first offline cache), `manifest.webmanifest` and the icons.
 - **`index.html` (root):** redirects to `docs/`.
+- **`.github/workflows/check.yml`:** CI on every PR and push to `main` (build, `docs/index.html` up to date, `run.py ci`).
 - **`mockups/route/`:** the "Plotted route" design mock-up (`DESIGN.md`, `src.html`, `build.py`, fonts, shots).
 - **`.claude/`:**
   - `settings.json`: SessionStart hook, command allowlist, deny rules for direct pushes to `main`
@@ -137,10 +140,11 @@ Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.
 
 | Test | Checks |
 |---|---|
-| `t_smoke.py` | Opens every subject and lab; reports page errors. |
-| `t_min.py` | The minified download build loads without errors. |
+| `t_smoke.py` | Opens every tab, subject and lab in the minified build; **fails** on any page error except blocked model downloads (shared code `_smoke.py`). |
+| `t_min.py` | Same walk (kept for the build/minifier row in TESTING). |
+| `t_err.py` | Error handler and Progress → Error log: logging, toast once a minute, ignored noise, cap of 20, Copy/Clear, layout at 430/800/1280 light and dark. |
 | `t_codemap.py` | This page names every file in `src/` and `tests/` (no browser). |
-| `t_content.py` | Content lint and id checks (no browser). |
+| `t_content.py` | Content lint, `radio.js` lint and id checks, with a self-test of every rule (no browser). |
 | `t_ids.py` | Stable ids: lint self-tests, Python/JS hash agree, every old key migrates with identical stats, renamed topic, old backup restore. |
 | `t_idsync.py` | Mixed-version sync: this version and the previous one (`origin/main`, built in a temp folder) syncing through mocked Drive. |
 | `t_sec3.py` | Sections with a third element (id): no code reads a section's length; same rendered text with 2, 3 or 4 elements. |
@@ -188,6 +192,6 @@ Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.
 | `t_asr.py`, `t_asr2.py` | Speech recognition with mocked models. |
 | `t_wk.py`, `t_wk2.py` | Blob workers can import from the CDN (mocked). |
 
-Helpers: `_srv.py` (local server), `_variant.py` (build another version or an edited copy in a temp folder; `PPL_VARIANT_DIR` sets where). `check_backup.py BACKUP.json ...` runs the id migration on real backup files and reports counts, stats and orphans (keep backups out of the repo).
+Runner: `run.py` (groups, PASS/FAIL/NO SIGNAL; see TESTING.md). Helpers: `_srv.py` (local server), `_smoke.py` (shared smoke walk), `_variant.py` (build another version or an edited copy in a temp folder; `PPL_VARIANT_DIR` sets where). `check_backup.py BACKUP.json ...` runs the id migration on real backup files and reports counts, stats and orphans (keep backups out of the repo).
 
 `fixtures/notes/` holds sample notes in Harry's old and new styles. `fonts/` holds the Barlow fonts for `t_dgtext.py`.

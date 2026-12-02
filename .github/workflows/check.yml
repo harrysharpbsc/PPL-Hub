@@ -1,0 +1,67 @@
+# Checks every pull request (and every push to main) before it can go live on Pages.
+# Same commands a Claude session runs locally: docs-dev/TESTING.md.
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # t_idsync builds the pre-stable-ids version (24b2600) as the "old" device
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install build and test tools
+        run: |
+          npm ci
+          pip install playwright==1.63.0
+          python -m playwright install --with-deps chromium
+
+      - name: Build
+        working-directory: src
+        run: python3 build.py
+
+      - name: docs/index.html matches the source
+        run: |
+          if ! git diff --quiet -- docs/index.html; then
+            echo "::error file=docs/index.html::docs/index.html is out of date. Run 'cd src && python3 build.py' and commit docs/index.html."
+            exit 1
+          fi
+
+      - name: Tests (run.py ci)
+        working-directory: src
+        env:
+          PPL_BLOCK_CDN: '1'      # behave like the sandbox: voice/speech model downloads are blocked
+          PPL_TEST_LOGS: ${{ runner.temp }}/test-logs
+          PPL_VARIANT_DIR: ${{ runner.temp }}/variants
+        run: python3 ../tests/run.py ci --no-build
+
+      - name: Keep the test logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-logs
+          path: ${{ runner.temp }}/test-logs
+          if-no-files-found: ignore
+          retention-days: 14

@@ -1,6 +1,6 @@
 # Sync between devices: merge rules, plus two browser "devices" syncing through a mocked Google Drive
 # and a stubbed Google sign-in script. Run from src/; it starts its own server on 8767.
-import json, re, itertools
+import json, re, itertools, sys
 from playwright.sync_api import sync_playwright
 
 import os as _o,sys as _s;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));from _srv import serve;serve(8767)
@@ -120,3 +120,4 @@ with sync_playwright() as p:
     check('no page errors', not ea and not eb, ea + eb)
     br.close()
 print('ALL PASS' if not fails else 'FAILED: %s' % fails)
+sys.exit(1 if fails else 0)

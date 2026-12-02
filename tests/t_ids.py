@@ -212,3 +212,4 @@ with sync_playwright() as p:
     ctx.close()
     br.close()
 print('ALL PASS' if not fails else 'FAILED: %s' % fails)
+sys.exit(1 if fails else 0)

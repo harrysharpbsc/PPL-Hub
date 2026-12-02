@@ -12,15 +12,14 @@ changes only when Harry merges a PR. Work from the repo root unless a step says 
 ## 1. Build and test
 ```
 cd src
-python3 build.py
-python3 ../tests/t_content.py
-python3 ../tests/t_codemap.py
-python3 ../tests/t_smoke.py
+python3 ../tests/run.py quick            # builds, then content, codemap, ids, sections, error log, smoke
+python3 ../tests/run.py <group> --no-build   # plus the groups for what changed (run.py --list; TESTING.md)
 ```
-Plus the tests for what changed: the table in `docs-dev/TESTING.md`. If `from playwright.sync_api` fails:
+`run.py` reports PASS / FAIL / NO SIGNAL; NO SIGNAL tests only print, so read their logs before calling
+them fine. The PR's **Check** workflow runs `run.py ci` on GitHub: it must be green before Harry merges. If `from playwright.sync_api` fails:
 `pip install playwright==1.63.0` and `export PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`.
-- Note every failure with its output. Only the blocked CDN (jsdelivr/huggingface) errors are expected in
-  `t_smoke`; anything else is a failure. Don't ship a red test: fix it, or tell Harry exactly what fails.
+- Note every failure with its output. `t_smoke` already ignores the blocked model downloads
+  (jsdelivr/huggingface); anything it reports is a real failure. Don't ship a red test: fix it, or tell Harry exactly what fails.
 - If content changed: `python3 syllabus.py --write` (refreshes the tables in `docs-dev/SYLLABUS.md`).
 
 ## 2. Update the project memory (`docs-dev/`)

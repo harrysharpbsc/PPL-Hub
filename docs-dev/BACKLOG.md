@@ -6,13 +6,12 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - The `ppl-ship` skill updates this file at the end of a session; the SessionStart hook prints "Now".
 
 ## Now
-1. **Stable ids (PR 2a):** built, tested, real-data check clean (1 Dec). Waiting for Harry to merge; then open the app once on every device.
-2. **GitHub Action:** build + `t_content` + `t_codemap` (+ `t_smoke` if feasible) on push and PR. (Audit) PR 2b.
-3. **Global error handler** (`window.onerror` / `unhandledrejection`): toast + a short log in localStorage, so tablet errors are visible. (Audit) PR 2b.
-4. **`tests/run.py`:** run the test groups from `TESTING.md` (`--quick`, `--content`, `--all`). (Audit) PR 2b.
-5. **Bring `radio.js` under the content lint** (refs, errata, duplicates). (Audit) PR 2b.
+1. **PR 2b (CI, error log, `tests/run.py`, `radio.js` lint):** built and tested (2 Dec). Waiting for its first Check run and Harry's merge.
+2. **Turn on branch protection for `main`** once Check is green: require the Check workflow and a PR (GitHub settings; Harry). (Audit)
 
 ## Next
+- **Give the ~50 print-only tests a real pass/fail** (`run.py` shows them as NO SIGNAL). Start with the ones in TESTING.md's "Anything" and "Layout" rows. (Harry, 2 Dec: later)
+- **Radio facts flagged by the new lint:** 9 RT facts questions with the right option clearly the longest, 7 with a `why` under 40 characters (`python3 ../tests/t_content.py --all | grep radio-`). Fix through `ppl-content-review` (CAP 413 checks). (Lint, 2 Dec)
 - **Recover 14 orphaned cards' progress?** Harry's Aviation Law "Article N?" cards (and a few others) were reworded on 28 Nov, so their progress no longer matches a card. The data is kept; a one-off old→new wording table, each pair confirmed by Harry, could restore it. (Found 1 Dec, waiting for Harry.)
 - **Search** across notes, cards and questions. (Audit)
 - **Per-subject mock exams** (question count, time, pass mark per CAA exam). **TBC — needs CAA source**: Harry will supply the CAA material; don't fill the figures from memory. (Audit / Harry)
