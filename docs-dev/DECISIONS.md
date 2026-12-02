@@ -79,6 +79,7 @@ Dates come from the commit log. A decision without a date was made before the hi
   - `SYNC_CID` is the OAuth web client ID in Harry's Google Cloud project "PPL Study Hub". The project is in Testing mode, with origin `https://harrysharpbsc.github.io` and Harry as the test user. Test: `t_sync.py`.
 
 ## Process
+- **2026-12-02 · Harry.** `main` is protected by the GitHub ruleset "protect main" (Settings → Rules → Rulesets): changes only through a pull request (0 approvals, since PRs show as Harry's own), the **`check`** status (Check workflow) must pass, branches needn't be up to date, no force pushes or deletion, no bypass for anyone. Claude can read but not change repo settings from cloud sessions (the session proxy refuses), so Harry edits the ruleset.
 - **2026-12-02 · Harry.** `radio.js` is linted but has no `ref`s for now. Structural problems and known wrong facts are build errors; a guessable RT facts question (right option clearly longest) and a thin `why` are warnings until a content review fixes them. Length isn't checked on read-backs, calls or scenarios, where the complete answer is longer by design.
 - **2026-12-02 · Harry.** Print-only tests stay as they are for now; `tests/run.py` labels them NO SIGNAL instead of PASS, and converting them is in BACKLOG "Next". The tests CI runs all fail properly.
 - **2026-12-02 · Default.** CI (`.github/workflows/check.yml`) runs on every PR and push to `main`: build, `docs/index.html` must match the source, then `run.py ci` with the model CDNs blocked. A red Check is fixed before merging.
