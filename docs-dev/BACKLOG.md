@@ -6,8 +6,7 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - The `ppl-ship` skill updates this file at the end of a session; the SessionStart hook prints "Now".
 
 ## Now
-1. **PR 2b (CI, error log, `tests/run.py`, `radio.js` lint):** built and tested (2 Dec). Waiting for its first Check run and Harry's merge.
-2. **Turn on branch protection for `main`** once Check is green: require the Check workflow and a PR (GitHub settings; Harry). (Audit)
+_Nothing in progress. Pick from "Next"; recommended: a new subject from scans (`ppl-scans`)._
 
 ## Next
 - **Give the ~50 print-only tests a real pass/fail** (`run.py` shows them as NO SIGNAL). Start with the ones in TESTING.md's "Anything" and "Layout" rows. (Harry, 2 Dec: later)

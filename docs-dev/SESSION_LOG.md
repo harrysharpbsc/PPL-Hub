@@ -8,19 +8,23 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-02)
+## Current state (updated 2026-12-02, evening)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
-  - PR 1 (1 Dec): Claude context, docs, skills, SessionStart brief, PR-only shipping
-  - PR 2a (1 Dec): stable ids; progress migrated on each device when it opens the app
-- **On branches, waiting for review:**
-  - `claude/magical-cray-h55fj3` = PR 2b: CI, error log, `tests/run.py`, `radio.js` lint
-  - `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin in project settings
+  - Claude context, docs and skills (PR 1); stable ids (PR 2a); CI, error log, `tests/run.py`, `radio.js` lint (PR 2b)
+  - `main` protected: PR + green `check` required (ruleset "protect main")
+- **On a branch, waiting for review:** `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
-- **Next likely work:** branch protection on `main`; radio facts content review; converting print-only tests; new scans.
+- **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-02 (evening) · `claude/magical-cray-h55fj3` (reset to `main` after PR 2b merged) → PR
+- **Done:** PR 2b merged; its first Check runs (PR and push to `main`) were green in under 3 minutes. Branch protection: the API call to create the ruleset was refused by the session proxy (twice, also after Harry reconnected GitHub), so Harry created "protect main" in GitHub settings; read back and corrected with him (it was saved disabled, without the `check` status, and with "extra approval for unattributed changes" on). Now active and correct. Recorded in DECISIONS; BACKLOG "Now" cleared.
+- **Tests:** none needed (docs only); this PR's own Check run proves the ruleset requires `check`.
+- **Left:** PR #3 needs `main` merged in or closing (Harry's call). Next work from BACKLOG "Next".
+- **Questions:** the two old 4 Nov branches; recovering the 14 orphaned Aviation Law cards.
 
 ### 2026-12-02 · `claude/magical-cray-h55fj3` (reset to `main` after PR 2a merged) → PR 2b
 - **Done:**
