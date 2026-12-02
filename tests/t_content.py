@@ -13,6 +13,9 @@ assert not P, P[:10]
 P = content.check_ids(ts)
 assert not P, P[:10]
 E, W = content.lint(ts)
+RB = content.load_radio()
+rE, rW = content.lint_radio(RB)
+E += rE; W += rW
 
 if '--rebaseline' in sys.argv:
     b = {}
@@ -56,6 +59,24 @@ assert fires(lambda t: t['cards'][0].update(a='About 27 ft per hPa.'), 'errata')
 assert not fires(lambda t: t['cards'][0].update(a='About 30 ft per hPa (27 ft per hPa more precisely).'), 'errata')
 assert fires(lambda t: t['cards'][0].update(a='x' * 200), 'card-long')
 assert content.check([dict(t0, quiz=[{'q': 'x'}])]), 'schema check must catch a malformed quiz item'
+
+# radio.js self-test
+def rfires(mut, code):
+    rb = copy.deepcopy(RB); mut(rb); E2, W2 = content.lint_radio(rb)
+    return any(e[0] == code for e in E2 + W2)
+f0 = lambda rb: rb['facts'][0]
+assert rfires(lambda rb: rb['facts'].append(list(rb['facts'][0])), 'radio-dup')
+assert rfires(lambda rb: f0(rb).__setitem__(1, ['A', 'A', 'B', 'C']), 'radio-shape')
+assert rfires(lambda rb: f0(rb).__setitem__(1, ['None of the above', 'x', 'y', 'z']), 'radio-all-above')
+assert rfires(lambda rb: (f0(rb).__setitem__(1, ['a much longer correct option here', 'short', 'brief', 'tiny']), f0(rb).__setitem__(2, 0)), 'radio-longest')
+assert rfires(lambda rb: f0(rb).__setitem__(3, 'Short.'), 'radio-why-short')
+assert rfires(lambda rb: (f0(rb).__setitem__(1, ['ATC is ultimately responsible for avoiding a collision', 'b', 'c', 'd']), f0(rb).__setitem__(2, 0)), 'radio-errata')
+assert rfires(lambda rb: rb['prow'].append(list(rb['prow'][0])), 'radio-dup')
+assert rfires(lambda rb: rb['rbk'][0]['bad'].append(rb['rbk'][0]['ok']), 'radio-rbk')
+assert rfires(lambda rb: rb['calls'][0]['dis'].append(rb['calls'][0]['ans'][0]), 'radio-call')
+assert rfires(lambda rb: rb['scen'][0]['steps'][0].update(a=99), 'radio-shape')
+assert rfires(lambda rb: rb['scen'][0]['steps'][0]['opts'].append(rb['scen'][0]['steps'][0]['opts'][0]), 'radio-scen')
+print('radio.js:', ', '.join('%d %s' % (len(RB[k]), k) for k in RB), '|', len(rE), 'errors,', len(rW), 'warnings')
 
 assert not new, 'new lint errors:\n' + '\n'.join(' | '.join(e) for e in new[:30])
 print('PASS', len(ts), 'topics,', len(E), 'known errors,', len(W), 'warnings')

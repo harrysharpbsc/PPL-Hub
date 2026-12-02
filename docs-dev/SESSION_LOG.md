@@ -12,14 +12,27 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
-  - PR 1 (merged 1 Dec): audit, Claude context, docs, skills, SessionStart brief, PR-only shipping
-- **On a branch, waiting for review:** `claude/magical-cray-h55fj3` = PR 2a, stable ids + progress migration (draft PR).
-  Real-data check done (tablet backup taken after a sync, so it holds the phone's progress too): clean. Ready for Harry to merge.
-- **On a branch:** `claude/elegant-mayer-ryi9qv`: `ui-ux-pro-max` plugin enabled in project settings.
+  - PR 1 (1 Dec): Claude context, docs, skills, SessionStart brief, PR-only shipping
+  - PR 2a (1 Dec): stable ids; progress migrated on each device when it opens the app
+- **On branches, waiting for review:**
+  - `claude/magical-cray-h55fj3` = PR 2b: CI, error log, `tests/run.py`, `radio.js` lint
+  - `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin in project settings
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
-- **Next likely work:** PR 2b (CI, error handler, `tests/run.py`, `radio.js` lint).
+- **Next likely work:** branch protection on `main`; radio facts content review; converting print-only tests; new scans.
 
 ## Entries
+
+### 2026-12-02 · `claude/magical-cray-h55fj3` (reset to `main` after PR 2a merged) → PR 2b
+- **Done:**
+  - `radio.js` lint in `content.py` (`load_radio` via node, `lint_radio`), run by every build; `t_content` self-tests every radio rule. Today: 0 errors, 9 guessable RT facts + 7 thin `why`s as warnings (Harry: lint only, warnings for now).
+  - Error log: global `error` / `unhandledrejection` handler, `ppl-errlog` (last 20, device only), toast once a minute, Progress → Error log card (5 newest, Copy, Clear).
+  - `tests/run.py` (groups, PASS / FAIL / NO SIGNAL, logs); `t_smoke`/`t_min` share `_smoke.py` and now fail on real errors (`PPL_BLOCK_CDN=1` blocks model hosts); `t_ids`, `t_idsync`, `t_sec3`, `t_sync` exit 1 on failure; `t_idsync`'s old version pinned to `24b2600`.
+  - CI: `.github/workflows/check.yml` (build, `docs/index.html` up to date, `run.py ci`, logs as artifact).
+  - Docs: CLAUDE, GUIDELINES, TESTING (runner, CI), CONTENT_SCHEMA (radio lint), ARCHITECTURE, CODEMAP, DECISIONS, BACKLOG, `ppl-ship`.
+- **Tests:** `run.py ci` locally: all 12 PASS (after CODEMAP). `t_err` ALL PASS (430/800/1280, light and dark). `t_smoke` proven to fail on an injected error (exit 1, also caught by the app's error log). CI's first run: see the PR.
+- **Found:** `t_smoke.py` and `t_min.py` were identical copies; about 50 tests only print (now NO SIGNAL).
+- **Left:** branch protection (Harry, in GitHub settings); radio facts review; converting print-only tests.
+- **Questions:** PR #3 (ui-ux-pro-max plugin) is open from another session: Harry to review it. Whichever of #3 and PR 2b merges second needs `main` merged in.
 
 ### 2026-12-02 · `claude/elegant-mayer-ryi9qv` → PR (see below)
 - **Done:** at Harry's request, added the `ui-ux-pro-max` plugin (UI/UX design guidance) and its marketplace (`nextlevelbuilder/ui-ux-pro-max-skill`) to `.claude/settings.json` (`extraKnownMarketplaces`, `enabledPlugins`), so future sessions load it. No app code changed.

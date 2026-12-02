@@ -85,7 +85,9 @@ against UK sources (used by `ppl-content-review`).
 - `src/radio.js`: radio drill bank (`RB`). `src/syllabus.py`: coverage report.
 - `docs/` = **the published site**. `docs/index.html` is generated: never edit it. **Never put dev docs in
   `docs/`**: they would be public. Dev docs live in `docs-dev/`.
-- `tests/`: Playwright and lint scripts, run from `src/`. Which to run: [TESTING](docs-dev/TESTING.md).
+- `tests/`: Playwright and lint scripts, run from `src/` via `tests/run.py`. Which to run: [TESTING](docs-dev/TESTING.md).
+- `.github/workflows/check.yml`: CI on every PR (build, `docs/index.html` up to date, `run.py ci`). Must be green before merging.
+- Errors on Harry's devices are logged to `ppl-errlog` and shown under Progress → Error log; ask him to copy it when something breaks.
 - Coverage and gaps: [SYLLABUS](docs-dev/SYLLABUS.md). Roadmap: [BACKLOG](docs-dev/BACKLOG.md).
   Audit (1 Dec 2026): [AUDIT](docs-dev/AUDIT.md).
 
@@ -93,9 +95,8 @@ against UK sources (used by `ppl-content-review`).
 ```
 npm install                       # terser + csso
 cd src && python3 build.py        # ../docs/index.html + hub_built/hub_download/hub_test.html
-python3 ../tests/t_content.py     # content lint (no browser)
-python3 ../tests/t_codemap.py     # CODEMAP lists every file
-python3 ../tests/t_smoke.py       # every subject and lab; reports page errors
+python3 ../tests/run.py quick     # build + content lint, codemap, ids, sections, error log, smoke
+python3 ../tests/run.py --list    # other groups (flights, layout, voices...); TESTING.md says which
 python3 syllabus.py               # coverage per subject
 ```
 If `from playwright.sync_api import ...` fails: `pip install playwright==1.63.0` (match the pre-installed
