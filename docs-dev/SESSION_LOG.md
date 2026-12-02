@@ -8,17 +8,24 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-01, late)
+## Current state (updated 2026-12-02)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
   - PR 1 (merged 1 Dec): audit, Claude context, docs, skills, SessionStart brief, PR-only shipping
 - **On a branch, waiting for review:** `claude/magical-cray-h55fj3` = PR 2a, stable ids + progress migration (draft PR).
   Real-data check done (tablet backup taken after a sync, so it holds the phone's progress too): clean. Ready for Harry to merge.
+- **On a branch:** `claude/elegant-mayer-ryi9qv`: `ui-ux-pro-max` plugin enabled in project settings.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Next likely work:** PR 2b (CI, error handler, `tests/run.py`, `radio.js` lint).
 
 ## Entries
+
+### 2026-12-02 · `claude/elegant-mayer-ryi9qv` → PR (see below)
+- **Done:** at Harry's request, added the `ui-ux-pro-max` plugin (UI/UX design guidance) and its marketplace (`nextlevelbuilder/ui-ux-pro-max-skill`) to `.claude/settings.json` (`extraKnownMarketplaces`, `enabledPlugins`), so future sessions load it. No app code changed.
+- **Tests:** `t_content` PASS, `t_codemap` PASS, settings JSON valid. Build and `t_smoke` not run (no source change). Plugin installed by hand in this session; that it loads from project settings in a fresh session is not yet seen.
+- **Left:** check the plugin's skills appear in the next session's skill list. PR 2a / 2b as before.
+- **Questions:** none.
 
 ### 2026-12-01 (late) · `claude/magical-cray-h55fj3` (restarted from `main` after PR 1 merged) → PR 2a (draft)
 - **Done:**
