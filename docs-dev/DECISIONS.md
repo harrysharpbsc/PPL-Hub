@@ -58,6 +58,10 @@ Dates come from the commit log. A decision without a date was made before the hi
 - **Harry.** Quiz questions are written in the style of his textbooks' practice questions, but never copied word for word, because the repo is public.
 
 ## Design
+- **2026-12-04 · Default.** **Back (Android swipe, tablet gesture, browser button) moves back inside the app**, and leaves the app only from Today with nothing open.
+  - Order: kneeboard open in a flight → closes it; a session (quiz, cards, lab, flight) → leaves it (a mock exam asks first); otherwise the previous screen, at its old scroll position.
+  - Main tabs work like Android bottom tabs: switching tab doesn't build a trail, so back from any tab goes to Today. Screens under a tab (subject, topic, notes, cheat sheet, radio reference) stack, and an in-app Back button counts as a step back.
+  - **Why:** Harry: the back swipe closed the app. Ask before changing the tab rule (the other option is retracing every tab visited).
 - **2026-12-04 · Harry.** Keep the current app layout, structure and content; improve the look only. Rejected the Taxiway redesign (mock-up D). Refinements live in the "Refinement pass" CSS block at the end of `hub.html`: radii 16/12/round, one panel shadow, small text at 14 and 13.8 px only, switches as one pill with options 8 px apart, hover and press on every button.
 - **2026-12-01 · Harry.** The bottom tab bar (tablet and phone) is a floating liquid-glass pill:
   - frosted, with a lens edge that bends what scrolls under its rim (Chrome only, `glassBar()`); other browsers get plain frost, and "reduce transparency" makes it solid
