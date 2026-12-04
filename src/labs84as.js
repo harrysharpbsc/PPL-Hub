@@ -1,6 +1,6 @@
 /* ===== Airspace and Air Traffic Services diagrams, style B (library: labs80b.js; how-to: .claude/skills/ppl-diagram) =====
    Each F entry: [title, viewBox width, height, drawing, caption]; SEC gives the note section it sits in. */
-(function(){
+DSECQ.push(function(){
 var T=dbT,L=dbL,AR=dbAR,head=dbHead,plane=dbPlane,side=dbSide,arc=dbArc,sector=dbSector,n=dbN;
 function sea(x1,x2,y,h){return'<path d="M'+x1+' '+y+'H'+x2+'V'+(y+(h||8))+'H'+x1+'Z" fill="var(--ch-wt)"/>'}
 function box(x,y,w,h,fill,stroke,dash){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="4" fill="'+(fill||'none')+'" stroke="'+(stroke||'var(--line-2)')+'" stroke-width="1.3"'+(dash?' stroke-dasharray="'+dash+'"':'')+'/>'}
@@ -125,4 +125,4 @@ var S=[
 ];
 var SSEC=['Services in each airspace class','AFIS, A/G radio','UK Flight Information Services','Deconfliction Service','Flight plans'];
 DSEC['Air Traffic Services']=S.map(function(f,i){return[SSEC[i],dbFig(f[0],f[1],f[2],f[3],f[4])]});
-})();
+});

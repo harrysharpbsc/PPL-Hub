@@ -32,7 +32,7 @@ Because labs load in filename order, a file can only use globals from files befo
 | `labs2.js` | Visual quiz engine `quizLab`. Labs `row`, `chart`, `alt`, `inst`, `wind`. |
 | `labs3.js` | Weight and balance (`wb`), load factor (`ls`), branching scenarios (`scen`), weather go/no-go (`goNo`), emergency checklist order (`chk`). |
 | `labs4.js` | Matching game (`match`), sorting drill (`sort`), diagram labelling (`diag`), daily challenge (`daily`). |
-| `labs50data.js` | UK airspace `UKA` (YAIXM, CC0), coastline and chart layer (Natural Earth). |
+| `labs50data.js` | UK airspace `UKA` (YAIXM, CC0), coastline `UKC` and chart layer `UKX` (Natural Earth), decoded on first use by `ukLoad()`. |
 | `labs51.js` | UK airspace map (`ukmap`) and quiz (`ukquiz`). |
 | `labs60.js` | Circuit joining (`join`), Class D arrival/departure (`ctlarr`, `ctldep`). |
 | `labs61.js` | Aerodrome signs, markings and lights (`signs`), diversion drill (`divert`). |
@@ -53,7 +53,7 @@ Because labs load in filename order, a file can only use globals from files befo
 | `labs85sky.js` | Skyway Code diagrams. |
 | `labs86al.js` | Air Law chapters 08–16 diagrams. Reuses earlier figures by title. |
 
-Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figure]`.
+Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figure]`, inside a builder queued with `DSECQ.push(function(){...})` and run on first use by `dsecAll()`.
 
 ## Core app (`src/hub.html`)
 - **Views:**
@@ -72,7 +72,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
 - **Stable ids:** `idH` (same hash as `content.py` `H`), `idMigrate` (old text keys → `topicId/itemId`; run on load, restore and sync), `idKey`, `idJoin`, `idMulti`, `missWhat`.
 - **Error log:** `errLog`, `errList`, `errIgnore`, `errCard`, `errText`; handlers on `error` / `unhandledrejection` (top of the IIFE).
 - **Theme:** `curTheme`, `setTheme`.
-- **Glass tab bar:** `glassBar()` adds the lens-edge SVG filter to `#tabbar` (Chromium only), redrawn on resize.
+- **Glass tab bar:** `glassBar()` adds the lens-edge SVG filter to `#tabbar` (Chromium only), redrawn on resize; it runs once the first screen is up (idle callback).
 
 ## Storage keys
 | Key | Kind | What |
@@ -121,7 +121,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
 ## Other folders
 - **`docs/`:** the published site.
   - `index.html` is generated. Don't edit it.
-  - Also here: `sw.js` (network-first offline cache), `manifest.webmanifest` and the icons.
+  - Also here: `sw.js` (cache-first offline cache with an "Update ready" button, added by `build.py`), `manifest.webmanifest` and the icons.
 - **`index.html` (root):** redirects to `docs/`.
 - **`.github/workflows/check.yml`:** CI on every PR and push to `main` (build, `docs/index.html` up to date, `run.py ci`).
 - **`mockups/route/`:** the "Plotted route" design mock-up (`DESIGN.md`, `src.html`, `build.py`, fonts, shots).

@@ -35,7 +35,9 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - `esc()` escapes double quotes (a `"` typed in an answer box was lost on Hint)
   - removed the unused `makeXC` and unused variables in `labs62.js`
 - **Tests:** `run.py ci` 12 PASS; `flights` group: `t_rnd` PASS, print-only logs read (all 100%, no wrong or duplicate options; only the blocked voice model downloads). Browser check of the back gesture, mock record and quote handling.
-- **Left:** speed fixes (lens after first paint, diagrams per topic, fonts not blocking, maybe cache-first start: needs Harry's OK); `/simplify` pass.
+- **Then (speed, Harry: "implement step 1 fixes"):** diagrams are built the first time one is shown (`DSECQ`/`dsecAll`); airspace map data decoded when the map or airspace quiz opens (`ukLoad`, `ukPrep`); the glass tab bar lens is built after the first screen, and only for its rim (same pixels, checked); Google Fonts no longer hold up the first screen; `sw.js` now opens from the saved copy and fetches the page in the background, showing an "Update ready: tap to reload" button when it changed. On a simulated tablet (4× slower CPU): first screen 0.5–0.6 s (was 0.8–1.05 s), the startup block 228 ms (was 947 ms). Opening the first topic with diagrams after launch now takes ~150 ms longer, once.
+- **Tests (speed):** `run.py ci` 12 PASS; diagrams, uk and build groups; browser checks: 12 diagrams on Altimeter, 38 topics with diagrams, map lab 740 airspace shapes, airspace quiz, lens applied. Service worker on a local server: opens offline, button appears after the page changes (430/800/1280 px), tapping it loads the new version.
+- **Left:** check the update button on the real site after merging (the sandbox can't reach github.io); `/simplify` pass.
 - **Questions:** open a PR for this branch?
 
 ### 2026-12-04 (evening) · `claude/lucid-albattani-n6uahv` → PR #9

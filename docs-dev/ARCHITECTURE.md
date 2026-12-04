@@ -7,7 +7,7 @@ How the app fits together. File-by-file detail, function names, storage keys and
   voice/speech models. Plain ES5-style JavaScript in one IIFE, CSS in the same file.
 - **Build-time assembly.** Sources in `src/` are stitched into one file by `src/build.py`, minified by
   `src/mini.js` (terser + csso), and written to `docs/index.html`, which GitHub Pages serves.
-- **Offline-first PWA.** `docs/sw.js` (network-first: fresh when online, cached when offline),
+- **Offline-first PWA.** `docs/sw.js` (cache-first: opens from the saved copy, fetches the page in the background and shows an "Update ready" button when it changed),
   `docs/manifest.webmanifest`, icons. Installed on Harry's tablet from Chrome.
 
 ## Build pipeline
@@ -52,7 +52,8 @@ src/labs*.js (sorted by filename; labs50data packed) ───────┤ /*
 - **Labs:** `addLab({id, name, sub, grp, init, on, view})` registers a lab (`labs1.js`). `flightLab` runs
   fly-and-talk flights along a route with timed events; `quizLab` runs visual quizzes.
 - **Diagrams:** style B figures register per topic in `DSEC[topic] = [[sectionPrefix, svg], ...]`;
-  `secFigs` places them inside the matching note section.
+  `secFigs` places them inside the matching note section. The diagram files queue their builders in `DSECQ`;
+  `dsecAll()` runs them the first time a diagram is needed (`secFigs`, `__T.DSEC`), which keeps startup quick.
 - **Voices and speech:** `NTTS` (Piper VCTK / Kokoro in a blob worker, models cached in IndexedDB
   `ppl-tts`, falling back to the tablet's en-GB voice); `ASR` (Moonshine on device, falling back to
   Chrome's recogniser). Both download from the CDN and must fail gracefully.

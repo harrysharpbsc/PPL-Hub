@@ -1,7 +1,7 @@
 /* ===== Safety Sense leaflet topics, diagrams in style B (library: labs80b.js; how-to: .claude/skills/ppl-diagram)
    SS14, SS03, SS09, SS24, SS30, SS33, SS22, SS05. Each entry: [title, width, height, drawing, caption].
    The UK VMC minima figure is also used by the Skyway Code topic in labs85sky.js (it reads it back from DSEC). */
-(function(){
+DSECQ.push(function(){
 var T=dbT,L=dbL,AR=dbAR,head=dbHead,plane=dbPlane,side=dbSide,arc=dbArc,sector=dbSector,n=dbN;
 function box(x,y,w,h,fill,stroke,sw){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="6" fill="'+(fill||'none')+'" stroke="'+(stroke||'var(--line-2)')+'" stroke-width="'+(sw||1.2)+'"/>'}
 function cloudB(x,y,w,h){return'<path d="M'+x+' '+(y+h)+'q-'+n(h*.6)+' 0 -'+n(h*.4)+' -'+n(h*.5)+'q0 -'+n(h*.6)+' '+n(h*.6)+' -'+n(h*.5)+'q'+n(w*.15)+' -'+n(h*.7)+' '+n(w*.4)+' -'+n(h*.3)+'q'+n(w*.3)+' -'+n(h*.4)+' '+n(w*.45)+' '+n(h*.25)+'q'+n(h*.6)+' '+n(h*.1)+' '+n(h*.4)+' '+n(h*.55)+'q0 '+n(h*.5)+' -'+n(h*.5)+' '+n(h*.5)+'Z" fill="var(--surface-2)" stroke="var(--ink-3)" stroke-width=".9"/>'}
@@ -208,4 +208,4 @@ S('VFR flight planning and VMC minima (SS05)',[
   +T(160,22,'Look outside about 80% of the time','t1','middle')+T(160,180,'Take 2: stay 2 NM or 200 ft clear of CAS','t2','middle'),
   'A short routine check that catches fuel, radio and navigation slips before they grow.','In-flight monitoring']
 ]);
-})();
+});

@@ -1,6 +1,6 @@
 /* ===== Rules of the Air diagrams, style B (library: labs80b.js; how-to: .claude/skills/ppl-diagram) =====
    Each entry: [title, viewBox width, height, drawing, caption]. SEC gives the note section (heading prefix) it sits in. */
-(function(){
+DSECQ.push(function(){
 var T=dbT,L=dbL,AR=dbAR,head=dbHead,plane=dbPlane,side=dbSide,arc=dbArc,sector=dbSector,n=dbN;
 /* windsock on a pole, streaming towards angle a (0 = right) */
 function sock(x,y,a){return'<path d="M'+x+' '+y+'V'+(y+22)+'" class="s2" stroke-width="1.4"/><g transform="translate('+x+' '+(y+2)+') rotate('+a+')"><path d="M0 0L20 3V7L0 10Z" fill="#e8742c"/><path d="M7 1V9M14 2V8" stroke="#fff" stroke-width="2"/></g>'}
@@ -170,4 +170,4 @@ var F=[
   'SERA.3220. The green wedge is the safety pilot\'s lookout through the windscreen; screens or a hood limit only the handling pilot\'s view.']];
 var SEC=['Collision avoidance','Right of way','Right of way','Right of way','Right of way','Flights near an aerodrome','Order of landing','Radio in the ATZ','Lights on aircraft','Lights on aircraft','Low flying prohibitions','Low flying prohibitions','Low flying prohibitions','Open-air assemblies','Interception: what to do','Interception signals','Interception signals','Interception radio phrases','Other rules: hazards'];
 DSEC['Rules of the Air']=F.map(function(f,i){return[SEC[i],dbFig(f[0],f[1],f[2],f[3],f[4])]});
-})();
+});

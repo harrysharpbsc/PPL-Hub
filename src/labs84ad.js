@@ -1,7 +1,7 @@
 /* ===== Aerodromes diagrams, style B (library: labs80b.js; how-to: .claude/skills/ppl-diagram) =====
    Sign, mast, marshalling and cockpit drawings are the real-world signals, so they keep their real colours.
    Each F entry: [title, viewBox width, height, drawing, caption]; SEC gives the note section it sits in. */
-(function(){
+DSECQ.push(function(){
 var T=dbT,L=dbL,AR=dbAR,head=dbHead,plane=dbPlane,side=dbSide,arc=dbArc,sector=dbSector,n=dbN,A=dzA;
 var W='#ffffff',G='#3ccf63',Rd='#ff4a4a';
 function morse(code,col){var p=[];code.split('').forEach(function(c){if(c===' ')p.push([10,'transparent']);else p.push([c==='-'?11:4,col])});return p}
@@ -310,4 +310,4 @@ var SEC=['Aeronautical light beacons','Right of way on the ground','Right of way
  'Signals on paved','Signals on paved','Markers on unpaved','Displaced thresholds','Signals seen only on the ground','Light signals from ATC','Light signals from ATC','Light signals from aircraft',
  'Marshalling signals: marshaller','Marshalling signals: marshaller','Marshalling signals: helicopters','Signals from pilot','Emergency hand signals'];
 DSEC['Aerodromes']=F.map(function(f,i){return[SEC[i],dbFig(f[0],f[1],f[2],f[3],f[4])]});
-})();
+});

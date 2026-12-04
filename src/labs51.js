@@ -17,8 +17,8 @@ function rule(a){var k=a.k,c=a.c;
  if(k==='RMZ')return'Radio mandatory zone: you must have radio contact before entering.';
  if(k==='TMZ')return'Transponder mandatory zone: you must carry and operate a transponder.';return''}
 function colCls(a){return a.g==='ctl'?(a.c==='A'?'ua-A':'ua-D'):'ua-'+a.g}
-var P=[];UKA.forEach(function(a,i){a.parts.forEach(function(q,j){var d='M';for(var t=0;t<q.p.length;t+=2)d+=(t?'L':'')+Math.round(q.p[t])+' '+Math.round(-MYi(q.p[t+1]));P.push({a:a,i:i,q:q,d:d+'Z'})})});
-var CO=UKC.map(function(p){var d='M';for(var t=0;t<p.length;t+=2)d+=(t?'L':'')+Math.round(p[t])+' '+Math.round(-MYi(p[t+1]));return d+'Z'}).join('');
+var P=null,CO='';function ukPrep(){if(P)return;ukLoad();P=[];UKA.forEach(function(a,i){a.parts.forEach(function(q,j){var d='M';for(var t=0;t<q.p.length;t+=2)d+=(t?'L':'')+Math.round(q.p[t])+' '+Math.round(-MYi(q.p[t+1]));P.push({a:a,i:i,q:q,d:d+'Z'})})});
+CO=UKC.map(function(p){var d='M';for(var t=0;t<p.length;t+=2)d+=(t?'L':'')+Math.round(p[t])+' '+Math.round(-MYi(p[t+1]));return d+'Z'}).join('')}
 function inPoly(x,py,p){var c=false;for(var i=0,j=p.length-2;i<p.length;j=i,i+=2){var xi=p[i],yi=p[i+1],xj=p[j],yj=p[j+1];if(((yi>py)!==(yj>py))&&(x<(xj-xi)*(py-yi)/(yj-yi)+xi))c=!c}return c}
 function lim(q){return(q.lt==='SFC'?'SFC':q.lt)+' to '+q.ut}
 function fl(v){return v===0?'SFC':(v>=99999?'UNL':Math.round(v)+' ft')}
@@ -72,7 +72,7 @@ document.addEventListener('pointerup',up);document.addEventListener('pointercanc
 document.addEventListener('wheel',function(e){var m=e.target.closest&&e.target.closest('#ukmap');if(!m||!ses||ses.id!=='ukmap')return;e.preventDefault();zoomAt(ses,e.deltaY>0?1.25:0.8,e.clientX,e.clientY)},{passive:false});
 function fly(s,a){var b=bbox(a),w=Math.max(b.x1-b.x0,60)*2.2,h=Math.max(b.y1-b.y0,60)*2.2,m=$('ukmap'),ar=m?m.clientWidth/m.clientHeight:1.5,nw=Math.max(w,h*ar),nh=nw/ar;s.vb={x:(b.x0+b.x1)/2-nw/2,y:(b.y0+b.y1)/2-nh/2,w:nw,h:nh};applyVb(s);var q=a.parts[0].p,cx=0,cy=0,n=q.length/2;for(var t=0;t<q.length;t+=2){cx+=q[t];cy+=-MYi(q[t+1])}info(s,cx/n,cy/n)}
 addLab({id:'ukmap',name:'UK airspace map',sub:'Real UK airspace on a pan-and-zoom map: tap a point to see every layer above it',grp:'look',
- init:function(s){s.vb={x:FULL.x,y:FULL.y,w:FULL.w,h:FULL.h};s.hide=['oth'];s.alt=null;s.altv=2500;s.base='off';s.tl=0;s.te=0;s.tiles={}},
+ init:function(s){ukPrep();s.vb={x:FULL.x,y:FULL.y,w:FULL.w,h:FULL.h};s.hide=['oth'];s.alt=null;s.altv=2500;s.base='off';s.tl=0;s.te=0;s.tiles={}},
  on:function(s,k,v,d){
   if(k==='base'){s.base=v;s.tl=0;s.te=0;var g=$('uk-tiles');if(g)g.innerHTML='';s.tiles={};var mm=$('ukmap');if(mm)mm.classList.toggle('sat',v==='esri');mm.classList.toggle('chartb',v==='chart');labels(s);document.querySelectorAll('[data-k="base"]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-v')===v)});var at=$('uk-attr');if(at)at.textContent=attrTxt(s);tiles(s);return}
   if(k==='zi'){var m=$('ukmap'),r=m.getBoundingClientRect();zoomAt(s,0.6,r.left+r.width/2,r.top+r.height/2);return}
@@ -92,7 +92,7 @@ function miniMap(a){var b=bbox(a),w=Math.max(b.x1-b.x0,80),h=Math.max(b.y1-b.y0,
   return'<svg viewBox="'+Math.round(vx)+' '+Math.round(vy)+' '+Math.round(sc)+' '+Math.round(sh)+'" class="lsv ukmini chartb" role="img" aria-label="Map showing one highlighted airspace"><rect x="'+(vx-5000)+'" y="'+(vy-5000)+'" width="'+(sc+10000)+'" height="'+(sh+10000)+'" class="uk-sea"/><path d="'+CO+'" class="uk-land"/>'+near.map(function(p){return'<path d="'+p.d+'" class="up '+colCls(p.a)+'" style="opacity:.35"/>'}).join('')+a.parts.map(function(q){var p=P.filter(function(x){return x.a===a&&x.q===q})[0];return'<path d="'+p.d+'" class="up '+colCls(a)+' sel2"/>'}).join('')+'</svg>'}
 function uniq(a){var r=[];a.forEach(function(x){if(r.indexOf(x)<0)r.push(x)});return r}
 function distract(val,pool,fmt,n){var o=uniq(shuffle(pool).map(fmt)).filter(function(x){return x!==fmt(val)}).slice(0,n);return o}
-function genQ(n){var out=[];var pool=UKA.filter(function(a){return a.g==='ctl'||a.g==='atz'||a.g==='matz'});var allUp=uniq(pool.map(function(a){return a.parts[0].ut}));
+function genQ(n){ukPrep();var out=[];var pool=UKA.filter(function(a){return a.g==='ctl'||a.g==='atz'||a.g==='matz'});var allUp=uniq(pool.map(function(a){return a.parts[0].ut}));
   var tries=0;while(out.length<n&&tries++<200){var a=pick(pool),q0=a.parts[0],kind=pick(['up','cls','type','rule','up']);var svg=miniMap(a);
    if(kind==='up'){var opts=[q0.ut].concat(distract(q0.ut,allUp.filter(function(x){return x!==q0.ut}),function(x){return x},3));if(opts.length<4)continue;out.push({kind:'mcq',svg:svg,q:'The highlighted area is <b>'+esc(a.n)+'</b> ('+esc(KN[a.k]||a.k)+'). What is its upper limit?',opts:opts.map(function(x){return x}),a:0,why:'Its upper limit is '+esc(q0.ut)+'. Check the floor too, which is '+esc(q0.lt)+' for this part.'+((a.g==='atz'||a.g==='matz')?' ATZ and MATZ tops are normally 2,000 ft or 3,000 ft above the aerodrome, shown here as an altitude above mean sea level.':'')})}
    else if(kind==='cls'&&a.g==='ctl'&&a.c){var cs=['A','C','D','E'];var o=['Class '+a.c].concat(cs.filter(function(x){return x!==a.c}).map(function(x){return'Class '+x}).slice(0,3));out.push({kind:'mcq',svg:svg,q:'<b>'+esc(a.n)+'</b> is shown. What airspace class is it?',opts:o,a:0,why:esc(a.n)+' is Class '+a.c+'. '+esc(rule(a))})}

@@ -1,7 +1,7 @@
 /* ===== Altimeter Setting Procedures diagrams, style B (library: labs80b.js; how-to: .claude/skills/ppl-diagram) =====
    Vertical profiles keep water (--ch-wt) and land (class gnd) fills because the datums are the point.
    Each F entry: [title, viewBox width, height, drawing, caption]; SEC gives the note section it sits in. */
-(function(){
+DSECQ.push(function(){
 var T=dbT,L=dbL,AR=dbAR,head=dbHead,plane=dbPlane,side=dbSide,arc=dbArc,sector=dbSector,n=dbN;
 function sea(x1,x2,y,h){return'<path d="M'+x1+' '+y+'H'+x2+'V'+(y+(h||8))+'H'+x1+'Z" fill="var(--ch-wt)"/>'}
 /* two-headed vertical dimension with a label beside it */
@@ -60,7 +60,7 @@ var F=[
   'Drawn to scale. One aircraft at a constant level reads 4,000 ft on QNH 1030 (altitude), 3,500 ft on 1013 (FL35: the 1013 level is about 500 ft above sea level today) and 2,500 ft on QFE 980 (height above the 1,500 ft aerodrome, often used in the circuit).'],
 /* 5 */['UK Altimeter Setting Regions (names only)',320,530,
   (function(){var k=39.2,c=Math.cos(56*Math.PI/180);function X(lon){return n((lon+10.6)*k*c)}function Y(lat){return n((63-lat)*k)}
-   var d=UKC.map(function(p){var s='M';for(var t=0;t<p.length;t+=2)s+=(t?'L':'')+X(p[t]/1000)+' '+Y(p[t+1]/1000);return s+'Z'}).join('');
+   ukLoad();var d=UKC.map(function(p){var s='M';for(var t=0;t<p.length;t+=2)s+=(t?'L':'')+X(p[t]/1000)+' '+Y(p[t+1]/1000);return s+'Z'}).join('');
    var N=[['PUFFIN',62.2,0.2],['SHETLAND',60.7,-3.4],['MARLIN',60.8,2.1],['SKERRY',59.4,-6.8],['PETREL',59.1,0.6],['ORKNEY',58.0,-1.6],['PORTREE',57.5,-7.2],['RATTRAY',57.4,1.6],
     ['BELFAST',55.9,-6.9],['TYNE',55.7,-0.6],['SKUA',55.7,2.3],['HUMBER',54.3,1.6],['HOLYHEAD',53.6,-4.2],['BARNSLEY',53.3,-1.6],['YARMOUTH',52.9,2.2],['WESSEX',51.65,-3.6],['COTSWOLD',51.95,-1.6],['CHATHAM',51.3,0.9],['PORTLAND',50.45,-1.5],['SCILLIES',50.2,-5.6]];
    return'<rect x="0" y="0" width="320" height="530" fill="var(--ch-wt)" opacity=".35"/><path d="'+d+'" class="gnd" stroke="var(--ink-3)" stroke-width=".7"/>'
@@ -133,4 +133,4 @@ var F=[
 var SEC=['How the altimeter works','How the altimeter works','QNH, QFE and standard pressure','QNH, QFE and standard pressure','Altimeter Setting Regions','Transition altitude','A typical cross-country',
  'En route: high to low','Choosing a flight level','Outside controlled airspace','The semicircular rule','The semicircular rule'];
 DSEC['Altimeter Setting Procedures']=F.map(function(f,i){return[SEC[i],dbFig(f[0],f[1],f[2],f[3],f[4])]});
-})();
+});
