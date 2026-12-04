@@ -20,6 +20,12 @@
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
       }
     },
+    "mattpocock": {
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      }
+    },
     "ponytail": {
       "source": {
         "source": "github",
@@ -29,6 +35,7 @@
   },
   "enabledPlugins": {
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
+    "mattpocock-skills@mattpocock": true,
     "ponytail@ponytail": true
   },
   "permissions": {

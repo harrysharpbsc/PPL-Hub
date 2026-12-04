@@ -14,17 +14,40 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
   - Claude context, docs and skills (PR 1); stable ids (PR 2a); CI, error log, `tests/run.py`, `radio.js` lint (PR 2b)
   - `main` protected: PR + green `check` required (ruleset "protect main")
-- **On a branch, waiting for review:** `claude/stoic-meitner-gajzqm`: `ponytail` plugin (settings only). `claude/affectionate-rubin-jd4rnz`: refinement pass, no PR yet. Older: `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
+  - the design refinement pass and mock-up E, `mockups/refined/` (PR #6)
+- **On a branch, waiting for review:** `claude/stoic-meitner-gajzqm` = PR #8: `ponytail` plugin (settings only; `main` merged in). `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
+- **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
 
-### 2026-12-04 (evening) · `claude/stoic-meitner-gajzqm` → PR (link in the PR list)
+### 2026-12-04 (evening) · `claude/stoic-meitner-gajzqm` → PR #8
 - **Done:** at Harry's request, added the `ponytail` plugin ("lazy senior dev" mode: smallest complete change, no unrequested extras; marketplace `DietrichGebert/ponytail`, MIT) to `.claude/settings.json`, alongside `ui-ux-pro-max`. Read its hooks before adding: it runs Node scripts at session start, on each prompt and when helper agents start; it writes a local task board CSV under `~/.config/ponytail/`; its webhook is off (empty) by default, so nothing leaves the machine.
 - **Tests:** `run.py quick`: 6 PASS (needed `npm install` and `pip install playwright==1.63.0` first). No app code changed.
 - **Left:** the plugin loads from the next session after merge; check its "smallest change" style doesn't skip house steps (refs, ids, tests, ppl-ship).
+- **Then:** after PR #9 merged, `main` merged into this branch: conflicts in `settings.json` (all three plugins kept) and the session log resolved.
 - **Questions:** none.
+
+### 2026-12-04 (evening) · `claude/lucid-albattani-n6uahv` → PR #9
+- **Done:** Harry asked for Matt Pocock's skills. `/setup-matt-pocock-skills` wasn't installed; added the GitHub repo `mattpocock/skills` as marketplace `mattpocock` and enabled `mattpocock-skills@mattpocock` in `.claude/settings.json` (next to `ui-ux-pro-max`), so new sessions load it. Decision recorded.
+- **Tests:** none needed (settings only; JSON checked).
+- **Left:** Harry merges PR #9; then try `/setup-matt-pocock-skills` in a new session.
+- **Questions:** none.
+
+### 2026-12-04 · `claude/keen-bardeen-27hvr7` → PR (see below)
+- **Done:**
+  - Naming session for the platform: interviewed Harry (product, audience, tone, constraints), then went through several rounds of invented names.
+  - Each name was checked by web search. The quick checks missed several names that turned out to be taken, so every name was then given an extended search.
+  - Harry chose **Fledgeway**. Recorded in DECISIONS ("Name and brand", new section), with the reasons, the checks done, what is still unchecked, and the rejected names.
+  - BACKLOG: name checks (Waiting for Harry); rename the app (Later).
+- **Tests:** `run.py quick`: 6 PASS (content, codemap, ids, sections, error log, smoke). Docs-only change.
+- **Left:** the app is not renamed yet. First Harry checks:
+  - domains (blocked from cloud sessions)
+  - social handles
+  - UK IPO and EUIPO, classes 9 and 41
+  - Companies House and the app stores
+- **Questions:** none new. Older open questions are unchanged (PR #3, the old 4 Nov branches, the 14 orphaned cards).
 
 ### 2026-12-04 (later) · `claude/affectionate-rubin-jd4rnz` → branch only (no PR yet)
 - **Done:** Harry didn't like mock-up D; he asked for the current app to look better with layout, structure and content unchanged. Added a "Refinement pass" block at the end of the CSS in `src/hub.html` (plus `--ink-3` darkened to #5E6A80 for contrast): one radius scale (panels 16, inner 12, chips round), one panel shadow, small text on two sizes (14/13.8 px), shared heading face and weight, tabular numbers, 18 px panel padding, hover/press states on every button kind, focus rings that aren't clipped inside panels, one pill style for every right/wrong-style switch (options 8 px apart), faint colour fills on Again/Hard/Good/Easy, tab bar labels in `--ink-2`. No markup or JS changed. Also published a clickable Taxiway canvas (claude.ai artifact) before that; superseded.
@@ -86,23 +109,5 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** `build.py` (output unchanged), `t_content` PASS, `t_codemap` PASS, `t_smoke` (only the known blocked jsdelivr errors). Hook run by hand: 1.5 s with fetch, 0.1 s in a clean clone, exit 0 with missing files and outside git. New skills: their commands were dry-run; they were not pressure-tested with subagents.
 - **Left:** PR 2 (stable IDs + migration, CI, error handler, `tests/run.py`, `radio.js` lint).
 - **Questions:** delete the two old 4 Nov branches (`claude/determined-dijkstra-gvweuk`, `claude/fervent-hopper-q965dd`)? Protect `main` on GitHub? CAA material for the syllabus and mock figures.
-
-### 2026-12-01 · `claude/nifty-bohr-jdwbqg` → `main`
-- **Done:**
-  - Redesign brainstorm with Harry: leg-based learning (read, questions, cards; unlock on learning) and a liquid-glass look. Mock-ups and a clickable prototype published as claude.ai artifacts (not in the repo). Harry chose "Daylight chart" by day, "dusk cockpit" at night.
-  - Trial pages of the live app with glass added; Harry chose only the bottom tab bar.
-  - Shipped the floating glass tab bar in `src/hub.html` (CSS plus `glassBar()`).
-- **Tests:** `t_smoke`, `t_codemap`, `t_scan`, `t_scan2`, `t_sp`, `t_mock`, `t_dark` run. Only errors: the blocked jsdelivr voice-model downloads (sandbox). `t_sp`'s "Tapping/Speaking 6 px" note was already there before this change.
-- **Left:** written design and plan for the leg-based redesign (see `BACKLOG.md`).
-- **Questions:** none.
-
-### 2026-11-30 (later) · `main`
-- **Done:**
-  - Summarised the app's latest changes for Harry.
-  - Merged the `docs-dev/` notes to `main`.
-  - Checked the study material on the aircraft type in taxi and line-up calls: the drills include it in the taxi request but not in line-up calls.
-- **Decided:** keep the type required in both calls for now (Harry).
-- **Blocked:** CAP 413 couldn't be read, because `www.caa.co.uk` is blocked from the environment.
-- **Left:** check CAP 413 once it is readable (see `BACKLOG.md`).
 
 Older history: `SESSION_LOG_ARCHIVE.md`.
