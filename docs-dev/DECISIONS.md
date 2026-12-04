@@ -9,6 +9,23 @@ Each decision is tagged by who made it:
 
 Dates come from the commit log. A decision without a date was made before the history was clear enough to tell.
 
+## Name and brand
+- **2026-12-04 · Harry.** The platform will be called **Fledgeway**: a fledgling's way from first lesson to licence.
+  - **Why:** Harry wanted an invented word that feels modern and professional, in plain aviation language (ForeFlight style), with no puns or acronyms. It also has to stay right when the app grows beyond the PPL (night rating, IR, CPL).
+  - **Audience in mind:** UK student pilots, flying schools and qualified pilots. UK CAA first, EASA later. Working adults who study in short sessions.
+  - **Checks done (2026-12-03, web search only):** nothing found using "Fledgeway", "Fledge Way" or "FledgeWay", and no UK company of that name.
+    - Several unrelated businesses are called just "Fledge" (a startup accelerator, children's wellbeing, business networking, a dating app), none in aviation or training.
+  - **Still to check (Harry):**
+    - domains: fledgeway.com, .co.uk, .app
+    - social handles
+    - UK IPO and EUIPO registers, classes 9 and 41, for "Fledgeway" and "Fledge"
+    - Companies House and the app stores
+  - **Not renamed yet.** The app still says "PPL Study Hub". The rename (title, install name, icon text) is separate work on its own branch and PR, after Harry's checks.
+  - **Rejected because they were already in use:**
+    - Navora, Ailera, Aerlo, Navlo, Climbiq
+    - Altivo, Strativo, Vectrel, Vecturo, Trimora
+  - **Other shortlisted names:** Vocair, Alulix, Fledgair.
+
 ## Radio calls (CAP 413)
 - **Harry.** On first contact the full callsign is required. Once the station has used the abbreviated callsign, the pilot may use it too. After first contact the station name is optional.
 - **Harry.** A circuit call is callsign + position + intention. The runway is optional. A position report does not include QFE.

@@ -19,6 +19,7 @@ _Nothing in progress. Pick from "Next"; recommended: a new subject from scans (`
 - **Thin explanations:** 52 `why`s are under 40 characters and don't say why the trap is wrong (e.g. "7600 is radio failure."). Run `ppl-content-review` over them. Rewording `why` doesn't reset progress. (Audit)
 
 ## Later
+- **Rename the app to Fledgeway (Harry, 4 Dec 2026), after his name checks.** App title, install name, manifest and icon text; branding only, so stable ids and progress are unaffected. On its own branch and PR.
 - **Redesign (Harry, 30 Nov 2026), waiting for his go-ahead.**
   - **Leg-based learning:** one leg per note section: read, then questions (75% to pass), then the section's new cards; the next section unlocks when every new card has had a "Good". Daily review stays first; a new leg waits only if more than 40 cards are due; a mixed checkpoint quiz ends each topic. Extra activity types (cloze, diagrams, labs) are out for now (Harry). Sections with no questions (e.g. "Radio in the ATZ") need merging with the next section or new questions.
   - **Look:** "Daylight chart" by day with the "dusk cockpit" as night mode; liquid glass on floating controls only. Clickable prototype: claude.ai artifact "PPL Hub legs prototype" (Rules of the Air legs 1–6). Next step: a written design, then a plan, then build on a branch.
@@ -27,6 +28,12 @@ _Nothing in progress. Pick from "Next"; recommended: a new subject from scans (`
 - **Radiotelephony (CAP 413) topic has no diagrams.** (Audit)
 
 ## Waiting for Harry
+- **Name checks for "Fledgeway"** (chosen 2026-12-04, see DECISIONS "Name and brand").
+  - Domains: .com, .co.uk and .app. Domain lookups are blocked from cloud sessions.
+  - Social handles.
+  - UK IPO and EUIPO registers, classes 9 and 41, for "Fledgeway" and "Fledge".
+  - Companies House and the app stores.
+  - Then the rename can go ahead (see "Later").
 - **Check CAP 413 on the aircraft type in taxi and line-up calls.** Harry chose to keep the type required for now (2026-11-30). To check, CAP 413 must be readable: allow `www.caa.co.uk` in the environment, or put the PDF in Drive. Then quote its example calls to Harry.
 - **CAA material for the syllabus list and per-subject mock exam figures.** (Harry will supply.)
 - **Two old branches on GitHub:** `claude/determined-dijkstra-gvweuk` and `claude/fervent-hopper-q965dd` (4 Nov 2026). They have no history in common with `main` (the repo was restarted) and their features (Drive sync, logo, Chicago articles lab) are already live; `fervent-hopper` also holds a shelved "commercial web product" plan prompt. Delete them, or keep? (Found 1 Dec)
