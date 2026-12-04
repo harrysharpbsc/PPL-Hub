@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-11-30 · `claude/amazing-franklin-j6aqv4`
+- Added `docs-dev/` (SESSION_LOG, DECISIONS, CODEMAP, GUIDELINES, TESTING, BACKLOG) and `tests/t_codemap.py`; slimmed `CLAUDE.md`; updated `README.md`. Merged the same day.
+
 ### Before the session log (summary of the git history)
 - **2026-11-28:**
   - Content moved to one JSON file per topic, checked by a lint.

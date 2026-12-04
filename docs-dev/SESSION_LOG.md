@@ -14,6 +14,7 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
   - Claude context, docs and skills (PR 1); stable ids (PR 2a); CI, error log, `tests/run.py`, `radio.js` lint (PR 2b)
   - `main` protected: PR + green `check` required (ruleset "protect main")
+  - the design refinement pass and mock-up E, `mockups/refined/` (PR #6)
 - **On a branch, waiting for review:** `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
@@ -34,6 +35,19 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - UK IPO and EUIPO, classes 9 and 41
   - Companies House and the app stores
 - **Questions:** none new. Older open questions are unchanged (PR #3, the old 4 Nov branches, the 14 orphaned cards).
+
+### 2026-12-04 (later) · `claude/affectionate-rubin-jd4rnz` → branch only (no PR yet)
+- **Done:** Harry didn't like mock-up D; he asked for the current app to look better with layout, structure and content unchanged. Added a "Refinement pass" block at the end of the CSS in `src/hub.html` (plus `--ink-3` darkened to #5E6A80 for contrast): one radius scale (panels 16, inner 12, chips round), one panel shadow, small text on two sizes (14/13.8 px), shared heading face and weight, tabular numbers, 18 px panel padding, hover/press states on every button kind, focus rings that aren't clipped inside panels, one pill style for every right/wrong-style switch (options 8 px apart), faint colour fills on Again/Hard/Good/Easy, tab bar labels in `--ink-2`. No markup or JS changed. Also published a clickable Taxiway canvas (claude.ai artifact) before that; superseded.
+- **Tests:** `run.py ci` 12 PASS; `layout` group: `t_sp` now reports no tight buttons (the old Tapping/Speaking gap is fixed); diagrams group 3 PASS. Screens checked at 430 and 800 px, light and dark.
+- **Then:** at Harry's request, removed the Taxiway mock-up (`mockups/taxiway/`, its surface brief, and the claude.ai canvas) and added mock-up E, `mockups/refined/` (screens and before/after of this version; the clickable version is the built app).
+- **Left:** open the PR when Harry says.
+- **Questions:** none.
+
+### 2026-12-04 · `claude/affectionate-rubin-jd4rnz` → branch only (no PR yet)
+- **Done:** new design draft, mock-up D "Taxiway" (`mockups/taxiway/`): aerodrome signage as the app's wayfinding (location / direction / mandatory signs, holding-point marking before mock exams), Archivo font, concrete/asphalt themes. Today, quiz with feedback, Air Law subject page and the Rules of the Air note, built from real content; progress is sample data. Harry picked the direction from three (Taxiway signs, Circular, Logbook). Direction notes in `.impeccable/surfaces/taxiway.md`.
+- **Tests:** screenshots at 430, 800 (light and dark) and 1280 px; no console errors; no overflow. Live app untouched, so no app tests run.
+- **Left:** Radio, Labs, Progress screens if he likes it. The design tool's launcher wouldn't run in this session, so its automated checks and reviewer weren't used.
+- **Questions:** drop magenta and the glass bar? Keep or recolour the logo? Open a PR for the mock-up? The two older mock-up branches (`brave-sagan`, `nice-hopper`) are still unmerged.
 
 ### 2026-12-02 (evening) · `claude/magical-cray-h55fj3` (reset to `main` after PR 2b merged) → PR
 - **Done:** PR 2b merged; its first Check runs (PR and push to `main`) were green in under 3 minutes. Branch protection: the API call to create the ruleset was refused by the session proxy (twice, also after Harry reconnected GitHub), so Harry created "protect main" in GitHub settings; read back and corrected with him (it was saved disabled, without the `check` status, and with "extra approval for unattributed changes" on). Now active and correct. Recorded in DECISIONS; BACKLOG "Now" cleared.
@@ -100,13 +114,5 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Decided:** keep the type required in both calls for now (Harry).
 - **Blocked:** CAP 413 couldn't be read, because `www.caa.co.uk` is blocked from the environment.
 - **Left:** check CAP 413 once it is readable (see `BACKLOG.md`).
-
-### 2026-11-30 · `claude/amazing-franklin-j6aqv4`
-- **Done:**
-  - Added `docs-dev/` with `SESSION_LOG`, `DECISIONS`, `CODEMAP`, `GUIDELINES`, `TESTING` and `BACKLOG`, plus `tests/t_codemap.py` (checks the code map lists every file).
-  - Slimmed `CLAUDE.md` to point at these files.
-  - Updated `README.md`.
-- **Left:** nothing. Harry approved, and it was merged to `main` the same day.
-- **Questions:** none left (see the later entry).
 
 Older history: `SESSION_LOG_ARCHIVE.md`.
