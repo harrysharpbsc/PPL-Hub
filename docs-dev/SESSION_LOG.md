@@ -22,6 +22,22 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 
 ## Entries
 
+### 2026-12-04 (late) · `claude/trusting-feynman-tqer5c` → branch (PR when Harry says)
+- **Done:** reviewed PR #8 (ponytail): merged `main` into it, so it can merge. Measured app speed on a simulated tablet (4× slower CPU): first screen after 0.8–1.05 s, with ~0.6–0.95 s of startup work before it; tabs switch in 65–200 ms. Biggest startup costs: the glass tab bar lens (~120 ms), every diagram drawn at startup (~150 ms), the airspace map data (~35 ms), and the Google Fonts stylesheet holding up the first screen. Not fixed yet. Then a code review of `hub.html`, `labs1.js` and `labs62.js`, and fixed all 10 findings:
+  - random cross-country: a zone is moved further along the route when its transit request would come before the previous unit's last call (was 1 flight in 60; 0 in 5,000 now)
+  - one mock exam = one record (`sub` −1 for all subjects), shown as "All subjects" in the history
+  - a sync put off during a session now runs when the session ends, and also on a finished session's summary screen
+  - "Show options instead" no longer carries over into the next flight
+  - custom cards are rebuilt when progress is replaced (erase, sync)
+  - Android back gesture leaves the session instead of the app; during a mock it asks first
+  - circuit final call: the explanation now says callsign, position, intention (it asked for the runway, which isn't marked)
+  - flights spell J as "Juliett", as the alphabet drill does
+  - `esc()` escapes double quotes (a `"` typed in an answer box was lost on Hint)
+  - removed the unused `makeXC` and unused variables in `labs62.js`
+- **Tests:** `run.py ci` 12 PASS; `flights` group: `t_rnd` PASS, print-only logs read (all 100%, no wrong or duplicate options; only the blocked voice model downloads). Browser check of the back gesture, mock record and quote handling.
+- **Left:** speed fixes (lens after first paint, diagrams per topic, fonts not blocking, maybe cache-first start: needs Harry's OK); `/simplify` pass.
+- **Questions:** open a PR for this branch?
+
 ### 2026-12-04 (evening) · `claude/lucid-albattani-n6uahv` → PR #9
 - **Done:** Harry asked for Matt Pocock's skills. `/setup-matt-pocock-skills` wasn't installed; added the GitHub repo `mattpocock/skills` as marketplace `mattpocock` and enabled `mattpocock-skills@mattpocock` in `.claude/settings.json` (next to `ui-ux-pro-max`), so new sessions load it. Decision recorded.
 - **Tests:** none needed (settings only; JSON checked).
@@ -102,23 +118,5 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** `build.py` (output unchanged), `t_content` PASS, `t_codemap` PASS, `t_smoke` (only the known blocked jsdelivr errors). Hook run by hand: 1.5 s with fetch, 0.1 s in a clean clone, exit 0 with missing files and outside git. New skills: their commands were dry-run; they were not pressure-tested with subagents.
 - **Left:** PR 2 (stable IDs + migration, CI, error handler, `tests/run.py`, `radio.js` lint).
 - **Questions:** delete the two old 4 Nov branches (`claude/determined-dijkstra-gvweuk`, `claude/fervent-hopper-q965dd`)? Protect `main` on GitHub? CAA material for the syllabus and mock figures.
-
-### 2026-12-01 · `claude/nifty-bohr-jdwbqg` → `main`
-- **Done:**
-  - Redesign brainstorm with Harry: leg-based learning (read, questions, cards; unlock on learning) and a liquid-glass look. Mock-ups and a clickable prototype published as claude.ai artifacts (not in the repo). Harry chose "Daylight chart" by day, "dusk cockpit" at night.
-  - Trial pages of the live app with glass added; Harry chose only the bottom tab bar.
-  - Shipped the floating glass tab bar in `src/hub.html` (CSS plus `glassBar()`).
-- **Tests:** `t_smoke`, `t_codemap`, `t_scan`, `t_scan2`, `t_sp`, `t_mock`, `t_dark` run. Only errors: the blocked jsdelivr voice-model downloads (sandbox). `t_sp`'s "Tapping/Speaking 6 px" note was already there before this change.
-- **Left:** written design and plan for the leg-based redesign (see `BACKLOG.md`).
-- **Questions:** none.
-
-### 2026-11-30 (later) · `main`
-- **Done:**
-  - Summarised the app's latest changes for Harry.
-  - Merged the `docs-dev/` notes to `main`.
-  - Checked the study material on the aircraft type in taxi and line-up calls: the drills include it in the taxi request but not in line-up calls.
-- **Decided:** keep the type required in both calls for now (Harry).
-- **Blocked:** CAP 413 couldn't be read, because `www.caa.co.uk` is blocked from the environment.
-- **Left:** check CAP 413 once it is readable (see `BACKLOG.md`).
 
 Older history: `SESSION_LOG_ARCHIVE.md`.

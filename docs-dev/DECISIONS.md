@@ -29,6 +29,7 @@ Dates come from the commit log. A decision without a date was made before the hi
 ## Radio calls (CAP 413)
 - **Harry.** On first contact the full callsign is required. Once the station has used the abbreviated callsign, the pilot may use it too. After first contact the station name is optional.
 - **Harry.** A circuit call is callsign + position + intention. The runway is optional. A position report does not include QFE.
+- **2026-12-04 · Default.** The phonetic alphabet is spelt the ICAO way everywhere, including "Juliett" in the random flights' callsigns.
 - **Harry.** An overhead join needs "overhead" and "deadside descending", in either order.
 - **Harry.** The aircraft type goes in:
   - the details call to a new unit
@@ -85,6 +86,8 @@ Dates come from the commit log. A decision without a date was made before the hi
 - **2026-12-01 · Harry.** Progress is keyed on stable ids (`topicId/itemId`), not text. Ids are frozen; deleted items' ids are retired, never reused. Item ids = prefix + hash of the old text key (FNV-1a, low-order 6 base-36 digits), so the app computes the migration itself from a frozen 39-entry topic map instead of shipping a 50–80 KB table (Harry asked for this to be evaluated; chosen for size and because it stays correct for a device updated months later).
 - **2026-12-01 · Harry.** Migration merges an old and a new copy of the same record without adding them up: cards with more reviews win, mistakes and cloze take the higher count, quiz/blurt histories keep each record max(count in either copy) times (records carry only a day, so a genuine same-day repeat looks identical). New quiz/blurt records carry `t` (ms) and match by `t`. Untouched progress is kept once in `ppl-hub-v1-premig` (not synced).
 - **(until 2026-12-01) Default.** Progress was keyed on topic name + question text, so renaming or rewording reset progress.
+- **2026-12-04 · Default (ask before changing).** One mock exam is one record in `S.mock` (`sub` = subject, or −1 for all subjects). All-subjects mocks no longer count towards a single subject's mock best or readiness. Older split records stay as they are.
+- **2026-12-04 · Default (ask before changing).** A session (quiz, mock, review, lab) gets its own browser history entry, so the Android back gesture ends the session rather than closing the app. During an unfinished mock it asks first.
 
 ## Sync between devices
 - **Harry.** Sync uses a Google Drive `appDataFolder` file, `ppl-hub-sync.json`, through the Google Identity Services token flow. There is no backend, so a token lasts 1 hour; "Tap to sync" reconnects.
