@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-02 · `claude/magical-cray-h55fj3` → PR 2b
+- `radio.js` lint, error log (`ppl-errlog`, Progress → Error log), `tests/run.py` with PASS / FAIL / NO SIGNAL, CI workflow `check.yml`; `t_smoke`/`t_min` now fail on real errors.
+
 ### 2026-12-02 · `claude/elegant-mayer-ryi9qv` → PR #3
 - Added the `ui-ux-pro-max` plugin (marketplace `nextlevelbuilder/ui-ux-pro-max-skill`) to `.claude/settings.json`; advice only, house rules win.
 

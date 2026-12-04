@@ -58,6 +58,10 @@ Dates come from the commit log. A decision without a date was made before the hi
 - **Harry.** Quiz questions are written in the style of his textbooks' practice questions, but never copied word for word, because the repo is public.
 
 ## Design
+- **2026-12-04 · Harry.** Notes are read on **Today**, not in drop-downs. Today has a "Today's reading" leg and block: about **10 minutes** of notes a day, in **course order** (subject 1→9; within a subject his notes by number, then CAA-guidance topics; sections top to bottom), carrying on from the first unread section, with "Read more" to carry on. Subjects → topic → Read shows the same plain reader (every section open, read ones ticked). Diagrams sit under their section.
+  - **Why:** reading one section at a time from a drop-down was hard going; a daily, ordered read fits short sessions on the tablet.
+  - **How:** the build only generates the order (`RSEQ`); the text is rendered straight from the topic files, so nothing is rewritten. Reading progress is `S.rd` keyed on stable section ids and syncs; finishing every section of a topic ticks its "Read the note" step.
+  - **Validation (Harry):** automated checks on every build plus an independent fact check of the first ~14 days (Air Law). Results in `docs-dev/READING_CHECK.md`; flagged facts are not changed until Harry confirms.
 - **2026-12-04 · Default.** **Back (Android swipe, tablet gesture, browser button) moves back inside the app**, and leaves the app only from Today with nothing open.
   - Order: kneeboard open in a flight → closes it; a session (quiz, cards, lab, flight) → leaves it (a mock exam asks first); otherwise the previous screen, at its old scroll position.
   - Main tabs work like Android bottom tabs: switching tab doesn't build a trail, so back from any tab goes to Today. Screens under a tab (subject, topic, notes, cheat sheet, radio reference) stack, and an in-app Back button counts as a step back.

@@ -322,7 +322,22 @@ def to_js(ts):
         out.append('Object.assign(SUM,' + json.dumps(t['sum'], ensure_ascii=False, separators=(',', ':')) + ');')
         mn = {c['q']: c['m'] for c in t['cards'] if c.get('m')}
         if mn: out.append('Object.assign(MN,' + json.dumps(mn, ensure_ascii=False, separators=(',', ':')) + ');')
+    out.append('var RSEQ=' + json.dumps(reading_seq(ts), separators=(',', ':')) + ';')
     return '\n'.join(out)
+
+
+def _words(html):
+    return len(re.sub(r'<[^>]+>', ' ', html).split())
+
+
+def reading_seq(ts):
+    """Today's reading order (Dec 2026): [noteIndex, sectionIndex, words] for every section, in course order:
+    subject 1 to 9; within a subject Harry's own notes by note number, then CAA-guidance topics by `order`
+    (as on the subject page); sections top to bottom. noteIndex is the topic's index in NOTES (= order of ts).
+    Only positions and word counts: the app renders the section text straight from NOTES."""
+    idx = sorted(range(len(ts)), key=lambda i: (ts[i]['s'], 0 if ts[i].get('num') else 1,
+                                                  ts[i].get('num') or 0, ts[i]['order']))
+    return [[i, si, _words(sec[0] + ' ' + ' '.join(sec[1]))] for i in idx for si, sec in enumerate(ts[i]['sections'])]
 
 
 # ---------- radio.js (RB): lint only, no refs (Harry, 2 Dec 2026) ----------

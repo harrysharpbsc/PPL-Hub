@@ -47,7 +47,7 @@ code{font-family:var(--f-mono);font-size:.84em;background:var(--surface-2);paddi
 .nv.on{background:var(--accent-soft);color:var(--accent)}
 .nv:hover:not(.on){background:var(--surface-2)}
 
-.hero{border-radius:8px}.card,.tile,.sc,.step,.explain div,.acc,.opt,.pick,.rcard,.tick,.fb{border-radius:8px}
+.hero{border-radius:8px}.card,.tile,.sc,.step,.explain div,.opt,.pick,.rcard,.tick,.fb{border-radius:8px}
 .rcard{border-radius:12px}.btn,.rb,.xb,.nv{border-radius:8px}
 .brand{display:grid;grid-template-columns:34px minmax(0,1fr);gap:2px 10px;align-items:center}
 .brand svg{grid-row:1/span 2;width:34px;height:34px;fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
@@ -138,15 +138,8 @@ button.sc:hover{border-color:var(--accent)}
 .callout{background:var(--accent-soft);border-radius:16px;padding:16px 18px;margin-block:16px}
 .callout h3{font-size:.9rem;font-weight:600;color:var(--accent);margin-bottom:4px}
 .tools{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
-.acc{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:8px}
-.acc-h{display:grid;grid-template-columns:minmax(0,1fr) 16px;gap:2px 12px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:14px 16px}
-.acc-t{grid-column:1;font-weight:600;line-height:1.35}
-.acc-s{grid-column:1;color:var(--ink-2);font-size:.88rem;line-height:1.5}
 .chev{grid-column:2;grid-row:1/span 2;width:16px;height:16px;color:var(--ink-2);transition:transform .15s;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.acc.open .chev{transform:rotate(180deg)}
 .acc-b{padding:12px 18px 16px 38px;border-top:1px solid var(--line)}
-.acc-fig{padding:4px 16px 18px}
-.acc-dg{display:inline-block;margin-left:10px;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem;font-weight:600;vertical-align:2px}
 .acc-b li{margin-block:6px}
 b.k{font-weight:inherit}
 .acc-b code,.cz code{font:inherit;background:none;padding:0;border-radius:0;white-space:normal}
@@ -155,6 +148,28 @@ b.k{font-weight:inherit}
 .refl .m{margin:0}
 .refb{margin:4px 0 0;padding:8px 0 4px 22px;border-top:0}
 .acc-b li.sub{margin-left:22px;margin-block:4px;list-style-type:circle}
+/* Reading (Today's reading and Subjects → Read): the notes as plain text, one panel per topic, ~68ch measure */
+.rd{margin-top:28px}
+.rd-hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px 12px;flex-wrap:wrap}
+.rd-meta{margin:4px 0 14px}
+.rd-topic{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-panel);padding:20px clamp(16px,4vw,32px) 24px;margin-bottom:16px;min-width:0}
+.rd-kick{font:600 .8rem/1.3 var(--f-display);letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.rd-tt{font:700 1.5rem/1.2 var(--f-display);margin:4px 0 8px}
+.rd-src{margin-top:10px}
+.rd-topic>.callout,.rd-topic>.rd-src{max-width:68ch}
+.rd-sec{padding-top:20px;margin-top:20px;border-top:1px solid var(--line)}
+.rd-h,.rd-lead,.rd-b{max-width:68ch}
+.rd-h{font:600 1.2rem/1.3 var(--f-display)}
+.rd-ok{display:inline-block;margin-left:10px;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--good);font:600 .72rem/1.6 var(--f-body);vertical-align:3px}
+.rd-lead{margin:4px 0 10px;color:var(--ink-2)}
+.rd-b{padding-left:22px;font-size:1.06rem;line-height:1.7}
+.rd-b li{margin-block:8px}
+.rd-b li::marker{color:var(--accent)}
+.rd-b li.sub{margin-left:22px;margin-block:4px;list-style-type:circle}
+.rd-b code{font:inherit;background:none;padding:0;border-radius:0;white-space:normal}
+.rd-figs{margin-top:14px}
+.rd-figs:empty{display:none}
+.rd-end{display:flex;justify-content:flex-end;gap:8px;margin-top:8px}
 
 .focus-wrap{max-width:720px;margin:0 auto}
 .fhead{display:flex;align-items:center;gap:14px;margin-bottom:22px}
@@ -451,7 +466,7 @@ body{font-size:17px;line-height:1.55}
 .lede{font-size:1rem}
 .sec-t{font:600 1.32rem/1.2 var(--f-display);margin:36px 0 12px}
 .card h3,.sc h3,.step h3,.explain b,.pc-t h3{font-family:var(--f-display);font-weight:600;font-size:1.14rem}
-.card,.sc,.step,.acc,.rcard{border-radius:16px}
+.card,.sc,.step,.rcard{border-radius:16px}
 .tile,.opt,.pick,.tick,.fb,.explain div,.art,.shbox,.dg{border-radius:14px}
 .btn,.rb,.xb,.thm,.chipb{border-radius:12px}
 .card{box-shadow:0 1px 0 rgba(22,40,74,.05)}
@@ -574,7 +589,7 @@ details.how .explain div{border:0;background:var(--surface-2)}
 :root[data-theme="dark"]{--sh-1:0 1px 2px rgba(0,0,0,.28);--accent-hi:color-mix(in srgb,var(--accent) 86%,#fff)}
 ::selection{background:var(--accent-soft);color:var(--ink)}
 /* radii: panels 16, things inside panels 12, controls 12, chips round */
-.card,.sc,.step,.acc,.rcard,.list,.subhero,details.how,.tile,.kb{border-radius:var(--r-panel)}
+.card,.sc,.step,.rcard,.list,.subhero,details.how,.tile,.kb{border-radius:var(--r-panel)}
 .opt,.pick,.tick,.fb,.explain div,.art,.shbox,.dg,.atc,.callout,.ra,.lcard,.ps,.brief,.wxm,.ts-i,.vx-heard,.vx-kb,.lev .rx,.mn,.line,.built,.seq,.rtab div,.fspanel,.lmap,.ukmap{border-radius:var(--r-inner)}
 .btn,.rb,.xb,.thm,.chipb,.mt,.in,.ukq,.ukbtn button,.seg button,.vx-txt,.ts-txt{border-radius:var(--r-ctl)}
 textarea{border-radius:var(--r-inner)}
@@ -587,7 +602,6 @@ textarea{border-radius:var(--r-inner)}
 .rstats span,.tile span,.ps span,.step p,.lr-s{line-height:1.4}
 /* headings: one face, one weight, sizes step down by about 1.2 */
 .card h3,.sc h3,.step h3,.explain b,.pc-t h3,.lr-t,.pick b,.lg-w,.shbox h2,.acc-t{font-family:var(--f-display);font-weight:600;letter-spacing:0}
-.acc-t{font-size:1.06rem}
 .sec-t{font-weight:700;letter-spacing:-.005em}
 .q,.rq{font-weight:600;letter-spacing:-.005em}
 /* numbers line up */
@@ -595,7 +609,6 @@ textarea{border-radius:var(--r-inner)}
 /* panel padding on one rhythm: 18 px in panels, 14/16 in things inside them */
 .card{padding:18px}
 .step{padding:16px 18px}
-.acc-h{padding:16px 18px}
 .acc-b{padding:12px 18px 18px 38px}
 .opt,.pick,.tick{padding:14px 16px}
 .fb{padding:14px 16px}
@@ -665,7 +678,7 @@ function today(){var d=new Date();return Math.floor((d.getTime()-d.getTimezoneOf
 
 /* ---------- progress store (this browser only) ---------- */
 var KEY='ppl-hub-v1';
-function freshS(){return{cards:{},quiz:{},miss:{},blurt:{},cloze:{},steps:{},days:{},newd:{d:0,n:0},cal:{cw:0,cr:0,gr:0,gw:0},custom:[],plan:0,pq:{d:0,v:10},mock:[],calc:{},ms:{},sec:{},radio:{},lab:{}}}
+function freshS(){return{cards:{},quiz:{},miss:{},blurt:{},cloze:{},steps:{},days:{},newd:{d:0,n:0},cal:{cw:0,cr:0,gr:0,gw:0},custom:[],plan:0,pq:{d:0,v:10},mock:[],calc:{},ms:{},sec:{},radio:{},lab:{},rd:{},rdr:0}}
 var S=freshS();
 try{var raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw)for(var k in raw)S[k]=raw[k]}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}sySched()}
@@ -779,8 +792,51 @@ var CALC={
 };
 /* Diagrams are built the first time one is shown (dsecAll), not at startup: each labs84-86 file queues its builder in DSECQ. */
 var DSEC={},DSECQ=[];function dsecAll(){while(DSECQ.length)DSECQ.shift()()}
-function secFigs(t,h){dsecAll();var f=(DSEC[t]||[]).filter(function(x){return h.indexOf(x[0])===0});return f.length?'<div class="dgs acc-fig">'+f.map(function(x){return x[1]}).join('')+'</div>':''}
+function secFigs(t,h){dsecAll();var f=(DSEC[t]||[]).filter(function(x){return h.indexOf(x[0])===0});return f.length?'<div class="dgs rd-fig">'+f.map(function(x){return x[1]}).join('')+'</div>':''}
 var DIAG={};
+/* ---------- Today's reading (Dec 2026): the notes in course order (RSEQ from content.py: [note, section, words]),
+   about 10 minutes a day. S.rd["topicId/sectionId"] = time read (ms); S.rdr = time of "start again" (only reads after
+   it count). Chunks are cut on words only (150 words a minute), so they don't depend on diagrams being built. ---------- */
+var RWPM=150,RMIN=600,RTAIL=120;
+function rdKey(n,si){return n.tid+'/'+n.sections[si][2]}
+function rdDone(n,si){var v=S.rd&&S.rd[rdKey(n,si)];return!!v&&v>=(S.rdr||0)}
+function rdDay(t){var d=new Date(t);return Math.floor((t-d.getTimezoneOffset()*60000)/864e5)}
+function rdSec(e){return e[2]*60/RWPM}
+function rdQueue(){return RSEQ.filter(function(e){return!rdDone(NOTES[e[0]],e[1])})}
+function rdToday(){var t=today(),s=0;RSEQ.forEach(function(e){var v=S.rd&&S.rd[rdKey(NOTES[e[0]],e[1])];if(v&&v>=(S.rdr||0)&&rdDay(v)===t)s+=rdSec(e)});return s}
+function rdChunk(more){var q=rdQueue(),out=[],sum=0,want=more?RMIN:RMIN-rdToday();if(want<RTAIL)return out; /* within 2 min of today's 10: done */
+  for(var i=0;i<q.length&&sum<want;i++){
+    /* don't open a new topic for the last minute or two */
+    if(out.length&&q[i][0]!==out[out.length-1][0]&&sum>=want-RTAIL)break;
+    out.push(q[i]);sum+=rdSec(q[i])}
+  /* don't leave a short tail of the same topic for tomorrow */
+  var last=out[out.length-1],tail=[],ts=0;for(;last&&i<q.length&&q[i][0]===last[0];i++){tail.push(q[i]);ts+=rdSec(q[i])}
+  if(tail.length&&ts<RTAIL)out=out.concat(tail);
+  return out}
+function rdMin(ch){return Math.max(1,Math.round(ch.reduce(function(a,e){return a+rdSec(e)},0)/60))}
+function rdMark(list){var t=Date.now(),tids={};list.forEach(function(e){var n=NOTES[e[0]];S.rd[rdKey(n,e[1])]=t;tids[e[0]]=1});
+  Object.keys(tids).forEach(function(i){var n=NOTES[i];if(n.sections.every(function(x,si){return rdDone(n,si)}))stepsOf(n.tid).read=true});save()}
+function rdBul(b){return b.indexOf('– ')===0?'<li class="sub">'+b.slice(2)+'</li>':'<li>'+b+'</li>'}
+/* One renderer for Today and Subjects → Read: a topic's sections (indexes sis) as plain reading, diagrams filled in after paint (rdFill). */
+function noteHTML(n,sis,o){o=o||{};var start=sis[0]===0,h='<article class="rd-topic">';
+  if(!o.noHead)h+='<p class="rd-kick">'+SUBJECTS[n.s]+(n.num?' · Note '+(n.num<10?'0':'')+n.num:' · CAA guidance')+(start?'':' · continued')+'</p><h3 class="rd-tt">'+n.topic+'</h3>';
+  if(start){if(n.summary)h+='<div class="callout"><h3>Summary</h3><p>'+n.summary+'</p></div>';
+    if(n.src)h+='<p class="m rd-src">Source: '+n.src.map(function(x){return'<a href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a>'}).join(', ')+'. Paraphrased from CAA guidance, so check the original and your own notes.</p>';
+    if(DIAG[n.topic])h+='<div class="rd-figs">'+DIAG[n.topic]+'</div>'}
+  sis.forEach(function(si){var s=n.sections[si],dn=rdDone(n,si);
+    h+='<section class="rd-sec'+(dn&&o.ticks?' done':'')+'" id="rd-'+n.tid+'-'+s[2]+'"><h4 class="rd-h">'+s[0]+(dn&&o.ticks?'<span class="rd-ok">Read</span>':'')+'</h4>'+(SUM[s[0]]?'<p class="rd-lead">'+SUM[s[0]]+'</p>':'')+'<ul class="rd-b">'+s[1].map(rdBul).join('')+'</ul><div class="rd-figs" data-n="'+n.id+'" data-si="'+si+'"></div></section>'});
+  return h+'</article>'}
+function rdGroups(ch){var g=[];ch.forEach(function(e){var l=g[g.length-1];if(l&&l.n===e[0]&&l.sis[l.sis.length-1]===e[1]-1)l.sis.push(e[1]);else g.push({n:e[0],sis:[e[1]]})});return g}
+function rdFill(){var ps=document.querySelectorAll('.rd-figs[data-n]');if(!ps.length)return;
+  setTimeout(function(){[].forEach.call(document.querySelectorAll('.rd-figs[data-n]'),function(p){var n=NOTES[+p.getAttribute('data-n')],si=+p.getAttribute('data-si');
+    p.innerHTML=secFigs(n.topic,n.sections[si][0]);p.removeAttribute('data-n')})},30)}
+var rdMore=null; /* sections shown after "Read more" today (in memory only) */
+function vReading(){var ch=rdMore||rdChunk(),q=rdQueue(),tot=RSEQ.length,done=tot-q.length;
+  var hd='<div class="rd-hd" id="reading"><h2 class="sec-t">Today\'s reading</h2><span class="m">'+done+' of '+tot+' sections read</span></div>';
+  if(!q.length)return'<section class="rd">'+hd+'<div class="card"><h3>You have read every note</h3><p class="m" style="margin:6px 0 14px">Start again from the first note whenever you like. Your cards and quizzes are not affected.</p><button class="btn alt" data-a="rdagain">Start again</button></div></section>';
+  if(!ch.length){var nx=rdChunk(1);return'<section class="rd">'+hd+'<div class="card"><h3>Today\'s reading is done</h3><p class="m" style="margin:6px 0 14px">Next: '+NOTES[nx[0][0]].topic+', '+esc(plain(NOTES[nx[0][0]].sections[nx[0][1]][0]))+'.</p><button class="btn alt" data-a="rdmore">Read more (about '+rdMin(nx)+' min)</button></div></section>'}
+  return'<section class="rd">'+hd+'<p class="m rd-meta">About '+rdMin(ch)+' min, '+ch.length+' section'+(ch.length>1?'s':'')+', in course order.</p>'+rdGroups(ch).map(function(g){return noteHTML(NOTES[g.n],g.sis)}).join('')+'<div class="rd-end"><button class="btn" data-a="rddone">Done: mark as read</button></div></section>'}
+
 var tmr=null;
 function stopTimer(){if(tmr){clearInterval(tmr);tmr=null}if(ses&&ses.stop){try{ses.stop()}catch(e){}ses.stop=null}}
 function startTimer(){stopTimer();tmr=setInterval(function(){if(!ses||ses.mode!=='mock'||ses.done){stopTimer();return}var left=Math.max(0,Math.round((ses.end-Date.now())/1000)),el=$('mock-timer');if(el)el.textContent=fmt(left);if(left<=0)finishMock(true)},1000)}
@@ -791,7 +847,7 @@ function startCalc(k){var keys=Object.keys(CALC),items=[];for(var i=0;i<8;i++){v
 function numOk(typed,it){var v=parseFloat(String(typed).replace(',','.'));return!isNaN(v)&&Math.abs(v-it.ans)<=it.tol}
 
 /* ---------- state ---------- */
-var ui={view:'today',sub:null,topic:null,listen:false},ses=null,ex={},resetArm=false;
+var ui={view:'today',sub:null,topic:null,listen:false},ses=null,resetArm=false;
 
 /* ---------- theme ---------- */
 function curTheme(){var t=document.documentElement.getAttribute('data-theme');if(t)return t;try{return window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){return'light'}}
@@ -835,6 +891,7 @@ function render(){
   $('tabbar').innerHTML=navHtml();
   var f=ses?vSession:({today:vToday,practice:vPractice,radio:vRadio,radioref:vRadioRef,labs:vLabs,sheet:vSheet,subjects:vSubjects,subject:vSubject,topic:vTopic,read:vRead,progress:vProgress}[ui.view]);
   $('main').innerHTML=f();
+  rdFill();
   if(typeof kbSync==='function')kbSync();
   hsSync();
 }
@@ -861,13 +918,16 @@ function vToday(){
   var rv=buildReview(),total=rv.all.length,mis=Object.keys(S.miss).length,nd=nextDue(),sk=streak(),ans=S.days[today()]||0,legs=[];
   if(total)legs.push({w:'Daily review',d:total+' card'+(total>1?'s':''),y:rv.dueN+' due and '+rv.newN+' new, mixed across subjects on purpose: switching topics makes memory stronger.',a:'data-a="review"',cta:'Start review'});
   else legs.push({done:true,w:ans?'Daily review done':'Review all clear',y:nd?'Your next cards are due '+whenLabel(nd.days)+' ('+nd.n+' card'+(nd.n>1?'s':'')+').':'Add notes in Obsidian, sync, and ask Claude to refresh the hub.'});
+  var rch=rdMore||rdChunk(),rq=rdQueue();
+  if(rch.length){var rn=NOTES[rch[0][0]];legs.push({w:'Today\'s reading',d:'~'+rdMin(rch)+' min',y:rn.topic+(rdGroups(rch).length>1?' and more':'')+', '+rch.length+' section'+(rch.length>1?'s':'')+' of your notes, in course order.',a:'data-a="rdgo"',cta:'Read now'})}
+  else if(rq.length)legs.push({done:true,w:'Today\'s reading done',y:'Next up: '+NOTES[rq[0][0]].topic+'. Read more below if you have time.'});
   var pick=null;NOTES.forEach(function(n){if(pick===null&&nextStep(n)>=0)pick=n});
   if(pick){var st=stepList(pick)[nextStep(pick)];legs.push({w:pick.topic,y:SUBJECTS[pick.s]+', next step: '+st.t.toLowerCase(),a:'data-a="topic" data-i="'+pick.id+'"',cta:st.cta})}
   var weak=NOTES.filter(function(n){var t=tStats(n);return t.secure<t.total&&(t.learning>0||t.secure>0||lastQuiz(n.tid))}).sort(function(a,b){return tStats(a).pct-tStats(b).pct}).slice(0,3);
   if(mis)legs.push({w:'Fix mistakes',d:mis+' question'+(mis>1?'s':''),y:'Questions you got wrong and have not yet got right with confidence.',a:'data-a="fix"',cta:'Practise mistakes'});
   else{var wn=weak.filter(function(n){return n!==pick})[0];if(wn){var wt=tStats(wn);legs.push({w:wn.topic,d:wt.secure+' of '+wt.total+' secure',y:SUBJECTS[wn.s]+', needs attention',a:'data-a="topic" data-i="'+wn.id+'"',cta:'Open topic'})}}
   var left=legs.filter(function(l){return!l.done}).length,mainI=-1;legs.forEach(function(l,i){if(mainI<0&&!l.done)mainI=i});
-  var lead=left?['','One leg','Two legs','Three legs'][left]+' today':'Route complete for today';
+  var lead=left?['','One leg','Two legs','Three legs','Four legs'][left]+' today':'Route complete for today';
   var li=legs.map(function(l,i){var inner='<span class="lg-w">'+(l.d?'<span class="lg-d">'+l.d+'</span>':'')+esc(l.w)+'</span><span class="lg-y">'+l.y+'</span>';
     return'<li class="leg'+(l.done?' done':'')+'"><div class="wpt"><svg viewBox="0 0 30 28" aria-hidden="true"><path class="tri" d="M15 3 L27 25 H3 Z"/></svg></div>'+(i===mainI?'<div class="lcard">'+inner+'<button class="btn" '+l.a+'>'+l.cta+'</button></div>':l.done?'<div class="lg">'+inner+'</div>':'<button class="lg" '+l.a+'>'+inner+'</button>')+'</li>'}).join('');
   var route='<div class="route"><p class="lead">'+lead+'</p><ol class="legs'+(plotted?'':' plot')+'">'+li+'</ol><div class="rstats"><div><b>'+rv.dueN+'</b><span>Due now</span></div><div><b>'+rv.newN+'</b><span>New today</span></div>'+(mis?'<button data-a="fix"><b>'+mis+'</b><span>Mistakes to fix</span></button>':'<div><b>'+ans+'</b><span>Answered today</span></div>')+'</div></div>';
@@ -877,7 +937,7 @@ function vToday(){
   var close=subs.length?'<div><h2 class="sec-t">Closest to the pass mark</h2><div class="list">'+subs.slice(0,3).map(function(x){return subRow(x.i)}).join('')+'</div></div>':'';
   var wk=weak.length?'<h2 class="sec-t">Needs attention</h2><div class="list">'+weak.map(function(n){var t=tStats(n),lq=lastQuiz(n.tid);return'<button class="sc" data-a="topic" data-i="'+n.id+'"><span class="lr-m"><span class="lr-t">'+n.topic+'</span><span class="lr-s">'+t.secure+' of '+t.total+' cards secure'+(lq?', last quiz '+Math.round(100*lq.s/lq.n)+'%':'')+'</span>'+meter(t.pct,0,1)+'</span><span class="lr-e">'+t.pct+'%</span></button>'}).join('')+'</div>':'';
   var how='<details class="how"><summary><span class="lr-m"><span class="lr-t">How this hub teaches</span><span class="lr-s">Test first, space it out, mix it up, know what you know</span></span>'+CHV+'</summary><div class="explain"><div><b>Test first</b><p>Pre-tests make you try before you read. The effort of guessing primes your memory for the answer.</p></div><div><b>Space it out</b><p>Cards you know come back later. Cards you miss come back sooner. You see each one just before you would forget it.</p></div><div><b>Mix it up</b><p>Daily review mixes topics and subjects. It feels harder and works better than studying one topic at a time.</p></div><div><b>Know what you know</b><p>Rating how sure you are shows where you are overconfident, which is where exams catch people out.</p></div></div></details>';
-  return'<div class="mbrand">'+LOGO+'<b>PPL Study Hub</b></div><div class="head"><div><h1 class="h1">Today</h1><p class="lede">'+new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+planLine()+'</p></div>'+(sk?'<span class="pill">'+sk+' day streak</span>':'')+thmBtn('mthm')+'</div>'+(syOn()?'<div class="syrow">'+syChip()+'</div>':'')+route+'<div class="cols2">'+close+'<div>'+weekCard()+'</div></div>'+wk+how}
+  return'<div class="mbrand">'+LOGO+'<b>PPL Study Hub</b></div><div class="head"><div><h1 class="h1">Today</h1><p class="lede">'+new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+planLine()+'</p></div>'+(sk?'<span class="pill">'+sk+' day streak</span>':'')+thmBtn('mthm')+'</div>'+(syOn()?'<div class="syrow">'+syChip()+'</div>':'')+route+vReading()+'<div class="cols2">'+close+'<div>'+weekCard()+'</div></div>'+wk+how}
 
 function vSubjects(){var h=[0,1,2,3,4].map(subRow).join(''),h2=[5,6,7,8].filter(function(i){return i<SUBJECTS.length}).map(subRow).join('');
   return'<div class="head"><div><h1 class="h1">Subjects</h1><p class="lede">The nine UK PPL(A) exams. The magenta mark on each bar is the 75% pass mark. Subjects fill in as you add notes to Obsidian.</p></div></div><div class="cols2"><div class="list">'+h+'</div><div class="list">'+h2+'</div></div>'}
@@ -906,8 +966,8 @@ function vTopic(){
   return h}
 
 function vRead(){
-  var n=NOTES[ui.topic],all=n.sections.every(function(s,i){return ex[n.id+'|'+i]});
-  return'<button class="back" data-a="topic" data-i="'+n.id+'">'+IC.back+n.topic+'</button><h1 class="h1">'+n.topic+'</h1>'+(n.summary?'<div class="callout"><h3>Summary</h3><p>'+n.summary+'</p></div>':'')+(n.src?'<p class="m" style="margin-top:10px">Source: '+n.src.map(function(x){return'<a href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a>'}).join(', ')+'. Paraphrased from CAA guidance, so check the original and your own notes.</p>':'')+(DIAG[n.topic]?'<h2 class="sec-t" style="margin-top:20px">Diagrams</h2>'+DIAG[n.topic]:'')+'<div class="tools" style="margin-top:16px"><span class="m">'+n.sections.length+' sections. Read the one-line summaries first, then open what you need.</span><button class="link" data-a="xa">'+(all?'Collapse all':'Expand all')+'</button></div>'+n.sections.map(function(s,i){var on=!!ex[n.id+'|'+i];return'<div class="acc'+(on?' open':'')+'"><button class="acc-h" data-a="x" data-i="'+i+'" aria-expanded="'+on+'"><span class="acc-t">'+s[0]+(function(k){return k?'<span class="acc-dg">'+(k>1?k+' diagrams':'Diagram')+'</span>':''})((DSEC[n.topic]||[]).filter(function(x){return s[0].indexOf(x[0])===0}).length)+'</span>'+(SUM[s[0]]?'<span class="acc-s">'+SUM[s[0]]+'</span>':'')+IC.chev+'</button>'+(on?'<ul class="acc-b">'+s[1].map(function(b){return b.indexOf('– ')===0?'<li class="sub">'+b.slice(2)+'</li>':'<li>'+b+'</li>'}).join('')+'</ul>'+secFigs(n.topic,s[0]):'')+'</div>'}).join('')+'<div class="nav"><button class="btn" data-a="markread">Mark as read</button></div>'}
+  var n=NOTES[ui.topic],all=n.sections.map(function(x,i){return i});
+  return'<button class="back" data-a="topic" data-i="'+n.id+'">'+IC.back+n.topic+'</button><p class="rd-kick">'+SUBJECTS[n.s]+(n.num?' · Note '+(n.num<10?'0':'')+n.num:' · CAA guidance')+'</p><h1 class="h1">'+n.topic+'</h1><p class="m rd-meta">'+n.sections.length+' sections, about '+rdMin(RSEQ.filter(function(e){return e[0]===n.id}))+' min.</p><div class="rd">'+noteHTML(n,all,{noHead:1,ticks:1})+'</div><div class="nav"><button class="btn" data-a="markread">Mark as read</button></div>'}
 
 function vPractice(){
   var withQ=SUBJECTS.map(function(s,i){var n=0;NOTES.forEach(function(x){if(x.s===i)n+=x.quiz.length});return n});
@@ -1296,9 +1356,11 @@ function act(a,d){
      else if(d.k==='test')topicQuiz(n,10,'quiz');
      return}
    case'refx':refOpen[d.k]=!refOpen[d.k];render();return;
-   case'x':{var k=ui.topic+'|'+d.i;ex[k]=!ex[k];render();return}
-   case'xa':{var nn=NOTES[ui.topic],all=nn.sections.every(function(s2,i){return ex[nn.id+'|'+i]});nn.sections.forEach(function(s2,i){ex[nn.id+'|'+i]=!all});render();return}
-   case'markread':stepsOf(NOTES[ui.topic].tid).read=true;save();toast('Marked as read');go('topic',{});return;
+   case'rdgo':{var re=$('reading');if(re)re.scrollIntoView({behavior:'smooth',block:'start'});return}
+   case'rddone':{var ch=rdMore||rdChunk();rdMark(ch);rdMore=null;toast(ch.length+' section'+(ch.length>1?'s':'')+' marked as read');render();var r2=$('reading');if(r2)r2.scrollIntoView({block:'start'});return}
+   case'rdmore':{rdMore=rdChunk(1);render();var r3=$('reading');if(r3)r3.scrollIntoView({block:'start'});return}
+   case'rdagain':{S.rdr=Date.now();rdMore=null;save();toast('Starting again from the first note');render();return}
+   case'markread':rdMark(RSEQ.filter(function(e){return e[0]===ui.topic}));stepsOf(NOTES[ui.topic].tid).read=true;save();toast('Marked as read');go('topic',{});return;
    case'backup':backupSave();return;
    case'errcopy':{var et=errText();try{navigator.clipboard.writeText(et).then(function(){toast('Error log copied')},function(){toast('Could not copy: select the text instead')})}catch(e){toast('Could not copy: select the text instead')}return}
    case'errclear':try{localStorage.removeItem(ERRK)}catch(e){}render();toast('Error log cleared');return;
@@ -1348,7 +1410,7 @@ function syRule(p){var t=p[0],n=p.length,l=p[n-1];
   if(n===2&&(t==='days'||t==='sec'||t==='cal'))return'add';
   if(n===3&&(t==='cloze'||t==='calc'||t==='radio'))return'add';
   if(n===3&&(t==='lab'||t==='miss')&&l==='n')return'add';
-  if((n===3&&t==='lab'&&l==='best')||(n===2&&t==='ms'))return'max';
+  if((n===3&&t==='lab'&&l==='best')||(n===2&&t==='ms')||(n===2&&t==='rd')||(n===1&&t==='rdr'))return'max';
   if((n===2&&(t==='quiz'||t==='blurt'))||(n===1&&(t==='mock'||t==='custom')))return'bag';
   if(n===2&&t==='cards')return'card';
   if(n===1&&(t==='newd'||t==='pq'))return'dated';

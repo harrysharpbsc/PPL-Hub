@@ -54,6 +54,17 @@ src/labs*.js (sorted by filename; labs50data packed) ───────┤ /*
 - **Diagrams:** style B figures register per topic in `DSEC[topic] = [[sectionPrefix, svg], ...]`;
   `secFigs` places them inside the matching note section. The diagram files queue their builders in `DSECQ`;
   `dsecAll()` runs them the first time a diagram is needed (`secFigs`, `__T.DSEC`), which keeps startup quick.
+- **Today's reading (Dec 2026):** the notes are read on Today, about 10 minutes a day, in course order.
+  ```
+  content/*.json ──content.reading_seq()──▶ RSEQ [[note, section, words], ...]   (build time; positions only)
+  S.rd {"topicId/sectionId": time read} ──▶ rdQueue() → rdChunk() (~10 min) ──▶ vReading() on Today
+                                                                         └──▶ vRead() (one topic, Subjects)
+  noteHTML() renders sections straight from NOTES; rdFill() adds DSEC diagrams after paint.
+  ```
+  Course order = subject 1→9, own notes by number then CAA topics by `order`, sections top to bottom. Chunks are
+  cut on words (150 a minute), never open a new topic in the last 2 minutes and don't leave a tail under 2 minutes.
+  Today's budget counts sections read today (also via Subjects). "Start again" sets `S.rdr`; only reads after it count.
+  `S.rd` syncs (`max` per key, so it is a union).
 - **Voices and speech:** `NTTS` (Piper VCTK / Kokoro in a blob worker, models cached in IndexedDB
   `ppl-tts`, falling back to the tablet's en-GB voice); `ASR` (Moonshine on device, falling back to
   Chrome's recogniser). Both download from the CDN and must fail gracefully.

@@ -29,11 +29,10 @@ with sync_playwright() as p:
             pg.wait_for_timeout(100)
             assert pg.locator('h2.sec-t:has-text("Diagrams")').count()==0,t
             want=pg.evaluate("__T.DSEC[%r].length"%t)
-            pg.locator('[data-a="xa"]').first.click();pg.wait_for_timeout(150)
-            figs=pg.locator('.acc-fig figure');n=figs.count();total+=n
-            over=pg.evaluate("[].filter.call(document.querySelectorAll('.acc-fig figure'),function(f){var r=f.getBoundingClientRect(),c=f.closest('.acc').getBoundingClientRect();return r.right>c.right+0.5||r.left<c.left-0.5}).length")
+            pg.wait_for_timeout(200)  # rdFill puts the figures in just after paint
+            figs=pg.locator('.rd-fig figure');n=figs.count();total+=n
+            over=pg.evaluate("[].filter.call(document.querySelectorAll('.rd-fig figure'),function(f){var r=f.getBoundingClientRect(),c=f.closest('.rd-topic').getBoundingClientRect();return r.right>c.right+0.5||r.left<c.left-0.5}).length")
             assert n==want and over==0,(t,n,want,over)
             if shots:
                 for i in range(n): figs.nth(i).screenshot(path='%s/%s_%02d_%s_%d.png'%(shots,theme,topics.index(t),t[:6].replace(' ',''),i))
-            pg.locator('[data-a="xa"]').first.click()
         print(theme,w,len(topics),'topics,',total,'diagrams in sections; errors:',errs);assert not errs
