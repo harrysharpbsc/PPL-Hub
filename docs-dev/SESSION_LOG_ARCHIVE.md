@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-02 · `claude/elegant-mayer-ryi9qv` → PR #3
+- Added the `ui-ux-pro-max` plugin (marketplace `nextlevelbuilder/ui-ux-pro-max-skill`) to `.claude/settings.json`; advice only, house rules win.
+
 ### 2026-12-01 (late) · `claude/magical-cray-h55fj3` → PR 2a
 - Stable ids: every topic, section, card and MCQ got a frozen id; progress keyed on `topicId/itemId` (`content.py` `H`/`assign_ids`/`check_ids`, `idMigrate` in `hub.html`). Tests `t_ids`, `t_idsync`, `t_sec3`. Checked against Harry's real tablet backup: nothing lost.
 

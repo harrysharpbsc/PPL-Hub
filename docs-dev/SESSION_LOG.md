@@ -20,10 +20,17 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **On a branch, waiting for review:** `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
+- **Logo-design plugin:** `claude/trusting-johnson-jh04d1`: enables the `logo-design` plugin for Claude sessions (settings only); merges on Harry's say-so.
 - **Back gesture:** `claude/brave-curie-s89t5h`: back moves back inside the app (`t_back.py`); merges once CI is green (Harry's say-so).
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-04 (night) · `claude/trusting-johnson-jh04d1` → PR (see Current state)
+- **Done:** Harry asked to install the logo-design skill (`kaankiziltug/logo-design-skill`, MIT). Added it as a plugin in `.claude/settings.json` (marketplace + `logo-design@logo-design-skill`), like ponytail and ui-ux-pro-max, rather than copying it into `.claude/skills/`: it ships 1,432 trademarked third-party logos (12 MB) that shouldn't go in this public repo. Read its SKILL.md and scripts first: local Python only, no network calls. Decision recorded (Process). No app code changed.
+- **Tests:** `run.py quick` 6 PASS (content, codemap, ids, sec3, err, smoke).
+- **Left:** check `logo-design` appears in the skill list of the next session after merging.
+- **Questions:** none.
 
 ### 2026-12-04 (night) · `claude/brave-curie-s89t5h` → PR (see Current state)
 - **Done:** Harry: the back swipe closed the app. Only sessions had a history entry (PR #10), so back on any other screen left the app. Now `hub.html` keeps a back stack (`navStack`, `navPush` in `go()`; `hsSync` keeps one history entry while there is anywhere to go back to). Back closes an open kneeboard, leaves a session (a mock exam asks first), or returns to the previous screen with its scroll position; main tabs sit straight above Today; an in-app Back button counts as a step back; from Today with nothing open, back leaves the app. `history.scrollRestoration='manual'` (Chrome's own scroll restore undid ours). Decision recorded (Default).
@@ -106,11 +113,5 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Found:** `t_smoke.py` and `t_min.py` were identical copies; about 50 tests only print (now NO SIGNAL).
 - **Left:** branch protection (Harry, in GitHub settings); radio facts review; converting print-only tests.
 - **Questions:** PR #3 (ui-ux-pro-max plugin) is open from another session: Harry to review it. Whichever of #3 and PR 2b merges second needs `main` merged in.
-
-### 2026-12-02 · `claude/elegant-mayer-ryi9qv` → PR (see below)
-- **Done:** at Harry's request, added the `ui-ux-pro-max` plugin (UI/UX design guidance) and its marketplace (`nextlevelbuilder/ui-ux-pro-max-skill`) to `.claude/settings.json` (`extraKnownMarketplaces`, `enabledPlugins`), so future sessions load it. No app code changed.
-- **Tests:** `t_content` PASS, `t_codemap` PASS, settings JSON valid. Build and `t_smoke` not run (no source change). Plugin installed by hand in this session; that it loads from project settings in a fresh session is not yet seen.
-- **Left:** check the plugin's skills appear in the next session's skill list. PR 2a / 2b as before.
-- **Questions:** none.
 
 Older history: `SESSION_LOG_ARCHIVE.md`.
