@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-02 · `claude/magical-cray-h55fj3` → PR 2b
+- `radio.js` lint in `content.py` (run by every build; warnings for guessable RT facts and thin `why`s), plus CI, the error log and `tests/run.py`.
+
 ### 2026-12-02 · `claude/elegant-mayer-ryi9qv` → PR #3
 - Added the `ui-ux-pro-max` plugin (marketplace `nextlevelbuilder/ui-ux-pro-max-skill`) to `.claude/settings.json`; advice only, house rules win.
 

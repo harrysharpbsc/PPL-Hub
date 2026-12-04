@@ -1,0 +1,57 @@
+[
+ {
+  "file": "01-original.svg",
+  "title": "Original",
+  "note": "Unchanged copy of docs/icon.svg (the reference); only a <title> added."
+ },
+ {
+  "file": "02-light.svg",
+  "title": "Light",
+  "note": "Colours swapped: cream tile, navy ring and aircraft, deeper magenta bug (--warm) so it shows on cream."
+ },
+ {
+  "file": "03-dark.svg",
+  "title": "Dark theme",
+  "note": "Recoloured with the app's dark-theme tokens (--bg, --ink, --warm, --accent)."
+ },
+ {
+  "file": "04-mono-navy.svg",
+  "title": "One colour, navy",
+  "note": "No tile; everything navy on transparent; windscreen cut out as a hole. For print and light backgrounds."
+ },
+ {
+  "file": "05-mono-reversed.svg",
+  "title": "One colour, reversed",
+  "note": "No tile; everything white on transparent; windscreen cut out. For dark or photo backgrounds."
+ },
+ {
+  "file": "06-small.svg",
+  "title": "Small-size cut (16\u201348 px)",
+  "note": "For favicons: only the 4 cardinal ticks, ring twice as thick, aircraft about 15% bigger, bug 60% bigger, no propeller or windscreen."
+ },
+ {
+  "file": "07-north-up.svg",
+  "title": "North up (style)",
+  "note": "Aircraft and heading bug on 360 instead of 030; the tick moves from 030 to 360. Everything else identical."
+ },
+ {
+  "file": "08-line-aircraft.svg",
+  "title": "Line aircraft (style)",
+  "note": "Aircraft drawn as a 7 px outline (same weight as the ring) instead of solid, to match the app's line icons."
+ },
+ {
+  "file": "09-horizontal.svg",
+  "title": "Horizontal lockup",
+  "note": "Original symbol with \"PPL Study Hub\" to its right in Barlow Semi Condensed 600 (the app's header font), as outlines."
+ },
+ {
+  "file": "10-stacked.svg",
+  "title": "Stacked lockup",
+  "note": "Original symbol with the name centred underneath, same font; for square spaces such as a splash screen."
+ },
+ {
+  "file": "11-horizontal-reversed.svg",
+  "title": "Horizontal lockup, reversed",
+  "note": "The horizontal lockup with white lettering, for the navy header or dark mode."
+ }
+]

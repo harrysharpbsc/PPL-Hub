@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PPL Study Hub logo: versions</title><style>
+:root{--bg:#F5F7F3;--surface:#fff;--ink:#16284A;--ink-2:#4F5D7A;--line:#D9DED6}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:1.4rem;margin:0 0 6px} p{color:var(--ink-2);margin:0 0 18px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.v{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.v.wide{grid-column:1/-1}
+.art{display:flex;align-items:center;justify-content:center;gap:16px;padding:20px;flex-wrap:wrap;min-height:180px}
+.big{width:150px;height:150px} .wide .big{width:auto;height:110px;max-width:100%}
+.sz{display:flex;align-items:flex-end;gap:10px}
+figcaption{padding:10px 14px 14px;display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--line)}
+figcaption span{color:var(--ink-2);font-size:.9rem} code{font-size:.78rem;color:var(--ink-2)}
+</style></head><body><main>
+<h1>Logo versions</h1>
+<p>Source: <code>docs/icon.svg</code> (the in-app logo, same drawing as <code>LOGO</code> in <code>src/hub.html</code>). Every version is generated from its exact geometry; each note says the one thing that changes. The original file is untouched.</p>
+<div class="grid"><figure class="v">
+<div class="art" style="background:#FFFFFF"><img src="01-original.svg" alt="Original" class="big"><div class="sz"><img src="01-original.svg" width="64" height="64" alt=""><img src="01-original.svg" width="32" height="32" alt=""><img src="01-original.svg" width="16" height="16" alt=""></div></div>
+<figcaption><b>01 · Original</b><span>Unchanged copy of docs/icon.svg (the reference); only a &lt;title&gt; added.</span><code>01-original.svg</code></figcaption></figure><figure class="v">
+<div class="art" style="background:#FFFFFF"><img src="02-light.svg" alt="Light" class="big"><div class="sz"><img src="02-light.svg" width="64" height="64" alt=""><img src="02-light.svg" width="32" height="32" alt=""><img src="02-light.svg" width="16" height="16" alt=""></div></div>
+<figcaption><b>02 · Light</b><span>Colours swapped: cream tile, navy ring and aircraft, deeper magenta bug (--warm) so it shows on cream.</span><code>02-light.svg</code></figcaption></figure><figure class="v">
+<div class="art" style="background:#15233B"><img src="03-dark.svg" alt="Dark theme" class="big"><div class="sz"><img src="03-dark.svg" width="64" height="64" alt=""><img src="03-dark.svg" width="32" height="32" alt=""><img src="03-dark.svg" width="16" height="16" alt=""></div></div>
+<figcaption><b>03 · Dark theme</b><span>Recoloured with the app&#x27;s dark-theme tokens (--bg, --ink, --warm, --accent).</span><code>03-dark.svg</code></figcaption></figure><figure class="v">
+<div class="art" style="background:#FFFFFF"><img src="04-mono-navy.svg" alt="One colour, navy" class="big"><div class="sz"><img src="04-mono-navy.svg" width="64" height="64" alt=""><img src="04-mono-navy.svg" width="32" height="32" alt=""><img src="04-mono-navy.svg" width="16" height="16" alt=""></div></div>
+<figcaption><b>04 · One colour, navy</b><span>No tile; everything navy on transparent; windscreen cut out as a hole. For print and light backgrounds.</span><code>04-mono-navy.svg</code></figcaption></figure><figure class="v">
+<div class="art" style="background:#16284A"><img src="05-mono-reversed.svg" alt="One colour, reversed" class="big"><div class="sz"><img src="05-mono-reversed.svg" width="64" height="64" alt=""><img src="05-mono-reversed.svg" width="32" height="32" alt=""><img src="05-mono-reversed.svg" width="16" height="16" alt=""></div></div>
+<figcaption><b>05 · One colour, reversed</b><span>No tile; everything white on transparent; windscreen cut out. For dark or photo backgrounds.</span><code>05-mono-reversed.svg</code></figcaption></figure><figure class="v">
+<div class="art" style="background:#FFFFFF"><img src="06-small.svg" alt="Small-size cut (16–48 px)" class="big"><div class="sz"><img src="06-small.svg" width="64" height="64" alt=""><img src="06-small.svg" width="32" height="32" alt=""><img src="06-small.svg" width="16" height="16" alt=""></div></div>
+<figcaption><b>06 · Small-size cut (16–48 px)</b><span>For favicons: only the 4 cardinal ticks, ring twice as thick, aircraft about 15% bigger, bug 60% bigger, no propeller or windscreen.</span><code>06-small.svg</code></figcaption></figure><figure class="v">
+<div class="art" style="background:#FFFFFF"><img src="07-north-up.svg" alt="North up (style)" class="big"><div class="sz"><img src="07-north-up.svg" width="64" height="64" alt=""><img src="07-north-up.svg" width="32" height="32" alt=""><img src="07-north-up.svg" width="16" height="16" alt=""></div></div>
+<figcaption><b>07 · North up (style)</b><span>Aircraft and heading bug on 360 instead of 030; the tick moves from 030 to 360. Everything else identical.</span><code>07-north-up.svg</code></figcaption></figure><figure class="v">
+<div class="art" style="background:#FFFFFF"><img src="08-line-aircraft.svg" alt="Line aircraft (style)" class="big"><div class="sz"><img src="08-line-aircraft.svg" width="64" height="64" alt=""><img src="08-line-aircraft.svg" width="32" height="32" alt=""><img src="08-line-aircraft.svg" width="16" height="16" alt=""></div></div>
+<figcaption><b>08 · Line aircraft (style)</b><span>Aircraft drawn as a 7 px outline (same weight as the ring) instead of solid, to match the app&#x27;s line icons.</span><code>08-line-aircraft.svg</code></figcaption></figure><figure class="v wide">
+<div class="art" style="background:#FFFFFF"><img src="09-horizontal.svg" alt="Horizontal lockup" class="big"><div class="sz"></div></div>
+<figcaption><b>09 · Horizontal lockup</b><span>Original symbol with &quot;PPL Study Hub&quot; to its right in Barlow Semi Condensed 600 (the app&#x27;s header font), as outlines.</span><code>09-horizontal.svg</code></figcaption></figure><figure class="v wide">
+<div class="art" style="background:#FFFFFF"><img src="10-stacked.svg" alt="Stacked lockup" class="big"><div class="sz"></div></div>
+<figcaption><b>10 · Stacked lockup</b><span>Original symbol with the name centred underneath, same font; for square spaces such as a splash screen.</span><code>10-stacked.svg</code></figcaption></figure><figure class="v wide">
+<div class="art" style="background:#16284A"><img src="11-horizontal-reversed.svg" alt="Horizontal lockup, reversed" class="big"><div class="sz"></div></div>
+<figcaption><b>11 · Horizontal lockup, reversed</b><span>The horizontal lockup with white lettering, for the navy header or dark mode.</span><code>11-horizontal-reversed.svg</code></figcaption></figure></div></main></body></html>

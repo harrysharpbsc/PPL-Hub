@@ -20,11 +20,17 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **On a branch, waiting for review:** `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
-- **Logo-design plugin:** `claude/trusting-johnson-jh04d1`: enables the `logo-design` plugin for Claude sessions (settings only); merges on Harry's say-so.
+- **Logo versions:** `claude/trusting-johnson-jh04d1`: 11 versions of the current logo in `mockups/logo-versions/` for Harry to compare (logo-design plugin: merged, PR #12).
 - **Back gesture:** `claude/brave-curie-s89t5h`: back moves back inside the app (`t_back.py`); merges once CI is green (Harry's say-so).
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-04 (night, later) · `claude/trusting-johnson-jh04d1` (restarted from `main` after PR #12) → PR (see Current state)
+- **Done:** Harry merged PR #12 (logo-design plugin) after a green check. Then, at Harry's request, made 11 versions of the current in-app logo (`docs/icon.svg`) with the logo-design skill, in `mockups/logo-versions/` (`index.html` to compare; one-line note per version in `versions.json`): original, light, dark theme, one-colour navy, one-colour reversed, small-size cut, north up, line aircraft, horizontal / stacked / reversed lockups (name in Barlow Semi Condensed 600 as outlines). `tools/gen.py` rebuilds them and checks it redraws the original exactly. Earlier logo attempts (`claude/lucid-thompson-euq2w9`) not used, as asked. App and `docs/icon.svg` unchanged.
+- **Tests:** review page checked at 1100 px and 430 px (no overflow); skill's `svg_audit.py` on every version (warnings only, all inherited from the original: tilted aircraft, small ticks; lockups add letter-outline anchors). No app code changed.
+- **Left:** Harry picks which versions (if any) go into the app, e.g. the small-size cut for the favicon.
+- **Questions:** which versions to keep or use?
 
 ### 2026-12-04 (night) · `claude/trusting-johnson-jh04d1` → PR (see Current state)
 - **Done:** Harry asked to install the logo-design skill (`kaankiziltug/logo-design-skill`, MIT). Added it as a plugin in `.claude/settings.json` (marketplace + `logo-design@logo-design-skill`), like ponytail and ui-ux-pro-max, rather than copying it into `.claude/skills/`: it ships 1,432 trademarked third-party logos (12 MB) that shouldn't go in this public repo. Read its SKILL.md and scripts first: local Python only, no network calls. Decision recorded (Process). No app code changed.
@@ -101,17 +107,5 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** none needed (docs only); this PR's own Check run proves the ruleset requires `check`.
 - **Left:** PR #3 needs `main` merged in or closing (Harry's call). Next work from BACKLOG "Next".
 - **Questions:** the two old 4 Nov branches; recovering the 14 orphaned Aviation Law cards.
-
-### 2026-12-02 · `claude/magical-cray-h55fj3` (reset to `main` after PR 2a merged) → PR 2b
-- **Done:**
-  - `radio.js` lint in `content.py` (`load_radio` via node, `lint_radio`), run by every build; `t_content` self-tests every radio rule. Today: 0 errors, 9 guessable RT facts + 7 thin `why`s as warnings (Harry: lint only, warnings for now).
-  - Error log: global `error` / `unhandledrejection` handler, `ppl-errlog` (last 20, device only), toast once a minute, Progress → Error log card (5 newest, Copy, Clear).
-  - `tests/run.py` (groups, PASS / FAIL / NO SIGNAL, logs); `t_smoke`/`t_min` share `_smoke.py` and now fail on real errors (`PPL_BLOCK_CDN=1` blocks model hosts); `t_ids`, `t_idsync`, `t_sec3`, `t_sync` exit 1 on failure; `t_idsync`'s old version pinned to `24b2600`.
-  - CI: `.github/workflows/check.yml` (build, `docs/index.html` up to date, `run.py ci`, logs as artifact).
-  - Docs: CLAUDE, GUIDELINES, TESTING (runner, CI), CONTENT_SCHEMA (radio lint), ARCHITECTURE, CODEMAP, DECISIONS, BACKLOG, `ppl-ship`.
-- **Tests:** `run.py ci` locally: all 12 PASS (after CODEMAP). `t_err` ALL PASS (430/800/1280, light and dark). `t_smoke` proven to fail on an injected error (exit 1, also caught by the app's error log). CI's first run: see the PR.
-- **Found:** `t_smoke.py` and `t_min.py` were identical copies; about 50 tests only print (now NO SIGNAL).
-- **Left:** branch protection (Harry, in GitHub settings); radio facts review; converting print-only tests.
-- **Questions:** PR #3 (ui-ux-pro-max plugin) is open from another session: Harry to review it. Whichever of #3 and PR 2b merges second needs `main` merged in.
 
 Older history: `SESSION_LOG_ARCHIVE.md`.
