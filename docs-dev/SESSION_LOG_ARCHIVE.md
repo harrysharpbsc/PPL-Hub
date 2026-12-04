@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-01 · `claude/magical-cray-h55fj3` → PR 1
+- Repo audit (`docs-dev/AUDIT.md`); `CLAUDE.md` rewritten (repo-only memory, PR shipping, key decisions); skills and the aviation-reviewer agent set up.
+
 ### 2026-12-01 · `claude/nifty-bohr-jdwbqg`
 - Redesign brainstorm (leg-based learning, liquid glass); shipped only the floating glass tab bar. Leg-based redesign plan left in BACKLOG.
 
