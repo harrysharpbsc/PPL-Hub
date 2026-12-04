@@ -23,8 +23,9 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 ### 2026-12-04 (later) · `claude/affectionate-rubin-jd4rnz` → branch only (no PR yet)
 - **Done:** Harry didn't like mock-up D; he asked for the current app to look better with layout, structure and content unchanged. Added a "Refinement pass" block at the end of the CSS in `src/hub.html` (plus `--ink-3` darkened to #5E6A80 for contrast): one radius scale (panels 16, inner 12, chips round), one panel shadow, small text on two sizes (14/13.8 px), shared heading face and weight, tabular numbers, 18 px panel padding, hover/press states on every button kind, focus rings that aren't clipped inside panels, one pill style for every right/wrong-style switch (options 8 px apart), faint colour fills on Again/Hard/Good/Easy, tab bar labels in `--ink-2`. No markup or JS changed. Also published a clickable Taxiway canvas (claude.ai artifact) before that; superseded.
 - **Tests:** `run.py ci` 12 PASS; `layout` group: `t_sp` now reports no tight buttons (the old Tapping/Speaking gap is fixed); diagrams group 3 PASS. Screens checked at 430 and 800 px, light and dark.
-- **Left:** PR once Harry says whether the Taxiway mock-up commit stays on this branch.
-- **Questions:** drop `mockups/taxiway/` from this branch before the PR?
+- **Then:** at Harry's request, removed the Taxiway mock-up (`mockups/taxiway/`, its surface brief, and the claude.ai canvas) and added mock-up E, `mockups/refined/` (screens and before/after of this version; the clickable version is the built app).
+- **Left:** open the PR when Harry says.
+- **Questions:** none.
 
 ### 2026-12-04 · `claude/affectionate-rubin-jd4rnz` → branch only (no PR yet)
 - **Done:** new design draft, mock-up D "Taxiway" (`mockups/taxiway/`): aerodrome signage as the app's wayfinding (location / direction / mandatory signs, holding-point marking before mock exams), Archivo font, concrete/asphalt themes. Today, quiz with feedback, Air Law subject page and the Rules of the Air note, built from real content; progress is sample data. Harry picked the direction from three (Taxiway signs, Circular, Logbook). Direction notes in `.impeccable/surfaces/taxiway.md`.
