@@ -16,14 +16,14 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - `main` protected: PR + green `check` required (ruleset "protect main")
   - the design refinement pass and mock-up E, `mockups/refined/` (PR #6)
   - plugins for Claude sessions: ponytail (PR #8), Matt Pocock's skills (PR #9)
-- **On a branch, waiting for review:** `claude/trusting-feynman-tqer5c` (PR): 10 code-review fixes and the startup speed fixes. `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
+- **On a branch, waiting for review:** `claude/trusting-feynman-tqer5c` = PR #10: 10 code-review fixes and the startup speed fixes. `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
 
-### 2026-12-04 (late) · `claude/trusting-feynman-tqer5c` → PR
+### 2026-12-04 (late) · `claude/trusting-feynman-tqer5c` → PR #10
 - **Done:** reviewed PR #8 (ponytail): merged `main` into it, so it can merge. Measured app speed on a simulated tablet (4× slower CPU): first screen after 0.8–1.05 s, with ~0.6–0.95 s of startup work before it; tabs switch in 65–200 ms. Biggest startup costs: the glass tab bar lens (~120 ms), every diagram drawn at startup (~150 ms), the airspace map data (~35 ms), and the Google Fonts stylesheet holding up the first screen. Not fixed yet. Then a code review of `hub.html`, `labs1.js` and `labs62.js`, and fixed all 10 findings:
   - random cross-country: a zone is moved further along the route when its transit request would come before the previous unit's last call (was 1 flight in 60; 0 in 5,000 now)
   - one mock exam = one record (`sub` −1 for all subjects), shown as "All subjects" in the history
