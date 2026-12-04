@@ -8,7 +8,7 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-04, night)
+## Current state (updated 2026-12-04, late night)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
@@ -17,14 +17,25 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - the design refinement pass and mock-up E, `mockups/refined/` (PR #6)
   - plugins for Claude sessions: ponytail (PR #8), Matt Pocock's skills (PR #9)
   - 10 code-review fixes and startup speed (PR #10)
-- **On a branch, waiting for review:** `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
-- **Logo-design plugin:** `claude/trusting-johnson-jh04d1`: enables the `logo-design` plugin for Claude sessions (settings only); merges on Harry's say-so.
-- **Back gesture:** `claude/brave-curie-s89t5h`: back moves back inside the app (`t_back.py`); merges once CI is green (Harry's say-so).
+- **Also live:** back gesture inside the app (PR #11), logo-design plugin (PR #12).
+- **Branches:** Harry deleted every old `claude/*` branch on 4 Dec (logo and design mock-ups included; PR #13 closed).
+- **On a branch, waiting for review:** `claude/epic-dirac-bzjmxw`: notes on Today ("Today's reading", ~10 min a day in course order; Subjects → Read without drop-downs). Fact check of the first fortnight in `docs-dev/READING_CHECK.md`: 21 provisionally wrong bullets waiting for Harry.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-04 (late night) · `claude/epic-dirac-bzjmxw` → PR (see Current state)
+- **Done:** Harry deleted all outstanding branches (the session proxy refused my deletes, so he did it on GitHub). Then: notes moved onto Today (Harry chose course order, ~10 min a day, same reader under Subjects, fact check of the first fortnight).
+  - `content.py` `reading_seq()` writes `RSEQ` (section positions + word counts in course order; no text).
+  - `hub.html`: "Today's reading" leg and block after the route (`vReading`, `rdChunk`, `rdMark`, `noteHTML`, `rdFill`); "Read more", "Start again"; `S.rd`/`S.rdr` (sync: max per key); Subjects → Read uses the same reader, accordion and its handlers removed; finishing a topic ticks "Read the note".
+  - Diagrams: every existing style B figure shows under its section; no new diagrams drawn.
+  - Five `aviation-reviewer` checks of Air Law notes 01–16 + Skyway Code 29–30 → `docs-dev/READING_CHECK.md`. No source page could be fetched (DNS-blocked), so all verdicts are provisional; notes not changed.
+  - Preview artifact (private): https://claude.ai/artifact/FZZTCxqH1WnNvrKcgfhUda
+- **Tests:** new `t_rseq.py` (order, exact text of 1,662 bullets, diagram placement, chunking) and `t_today_read.py` (430/800/1280, light/dark, layout, mark read, read more, reload, Subjects reader, sync merge), both in `ci` and new `reading` group; `t_secdg`/`t_dgsize` moved to the reader. `run.py ci diagrams layout`: 18 PASS, 5 print-only (layout logs read: no overflow; only the blocked voice-model downloads). `t_dgsize` first failed (a diagram label at 10.1 px on the tablet, because text width also squeezed diagrams); fixed by limiting only the text to 68 characters.
+- **Left:** Harry rules on the READING_CHECK flags; a definitive re-check once legislation.gov.uk / the CAA library are reachable; fact-check the rest of the notes (days 15+).
+- **Questions:** the 21 provisionally wrong bullets (marshalling signals, Part-NCO fuel reserve, LAPL/NPPL changes, Deconfliction Service IFR-only and more): fix them?
 
 ### 2026-12-04 (night) · `claude/trusting-johnson-jh04d1` → PR (see Current state)
 - **Done:** Harry asked to install the logo-design skill (`kaankiziltug/logo-design-skill`, MIT). Added it as a plugin in `.claude/settings.json` (marketplace + `logo-design@logo-design-skill`), like ponytail and ui-ux-pro-max, rather than copying it into `.claude/skills/`: it ships 1,432 trademarked third-party logos (12 MB) that shouldn't go in this public repo. Read its SKILL.md and scripts first: local Python only, no network calls. Decision recorded (Process). No app code changed.
@@ -101,17 +112,3 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** none needed (docs only); this PR's own Check run proves the ruleset requires `check`.
 - **Left:** PR #3 needs `main` merged in or closing (Harry's call). Next work from BACKLOG "Next".
 - **Questions:** the two old 4 Nov branches; recovering the 14 orphaned Aviation Law cards.
-
-### 2026-12-02 · `claude/magical-cray-h55fj3` (reset to `main` after PR 2a merged) → PR 2b
-- **Done:**
-  - `radio.js` lint in `content.py` (`load_radio` via node, `lint_radio`), run by every build; `t_content` self-tests every radio rule. Today: 0 errors, 9 guessable RT facts + 7 thin `why`s as warnings (Harry: lint only, warnings for now).
-  - Error log: global `error` / `unhandledrejection` handler, `ppl-errlog` (last 20, device only), toast once a minute, Progress → Error log card (5 newest, Copy, Clear).
-  - `tests/run.py` (groups, PASS / FAIL / NO SIGNAL, logs); `t_smoke`/`t_min` share `_smoke.py` and now fail on real errors (`PPL_BLOCK_CDN=1` blocks model hosts); `t_ids`, `t_idsync`, `t_sec3`, `t_sync` exit 1 on failure; `t_idsync`'s old version pinned to `24b2600`.
-  - CI: `.github/workflows/check.yml` (build, `docs/index.html` up to date, `run.py ci`, logs as artifact).
-  - Docs: CLAUDE, GUIDELINES, TESTING (runner, CI), CONTENT_SCHEMA (radio lint), ARCHITECTURE, CODEMAP, DECISIONS, BACKLOG, `ppl-ship`.
-- **Tests:** `run.py ci` locally: all 12 PASS (after CODEMAP). `t_err` ALL PASS (430/800/1280, light and dark). `t_smoke` proven to fail on an injected error (exit 1, also caught by the app's error log). CI's first run: see the PR.
-- **Found:** `t_smoke.py` and `t_min.py` were identical copies; about 50 tests only print (now NO SIGNAL).
-- **Left:** branch protection (Harry, in GitHub settings); radio facts review; converting print-only tests.
-- **Questions:** PR #3 (ui-ux-pro-max plugin) is open from another session: Harry to review it. Whichever of #3 and PR 2b merges second needs `main` merged in.
-
-Older history: `SESSION_LOG_ARCHIVE.md`.

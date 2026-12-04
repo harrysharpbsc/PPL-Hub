@@ -21,13 +21,13 @@ with sync_playwright() as p:
             assert found,t
             rd=pg.locator('[data-a="step"][data-k="read"]')
             if rd.count(): rd.first.click()
-            pg.locator('[data-a="xa"]').first.click();pg.wait_for_timeout(200)
-            bad=pg.evaluate("""(function(min){var out=[];[].forEach.call(document.querySelectorAll('.acc-fig figure'),function(f){
+            pg.wait_for_timeout(250)  # rdFill puts the figures in just after paint
+            bad=pg.evaluate("""(function(min){var out=[];[].forEach.call(document.querySelectorAll('.rd-fig figure'),function(f){
               var s=f.querySelector('svg'),k=s.getBoundingClientRect().width/s.viewBox.baseVal.width,name=f.querySelector('figcaption b').textContent;
               [].forEach.call(s.querySelectorAll('text'),function(x){var px=parseFloat(getComputedStyle(x).fontSize)*k;if(px<min-0.05)out.push(name+': "'+x.textContent+'" '+px.toFixed(1)+'px')})});return out})(%d)"""%MIN)
             assert not bad,(w,t,bad)
-            n=pg.evaluate("document.querySelectorAll('.acc-fig figure').length")
-            notb=pg.evaluate("[].filter.call(document.querySelectorAll('.acc-fig figure'),function(f){return !f.classList.contains('dgb')}).map(function(f){return f.querySelector('figcaption b').textContent})")
+            n=pg.evaluate("document.querySelectorAll('.rd-fig figure').length")
+            notb=pg.evaluate("[].filter.call(document.querySelectorAll('.rd-fig figure'),function(f){return !f.classList.contains('dgb')}).map(function(f){return f.querySelector('figcaption b').textContent})")
             assert n and not notb,(t,'not style B:',notb)
             print(w,t,n,'figures, all labels >=%dpx'%MIN)
         assert not errs,errs

@@ -9,6 +9,8 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 _Nothing in progress. Pick from "Next"; recommended: a new subject from scans (`ppl-scans`)._
 
 ## Next
+- **Note facts flagged by the reading check (4 Dec):** 21 provisionally wrong and ~53 possibly wrong bullets in Air Law notes 01–16 and Skyway Code 29–30 (`docs-dev/READING_CHECK.md`). Harry rules on each; fix via `ppl-content-review` plus `errata.json`. Needs legislation.gov.uk / CAA regulatory library reachable for a definitive check. (Reading check)
+- **Fact-check the rest of the notes** (Today's reading days 15+: subjects 2–9, ~120 sections), same method. (Harry's plan, 4 Dec)
 - **Give the ~50 print-only tests a real pass/fail** (`run.py` shows them as NO SIGNAL). Start with the ones in TESTING.md's "Anything" and "Layout" rows. (Harry, 2 Dec: later)
 - **Radio facts flagged by the new lint:** 9 RT facts questions with the right option clearly the longest, 7 with a `why` under 40 characters (`python3 ../tests/t_content.py --all | grep radio-`). Fix through `ppl-content-review` (CAP 413 checks). (Lint, 2 Dec)
 - **Recover 14 orphaned cards' progress?** Harry's Aviation Law "Article N?" cards (and a few others) were reworded on 28 Nov, so their progress no longer matches a card. The data is kept; a one-off old→new wording table, each pair confirmed by Harry, could restore it. (Found 1 Dec, waiting for Harry.)
