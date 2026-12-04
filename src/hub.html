@@ -8,7 +8,7 @@
 /* Design "Plotted route": cool chart paper, logo navy, airspace blue for actions, route magenta for today's route and the 75% pass mark.
    Barlow Semi Condensed for headings and numbers, Barlow for reading. Grouped rows inside panels; one bold element, the route on Today. */
 :root{
-  --bg:#F5F7F3;--surface:#FFFFFF;--surface-2:#E4EBD6;--terrain-2:#D6E0C3;--ink:#16284A;--ink-2:#4F5D7A;--ink-3:#6E7A90;--line:#D9DED6;--line-2:#C3CABF;--accent:#1E5FA6;--on-accent:#FFFFFF;--accent-soft:#E3ECF7;--warm:#A2186F;--warm-soft:#F6E3EE;--good:#2E7A43;--mid:#A86F00;--bad:#B0302F;
+  --bg:#F5F7F3;--surface:#FFFFFF;--surface-2:#E4EBD6;--terrain-2:#D6E0C3;--ink:#16284A;--ink-2:#4F5D7A;--ink-3:#5E6A80;--line:#D9DED6;--line-2:#C3CABF;--accent:#1E5FA6;--on-accent:#FFFFFF;--accent-soft:#E3ECF7;--warm:#A2186F;--warm-soft:#F6E3EE;--good:#2E7A43;--mid:#A86F00;--bad:#B0302F;
   --f-display:"Barlow Semi Condensed","Arial Narrow",system-ui,sans-serif;
   --f-head:var(--f-display);
   --f-body:"Barlow",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -567,6 +567,66 @@ details.how .explain div{border:0;background:var(--surface-2)}
 .mthm.thm svg{width:20px;height:20px}
 .head .pill{align-self:center}
 .errl{margin:8px 0 0;padding-left:18px}.errl li{margin:0 0 8px;overflow-wrap:anywhere;word-break:break-word}
+/* ===== Refinement pass (4 Dec 2026): one scale for radii, small text, borders and elevation; states for every control.
+   Visual only: no layout, markup or behaviour changes. ===== */
+:root{--r-panel:16px;--r-inner:12px;--r-ctl:12px;--fs-s:.875rem;--fs-xs:.8125rem;--sh-1:0 1px 2px rgba(22,40,74,.06),0 1px 0 rgba(22,40,74,.03);--accent-hi:color-mix(in srgb,var(--accent) 86%,var(--ink))}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sh-1:0 1px 2px rgba(0,0,0,.28);--accent-hi:color-mix(in srgb,var(--accent) 86%,#fff)}}
+:root[data-theme="dark"]{--sh-1:0 1px 2px rgba(0,0,0,.28);--accent-hi:color-mix(in srgb,var(--accent) 86%,#fff)}
+::selection{background:var(--accent-soft);color:var(--ink)}
+/* radii: panels 16, things inside panels 12, controls 12, chips round */
+.card,.sc,.step,.acc,.rcard,.list,.subhero,details.how,.tile,.kb{border-radius:var(--r-panel)}
+.opt,.pick,.tick,.fb,.explain div,.art,.shbox,.dg,.atc,.callout,.ra,.lcard,.ps,.brief,.wxm,.ts-i,.vx-heard,.vx-kb,.lev .rx,.mn,.line,.built,.seq,.rtab div,.fspanel,.lmap,.ukmap{border-radius:var(--r-inner)}
+.btn,.rb,.xb,.thm,.chipb,.mt,.in,.ukq,.ukbtn button,.seg button,.vx-txt,.ts-txt{border-radius:var(--r-ctl)}
+textarea{border-radius:var(--r-inner)}
+/* one elevation for every panel that sits on the page */
+.card,.list,.sc,.step,.acc,.rcard,.tile,.subhero,details.how,.explain div,.art,.shbox,.dg{box-shadow:var(--sh-1)}
+.list>.sc,.card>.pick,details.how .explain div,.sc.idle{box-shadow:none}
+/* small text on two sizes only, never under 12px */
+.m,.lr-s,.acc-s,.step p,.tag,.ctxb,.legend,.mlab,.wsum,.prompt,.pick .m,.fb p,.explain p,.dg figcaption,.shs,.brief dt,.lg-y{font-size:var(--fs-s)}
+.step .note,.tile span,.rb small,.hleg,.ps span,.chart .col .v,.chart .col b,.tr:first-child,.chip,.acc-dg,.stl,.rtab span,.atc .lab,.lev .rx .who,.bline span{font-size:var(--fs-xs)}
+.rstats span,.tile span,.ps span,.step p,.lr-s{line-height:1.4}
+/* headings: one face, one weight, sizes step down by about 1.2 */
+.card h3,.sc h3,.step h3,.explain b,.pc-t h3,.lr-t,.pick b,.lg-w,.shbox h2,.acc-t{font-family:var(--f-display);font-weight:600;letter-spacing:0}
+.acc-t{font-size:1.06rem}
+.sec-t{font-weight:700;letter-spacing:-.005em}
+.q,.rq{font-weight:600;letter-spacing:-.005em}
+/* numbers line up */
+.lr-e,.rstats b,.tile b,.ps b,.score,.subhero .pct,.fcount,.timer,.mt,.idx,.ring span,.tr,.btn-row{font-variant-numeric:tabular-nums}
+/* panel padding on one rhythm: 18 px in panels, 14/16 in things inside them */
+.card{padding:18px}
+.step{padding:16px 18px}
+.acc-h{padding:16px 18px}
+.acc-b{padding:12px 18px 18px 38px}
+.opt,.pick,.tick{padding:14px 16px}
+.fb{padding:14px 16px}
+.tile{padding:14px 16px}
+/* buttons: visible hover and press on every kind */
+.btn{transition:background-color .15s,border-color .15s,color .15s,transform .1s}
+@media(hover:hover){.btn:not([disabled]):not(.alt):not(.inv):hover{background:var(--accent-hi)}
+  .btn.alt:not([disabled]):hover,.xb:hover,.chipb:not(:disabled):hover,.rb:hover,.mt:hover,.seg button:hover:not(.on){border-color:var(--accent);color:var(--accent)}
+  .step:has(.go:hover),.tile:hover{border-color:var(--line-2)}
+  .acc-h:hover{background:color-mix(in srgb,var(--accent-soft) 55%,transparent)}
+  .opt:not(:disabled):not(.ok):not(.bad):not(.sel):hover{border-color:var(--accent)}}
+.btn:not([disabled]):active,.rb:active,.chipb:not(:disabled):active{transform:translateY(1px)}
+.btn.alt,.xb,.thm,.chipb,.mt,.opt,.pick,.tick,.in,textarea{border-color:var(--line-2)}
+.card>.pick{border-color:var(--line)}
+/* focus stays visible inside panels that clip */
+.list>.sc:focus-visible,.card>.pick:focus-visible,.acc-h:focus-visible,details.how summary:focus-visible,.btn-row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:var(--r-panel)}
+.in:focus,textarea:focus,.ukq:focus,.vx-txt:focus{outline:2px solid var(--accent);outline-offset:0;border-color:var(--accent)}
+/* segmented choices look the same everywhere: one pill, options 8 px apart */
+.mfb .seg,.vtog .seg,.fsrow .seg,.kb-seg{display:inline-flex;gap:8px;padding:3px;border:1px solid var(--line-2);border-radius:999px;overflow:visible;background:var(--surface)}
+.mfb .seg button,.vtog .seg button,.fsrow .seg button,.kb-seg button{flex:none;border:0;border-radius:999px;min-height:38px;padding:0 16px;background:transparent;color:var(--ink-2);font:600 .94rem var(--f-body)}
+.kb-seg button{min-height:30px;padding:0 12px;font-size:.82rem}
+.mfb .seg button.on,.vtog .seg button.on,.fsrow .seg button.on,.kb-seg button.on{background:var(--accent);color:var(--on-accent)}
+/* flashcard ratings: a faint fill in each rating's colour, so the four read as a set */
+.rb{border-width:1.5px;padding:12px 4px 10px}
+.rb.a{background:color-mix(in srgb,var(--bad) 7%,var(--surface))}.rb.h{background:color-mix(in srgb,var(--mid) 7%,var(--surface))}.rb.g{background:color-mix(in srgb,var(--accent) 7%,var(--surface))}.rb.e{background:color-mix(in srgb,var(--good) 7%,var(--surface))}
+.rb small{color:var(--ink-2)}
+/* tab bar labels readable on the glass */
+.tabbar .nv{color:var(--ink-2)}
+/* quiet surfaces: secondary text one step lighter than body, never fainter than ink-3 */
+.list>.sc.idle,.lr-e{color:var(--ink-2)}
+.chev2{stroke:var(--ink-2)}
 </style>
 
 <div class="shell" id="shell">
