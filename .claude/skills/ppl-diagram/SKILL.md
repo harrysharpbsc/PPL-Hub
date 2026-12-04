@@ -83,7 +83,8 @@ marks, show him just those again, and ship to `main` only when he says so.
 | `tests/t_dgtext.py` | Labels stay inside the drawing and don't overlap, measured with the real Barlow fonts. |
 | `tests/t_secdg.py` | Every figure sits in a real note section and fits its card. |
 
-How a figure reaches the screen: `DSEC[topic]` is a list of `[sectionHeadingPrefix, figureHtml]`. When Harry
+How a figure reaches the screen: each diagram file wraps its code in `DSECQ.push(function(){ ... });` (not an
+IIFE), so the figures are built the first time any diagram is shown (`dsecAll()`), not at startup. `DSEC[topic]` is a list of `[sectionHeadingPrefix, figureHtml]`. When Harry
 opens a note section, `secFigs` shows the figures whose prefix matches the start of that section's heading, in
 list order. So the prefix must match a heading in that topic's sections (`src/content/<subject>/*.json`).
 
@@ -98,7 +99,7 @@ list order. So the prefix must match a heading in that topic's sections (`src/co
    the cheapest moment to fix an error, and Harry relies on these for the exam.
 4. **Write `src/labs84<short>.js`** (e.g. `labs84met.js`; files build in name order, so a file that reuses another's figure must sort after it, as `labs85sky.js` does after `labs84ss.js`). Same shape as `labs84air.js`:
    ```js
-   (function(){
+   DSECQ.push(function(){
    var T=dbT,L=dbL,AR=dbAR,head=dbHead,plane=dbPlane,side=dbSide,arc=dbArc,sector=dbSector,n=dbN;
    var F=[
    ['Title', 320, 200, /* drawing */ T(160,190,'label','t2','middle')+..., 'Caption sentence(s).'],
@@ -106,7 +107,7 @@ list order. So the prefix must match a heading in that topic's sections (`src/co
    ];
    var SEC=['Section heading prefix', ...];   // one per figure, same order
    DSEC['Topic']=F.map(function(f,i){return[SEC[i],dbFig(f[0],f[1],f[2],f[3],f[4])]});
-   })();
+   });
    ```
    Assigning `DSEC['Topic']=` replaces the topic's old section figures; keep the order Harry is used to unless
    there is a reason to change it.

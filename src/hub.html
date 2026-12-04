@@ -3,7 +3,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" media="print" onload="this.media='all'">
 <style>
 /* Design "Plotted route": cool chart paper, logo navy, airspace blue for actions, route magenta for today's route and the 75% pass mark.
    Barlow Semi Condensed for headings and numbers, Barlow for reading. Grouped rows inside panels; one bold element, the route on Today. */
@@ -659,7 +659,7 @@ function errText(){return errList().map(function(x){return new Date(x.t).toISOSt
 /*DATA*/
 var $=function(i){return document.getElementById(i)};
 var plain=function(h){var d=document.createElement('div');d.innerHTML=h;return d.textContent||''};
-var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')};
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 function today(){var d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/864e5)}
 
@@ -711,7 +711,8 @@ function stepsOf(t){return S.steps[t]||(S.steps[t]={})}
 /* ---------- derived data ---------- */
 var INT=[0,1,3,7,14,30];
 NOTES.forEach(function(n,i){n.id=i;n.cl=n.cards.map(function(c,ci){return{n:i,ci:ci,key:n.tid+'/'+c[3],q:c[0],a:c[1],m:MN[c[0]]||'',ref:c[2]}})});
-S.custom.forEach(function(cu){NOTES.forEach(function(n){if(cu.id&&n.tid===cu.tid)n.cl.push({n:n.id,ci:-1,key:n.tid+'/'+cu.id,q:cu.q,a:cu.a,m:cu.m||'',custom:true})})});
+function customCards(){NOTES.forEach(function(n){n.cl=n.cl.filter(function(c){return!c.custom})});S.custom.forEach(function(cu){NOTES.forEach(function(n){if(cu.id&&n.tid===cu.tid)n.cl.push({n:n.id,ci:-1,key:n.tid+'/'+cu.id,q:cu.q,a:cu.a,m:cu.m||'',custom:true})})})}
+customCards();
 function getc(k){return S.cards[k]||{b:0,d:0,n:0}}
 function stage(k){var b=getc(k).b;return b===0?'new':b>=3?'secure':'learning'}
 function isDue(k){var c=getc(k);return c.b>0&&c.d<=today()}
@@ -776,14 +777,15 @@ var CALC={
  tod:{name:'Descent planning',gen:function(){var alt=pick([3000,4000,5000]),ans=(alt-1000)/1000*3;return{q:'You are at <b>'+alt+' ft</b> and want to be at <b>1,000 ft</b> over the airfield on a 3° descent. How many nautical miles out should you start descending?',ans:ans,tol:0.5,unit:'nm',work:'A 3° path is about 3 nm per 1,000 ft. '+(alt-1000)+' ft ÷ 1,000 × 3 = '+ans+' nm.'}}},
  conv:{name:'Unit conversions',gen:function(){var k=ri(0,2),v,ans;if(k===0){v=pick([500,1000,1500,2000,3000,5000]);ans=Math.round(v*0.3048);return{q:'Convert <b>'+v+' ft</b> to metres, to the nearest metre.',ans:ans,tol:2,unit:'m',work:'1 ft = 0.3048 m. '+v+' × 0.3048 ≈ '+ans+' m.'}}if(k===1){v=pick([10,25,50,80,100]);ans=Math.round(v*1.852*10)/10;return{q:'Convert <b>'+v+' nm</b> to kilometres.',ans:ans,tol:1,unit:'km',work:'1 nm = 1.852 km. '+v+' × 1.852 ≈ '+ans+' km.'}}v=pick([5,10,15,20,25]);ans=Math.round(v*3.785);return{q:'Convert <b>'+v+' US gallons</b> to litres, to the nearest litre.',ans:ans,tol:1,unit:'litres',work:'1 US gallon = 3.785 litres. '+v+' × 3.785 ≈ '+ans+' litres.'}}}
 };
-var DSEC={};
-function secFigs(t,h){var f=(DSEC[t]||[]).filter(function(x){return h.indexOf(x[0])===0});return f.length?'<div class="dgs acc-fig">'+f.map(function(x){return x[1]}).join('')+'</div>':''}
+/* Diagrams are built the first time one is shown (dsecAll), not at startup: each labs84-86 file queues its builder in DSECQ. */
+var DSEC={},DSECQ=[];function dsecAll(){while(DSECQ.length)DSECQ.shift()()}
+function secFigs(t,h){dsecAll();var f=(DSEC[t]||[]).filter(function(x){return h.indexOf(x[0])===0});return f.length?'<div class="dgs acc-fig">'+f.map(function(x){return x[1]}).join('')+'</div>':''}
 var DIAG={};
 var tmr=null;
 function stopTimer(){if(tmr){clearInterval(tmr);tmr=null}if(ses&&ses.stop){try{ses.stop()}catch(e){}ses.stop=null}}
 function startTimer(){stopTimer();tmr=setInterval(function(){if(!ses||ses.mode!=='mock'||ses.done){stopTimer();return}var left=Math.max(0,Math.round((ses.end-Date.now())/1000)),el=$('mock-timer');if(el)el.textContent=fmt(left);if(left<=0)finishMock(true)},1000)}
 function recordMock(q,sel){var ok=sel===q.a;ses.res.push({n:q.n,q:q.q,ok:ok,chosen:sel===null?'(no answer)':q.o[sel],ans:q.o[q.a],why:q.why,conf:-1});if(ok)delete S.miss[q.key];else S.miss[q.key]={n:((S.miss[q.key]||{n:0}).n)+1};S.days[today()]=(S.days[today()]||0)+1}
-function finishMock(timeout){var s=ses;if(!s||s.done||s.mode!=='mock')return;s.res=[];s.qs.forEach(function(q,i){recordMock(q,s.ans[i])});var by={};s.res.forEach(function(r){var sb=NOTES[r.n].s;by[sb]=by[sb]||{s:0,n:0};by[sb].n++;if(r.ok)by[sb].s++});Object.keys(by).forEach(function(k){S.mock.push({d:today(),s:by[k].s,n:by[k].n,sub:+k})});s.done=true;s.timeout=!!timeout;s.used=Math.round((Date.now()-s.start)/1000);stopTimer();save();render()}
+function finishMock(timeout){var s=ses;if(!s||s.done||s.mode!=='mock')return;s.res=[];s.qs.forEach(function(q,i){recordMock(q,s.ans[i])});var ok=s.res.filter(function(r){return r.ok}).length;S.mock.push({d:today(),s:ok,n:s.res.length,sub:s.sub});s.done=true;s.timeout=!!timeout;s.used=Math.round((Date.now()-s.start)/1000);stopTimer();save();render()}
 function startMock(sub){var pool=[];NOTES.forEach(function(n){if(sub==='all'||n.s===+sub)n.quiz.forEach(function(q){pool.push(mkQ(n,q))})});if(!pool.length){toast('No questions in that subject yet');return}var qs=shuffle(pool).slice(0,20),secs=qs.length*90;ses={type:'quiz',mode:'mock',qs:qs,ans:qs.map(function(){return null}),i:0,sel:null,conf:null,res:[],done:false,rv:null,sub:sub==='all'?-1:+sub,label:sub==='all'?'All subjects':SUBJECTS[+sub],secs:secs,start:Date.now(),end:Date.now()+secs*1000,topic:null};render();startTimer()}
 function startCalc(k){var keys=Object.keys(CALC),items=[];for(var i=0;i<8;i++){var t=k==='mix'?pick(keys):k,g=CALC[t].gen();g.t=t;items.push(g)}ses={type:'calc',items:items,i:0,typed:'',checked:false,ok:false,res:[],done:false,topic:null};render()}
 function numOk(typed,it){var v=parseFloat(String(typed).replace(',','.'));return!isNaN(v)&&Math.abs(v-it.ans)<=it.tol}
@@ -813,7 +815,7 @@ var IC={
 function ring(p,s){return'<div class="ring" style="--p:'+p+';--s:'+(s||56)+'px" role="img" aria-label="'+p+' percent secure"><span>'+p+'%</span></div>'}
 
 /* ---------- navigation ---------- */
-function go(v,o){stopTimer();ses=null;resetArm=false;ui.view=v;if(o){if(o.sub!==undefined)ui.sub=o.sub;if(o.topic!==undefined)ui.topic=o.topic}render();try{window.scrollTo(0,0)}catch(e){}}
+function go(v,o){stopTimer();ses=null;resetArm=false;ui.view=v;if(o){if(o.sub!==undefined)ui.sub=o.sub;if(o.topic!==undefined)ui.topic=o.topic}render();syResume();try{window.scrollTo(0,0)}catch(e){}}
 function toast(m){var t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(function(){t.hidden=true},2400)}
 function navHtml(){
   var act=(ui.view==='subject'||ui.view==='topic'||ui.view==='read')?'subjects':ui.view==='radioref'?'radio':ui.view;
@@ -827,7 +829,13 @@ function render(){
   var f=ses?vSession:({today:vToday,practice:vPractice,radio:vRadio,radioref:vRadioRef,labs:vLabs,sheet:vSheet,subjects:vSubjects,subject:vSubject,topic:vTopic,read:vRead,progress:vProgress}[ui.view]);
   $('main').innerHTML=f();
   if(typeof kbSync==='function')kbSync();
+  hsSync();
 }
+
+/* Android back gesture: a session gets its own history entry, so back leaves the session instead of the app */
+var hsPop=false;
+function hsSync(){try{var on=!!(history.state&&history.state.ppls);if(ses&&!on)history.pushState({ppls:1},'');else if(!ses&&on&&!hsPop)history.back()}catch(e){}}
+window.addEventListener('popstate',function(){if(!ses)return;if(ses.mode==='mock'&&!ses.done&&!confirm('Leave this mock exam? Your answers will not be saved.')){try{history.pushState({ppls:1},'')}catch(e){}return}hsPop=true;try{exitSession()}finally{hsPop=false}});
 
 /* ---------- views ---------- */
 var LOGO='<svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#16284A"/><circle cx="256" cy="256" r="184" fill="none" stroke="#F4F1E6" stroke-width="7"/><line x1="256.0" y1="72.0" x2="256.0" y2="100.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="415.3" y1="164.0" x2="402.4" y2="171.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="440.0" y1="256.0" x2="412.0" y2="256.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="415.3" y1="348.0" x2="402.4" y2="340.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="348.0" y1="415.3" x2="340.5" y2="402.4" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="256.0" y1="440.0" x2="256.0" y2="412.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="164.0" y1="415.3" x2="171.5" y2="402.4" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="96.7" y1="348.0" x2="109.6" y2="340.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="72.0" y1="256.0" x2="100.0" y2="256.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="96.7" y1="164.0" x2="109.6" y2="171.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="164.0" y1="96.7" x2="171.5" y2="109.6" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><g transform="rotate(30 256 256)"><path d="M256 112 L238 80 L274 80 Z" fill="#E0479E"/></g><g transform="translate(256 256) rotate(30) scale(0.7)"><path d="M-20 -66 L20 -66 L176 -60 Q186 -59 186 -50 L186 -27 Q186 -19 177 -19 L20 -14 L-20 -14 L-177 -19 Q-186 -19 -186 -27 L-186 -50 Q-186 -59 -176 -60 Z" fill="#F4F1E6"/><path d="M-8 104 L8 104 L54 109 Q62 110 62 117 L62 125 Q62 132 54 132 L8 134 L-8 134 L-54 132 Q-62 132 -62 125 L-62 117 Q-62 110 -54 109 Z" fill="#F4F1E6"/><path d="M0 -140 C10 -140 16 -133 17 -120 C19 -100 22 -80 23 -60 C24 -30 23 -10 21 10 C17 50 11 95 6 138 L-6 138 C-11 95 -17 50 -21 10 C-23 -10 -24 -30 -23 -60 C-22 -80 -19 -100 -17 -120 C-16 -133 -10 -140 0 -140 Z" fill="#F4F1E6"/><path d="M-34 -146 Q0 -150 34 -146 Q0 -142.5 -34 -146 Z" fill="#F4F1E6"/><circle cx="0" cy="-140" r="7" fill="#F4F1E6"/><path d="M-17 -96 Q0 -106 17 -96 L19 -80 Q0 -87 -19 -80 Z" fill="#1F4FA3"/></g></svg>';
@@ -938,7 +946,7 @@ function vProgress(){
   var rows='<div class="tbl"><div class="tr"><span>Subject</span><span>Secure</span><span>Learning</span><span>Ready</span></div>'+SUBJECTS.map(function(s,i){var a=sStats(i);return a.topics?'<div class="tr"><span>'+s+'</span><span>'+a.secure+'</span><span>'+a.learning+'</span><span>'+readiness(i)+'%</span></div>':''}).join('')+'</div>';
   var ms=mis.slice(0,5).map(function(k){var w=missWhat(k);return'<li><b>'+esc(w[1])+'</b><br><span class="m">'+esc(w[0])+' · missed '+S.miss[k].n+'×</span></li>'}).join('');
   var tc=trickyCards().slice(0,5).map(function(c){return'<li><b>'+esc(c.q)+'</b><br><span class="m">'+esc(NOTES[c.n].topic)+' · forgotten '+(getc(c.key).l||0)+'×</span></li>'}).join('');
-  var mk=S.mock.slice(-5).reverse().map(function(m){var p=Math.round(100*m.s/m.n);return'<div class="tr" style="grid-template-columns:minmax(0,1.4fr) minmax(0,.7fr) minmax(0,.7fr)"><span>'+(m.sub>=0?SUBJECTS[m.sub]:'')+'</span><span>'+m.s+'/'+m.n+' ('+p+'%)</span><span><span class="chip '+(p>=75?'ok':'no')+'">'+(p>=75?'Pass':'Not yet')+'</span></span></div>'}).join('');
+  var mk=S.mock.slice(-5).reverse().map(function(m){var p=Math.round(100*m.s/m.n);return'<div class="tr" style="grid-template-columns:minmax(0,1.4fr) minmax(0,.7fr) minmax(0,.7fr)"><span>'+(m.sub>=0?SUBJECTS[m.sub]:'All subjects')+'</span><span>'+m.s+'/'+m.n+' ('+p+'%)</span><span><span class="chip '+(p>=75?'ok':'no')+'">'+(p>=75?'Pass':'Not yet')+'</span></span></div>'}).join('');
   var plan='<div class="card"><p>'+(S.plan&&S.plan>today()?'Exam on <b>'+new Date(S.plan*864e5).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})+'</b>, in '+(S.plan-today())+' days. The hub paces new cards at <b>'+dailyNew()+' a day</b> so learning is finished a week before.':'Set your exam date and the hub will pace new cards so you finish learning a week before it.')+'</p><div class="pbar"><input class="in dt" type="date" id="plan-date" value="'+(S.plan?isoFrom(S.plan):'')+'" aria-label="Exam date"><button class="btn sm" data-a="plansave">Save date</button>'+(S.plan?'<button class="btn sm alt" data-a="planclear">Clear</button>':'')+'</div></div>';
   return'<div class="head"><div><h1 class="h1">Progress</h1><p class="lede">A card is secure once it has moved to a one-week interval or longer. Readiness blends card strength with your recent quiz and mock scores.</p></div></div>'
    +overview()+subjectCards()+focusCard()+labsCard()
@@ -1222,7 +1230,7 @@ function rateCard(c,r){
 function exitSession(){
   stopTimer();try{window.speechSynthesis&&window.speechSynthesis.cancel()}catch(e){}if(ses&&ses.type==='quiz')logQuiz();
   var back=ses&&ses.topic!==null&&ses.topic!==undefined&&ses.topic>=0?'topic':null;
-  ses=null;if(!back&&['subject','today','topic','practice','progress','radio','radioref','labs','sheet'].indexOf(ui.view)<0)ui.view='today';render();try{window.scrollTo(0,0)}catch(e){}}
+  ses=null;syResume();if(!back&&['subject','today','topic','practice','progress','radio','radioref','labs','sheet'].indexOf(ui.view)<0)ui.view='today';render();try{window.scrollTo(0,0)}catch(e){}}
 
 /* ---------- actions ---------- */
 function act(a,d){
@@ -1283,7 +1291,7 @@ function act(a,d){
    case'errclear':try{localStorage.removeItem(ERRK)}catch(e){}render();toast('Error log cleared');return;
    case'sync':if(syTok()&&syOn())syncNow(true);else syAuth();return;
    case'syncoff':syOff();render();return;
-   case'reset':if(resetArm){S=freshS();save();resetArm=false;toast('Progress erased')}else resetArm=true;render();return;
+   case'reset':if(resetArm){S=freshS();customCards();save();resetArm=false;toast('Progress erased')}else resetArm=true;render();return;
    case'end':exitSession();return;
    case'back':exitSession();return;
    case'show':s.shown=true;render();return;
@@ -1368,18 +1376,20 @@ function syWrite(id,txt){if(id)return syFetch(GAPI+'upload/drive/v3/files/'+id+'
 function syncNow(inter){if(!syOn())return;
   if(SY.busy){SY.again=true;return}
   if(!syTok()){SY.st='paused';syUi();if(inter)syAuth();return}
-  if(ses){SY.st='wait';syUi();return}
+  if(syHold()){SY.st='wait';syUi();return}
   SY.busy=true;SY.st='busy';syUi();clearTimeout(SY.h);var id=null;
   syFind().then(function(f){id=f;return f?syRead(f):null}).then(function(rem){
     var rs=rem&&rem.app==='ppl-study-hub'&&rem.data&&rem.data[KEY]&&typeof rem.data[KEY]==='object'?rem.data[KEY]:null,bs=null;
     try{bs=JSON.parse(syGet('base')||'null')}catch(e){}if(rs)idMigrate(rs);if(bs)idMigrate(bs);
-    if(ses)throw{later:1};
+    if(syHold())throw{later:1};
     var cur=JSON.parse(JSON.stringify(S)),m=syFill(rs?syMerge(bs,cur,rs,!!bs):cur);
-    if(cj(m)!==cj(cur)){S=m;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(!ses)render()}
+    if(cj(m)!==cj(cur)){S=m;customCards();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(!ses)render()}
     var w=rs&&cj(m)===cj(rs)?Promise.resolve():syWrite(id,JSON.stringify({app:'ppl-study-hub',v:1,saved:new Date().toISOString(),data:{'ppl-hub-v1':m}}));
     return w.then(function(){sySet('base',JSON.stringify(m));sySet('at',String(Date.now()));SY.st='ok';SY.msg=''})
   }).catch(function(e){SY.st=e&&e.auth?'paused':e&&e.later?'wait':'err';SY.msg=e&&e.auth?'':navigator.onLine===false?'You are offline.':'Google Drive did not respond.'})
   .then(function(){SY.busy=false;syUi();if(SY.again){SY.again=false;syncNow(false)}})}
+function syHold(){return!!(ses&&!ses.done&&!ses.fin)}
+function syResume(){if(SY&&SY.st==='wait')syncNow(false)}
 function sySched(){if(!SY||!syOn()||!syTok())return;clearTimeout(SY.h);SY.h=setTimeout(function(){syncNow(false)},30000)}
 function syLoadGis(cb){if(window.google&&google.accounts&&google.accounts.oauth2){if(cb)cb();return}if(cb)SY.gcb=cb;if(SY.gis)return;SY.gis=1;
   var s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.async=true;
@@ -1405,7 +1415,7 @@ function syCard(){if(!SYNC_CID)return'';setTimeout(function(){syLoadGis()},0);
     +'<div class="acts"><button class="btn" data-a="sync">Sync now</button><button class="btn alt" data-a="syncoff">Turn off on this device</button></div></div>'}
 function syUi(){if(!SY)return;var c=$('sy-chip');if(c)c.outerHTML=syChip();var d=$('sy-card');if(d){var t=document.createElement('div');t.innerHTML=syCard();var n=t.querySelector('#sy-card');if(n)d.replaceWith(n)}}
 document.addEventListener('visibilitychange',function(){if(!syOn())return;
-  if(document.visibilityState==='hidden'){if(syTok()&&!ses)syncNow(false)}
+  if(document.visibilityState==='hidden'){if(syTok()&&!syHold())syncNow(false)}
   else if(Date.now()-SY.t>20000){SY.t=Date.now();if(syTok())syncNow(false);else{SY.st='paused';syUi()}}});
 if(syOn()){syLoadGis();SY.t=Date.now();setTimeout(function(){if(syTok())syncNow(false);else{SY.st='paused';syUi()}},1200)}
 
@@ -1438,7 +1448,9 @@ function glassBar(){
     var w=Math.round(el.offsetWidth),h=Math.round(el.offsetHeight);if(!w||!h)return;
     var rad=Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius)||0,h/2),key=w+'x'+h+'r'+rad;
     if(!cache[key]){var band=Math.min(18,h/2),c=document.createElement('canvas');c.width=w;c.height=h;var cx=c.getContext('2d'),img=cx.createImageData(w,h);
-      for(var j=0;j<h;j++)for(var i=0;i<w;i++){var d=-sdf(i+.5,j+.5,w,h,rad),k=(j*w+i)*4,dx=0,dy=0;
+      /* only the rim bends: fill with neutral grey, then work out the pixels near the edge */
+      new Uint32Array(img.data.buffer).fill(0xFF808080);var x0=rad+band,y0=band;
+      for(var j=0;j<h;j++)for(var i=0;i<w;i++){if(j+.5>=y0&&h-j-.5>=y0&&i+.5>=x0&&w-i-.5>=x0){i=Math.max(i,Math.ceil(w-x0-.5)-1);continue}var d=-sdf(i+.5,j+.5,w,h,rad),k=(j*w+i)*4,dx=0,dy=0;
         if(d<band){var gx=sdf(i+1.5,j+.5,w,h,rad)-sdf(i-.5,j+.5,w,h,rad),gy=sdf(i+.5,j+1.5,w,h,rad)-sdf(i+.5,j-.5,w,h,rad),g=Math.hypot(gx,gy)||1,f=Math.pow(1-Math.max(d,0)/band,2);dx=gx/g*f;dy=gy/g*f}
         img.data[k]=128+dx*127;img.data[k+1]=128+dy*127;img.data[k+2]=128;img.data[k+3]=255}
       cx.putImageData(img,0,0);var id='lglens'+(n++);cache[key]=id;
@@ -1446,6 +1458,7 @@ function glassBar(){
     el.style.backdropFilter=el.style.webkitBackdropFilter='url(#'+cache[key]+')'}
   new ResizeObserver(lens).observe(el);lens()}
 render();
-try{glassBar()}catch(e){}
+/* the lens is decoration: build it once the first screen is up */
+(window.requestIdleCallback||function(f){setTimeout(f,300)})(function(){try{glassBar()}catch(e){}},{timeout:1500});
 })();
 </script>

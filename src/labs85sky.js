@@ -2,7 +2,7 @@
    Each entry: [title, width, height, drawing, caption, note-section prefix]. Pictures of real lights, signs and
    displays keep their real colours on a fixed dark or green ground. Builds after labs84ss.js, whose UK VMC minima
    figure is reused here. */
-(function(){
+DSECQ.push(function(){
 var T=dbT,L=dbL,AR=dbAR,head=dbHead,plane=dbPlane,side=dbSide,arc=dbArc,sector=dbSector,n=dbN;
 function box(x,y,w,h,fill,stroke,sw){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="6" fill="'+(fill||'none')+'" stroke="'+(stroke||'var(--line-2)')+'" stroke-width="'+(sw||1.2)+'"/>'}
 function steps(list,x,y0,dy,c){return list.map(function(r,i){var y=y0+i*dy;return'<circle cx="'+x+'" cy="'+(y+10)+'" r="12" class="f'+(c||'a')+'"/><text x="'+x+'" y="'+(y+15)+'" text-anchor="middle" style="font:700 12px var(--f-body);fill:var(--surface)">'+(i+1)+'</text>'+T(x+20,y+8,r[0],'t1')+(r[1]?T(x+20,y+22,r[1],'t2'):'')}).join('')}
@@ -297,4 +297,4 @@ add('Crosswind component (Skyway Code)',[
   +box(196,40,116,124,'var(--surface)','var(--accent)')+T(206,60,'Crosswind share','t1')+[['30°','half'],['45°','70%'],['60°','85%'],['90°','all of it']].map(function(r,i){return T(206,86+i*20,r[0],'t1')+T(242,86+i*20,r[1],'t2')}).join(''),
   'Quick mental maths: 30° off the runway gives half the wind as crosswind; 60° or more gives nearly all of it.','Finding the components']
 ]);
-})();
+});

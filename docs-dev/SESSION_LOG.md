@@ -8,19 +8,38 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-04, evening)
+## Current state (updated 2026-12-04, late)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
   - Claude context, docs and skills (PR 1); stable ids (PR 2a); CI, error log, `tests/run.py`, `radio.js` lint (PR 2b)
   - `main` protected: PR + green `check` required (ruleset "protect main")
   - the design refinement pass and mock-up E, `mockups/refined/` (PR #6)
-- **On a branch, waiting for review:** `claude/stoic-meitner-gajzqm` = PR #8: `ponytail` plugin (settings only; `main` merged in). `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
+  - plugins for Claude sessions: ponytail (PR #8), Matt Pocock's skills (PR #9)
+- **On a branch, waiting for review:** `claude/trusting-feynman-tqer5c` = PR #10: 10 code-review fixes and the startup speed fixes. `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-04 (late) · `claude/trusting-feynman-tqer5c` → PR #10
+- **Done:** reviewed PR #8 (ponytail): merged `main` into it, so it can merge. Measured app speed on a simulated tablet (4× slower CPU): first screen after 0.8–1.05 s, with ~0.6–0.95 s of startup work before it; tabs switch in 65–200 ms. Biggest startup costs: the glass tab bar lens (~120 ms), every diagram drawn at startup (~150 ms), the airspace map data (~35 ms), and the Google Fonts stylesheet holding up the first screen. Not fixed yet. Then a code review of `hub.html`, `labs1.js` and `labs62.js`, and fixed all 10 findings:
+  - random cross-country: a zone is moved further along the route when its transit request would come before the previous unit's last call (was 1 flight in 60; 0 in 5,000 now)
+  - one mock exam = one record (`sub` −1 for all subjects), shown as "All subjects" in the history
+  - a sync put off during a session now runs when the session ends, and also on a finished session's summary screen
+  - "Show options instead" no longer carries over into the next flight
+  - custom cards are rebuilt when progress is replaced (erase, sync)
+  - Android back gesture leaves the session instead of the app; during a mock it asks first
+  - circuit final call: the explanation now says callsign, position, intention (it asked for the runway, which isn't marked)
+  - flights spell J as "Juliett", as the alphabet drill does
+  - `esc()` escapes double quotes (a `"` typed in an answer box was lost on Hint)
+  - removed the unused `makeXC` and unused variables in `labs62.js`
+- **Tests:** `run.py ci` 12 PASS; `flights` group: `t_rnd` PASS, print-only logs read (all 100%, no wrong or duplicate options; only the blocked voice model downloads). Browser check of the back gesture, mock record and quote handling.
+- **Then (speed, Harry: "implement step 1 fixes"):** diagrams are built the first time one is shown (`DSECQ`/`dsecAll`); airspace map data decoded when the map or airspace quiz opens (`ukLoad`, `ukPrep`); the glass tab bar lens is built after the first screen, and only for its rim (same pixels, checked); Google Fonts no longer hold up the first screen; `sw.js` now opens from the saved copy and fetches the page in the background, showing an "Update ready: tap to reload" button when it changed. On a simulated tablet (4× slower CPU): first screen 0.5–0.6 s (was 0.8–1.05 s), the startup block 228 ms (was 947 ms). Opening the first topic with diagrams after launch now takes ~150 ms longer, once.
+- **Tests (speed):** `run.py ci` 12 PASS; diagrams, uk and build groups; browser checks: 12 diagrams on Altimeter, 38 topics with diagrams, map lab 740 airspace shapes, airspace quiz, lens applied. Service worker on a local server: opens offline, button appears after the page changes (430/800/1280 px), tapping it loads the new version.
+- **Left:** check the update button on the real site after merging (the sandbox can't reach github.io); `/simplify` pass.
+- **Questions:** none (Harry asked for the PR).
 
 ### 2026-12-04 (evening) · `claude/stoic-meitner-gajzqm` → PR #8
 - **Done:** at Harry's request, added the `ponytail` plugin ("lazy senior dev" mode: smallest complete change, no unrequested extras; marketplace `DietrichGebert/ponytail`, MIT) to `.claude/settings.json`, alongside `ui-ux-pro-max`. Read its hooks before adding: it runs Node scripts at session start, on each prompt and when helper agents start; it writes a local task board CSV under `~/.config/ponytail/`; its webhook is off (empty) by default, so nothing leaves the machine.
@@ -98,16 +117,5 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Real-data check:** Harry's tablet backup (synced first, so it includes the phone): cards 101→101, mistakes 4→4, quiz records 24→24, steps 8→8; per-topic stats identical for all 5 studied topics; same-day repeats kept. 14 orphaned cards (Aviation Law "Article N?" cards etc.), orphaned since the 28 Nov rewording (`2841dde`), not by this change; kept untouched. File read from the upload only, never stored or committed.
 - **Left:** PR 2b. Optional: recover the 14 orphaned cards' progress with a confirmed old→new wording table.
 - **Questions:** Harry: reopen the app on tablet and phone after merge; recover the 14 orphaned cards?
-
-### 2026-12-01 · `claude/magical-cray-h55fj3` → PR 1
-- **Done:**
-  - Read-only audit of the repo: `docs-dev/AUDIT.md` (features, coverage, data consistency, quality, workflow, tech debt, priorities).
-  - Claude context: `CLAUDE.md` rewritten (repo-only memory, PR shipping, 10 key decisions inline, skill index, correct quiz format); `.claude/settings.json` (SessionStart brief, allowlist, no direct pushes to `main`); `.claude/hooks/session_start.py`.
-  - New docs: `ARCHITECTURE`, `CONTENT_SCHEMA`, `QUESTION_WRITING_GUIDE`, `SYLLABUS` (+ `src/syllabus.py`), `SESSION_LOG_ARCHIVE`; roadmap folded into `BACKLOG` (Now / Next / Later).
-  - Skills: new `ppl-questions`, `ppl-rt-scenario`, `ppl-ship`; `ppl-scans` (hand-added topics, PR shipping) and `ppl-content-review` (`radio.js`, reviewer agent) extended. Agent: `aviation-reviewer`.
-  - Drive folder IDs removed from the public skills (still in git history).
-- **Tests:** `build.py` (output unchanged), `t_content` PASS, `t_codemap` PASS, `t_smoke` (only the known blocked jsdelivr errors). Hook run by hand: 1.5 s with fetch, 0.1 s in a clean clone, exit 0 with missing files and outside git. New skills: their commands were dry-run; they were not pressure-tested with subagents.
-- **Left:** PR 2 (stable IDs + migration, CI, error handler, `tests/run.py`, `radio.js` lint).
-- **Questions:** delete the two old 4 Nov branches (`claude/determined-dijkstra-gvweuk`, `claude/fervent-hopper-q965dd`)? Protect `main` on GitHub? CAA material for the syllabus and mock figures.
 
 Older history: `SESSION_LOG_ARCHIVE.md`.

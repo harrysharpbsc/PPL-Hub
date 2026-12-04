@@ -1,6 +1,6 @@
 /* ===== LABS: randomised fly-and-talk flights ===== */
 (function(){
-var NATO={A:'Alpha',B:'Bravo',C:'Charlie',D:'Delta',E:'Echo',F:'Foxtrot',G:'Golf',H:'Hotel',I:'India',J:'Juliet',K:'Kilo',L:'Lima',M:'Mike',N:'November',O:'Oscar',P:'Papa',Q:'Quebec',R:'Romeo',S:'Sierra',T:'Tango',U:'Uniform',V:'Victor',W:'Whiskey',X:'X-ray',Y:'Yankee',Z:'Zulu'};
+var NATO={A:'Alpha',B:'Bravo',C:'Charlie',D:'Delta',E:'Echo',F:'Foxtrot',G:'Golf',H:'Hotel',I:'India',J:'Juliett',K:'Kilo',L:'Lima',M:'Mike',N:'November',O:'Oscar',P:'Papa',Q:'Quebec',R:'Romeo',S:'Sierra',T:'Tango',U:'Uniform',V:'Victor',W:'Whiskey',X:'X-ray',Y:'Yankee',Z:'Zulu'};
 var DG=['zero','one','two','three','four','five','six','seven','eight','nine'];
 function sd(n,w){var t=String(n);while(w&&t.length<w)t='0'+t;return t.split('').map(function(c){return c==='.'?'decimal':DG[+c]}).join(' ')}
 function thou(n){var t=Math.floor(n/1000),h=Math.round((n%1000)/100);return DG[t]+' thousand'+(h?' '+DG[h]+' hundred':'')+' feet'}
@@ -24,40 +24,6 @@ function wrongQ(q){var w;do{w=qnhv()}while(Math.abs(w-q)<3);return w}
 function wrongSq(s){var w;do{w=sqk()}while(w===s);return w}
 function altSay(a){return thou(a).replace(' feet','')+' feet'}
 
-/* ---------- random cross-country ---------- */
-function makeXC(){
- var L=pick(PTS),A=pick(AIRF),B,Z,FIS=pick(FISN),cs=csign(),ty=pick(TYPES),mir=Math.random()<.5;
- do{B=pick(AIRF)}while(B===A);do{Z=pick(AIRF)}while(Z===A||Z===B);
- var s=L[0],e=L[1],P=mkPath([s,e]),len=P.len,fr=.42+Math.random()*.16,m=P.at(len*fr),perp=[-(e[1]-s[1])/len,(e[0]-s[0])/len],off=(Math.random()*2-1)*22,zx=Math.round(m.x+perp[0]*off),zy=Math.round(m.y+perp[1]*off),zr=ri(48,62);
- var din=0,dout=len,k,inside=false;for(k=0;k<=len;k+=1){var pp=P.at(k);var ins=Math.hypot(pp.x-zx,pp.y-zy)<zr;if(ins&&!inside){din=k;inside=true}if(!ins&&inside){dout=k;break}}
- if(!inside||din<130||len-dout<120){return makeXC()}
- var alt=pick([2000,2500,3000]),lvl=Math.max(1500,alt-500),q1=qnhv(),q2=wrongQ(q1),f1=freq(),f2=freq(),sq=sqk(),qfe=ri(990,1024),rw=ri(1,36),rws=rw<10?'0'+rw:''+rw,wd=rw*10,ws=ri(4,15),C=cs.sh,CF=cs.full,rwSay=sd(rws,2);
- function rel(px,py,cx,cy){var b=bearing(cx,cy,px,py),n=Math.max(2,Math.round(Math.hypot(px-cx,py-cy)/10));return{n:n,w:nmw(n),d:compass(b)}}
- var t1=Math.round(len*.07),t2=t1+34,tt=Math.round(len*.2),e3at=Math.max(t2+30,din-42),e3p=P.at(e3at),r3=rel(e3p.x,e3p.y,zx,zy),e5at=dout+6;
- var em=pick(['eng','lost','may']),e8at=len-12,e6at=Math.min(Math.max(dout+32,Math.round(len*.8)),e8at-34),e6p=P.at(e6at),r6=rel(e6p.x,e6p.y,e[0],e[1]);
- var ev=[];
- ev.push(bld(t1,{cap:'Just airborne from '+A+', climbing to '+alt.toLocaleString('en-GB')+' ft',q:'Make your first call to '+FIS+' Information for a Basic Service.',ans:[FIS+' Information',CF,ty,'VFR from '+A+' to '+B,altSay(alt)+', QNH '+sd(q1),'request Basic Service'],bank:['Over','Roger','Mayday'],why:'Who you call, who you are, what you are, where you are going, your level, then what you want. "Over" is not needed in UK practice.'}));
- ev.push(mcq(t2,{cap:'Reply from '+FIS+' Information',who:FIS+' Information',atc:C+', '+FIS+' Information, Basic Service, QNH '+sd(q1)+'.',q:'What is your reply?',opts:['Basic Service, QNH '+sd(q1)+', '+C,'Roger','Basic Service, QNH '+sd(wrongQ(q1))+', '+C,'Wilco, '+C],why:'Read back the service and the altimeter setting. A plain "Roger" does not prove you set the right QNH. ATC shortened your callsign, so you may now do the same.'}));
- if(Math.random()<.6&&tt>t2+20&&tt<e3at-40){var clk=ri(10,13)%12||12,dm=ri(2,5),acx=pick(ACX),ac=ri(4,9)*500;ev.push(mcq(tt,{cap:'Under a Basic Service, still outside controlled airspace',who:FIS+' Information',atc:C+', traffic information, '+nmw(clk)+' o\'clock, '+nmw(dm)+' miles, crossing left to right, a '+acx+', altitude '+altSay(ac).replace(' feet','')+'.',q:'You cannot see it yet. What is your reply?',opts:['Looking out, '+C,'Traffic in sight, '+C,'Roger, '+C+', I will turn left now','Say again the wind, '+C],why:'Say "looking out" until you actually see it, then report "traffic in sight". On a Basic Service the controller does not separate you, so avoiding it is your job.'}))}
- ev.push(bld(e3at,{cap:'About '+r3.n+' NM '+r3.d+' of '+Z+', '+alt.toLocaleString('en-GB')+' ft. Your route crosses the zone.',q:'Ask '+Z+' Approach for a zone transit.',ans:[Z+' Approach',C,ty,r3.w+' miles '+r3.d+' of '+Z,altSay(alt)+', QNH '+sd(q1),'request zone transit, VFR, to '+B],bank:['Mayday','Basic Service','Wilco'],why:'Ask early, well before the boundary, and give position and level. You must not enter Class D until you are cleared.'}));
- ev.push(mcq(e3at+13,{cap:Z+' clears you',who:Z+' Approach',atc:C+', '+Z+' Approach, transit approved, not above '+altSay(lvl)+', '+Z+' QNH '+sd(q2)+', squawk '+sd(sq)+'.',q:'What is the correct readback?',opts:['Transit approved, not above '+altSay(lvl)+', QNH '+sd(q2)+', squawk '+sd(sq)+', '+C,'Roger, '+C,'Not above '+altSay(alt)+', QNH '+sd(q1)+', squawk '+sd(sq)+', '+C,'Squawk '+sd(wrongSq(sq))+', '+C],why:'Read back the clearance, the level restriction, the new QNH and the squawk. You must descend to '+lvl.toLocaleString('en-GB')+' ft, set '+q2+', and set the code '+sq+' before the boundary.'}));
- ev.push(mcq(e5at,{cap:'Leaving the zone',who:Z+' Approach',atc:C+', you are leaving the zone, free to change to '+FIS+' Information '+f1.s+'.',q:'What is your reply?',opts:[FIS+' Information '+f1.s+', '+C,'Roger, bye',Z+' Approach, '+C+', still inside the zone','Squawk seven seven zero zero'],why:'Read back the new frequency and callsign. Once clear you also stop using the zone squawk and set the code the next unit tells you.'}));
- var etxt={
-  eng:{cap:'Engine starts running rough, '+(alt-500).toLocaleString('en-GB')+' ft, '+B+' about '+r6.n+' NM ahead. You are not yet in immediate danger.',q:'Transmit an urgency message to '+FIS+' Information.',ans:['Pan-pan, pan-pan, pan-pan',FIS+' Information',CF,ty,'engine running rough','intend to land at '+B,r6.w+' miles '+r6.d+' of '+B+', '+altSay(alt-500)],bank:['Mayday, mayday, mayday','Over','Roger'],why:'PAN PAN is for urgency without immediate danger. Three PANs, station, callsign, type, the problem, your intentions, then position and level.'},
-  lost:{cap:'You cannot match the ground to your chart and you are unsure of your position. Fuel and weather are fine.',q:'Transmit an urgency message to '+FIS+' Information.',ans:['Pan-pan, pan-pan, pan-pan',FIS+' Information',CF,ty,'uncertain of position','request position fix','last known position leaving the '+Z+' zone, '+altSay(alt)],bank:['Mayday, mayday, mayday','Over','Wilco'],why:'Being uncertain of position is urgency, not distress. Ask for help early with PAN PAN, say what you know, and ask for a fix. Fly the aircraft, hold a heading and do not descend into the unknown.'},
-  may:{cap:'The engine stops at '+(alt-500).toLocaleString('en-GB')+' ft and will not restart. '+B+' is out of glide range. You are in immediate danger.',q:'Transmit a distress message to '+FIS+' Information.',ans:['Mayday, mayday, mayday',FIS+' Information',CF,ty,'engine failure','forced landing ahead',r6.w+' miles '+r6.d+' of '+B+', '+altSay(alt-500)],bank:['Pan-pan, pan-pan, pan-pan','Over','Roger'],why:'MAYDAY is for grave and imminent danger. Fly the aircraft first (best glide, pick a field), then transmit: three MAYDAYs, station, callsign, type, the problem, your intentions, position and level.'}}[em];
- etxt.at=e6at;etxt.kind='build';ev.push(etxt);
- ev.push(mcq(e6at+20,{cap:'While you call, set the transponder',q:'Which squawk shows ATC you have an emergency?',opts:['7700','7600','7500',sq],why:'7700 is general emergency (use it for PAN as well as MAYDAY). 7600 is radio failure, 7500 is unlawful interference. The code from the zone controller is no longer yours to use.'}));
- ev.push(mcq(e8at,{cap:B+' Radio is an air/ground station',who:B+' Radio',atc:C+', '+B+' Radio, runway '+sd(rws,2)+', surface wind '+sd(wd,3)+' degrees '+nmw(ws)+' knots, QFE '+sd(qfe)+', no reported traffic.',q:'What is your reply?',opts:['Runway '+sd(rws,2)+', QFE '+sd(qfe)+', '+C,'Roger',  'Wind '+sd(wd,3)+', '+C,'Cleared to land, '+C],why:'Read back the runway in use and the QFE. A/G radio gives information, not clearances, so you decide for yourself when it is safe to land.'}));
- ev.sort(function(a,b){return a.at-b.at});
- var bgs='<circle cx="'+zx+'" cy="'+zy+'" r="'+zr+'" class="as as-D"/><text x="'+zx+'" y="'+(zy-4)+'" text-anchor="middle" class="lm-t">'+Z+' CTR</text><text x="'+zx+'" y="'+(zy+9)+'" text-anchor="middle" class="lm-t2">Class D, 3500 ft</text><circle cx="'+zx+'" cy="'+zy+'" r="3" class="lm-ap"/>'
-  +'<circle cx="'+s[0]+'" cy="'+s[1]+'" r="4" class="lm-ap"/><text x="'+(s[0]+(s[0]>200?-8:8))+'" y="'+(s[1]+(s[1]>150?16:-8))+'" text-anchor="'+(s[0]>200?'end':'start')+'" class="lm-t">'+A+'</text><circle cx="'+e[0]+'" cy="'+e[1]+'" r="4" class="lm-ap"/><text x="'+(e[0]+(e[0]>200?-8:8))+'" y="'+(e[1]+(e[1]>150?16:-8))+'" text-anchor="'+(e[0]>200?'end':'start')+'" class="lm-t">'+B+' (A/G radio)</text>'
-  +'<text x="'+(zx>200?30:370)+'" y="'+(zy>150?30:285)+'" text-anchor="'+(zx>200?'start':'end')+'" class="lm-t2">'+FIS+' Information '+f1.n+'</text>';
- var inone=len;
- return{route:[s,e],bg:bgs,alt:'Map of a fictional route from '+A+' to '+B+' crossing the '+Z+' Class D zone',speed:26,
-  intro:'You are '+cs.reg+', a '+ty.replace('D R','DR')+', flying VFR from '+A+' grass strip to '+B+'. On the way you cross the '+Z+' Class D zone. Everything here is invented and changes every flight: names, frequencies, settings and the problem you have to deal with. The call structure follows CAP 413 style.',
-  cap:function(d){return d<din?'Outside controlled airspace':d<dout?'Inside the '+Z+' zone':'Clear of the zone'},events:ev}}
-
 /* ---------- geometry helpers for runway based flights ---------- */
 function tf(hdg,mir){var th=(hdg-270)*Math.PI/180,c=Math.cos(th),s=Math.sin(th);return function(p){var dx=p[0]-200,dy=(mir?300-p[1]:p[1])-150;return[Math.round(200+dx*c-dy*s),Math.round(150+dx*s+dy*c)]}}
 function poly(T,pts,cl){return'<path class="'+cl+'" d="'+pts.map(function(p,i){var q=T(p);return(i?'L':'M')+q[0]+' '+q[1]}).join('')+'"/>'}
@@ -80,7 +46,7 @@ function makeCirc(){
   bld(238,{cap:'Turning downwind at 1,000 ft',q:'Make your downwind call.',opt:[st],ans:[st,C,'downwind','touch and go'],bank:['final','base','Roger'],why:'Callsign, position in the circuit and intentions. Once the station has used your abbreviated callsign you can use it too, and you may leave out the station name. Adding the runway is fine.'}),
   mcq(330,{cap:'Downwind at circuit height with QFE set',q:'Your altimeter is set to QFE. What does it read at circuit height?',opts:['About 1,000 ft','About 1,000 ft plus the airfield elevation','Zero','About 1,013 ft'],why:'QFE makes the altimeter read height above the aerodrome. On QNH it would read elevation plus 1,000 ft.'}),
   mcq(395,{cap:'Abeam the threshold',who:'Another aircraft',atc:ot.sh+', base leg, runway '+rsay+', to land.',q:'You are abeam the threshold and that aircraft is ahead of you. What do you do?',opts:['Look for it, acknowledge, and extend or adjust so you follow it','Turn base now, you were there first','Climb and overfly the other aircraft','Say nothing and continue'],why:'The aircraft ahead in the circuit is the one to follow. Find it by sight, fit in behind and make sure you do not cut across its path.'}),
-  bld(525,{cap:'Established on final',q:'Make your final call.',opt:[st],ans:[st,C,'final','touch and go'],bank:['downwind','base','Wilco'],why:'Report final with the runway number. Pilots behind you then know your position and intentions.'}),
+  bld(525,{cap:'Established on final',q:'Make your final call.',opt:[st],ans:[st,C,'final','touch and go'],bank:['downwind','base','Wilco'],why:'Callsign, position and intention, as on downwind. Pilots behind you then know where you are and what you will do.'}),
   mcq(530,{cap:'Surface wind check',who:st,atc:C+', surface wind '+sd(w.d,3)+' degrees '+nmw(w.s)+' knots, runway '+rsay+', QFE '+sd(qfe)+'.',q:'What is your reply?',opts:['Runway '+rsay+', QFE '+sd(qfe)+', '+C,'Roger','Wind '+sd(w.d,3)+', '+C,'Cleared to land, '+C],why:'Read back the runway and QFE. An A/G station does not give landing clearance.'}),
   mcq(640,{cap:'Short final, about 200 ft',who:st,atc:C+', caution, '+(hazard?'a vehicle is crossing the runway ahead.':'a '+pick(ACX)+' is backtracking on the runway.'),q:'What do you do?',opts:['Go around','Continue and land long','Continue and land short','Select flap up and glide in'],why:'A runway occupied at 200 ft means a go-around. Power on, positive climb, then tell the station what you are doing.'}),
   bld(665,{cap:'Climbing away',q:'Tell '+st+'.',opt:[st],ans:[st,C,'going around'],bank:['Mayday','landing','Roger'],why:'Keep it short. Fly the aircraft first, then transmit.'})];
@@ -94,7 +60,7 @@ function makeCtl(mode){
  var arr=mode==='arr',A=pick(AIRF),B=pick(AIRF.filter(function(x){return x!==A})),cs=csign(),ty=pick(TYPES),r=rwyPick(),hdg=rwHdg(r),mir=Math.random()<.5,T=tf(hdg,mir),rs=rwStr(r),rsay=sd(rs,2),w=wind(r),q=qnhv(),C=cs.sh,CF=cs.full,fT=freq(),fG=freq(),side=mir?'right':'left',vd=pick(['left','right']),vp=pick(['Alpha','Bravo','Charlie']);
  var zone='<text x="8" y="290" class="lm-t">Runway '+rs+'</text>'+rwyEl(T)+'<circle cx="200" cy="150" r="110" class="as as-D" style="fill:none"/><text x="200" y="26" text-anchor="middle" class="lm-t2">'+A+' Class D zone</text>';
  if(arr){
-  var s0=[316,236],tfName=pick(ACX),route=[s0,[316,150],[250,150],[178,150]].map(T),sp=route[0],b=bearing(200,150,sp[0],sp[1]),nm=Math.max(4,Math.round(Math.hypot(sp[0]-200,sp[1]-150)/10)),dir=compass(b),L=mkPath(route).len,fT2=freq();
+  var s0=[316,236],tfName=pick(ACX),route=[s0,[316,150],[250,150],[178,150]].map(T),sp=route[0],b=bearing(200,150,sp[0],sp[1]),nm=Math.max(4,Math.round(Math.hypot(sp[0]-200,sp[1]-150)/10)),dir=compass(b),L=mkPath(route).len;
   var ev=[
    bld(2,{cap:nm+' NM '+dir+', 2,000 ft QNH '+q,q:'Make your first call to '+A+' Approach.',ans:[A+' Approach',CF,ty,'VFR from '+B,nmw(nm)+' miles '+dir+' of the airfield','two thousand feet QNH '+sd(q),'request joining instructions'],bank:['Mayday','Over','Roger'],why:'Station, callsign, type, route, position, level and what you want. In Class D you must not enter until cleared, so ask well before the boundary.'}),
    mcq(14,{who:A+' Approach',atc:C+', '+A+' Approach, join '+side+' base runway '+rsay+', QNH '+sd(q)+', report field in sight.',q:'What is your reply?',opts:['Join '+side+' base runway '+rsay+', QNH '+sd(q)+', wilco, '+C,'Roger','Base, '+C,'Field in sight, '+C],why:'Read back the join, runway and QNH, and say wilco for the instruction to report. The readback shows you got it right.'}),
@@ -109,7 +75,7 @@ function makeCtl(mode){
   return{brief:brief,route:route,bg:bgz,alt:'Plan view of an approach to runway '+rs+' at '+A,speed:42,
    intro:'You are '+cs.reg+' inbound to '+A+', a Class D aerodrome with Approach and Tower. You will call Approach, join '+side+' base, change to Tower and be cleared to land. The aerodrome, runway and frequencies change every time you fly.',
    cap:function(d){return d<86?side.charAt(0).toUpperCase()+side.slice(1)+' base':d<152?'Final':'Landing roll'},traffic:mkTraffic(T,aheadOnFinal(),tfName),events:ev}}
- var route=[[200,235],[200,190],[262,190],[262,150],[40,150]].map(T),Lx=mkPath(route).len,dpt=pick(['Alpha','Bravo','Charlie']),fT3=freq();
+ var route=[[200,235],[200,190],[262,190],[262,150],[40,150]].map(T),Lx=mkPath(route).len,dpt=pick(['Alpha','Bravo','Charlie']);
  var ev2=[
   bld(2,{cap:'At the apron, engine running, QNH noted',q:'Ask '+A+' Ground for taxi.',ans:[A+' Ground',CF,ty,'at the apron','VFR to '+B+', request taxi'],bank:['Mayday','Over','Wilco'],why:'Station, callsign, type, location and request. Include the destination and the rules (VFR).'}),
   mcq(Math.round(Lx*.08),{who:A+' Ground',atc:C+', taxi to holding point '+dpt+', runway '+rsay+', QNH '+sd(q)+'.',q:'What is your reply?',opts:['Taxi to holding point '+dpt+', runway '+rsay+', QNH '+sd(q)+', '+C,'Roger','Taxiing, '+C,'Wilco, '+C],why:'Read back the holding point, runway and QNH.'}),
@@ -144,8 +110,7 @@ function makeXC2(){
  var firstReq=null;
  var snaps=[];
  types.forEach(function(ty2,i){snaps.push({e:ev.length,bg:bg,r:rng.length,n:intros.length,pe:pe});
-  var d0=len*fr[i],pt=P.at(d0),hh=pt.h*Math.PI/180,pxv=Math.cos(hh),pyv=Math.sin(hh),Z=nm(),r,off,cx,cy;
-  r={ctr:ri(32,38),atz:ri(20,24),matz:ri(30,36),da:ri(24,30)}[ty2];
+  var r={ctr:ri(32,38),atz:ri(20,24),matz:ri(30,36),da:ri(24,30)}[ty2],d0=Math.max(len*fr[i],ty2==='da'?0:pe+30+r),pt=P.at(d0),hh=pt.h*Math.PI/180,pxv=Math.cos(hh),pyv=Math.sin(hh),Z=nm(),off,cx,cy;
   off=ty2==='da'?(Math.random()<.5?-1:1)*(r+14):(Math.random()*2-1)*8;
   cx=Math.round(pt.x+pxv*off);cy=Math.round(pt.y+pyv*off);
   var din=d0-r,dout=d0+r,k2,ins=false;
@@ -194,10 +159,10 @@ function makeXC2(){
   ev.push(bld(emAt,{cap:T.cap,q:'Transmit an urgency message to '+FIS+' Information.',ans:T.ans,bank:['Mayday, mayday, mayday','Over','Roger'],why:'PAN PAN is for urgency without immediate danger. Three PANs, station, callsign, type, the problem, your intentions, then position and level. Fly the aircraft first.'}));
   ev.push(mcq(emAt+20,{cap:'While you call, set the transponder',q:'Which squawk shows ATC you have an emergency?',opts:['7700','7600','7500','7000'],why:'7700 is general emergency (use it for PAN as well as MAYDAY). 7600 is radio failure, 7500 is unlawful interference, 7000 is the UK conspicuity code.'}));
  }
- var sw={},ev2=[],circ=null,hdg=rw*10,T2=tf(hdg,mir),rwyL='<text x="8" y="290" class="lm-t">Runway '+rs+', '+hand+'-hand circuit</text>',apron,swapRoute,swapCap;
- var side=mir?'right':'left',vd=pick(['left','right']),vp=pick(['Alpha','Bravo','Charlie']),tx=pick(['Alpha','Bravo','Charlie']),fT=freq(),fG=freq(),Bn=B;
+ var ev2=[],hdg=rw*10,T2=tf(hdg,mir),rwyL='<text x="8" y="290" class="lm-t">Runway '+rs+', '+hand+'-hand circuit</text>';
+ var side=mir?'right':'left',vd=pick(['left','right']),vp=pick(['Alpha','Bravo','Charlie']),tx=pick(['Alpha','Bravo','Charlie']),fT=freq(),fG=freq();
  if(dest==='ag'){
-  var st=B+' Radio',rl2=Rb;
+  var st=B+' Radio';
   ev.push(bld(arrAt,{cap:'About '+Rb.n+' NM '+Rb.d+' of '+B+', '+alt.toLocaleString('en-GB')+' ft. '+B+' is an air/ground radio station.',q:'Make your inbound call to '+st+'.',ans:[st,CF,ty,Rb.w+' miles '+Rb.d+' of the airfield',altSay(alt)+', QNH '+sd(q1),'inbound to join','request airfield information'],bank:['Mayday','Over','Basic Service'],why:'Station, callsign, type, position, level, altimeter setting, and what you want. An A/G station gives information, not clearances.'}));
   var swp={route:[[330,50],[200,150],[245,98],[90,98],[90,210],[320,210],[320,150],[212,150],[172,150],[172,128],[112,128],[112,108]].map(T2)};
   var cu=cumv(swp.route);
@@ -205,7 +170,6 @@ function makeXC2(){
   swp.cap=function(d){return d<cu[1]?'Approaching the airfield':d<cu[2]?'Overhead, turning onto the dead side':d<cu[3]?'Descending on the dead side':d<cu[4]?'Crosswind':d<cu[5]?'Downwind':d<cu[6]?'Base':d<cu[7]?'Final':d<cu[8]?'Landing roll':'Taxiing to the apron'};
   swp.alt='Plan view of the airfield with its circuit, runway '+rs+' and the apron';
   ev.push(mcq(len-70,{cap:st+' replies',who:st,atc:C+', '+st+', runway '+rsay+', '+hand+'-hand circuit, QFE '+sd(qfeD)+', surface wind '+sd(w.d,3)+' degrees '+nmw(w.s)+' knots.',q:'What is your reply?',opts:['Runway '+rsay+', '+hand+'-hand, QFE '+sd(qfeD)+', '+C,'Roger','Runway '+rsay+', QNH '+sd(q1)+', '+C,'Cleared to land, '+C],why:'Read back the runway, circuit direction and QFE. The aerodrome does not give you a landing clearance.',swap:swp}));
-  var cj=ri(0,0);
   ev2=[mcq(3,{cap:'Approaching the airfield at '+alt.toLocaleString('en-GB')+' ft, no circuit traffic reported',q:'You have the runway and circuit direction. How do you join?',opts:['Overhead join at 2,000 ft QFE, descending on the dead side','Straight in on final at 500 ft','Join downwind at 2,000 ft','Join base leg without calling'],why:'With no instruction to do otherwise, the overhead join lets you see the windsock, signals and traffic from above before descending on the dead side.'}),
    bld(cu[1],{cap:'Overhead at 2,000 ft QFE',q:'Make your overhead call.',opt:[st,'runway '+rsay],ans:[st,C,'overhead','descending','dead side','runway '+rsay],bank:['final','Mayday','Roger'],why:'Keep circuit calls short: callsign, where you are and what you are doing. The station has already used your abbreviated callsign, so you can too. The runway is optional. You only give the QFE when reading it back, not in a position report.'}),
    mcq(cu[2]+24,{cap:'Descending on the dead side',q:'You have reached circuit height on the dead side. What happens next?',opts:['Cross the upwind end of the runway at circuit height and turn onto crosswind','Turn straight onto downwind','Join final immediately','Descend further on the live side'],why:'Descend on the dead side so you never go down through the live circuit. Cross the end of the runway at circuit height and join on crosswind.'}),
@@ -213,7 +177,7 @@ function makeXC2(){
    bld(cu[6]+15,{cap:'Established on final',q:'Make your final call.',opt:[st],ans:[st,C,'final','full stop'],bank:['downwind','base','Wilco'],why:'Report final with the runway number and your intention. Pilots behind you then know where you are.'}),
    bld(cu[9]+2,{cap:'Vacated the runway',q:'Tell '+st+' you are clear of the runway.',opt:[st],ans:[st,C,'runway vacated','taxiing to the apron'],bank:['final','Mayday','airborne'],why:'Tell the station as soon as you are clear so that other pilots know the runway is free. Keep it short.'})];
  }else{
-  var AP=B+' Approach',TW=B+' Tower',GR=B+' Ground',fT2=freq();
+  var AP=B+' Approach',TW=B+' Tower',GR=B+' Ground';
   ev.push(bld(arrAt,{cap:'About '+Rb.n+' NM '+Rb.d+' of '+B+', '+alt.toLocaleString('en-GB')+' ft. '+B+' is a Class D aerodrome with Approach, Tower and Ground.',q:'Make your first call to '+AP+'.',ans:[AP,CF,ty,'VFR from '+A,Rb.w+' miles '+Rb.d+' of the airfield',altSay(alt)+', QNH '+sd(q1),'request joining instructions'],bank:['Mayday','Over','Roger'],why:'Station, callsign, type, route, position, level and what you want. In Class D you must not enter until cleared, so ask well before the boundary.'}));
   var swp2={route:[[316,236],[316,150],[250,150],[190,150],[190,176],[120,176],[120,200]].map(T2)};var tfName=pick(ACX);swp2.traffic=mkTraffic(T2,aheadOnFinal(),tfName);
   var cu2=cumv(swp2.route);

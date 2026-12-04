@@ -1,7 +1,7 @@
 /* ===== Air Law chapters 08-16 (Harry's notes, Nov 2026): style B diagrams =====
    Library: labs80b.js; how-to: .claude/skills/ppl-diagram. Builds after labs84*.js and labs85sky.js so it can
    reuse their figures by title (ref). Each entry: [title, w, h, drawing, caption, section prefix]. */
-(function(){
+DSECQ.push(function(){
 var T=dbT,L=dbL,AR=dbAR,head=dbHead,plane=dbPlane,side=dbSide,n=dbN;
 function box(x,y,w,h,stroke,fill){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="7" fill="'+(fill||'var(--surface)')+'" stroke="'+(stroke||'var(--line-2)')+'" stroke-width="1.2"/>'}
 function lines(x,y,a,c,an){return a.map(function(t,i){return T(x,y+i*14,t,c||'t2',an)}).join('')}
@@ -228,4 +228,4 @@ add('ICAO Annex Terminology',[
   'Altitude is the vertical distance from mean sea level; height is from a specified datum such as the aerodrome; elevation is the height above mean sea level of a point on the ground (aerodrome elevation is the highest point of the landing area). A flight level is a pressure altitude based on 1013.2 hPa.','Heights and levels'],
  R('VFR, IFR and Special VFR (Skyway Code)','Control zone and control area','ATS and airspace')
 ]);
-})();
+});

@@ -27,7 +27,7 @@ audit asserts aviation facts; where accuracy is uncertain it is flagged.
 | Build | `cd src && python3 build.py`: content lint gate → stitch at `/*DATA*/` and `/*LABS*/` → terser + csso (`mini.js`) → `docs/index.html`, `hub_download.html`, `hub_test.html`. |
 | Dependencies | npm dev deps only: `terser`, `csso`. Python 3 stdlib. Playwright (pre-installed) for tests. Runtime CDN: Piper/Kokoro voices, Moonshine ASR (optional, fail gracefully). |
 | Deploy | Pages serves `main` → `/docs`. Until 1 Dec: push to `main` = ship. Now: PR to `main`. |
-| PWA | `docs/sw.js` (network-first, cache `ppl-hub-v3`), manifest, icons incl. maskable. |
+| PWA | `docs/sw.js` (cache-first since 4 Dec, cache `ppl-hub-v4`), manifest, icons incl. maskable. |
 | Tests | 70 scripts in `tests/`, run by hand from `src/`. No runner, no CI. |
 
 ## 2. Claude context (before this audit)

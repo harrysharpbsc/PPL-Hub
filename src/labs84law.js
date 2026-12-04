@@ -1,6 +1,6 @@
 /* ===== Aviation Law and organisations + Operations of Aircraft diagrams, style B
    (library: labs80b.js; how-to: .claude/skills/ppl-diagram). Each entry: [title, width, height, drawing, caption]. */
-(function(){
+DSECQ.push(function(){
 var T=dbT,L=dbL,AR=dbAR,head=dbHead,plane=dbPlane,side=dbSide,arc=dbArc,sector=dbSector,n=dbN;
 function box(x,y,w,h,fill,stroke,sw){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="6" fill="'+(fill||'none')+'" stroke="'+(stroke||'var(--line-2)')+'" stroke-width="'+(sw||1.2)+'"/>'}
 function down(x,y1,y2){return AR('M'+x+' '+y1+'V'+(y2-2),x,y2-8,x,y2,'k',1.1)}
@@ -70,4 +70,4 @@ var LAW=[
   'The AIP holds lasting information and changes every 28 days (AIRAC); each part starts with a section 0, the preface and contents. Interception procedures are in ENR 1.12. NOTAMs carry short-notice changes, AICs carry advice and administrative notices.']
 ];
 DSEC['Aviation Law and organisations']=LAW.map(function(f,i){return[['International Civil Aviation','Aeronautical Information Publication','Aeronautical Information Circulars','NOTAMs and Air Supplements','Aeronautical Information Publication'][i],dbFig(f[0],f[1],f[2],f[3],f[4])]});
-})();
+});
