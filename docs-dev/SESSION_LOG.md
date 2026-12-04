@@ -8,7 +8,7 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-02, evening)
+## Current state (updated 2026-12-04)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
@@ -16,9 +16,24 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - `main` protected: PR + green `check` required (ruleset "protect main")
 - **On a branch, waiting for review:** `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
+- **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-04 · `claude/keen-bardeen-27hvr7` → PR (see below)
+- **Done:**
+  - Naming session for the platform: interviewed Harry (product, audience, tone, constraints), then went through several rounds of invented names.
+  - Each name was checked by web search. The quick checks missed several names that turned out to be taken, so every name was then given an extended search.
+  - Harry chose **Fledgeway**. Recorded in DECISIONS ("Name and brand", new section), with the reasons, the checks done, what is still unchecked, and the rejected names.
+  - BACKLOG: name checks (Waiting for Harry); rename the app (Later).
+- **Tests:** `run.py quick`: 6 PASS (content, codemap, ids, sections, error log, smoke). Docs-only change.
+- **Left:** the app is not renamed yet. First Harry checks:
+  - domains (blocked from cloud sessions)
+  - social handles
+  - UK IPO and EUIPO, classes 9 and 41
+  - Companies House and the app stores
+- **Questions:** none new. Older open questions are unchanged (PR #3, the old 4 Nov branches, the 14 orphaned cards).
 
 ### 2026-12-02 (evening) · `claude/magical-cray-h55fj3` (reset to `main` after PR 2b merged) → PR
 - **Done:** PR 2b merged; its first Check runs (PR and push to `main`) were green in under 3 minutes. Branch protection: the API call to create the ruleset was refused by the session proxy (twice, also after Harry reconnected GitHub), so Harry created "protect main" in GitHub settings; read back and corrected with him (it was saved disabled, without the `check` status, and with "extra approval for unattributed changes" on). Now active and correct. Recorded in DECISIONS; BACKLOG "Now" cleared.
