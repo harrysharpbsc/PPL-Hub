@@ -8,17 +8,23 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-02, evening)
+## Current state (updated 2026-12-04, evening)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
   - Claude context, docs and skills (PR 1); stable ids (PR 2a); CI, error log, `tests/run.py`, `radio.js` lint (PR 2b)
   - `main` protected: PR + green `check` required (ruleset "protect main")
-- **On a branch, waiting for review:** `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
+- **On a branch, waiting for review:** `claude/stoic-meitner-gajzqm`: `ponytail` plugin (settings only). `claude/affectionate-rubin-jd4rnz`: refinement pass, no PR yet. Older: `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-04 (evening) · `claude/stoic-meitner-gajzqm` → PR (link in the PR list)
+- **Done:** at Harry's request, added the `ponytail` plugin ("lazy senior dev" mode: smallest complete change, no unrequested extras; marketplace `DietrichGebert/ponytail`, MIT) to `.claude/settings.json`, alongside `ui-ux-pro-max`. Read its hooks before adding: it runs Node scripts at session start, on each prompt and when helper agents start; it writes a local task board CSV under `~/.config/ponytail/`; its webhook is off (empty) by default, so nothing leaves the machine.
+- **Tests:** `run.py quick`: 6 PASS (needed `npm install` and `pip install playwright==1.63.0` first). No app code changed.
+- **Left:** the plugin loads from the next session after merge; check its "smallest change" style doesn't skip house steps (refs, ids, tests, ppl-ship).
+- **Questions:** none.
 
 ### 2026-12-04 (later) · `claude/affectionate-rubin-jd4rnz` → branch only (no PR yet)
 - **Done:** Harry didn't like mock-up D; he asked for the current app to look better with layout, structure and content unchanged. Added a "Refinement pass" block at the end of the CSS in `src/hub.html` (plus `--ink-3` darkened to #5E6A80 for contrast): one radius scale (panels 16, inner 12, chips round), one panel shadow, small text on two sizes (14/13.8 px), shared heading face and weight, tabular numbers, 18 px panel padding, hover/press states on every button kind, focus rings that aren't clipped inside panels, one pill style for every right/wrong-style switch (options 8 px apart), faint colour fills on Again/Hard/Good/Easy, tab bar labels in `--ink-2`. No markup or JS changed. Also published a clickable Taxiway canvas (claude.ai artifact) before that; superseded.
@@ -98,13 +104,5 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Decided:** keep the type required in both calls for now (Harry).
 - **Blocked:** CAP 413 couldn't be read, because `www.caa.co.uk` is blocked from the environment.
 - **Left:** check CAP 413 once it is readable (see `BACKLOG.md`).
-
-### 2026-11-30 · `claude/amazing-franklin-j6aqv4`
-- **Done:**
-  - Added `docs-dev/` with `SESSION_LOG`, `DECISIONS`, `CODEMAP`, `GUIDELINES`, `TESTING` and `BACKLOG`, plus `tests/t_codemap.py` (checks the code map lists every file).
-  - Slimmed `CLAUDE.md` to point at these files.
-  - Updated `README.md`.
-- **Left:** nothing. Harry approved, and it was merged to `main` the same day.
-- **Questions:** none left (see the later entry).
 
 Older history: `SESSION_LOG_ARCHIVE.md`.
