@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PPL Study Hub · Taxiway draft</title>
+<style>
+/*FONTS*/
+:root{
+  --ground:#E8E7E1; --panel:#FAF9F6; --panel-2:#F1F0EB; --ink:#141516; --ink-2:#4B4D51; --ink-3:#6A6C70;
+  --rule:#D3D1C9; --rule-2:#C2C0B7;
+  --sign-black:#121212; --sign-yellow:#F2C200; --sign-yellow-tint:rgba(242,194,0,.26);
+  --mand:#BF1530; --mand-ink:#FFFFFF; --mand-tint:#FBE9EB;
+  --clear:#17733F; --clear-tint:#E4F2E8;
+  --edge:#1F59C9;
+  --shadow:0 1px 2px rgba(20,21,22,.06),0 4px 14px rgba(20,21,22,.06);
+  --r-panel:10px; --r-btn:6px; --r-sign:3px;
+  --f:"Archivo",system-ui,sans-serif;
+  color-scheme:light;
+}
+[data-theme=dark]{
+  --ground:#121315; --panel:#1C1E21; --panel-2:#24272B; --ink:#ECEBE6; --ink-2:#ABADB2; --ink-3:#8C8F94;
+  --rule:#30343A; --rule-2:#3D4249;
+  --sign-yellow-tint:rgba(242,194,0,.18);
+  --mand:#E2405A; --mand-ink:#170306; --mand-tint:#3A1A20;
+  --clear:#52C47F; --clear-tint:#183323;
+  --edge:#86ABFF;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 16px/1.5 var(--f);font-stretch:100%;
+  font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+::selection{background:var(--sign-yellow);color:#121212}
+:focus-visible{outline:2px solid var(--edge);outline-offset:2px;border-radius:4px}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:var(--rule-2);border-radius:10px;border:2px solid var(--ground)}
+button{font:inherit;color:inherit}
+a{color:var(--edge);text-underline-offset:3px}
+h1,h2,h3{margin:0;font-weight:700;text-wrap:balance}
+
+/* ---------- signs: the signature move ---------- */
+.sign{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:3px 10px;border-radius:var(--r-sign);
+  font:800 14px/1 var(--f);font-stretch:118%;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.sign svg{width:16px;height:16px;flex:none}
+.sign.loc{background:var(--sign-black);color:var(--sign-yellow);box-shadow:inset 0 0 0 2px var(--sign-yellow),0 0 0 1px var(--sign-black)}
+.sign.dir{background:var(--sign-yellow);color:#121212}
+.sign.mand{background:var(--mand);color:var(--mand-ink)}
+.sign.sm{min-height:22px;padding:2px 7px;font-size:11.5px;gap:4px}
+.sign.sm svg{width:12px;height:12px}
+[data-theme=dark] .sign.loc{box-shadow:inset 0 0 0 2px var(--sign-yellow)}
+
+/* ---------- shell ---------- */
+.app{min-height:100vh;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.draft{display:flex;gap:8px;align-items:center;justify-content:center;padding:6px 16px;font-size:12.5px;color:var(--ink-2);
+  background:var(--panel-2);border-bottom:1px solid var(--rule)}
+.top{display:flex;align-items:center;gap:12px;max-width:760px;margin:0 auto;padding:16px 20px 0}
+.top .logo{width:36px;height:36px;border-radius:8px;flex:none}
+.brand{white-space:nowrap;font-weight:700;font-stretch:112%;font-size:15px;letter-spacing:.01em}
+.top .sp{flex:1}
+.icon-btn{width:44px;height:44px;display:grid;place-items:center;border-radius:var(--r-btn);border:1px solid var(--rule-2);
+  background:var(--panel);cursor:pointer}
+.icon-btn:hover{border-color:var(--ink-3)}
+.icon-btn svg{width:20px;height:20px}
+main{max-width:760px;margin:0 auto;padding:20px 20px 32px}
+.screen{display:none}.screen.on{display:block}
+.title{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.title h1{font-size:30px;line-height:1.1;font-stretch:108%;letter-spacing:-.01em}
+.sub{color:var(--ink-2);margin:0}
+section{margin-top:32px}
+section>h2{font-size:18px;font-stretch:108%;margin-bottom:12px}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:var(--r-panel);box-shadow:var(--shadow)}
+
+/* tab bar: phone + tablet */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--panel);border-top:1px solid var(--rule);
+  padding:8px 8px calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:center}
+.tabs .in{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;width:100%;max-width:720px}
+.tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border:0;background:none;
+  border-radius:var(--r-btn);cursor:pointer;color:var(--ink-2);font-size:12px;font-weight:600;font-stretch:104%}
+.tab svg{width:22px;height:22px}
+.tab:hover{background:var(--panel-2);color:var(--ink)}
+.tab[aria-current=page]{background:var(--sign-black);color:var(--sign-yellow);box-shadow:inset 0 0 0 2px var(--sign-yellow);
+  text-transform:uppercase;letter-spacing:.05em;font-weight:800;font-stretch:116%;font-size:11px}
+@media (min-width:1100px){
+  .app{padding:0 0 0 220px}
+  .tabs{top:0;right:auto;width:220px;bottom:0;border-top:0;border-right:1px solid var(--rule);padding:88px 12px 16px;display:block}
+  .tabs .in{grid-template-columns:1fr;gap:8px}
+  .tab{flex-direction:row;justify-content:flex-start;gap:12px;padding:0 14px;min-height:48px;font-size:15px}
+  .tab[aria-current=page]{font-size:13px}
+  .top{position:fixed;left:0;top:0;width:220px;padding:22px 20px;max-width:none;z-index:6}
+  .top .icon-btn{display:none}
+  .draft{margin-left:0}
+  .theme-desk{display:grid!important;position:fixed;right:24px;top:52px}
+  main{padding-top:40px}
+}
+.theme-desk{display:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 18px;border-radius:var(--r-btn);
+  font:700 16px/1 var(--f);font-stretch:108%;cursor:pointer;border:1px solid transparent;text-decoration:none}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.go{background:var(--sign-yellow);color:#121212;border-color:#C9A100}
+.btn.go:hover{background:#FFD21A}
+.btn.go:active{transform:translateY(1px)}
+.btn.line{background:var(--panel);color:var(--ink);border-color:var(--rule-2)}
+.btn.line:hover{border-color:var(--ink-3)}
+.btn.quiet{background:none;color:var(--ink);padding:0 8px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ---------- Today ---------- */
+.legs{overflow:hidden}
+.leg{display:grid;grid-template-columns:132px 1fr auto;gap:16px;align-items:center;padding:16px 18px;border-top:1px solid var(--rule)}
+.leg:first-child{border-top:0}
+.leg h3{font-size:17px;font-stretch:104%}
+.leg p{margin:2px 0 0;color:var(--ink-2);font-size:14.5px}
+.leg .chev{width:20px;height:20px;color:var(--ink-3)}
+.leg.next{grid-template-columns:132px 1fr;align-items:start}
+.leg.next .btn{margin-top:14px}
+.leg .sign{justify-self:start}
+.leg button.row{all:unset}
+.leg-link{cursor:pointer}
+.leg-link:hover{background:var(--panel-2)}
+.hold{display:block;width:100%;height:30px;background:var(--sign-black)}
+.hold-cap{display:flex;gap:10px;align-items:center;padding:10px 18px 0;font-size:13px;color:var(--ink-2)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;border-top:1px solid var(--rule-2);border-bottom:1px solid var(--rule-2)}
+.stat{padding:12px 0 12px 0}
+.stat+.stat{padding-left:16px;border-left:1px solid var(--rule)}
+.stat b{display:block;font-size:22px;font-weight:700;font-stretch:108%;line-height:1.1}
+.stat span{font-size:13.5px;color:var(--ink-2)}
+.grid2{display:grid;gap:32px}
+@media (min-width:760px){.grid2{grid-template-columns:1.35fr 1fr;gap:24px}.grid2>section{margin-top:32px}}
+.rows{overflow:hidden}
+.srow{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:14px 18px;border-top:1px solid var(--rule)}
+.srow:first-child{border-top:0}
+.srow h3{font-size:16px;font-stretch:102%;font-weight:650}
+.srow .meta{font-size:13.5px;color:var(--ink-2)}
+.srow .word{font-size:13.5px;font-weight:650;color:var(--ink-2);text-align:right;align-self:start}
+.srow .word.ok{color:var(--clear)}
+.srow .bar{grid-column:1/-1;margin-top:8px}
+.bar{position:relative;height:8px;border-radius:2px;background:var(--rule)}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:2px;background:var(--ink)}
+.bar i.ok{background:var(--clear)}
+.bar .pm{position:absolute;left:75%;top:-5px;bottom:-5px;width:3px;margin-left:-1px;background:var(--panel);
+  box-shadow:inset 1px 0 0 var(--ink),inset -1px 0 0 var(--ink)}
+.week{padding:16px 18px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.day{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-2)}
+.day .cell{width:100%;height:64px;border-radius:4px;background:var(--panel-2);border:1px solid var(--rule);position:relative;overflow:hidden}
+.day .cell i{position:absolute;left:0;right:0;bottom:0;background:var(--ink)}
+.day.today .cell{border:2px solid var(--ink);background:var(--panel)}
+.day.today .sign{margin-top:-2px}
+.week p{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--rule);font-size:14px;color:var(--ink-2)}
+
+/* ---------- Quiz ---------- */
+.qhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.qhead .where{color:var(--ink-2);font-size:14.5px}
+.qtiles{display:flex;gap:8px;margin:18px 0 26px;overflow-x:auto;padding:2px 2px 6px}
+.qt{flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:var(--r-btn);border:1px solid var(--rule-2);
+  background:var(--panel);font-weight:700;font-stretch:108%;cursor:pointer}
+.qt.r{border-color:var(--clear);color:var(--clear);background:var(--clear-tint)}
+.qt.w{border-color:var(--mand);color:var(--mand);background:var(--mand-tint)}
+.qt.cur{background:var(--sign-black);color:var(--sign-yellow);border:0;box-shadow:inset 0 0 0 2px var(--sign-yellow)}
+.qtext{font-size:25px;line-height:1.25;font-weight:700;font-stretch:104%;letter-spacing:-.005em;max-width:34ch}
+.qsrc{margin:8px 0 22px;color:var(--ink-2);font-size:14.5px}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:32px 1fr auto;gap:14px;align-items:center;min-height:60px;padding:12px 16px;text-align:left;
+  background:var(--panel);border:1px solid var(--rule-2);border-radius:var(--r-btn);cursor:pointer;font-size:16.5px}
+.opt:hover:not([disabled]){border-color:var(--ink-3)}
+.opt .k{width:32px;height:32px;display:grid;place-items:center;border-radius:4px;background:var(--panel-2);border:1px solid var(--rule);
+  font-weight:800;font-size:13px;font-stretch:116%;color:var(--ink-2)}
+.opt[disabled]{cursor:default}
+.opt.dim{color:var(--ink-3)}
+.opt.right{border:2px solid var(--clear);background:var(--clear-tint);padding:11px 15px}
+.opt.right .k{background:var(--clear);border-color:var(--clear);color:#fff}
+[data-theme=dark] .opt.right .k{color:#07160D}
+.opt.wrong{border:2px solid var(--mand);background:var(--mand-tint);padding:11px 15px}
+.opt.wrong .k{background:var(--mand);border-color:var(--mand);color:var(--mand-ink)}
+.opt .k svg{width:16px;height:16px}
+.fb{margin-top:18px;padding:18px 20px;border-radius:var(--r-panel);border:1px solid var(--rule-2);background:var(--panel)}
+.fb[hidden]{display:none}
+.fb .verdict{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.fb h3{font-size:18px}
+.fb p{margin:0 0 10px;max-width:62ch}
+.fb .from{font-size:14px;color:var(--ink-2);display:flex;gap:6px 10px;flex-wrap:wrap;align-items:center;padding-top:10px;border-top:1px solid var(--rule);margin:12px 0 0}
+.fb .from a{font-weight:600}
+.qact{margin-top:22px}
+@media (prefers-reduced-motion:no-preference){
+  .fb.in{animation:rise .26s cubic-bezier(.16,1,.3,1)}
+  @keyframes rise{from{transform:translateY(6px);opacity:.4}to{transform:none;opacity:1}}
+}
+
+/* ---------- Subject ---------- */
+.ready{margin-top:20px;padding:18px 20px}
+.ready .head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.ready b{font-size:26px;font-stretch:108%}
+.ready .bar{height:12px;margin:14px 0 6px}
+.ready .scale{position:relative;height:18px;font-size:12px;color:var(--ink-2)}
+.ready .scale span{position:absolute;transform:translateX(-50%)}
+.ready .btns .btn{flex:1 1 auto}
+.ready .scale span.l{left:0;transform:none}.ready .scale span.r{right:0;left:auto;transform:none}
+.trow{display:grid;grid-template-columns:34px 1fr 96px;gap:4px 14px;align-items:center;padding:14px 18px;border-top:1px solid var(--rule);cursor:pointer}
+.trow:first-child{border-top:0}
+.trow:hover{background:var(--panel-2)}
+.trow .n{font-weight:700;font-stretch:108%;color:var(--ink-3);font-size:14px}
+.trow h3{font-size:16px;font-weight:650;font-stretch:102%}
+.trow .meta{font-size:13.5px;color:var(--ink-2)}
+.trow .pc{display:grid;gap:6px;font-size:13px;color:var(--ink-2);text-align:right}
+.trow .pc .bar{height:6px}
+.trow .n .sign{padding:2px 5px;min-height:22px;font-size:12px}
+.segs{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+.seg{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--rule-2);background:var(--panel);font-size:14.5px;font-weight:600;cursor:pointer}
+.seg[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+
+/* ---------- Notes ---------- */
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600;color:var(--edge);background:none;border:0;cursor:pointer;padding:0}
+.back svg{width:18px;height:18px}
+.nmeta{color:var(--ink-2);margin:6px 0 18px}
+.summary{padding:18px 20px;font-size:16.5px;max-width:none}
+.summary p{margin:0;max-width:66ch}
+.toc{position:sticky;top:0;z-index:3;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:12px -20px 0;padding:10px 20px;background:var(--ground);border-bottom:1px solid var(--rule)}.toc::-webkit-scrollbar{display:none}
+.toc a{flex:none;white-space:nowrap;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:var(--r-sign);background:var(--panel);
+  border:1px solid var(--rule-2);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+.toc a:hover{border-color:var(--ink-3)}
+.toc a.on{background:var(--sign-black);color:var(--sign-yellow);border-color:var(--sign-black);box-shadow:inset 0 0 0 2px var(--sign-yellow)}
+.nsec{margin-top:36px;scroll-margin-top:72px}
+.nsec h2{font-size:21px;font-stretch:106%;line-height:1.2}
+.nsec .one{margin:6px 0 12px;color:var(--ink-2);max-width:66ch;font-size:15.5px}
+.nsec ul{margin:0;padding:0;list-style:none;max-width:68ch}
+.nsec li{position:relative;padding:6px 0 6px 22px;font-size:16.5px;line-height:1.55}
+.nsec li::before{content:"";position:absolute;left:4px;top:15px;width:8px;height:8px;background:var(--ink-3);border-radius:1px}
+.nsec li b{font-weight:700}
+.nsec code{font:650 0.95em/1 var(--f);font-stretch:104%;padding:2px 6px;border-radius:3px;background:var(--sign-yellow-tint);white-space:nowrap}
+.nsec .drill{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:14px;color:var(--ink-2)}
+
+@media (max-width:520px){
+  main{padding:16px 16px 28px}
+  .top{padding:14px 16px 0}
+  .title h1{font-size:27px}
+  .leg,.leg.next{grid-template-columns:1fr;gap:8px;padding:16px}
+  .leg .chev{display:none}
+  .leg.next .btn{width:100%}
+  .qtext{font-size:22px}
+  .tab{font-size:11px}
+  .tab[aria-current=page]{font-size:10px;letter-spacing:.03em}
+  .trow{grid-template-columns:28px 1fr 72px;padding:14px 16px}
+  .srow{padding:14px 16px}
+  .qact .btn{flex:1}
+  .toc{margin:12px -16px 0;padding:10px 16px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="draft">Draft mock-up D, "Taxiway". Progress figures are sample data.</div>
+  <header class="top">
+    <!--LOGO-->
+    <span class="brand">PPL Study Hub</span>
+    <span class="sp"></span>
+    <button class="icon-btn" data-theme-toggle aria-label="Switch light or dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+  </header>
+  <button class="icon-btn theme-desk" data-theme-toggle aria-label="Switch light or dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+
+  <main>
+    <!-- TODAY -->
+    <div class="screen" id="s-today">
+      <div class="title"><span class="sign loc">Today</span><h1 id="date">Friday 4 December</h1></div>
+      <section style="margin-top:20px">
+        <div class="panel legs">
+          <div class="leg next">
+            <span class="sign dir"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5 21 12h-6v9.5H9V12H3z"/></svg>Review</span>
+            <div>
+              <h3>Daily review, 10 cards</h3>
+              <p>0 due and 10 new, mixed across subjects on purpose: switching topics makes memory stronger.</p>
+              <button class="btn go" data-go="quiz">Start review<svg viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 12 12 3v6H2.5v6H12v6z"/></svg></button>
+            </div>
+          </div>
+          <div class="leg leg-link" data-go="notes" role="button" tabindex="0">
+            <span class="sign dir"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 12 12 3v6H2.5v6H12v6z"/></svg>Pre-test</span>
+            <div><h3>Operations of Aircraft</h3><p>Air Law, note 01. Nine questions before you read the note.</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg>
+          </div>
+          <svg class="hold" viewBox="0 0 400 30" preserveAspectRatio="none" aria-hidden="true">
+            <rect x="0" y="4" width="400" height="3" fill="#F2C200"/><rect x="0" y="10" width="400" height="3" fill="#F2C200"/>
+            <line x1="0" y1="18.5" x2="400" y2="18.5" stroke="#F2C200" stroke-width="3" stroke-dasharray="14 10"/>
+            <line x1="0" y1="24.5" x2="400" y2="24.5" stroke="#F2C200" stroke-width="3" stroke-dasharray="14 10"/>
+          </svg>
+          <div class="hold-cap"><span class="sign mand sm">Hold</span>Mock exams sit past the holding point. Line up when you are ready.</div>
+          <div class="leg leg-link" data-go="quiz" role="button" tabindex="0">
+            <span class="sign dir"><svg viewBox="0 0 24 24" style="transform:rotate(45deg)"><path fill="currentColor" d="M12 2.5 21 12h-6v9.5H9V12H3z"/></svg>Mock</span>
+            <div><h3>Air Law mock exam</h3><p>Air Law is at 58% in practice. The pass mark is 75%.</p></div>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>0</b><span>Due now</span></div>
+          <div class="stat"><b>10</b><span>New today</span></div>
+          <div class="stat"><b>0</b><span>Answered today</span></div>
+        </div>
+      </section>
+      <div class="grid2">
+        <section>
+          <h2>Against the 75% pass mark</h2>
+          <div class="panel rows" id="subjrows"></div>
+        </section>
+        <section>
+          <h2>Your week</h2>
+          <div class="panel week">
+            <div class="days" id="days"></div>
+            <p>40 answers this week, on 3 days. A short review today keeps the run going.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- QUIZ -->
+    <div class="screen" id="s-quiz">
+      <div class="qhead">
+        <button class="btn quiet" data-go="today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>End</button>
+        <span class="where">Rules of the Air quiz, question 4 of 10</span>
+      </div>
+      <div class="qtiles" id="qtiles" aria-label="Questions"></div>
+      <h1 class="qtext" id="qtext"></h1>
+      <p class="qsrc">Rules of the Air</p>
+      <div class="opts" id="opts"></div>
+      <div class="fb" id="fb" hidden aria-live="polite"></div>
+      <div class="btns qact" id="qact" hidden>
+        <button class="btn go" data-go="today">Next question<svg viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 12 12 3v6H2.5v6H12v6z"/></svg></button>
+        <button class="btn line">Flag for review</button>
+      </div>
+    </div>
+
+    <!-- SUBJECT -->
+    <div class="screen" id="s-subject">
+      <div class="title"><span class="sign loc">Air Law</span><h1>Subjects</h1></div>
+      <div class="segs" role="group" aria-label="Subject">
+        <button class="seg" aria-pressed="true">Air Law</button><button class="seg">AGK</button><button class="seg">FPP</button>
+        <button class="seg">HPL</button><button class="seg">Met</button><button class="seg">Nav</button><button class="seg">Ops</button>
+        <button class="seg">PoF</button><button class="seg">Comms</button>
+      </div>
+      <div class="panel ready">
+        <div class="head"><b>58%</b><span class="sub">17 points under the pass mark</span></div>
+        <div class="bar"><i style="width:58%"></i><span class="pm"></span></div>
+        <div class="scale"><span class="l">0</span><span style="left:75%">Pass 75%</span><span class="r">100</span></div>
+        <div class="btns" style="margin-top:14px">
+          <button class="btn go" data-go="quiz">Practise weakest topics<svg viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 12 12 3v6H2.5v6H12v6z"/></svg></button>
+          <button class="btn line">Flashcards</button>
+        </div>
+      </div>
+      <section>
+        <h2 id="tcount">Topics</h2>
+        <div class="panel rows" id="topics"></div>
+      </section>
+    </div>
+
+    <!-- NOTES -->
+    <div class="screen" id="s-notes">
+      <button class="back" data-go="subject"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 5-7 7 7 7"/></svg>Air Law</button>
+      <div class="title" style="margin-top:4px"><span class="sign loc" id="nnum"></span><h1 id="ntitle"></h1></div>
+      <p class="nmeta" id="nmeta"></p>
+      <div class="btns">
+        <button class="btn go" data-go="quiz">Pre-test<svg viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 12 12 3v6H2.5v6H12v6z"/></svg></button>
+        <button class="btn line">Flashcards</button><button class="btn line">Quiz</button>
+      </div>
+      <section>
+        <div class="panel summary"><p id="nsum"></p></div>
+        <nav class="toc" id="toc" aria-label="Sections in this note"></nav>
+      </section>
+      <div id="nsecs"></div>
+    </div>
+  </main>
+
+  <nav class="tabs" aria-label="Main"><div class="in" id="tabs"></div></nav>
+</div>
+<script>
+/*DATA*/
+(function(){
+var $=function(s){return document.querySelector(s)};
+var IC={
+ today:'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>',
+ subjects:'<path d="M3.5 5.5c3-1.3 5.8-1.3 8.5.5v13c-2.7-1.8-5.5-1.8-8.5-.5z"/><path d="M20.5 5.5c-3-1.3-5.8-1.3-8.5.5v13c2.7-1.8 5.5-1.8 8.5-.5z"/>',
+ practice:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/>',
+ radio:'<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13.5" width="4" height="6.5" rx="1.5"/><rect x="17" y="13.5" width="4" height="6.5" rx="1.5"/>',
+ labs:'<path d="M9.5 3h5M10.5 3v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2L13.5 9V3"/><path d="M7.5 15h9"/>',
+ progress:'<path d="M5 20V12M10 20V6M15 20v-9M20 20V3.5"/>'
+};
+function svg(p){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>'}
+var TABS=[['today','Today'],['subject','Subjects','subjects'],['quiz','Practice','practice'],['radio','Radio'],['labs','Labs'],['progress','Progress']];
+$('#tabs').innerHTML=TABS.map(function(t){return '<button class="tab" data-go="'+t[0]+'">'+svg(IC[t[2]||t[0]])+'<span>'+t[1]+'</span></button>'}).join('');
+
+/* sample progress (synthetic) */
+var SP={'Air Law':58};
+var SAMPLE_T={'operations-of-aircraft':0,'aviation-law-and-organisations':72,'rules-of-the-air':81,'aerodromes':64,'altimeter-setting-procedures':55,'airspace':48,'air-traffic-services':40,'visual-flight-rules':30};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function bar(p){return '<div class="bar"><i class="'+(p>=75?'ok':'')+'" style="width:'+p+'%"></i><span class="pm"></span></div>'}
+function word(p,started){if(!started)return['Not started',''];if(p>=75)return['Ready','ok'];return[(75-p)+' to go','']}
+
+$('#subjrows').innerHTML=DATA.subjects.slice(0,4).map(function(s){
+  var p=SP[s.n]||0,w=word(p,s.n in SP);
+  return '<div class="srow"><div><h3>'+esc(s.n)+'</h3><div class="meta">'+s.topics+' topic'+(s.topics>1?'s':'')+', '+s.cards+' cards</div></div>'+
+    '<div class="word '+w[1]+'">'+w[0]+(s.n in SP?'<br><span style="font-weight:400">'+p+'%</span>':'')+'</div>'+'<div class="bar-wrap" style="grid-column:1/-1">'+bar(p)+'</div></div>'}).join('');
+
+var D=[['Sat',0],['Sun',12],['Mon',0],['Tue',20],['Wed',0],['Thu',8],['Fri',0]];
+$('#days').innerHTML=D.map(function(d,i){var t=i==6;return '<div class="day'+(t?' today':'')+'"><div class="cell">'+(d[1]?'<i style="height:'+Math.round(d[1]/20*100)+'%"></i>':'')+'</div>'+(t?'<span class="sign loc sm">'+d[0]+'</span>':d[0])+'</div>'}).join('');
+
+/* subject */
+$('#tcount').textContent=DATA.airlaw.length+' topics';
+$('#topics').innerHTML=DATA.airlaw.map(function(t){
+  var p=SAMPLE_T[t.id],st=p!==undefined;p=p||0;
+  return '<div class="trow'+(t.id=='rules-of-the-air'?' cur':'')+'" role="button" tabindex="0" data-go="notes"><span class="n">'+(t.id=='rules-of-the-air'?'<span class="sign loc sm">03</span>':(t.num?('0'+t.num).slice(-2):'SK'))+'</span>'+
+   '<div><h3>'+esc(t.n)+'</h3><div class="meta">'+t.cards+' cards, '+t.mcq+' questions</div></div>'+
+   '<div class="pc">'+(st?p+'%':'Not started')+bar(p)+'</div></div>'}).join('');
+
+/* notes */
+var N=DATA.note;
+$('#nnum').textContent='Note '+('0'+N.num).slice(-2);
+$('#ntitle').textContent=N.topic;
+$('#nmeta').textContent=N.sections.length+' sections, 50 cards, 49 questions. You last read it on Tuesday.';
+$('#nsum').textContent=N.summary;
+function short(h){return h.replace(/\s*\(.*?\)\s*/g,' ').replace(/[:,].*$/,'').trim()}
+$('#toc').innerHTML=N.sections.map(function(s,i){return '<a href="#n'+i+'"'+(i==0?' class="on"':'')+'>'+esc(short(s.h))+'</a>'}).join('');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var a=document.querySelector('.toc a[href="#'+e.target.id+'"]');if(!a)return;document.querySelectorAll('.toc a.on').forEach(function(x){x.classList.remove('on')});a.classList.add('on');var t=a.parentNode;t.scrollTo({left:a.offsetLeft-t.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}})},{rootMargin:'-80px 0px -70% 0px'});
+$('#nsecs').innerHTML=N.sections.map(function(s,i){
+  return '<section class="nsec" id="n'+i+'"><h2>'+esc(s.h)+'</h2><p class="one">'+esc(s.sum)+'</p><ul>'+
+   s.b.map(function(b){return '<li>'+b+'</li>'}).join('')+'</ul></section>'}).join('');
+document.querySelectorAll('.nsec').forEach(function(x){io.observe(x)});
+
+/* quiz */
+var Q=DATA.quiz,order=[1,0,3,2],L='ABCD';
+$('#qtext').textContent=Q.q;
+$('#qtiles').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(function(n){var c=n<3?' r':n==3?' w':n==4?' cur':'';
+  return '<button class="qt'+c+'" aria-label="Question '+n+(c==' r'?', right':c==' w'?', wrong':n==4?', current':'')+'"'+(n==4?' aria-current="step"':'')+'>'+n+'</button>'}).join('');
+var TICK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+var CROSS='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>';
+function drawOpts(pick){
+  $('#opts').innerHTML=order.map(function(oi,i){
+    var cls='',k=L[i],tag='';
+    if(pick!=null){
+      if(oi===Q.a){cls=' right';k=TICK;tag='<span class="sign sm" style="background:var(--clear);color:var(--panel)">Right answer</span>'}
+      else if(oi===pick){cls=' wrong';k=CROSS;tag='<span class="sign mand sm">Your answer</span>'}
+      else cls=' dim';
+    }
+    return '<button class="opt'+cls+'" data-o="'+oi+'"'+(pick!=null?' disabled':'')+'><span class="k">'+k+'</span><span>'+esc(Q.o[oi])+'</span>'+tag+'</button>'}).join('');
+}
+drawOpts(null);
+$('#opts').addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b||b.disabled)return;
+  var pick=+b.dataset.o,ok=pick===Q.a;drawOpts(pick);
+  var fb=$('#fb');fb.hidden=false;fb.classList.remove('in');void fb.offsetWidth;fb.classList.add('in');
+  fb.innerHTML='<div class="verdict">'+(ok?'<span class="sign sm" style="background:var(--clear);color:var(--panel)">Right</span><h3>Right</h3>':'<span class="sign mand sm">Wrong</span><h3>Not this time</h3>')+'</div>'+
+   '<p>'+esc(Q.why)+'</p><div class="from">From your note 03 · <a href="#" data-go="notes">'+esc(Q.ref.sec)+'</a>'+(Q.ref.rule&&Q.ref.sec.indexOf(Q.ref.rule)<0?' · '+esc(Q.ref.rule):'')+'</div>';
+  $('#qact').hidden=false;
+});
+
+/* routing + theme */
+function go(id){
+  if(['radio','labs','progress'].indexOf(id)>=0)id='today';
+  document.querySelectorAll('.screen').forEach(function(s){s.classList.toggle('on',s.id=='s-'+id)});
+  var tab={today:'today',quiz:'quiz',subject:'subject',notes:'subject'}[id];
+  document.querySelectorAll('.tab').forEach(function(t){t.toggleAttribute('aria-current',false);if(t.dataset.go==tab)t.setAttribute('aria-current','page')});
+  history.replaceState(null,'','#'+id);window.scrollTo(0,0);
+}
+document.addEventListener('click',function(e){var g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go)}
+  if(e.target.closest('[data-theme-toggle]'))setTheme(document.documentElement.dataset.theme=='dark'?'light':'dark')});
+document.addEventListener('keydown',function(e){if((e.key=='Enter'||e.key==' ')&&e.target.matches('[role=button][data-go]')){e.preventDefault();go(e.target.dataset.go)}});
+function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('tx-theme',t)}catch(_){}}
+var q=new URLSearchParams(location.search);
+setTheme(q.get('theme')||(function(){try{return localStorage.getItem('tx-theme')}catch(_){}})()||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+go((location.hash||'#today').slice(1).split('&')[0]||'today');
+})();
+</script>
+</body>
+</html>

@@ -20,6 +20,12 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 
 ## Entries
 
+### 2026-12-04 · `claude/affectionate-rubin-jd4rnz` → branch only (no PR yet)
+- **Done:** new design draft, mock-up D "Taxiway" (`mockups/taxiway/`): aerodrome signage as the app's wayfinding (location / direction / mandatory signs, holding-point marking before mock exams), Archivo font, concrete/asphalt themes. Today, quiz with feedback, Air Law subject page and the Rules of the Air note, built from real content; progress is sample data. Harry picked the direction from three (Taxiway signs, Circular, Logbook). Direction notes in `.impeccable/surfaces/taxiway.md`.
+- **Tests:** screenshots at 430, 800 (light and dark) and 1280 px; no console errors; no overflow. Live app untouched, so no app tests run.
+- **Left:** Radio, Labs, Progress screens if he likes it. The design tool's launcher wouldn't run in this session, so its automated checks and reviewer weren't used.
+- **Questions:** drop magenta and the glass bar? Keep or recolour the logo? Open a PR for the mock-up? The two older mock-up branches (`brave-sagan`, `nice-hopper`) are still unmerged.
+
 ### 2026-12-02 (evening) · `claude/magical-cray-h55fj3` (reset to `main` after PR 2b merged) → PR
 - **Done:** PR 2b merged; its first Check runs (PR and push to `main`) were green in under 3 minutes. Branch protection: the API call to create the ruleset was refused by the session proxy (twice, also after Harry reconnected GitHub), so Harry created "protect main" in GitHub settings; read back and corrected with him (it was saved disabled, without the `check` status, and with "extra approval for unattributed changes" on). Now active and correct. Recorded in DECISIONS; BACKLOG "Now" cleared.
 - **Tests:** none needed (docs only); this PR's own Check run proves the ruleset requires `check`.
