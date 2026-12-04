@@ -31,12 +31,19 @@
         "source": "github",
         "repo": "DietrichGebert/ponytail"
       }
+    },
+    "logo-design-skill": {
+      "source": {
+        "source": "github",
+        "repo": "kaankiziltug/logo-design-skill"
+      }
     }
   },
   "enabledPlugins": {
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
     "mattpocock-skills@mattpocock": true,
-    "ponytail@ponytail": true
+    "ponytail@ponytail": true,
+    "logo-design@logo-design-skill": true
   },
   "permissions": {
     "allow": [
