@@ -815,7 +815,14 @@ var IC={
 function ring(p,s){return'<div class="ring" style="--p:'+p+';--s:'+(s||56)+'px" role="img" aria-label="'+p+' percent secure"><span>'+p+'%</span></div>'}
 
 /* ---------- navigation ---------- */
-function go(v,o){stopTimer();ses=null;resetArm=false;ui.view=v;if(o){if(o.sub!==undefined)ui.sub=o.sub;if(o.topic!==undefined)ui.topic=o.topic}render();syResume();try{window.scrollTo(0,0)}catch(e){}}
+/* in-app back stack: a main tab sits straight above Today (Android bottom-tab style); other screens stack. Opening the screen on top (an in-app Back button) pops it. */
+var navStack=[],TABS=['today','subjects','practice','radio','labs','progress'];
+function navPush(v,o){var t={v:v,sub:o.sub!==undefined?o.sub:ui.sub,topic:o.topic!==undefined?o.topic:ui.topic},top=navStack[navStack.length-1];
+  function eq(a,b){return a.v===b.v&&(TABS.indexOf(a.v)>=0||a.sub===b.sub&&a.topic===b.topic)}
+  if(TABS.indexOf(v)>=0)navStack=v==='today'?[]:[{v:'today',y:0}];
+  else if(top&&eq(top,t))navStack.pop();
+  else if(!eq({v:ui.view,sub:ui.sub,topic:ui.topic},t))navStack.push({v:ui.view,sub:ui.sub,topic:ui.topic,y:window.scrollY||0})}
+function go(v,o,fromBack){o=o||{};if(!fromBack)navPush(v,o);stopTimer();ses=null;resetArm=false;ui.view=v;if(o.sub!==undefined)ui.sub=o.sub;if(o.topic!==undefined)ui.topic=o.topic;render();syResume();try{window.scrollTo(0,o.y||0)}catch(e){}}
 function toast(m){var t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(function(){t.hidden=true},2400)}
 function navHtml(){
   var act=(ui.view==='subject'||ui.view==='topic'||ui.view==='read')?'subjects':ui.view==='radioref'?'radio':ui.view;
@@ -832,10 +839,15 @@ function render(){
   hsSync();
 }
 
-/* Android back gesture: a session gets its own history entry, so back leaves the session instead of the app */
-var hsPop=false;
-function hsSync(){try{var on=!!(history.state&&history.state.ppls);if(ses&&!on)history.pushState({ppls:1},'');else if(!ses&&on&&!hsPop)history.back()}catch(e){}}
-window.addEventListener('popstate',function(){if(!ses)return;if(ses.mode==='mock'&&!ses.done&&!confirm('Leave this mock exam? Your answers will not be saved.')){try{history.pushState({ppls:1},'')}catch(e){}return}hsPop=true;try{exitSession()}finally{hsPop=false}});
+/* Back gesture/button: while there is somewhere to go back to (a session, an open kneeboard or a screen on navStack), one extra history entry sits on top.
+   Back pops it and we go back one step inside the app; on Today with nothing open the entry is removed, so back leaves the app. */
+var hsIgn=false;
+function hsSync(){try{var want=!!(ses||navStack.length),on=!!(history.state&&history.state.ppls);if(want&&!on)history.pushState({ppls:1},'');else if(!want&&on&&!hsIgn){hsIgn=true;history.back()}}catch(e){}}
+window.addEventListener('popstate',function(){
+  if(hsIgn){hsIgn=false;hsSync();return}
+  if(ses&&ses.type==='lab'&&typeof KB!=='undefined'&&KB.open&&KB.inFly){KB.open=false;kbSave();kbSync();hsSync();return}
+  if(ses){if(ses.mode==='mock'&&!ses.done&&!confirm('Leave this mock exam? Your answers will not be saved.')){hsSync();return}exitSession();return}
+  if(navStack.length){var e=navStack.pop();go(e.v,{sub:e.sub,topic:e.topic,y:e.y},1)}});
 
 /* ---------- views ---------- */
 var LOGO='<svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#16284A"/><circle cx="256" cy="256" r="184" fill="none" stroke="#F4F1E6" stroke-width="7"/><line x1="256.0" y1="72.0" x2="256.0" y2="100.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="415.3" y1="164.0" x2="402.4" y2="171.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="440.0" y1="256.0" x2="412.0" y2="256.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="415.3" y1="348.0" x2="402.4" y2="340.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="348.0" y1="415.3" x2="340.5" y2="402.4" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="256.0" y1="440.0" x2="256.0" y2="412.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="164.0" y1="415.3" x2="171.5" y2="402.4" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="96.7" y1="348.0" x2="109.6" y2="340.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="72.0" y1="256.0" x2="100.0" y2="256.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="96.7" y1="164.0" x2="109.6" y2="171.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="164.0" y1="96.7" x2="171.5" y2="109.6" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><g transform="rotate(30 256 256)"><path d="M256 112 L238 80 L274 80 Z" fill="#E0479E"/></g><g transform="translate(256 256) rotate(30) scale(0.7)"><path d="M-20 -66 L20 -66 L176 -60 Q186 -59 186 -50 L186 -27 Q186 -19 177 -19 L20 -14 L-20 -14 L-177 -19 Q-186 -19 -186 -27 L-186 -50 Q-186 -59 -176 -60 Z" fill="#F4F1E6"/><path d="M-8 104 L8 104 L54 109 Q62 110 62 117 L62 125 Q62 132 54 132 L8 134 L-8 134 L-54 132 Q-62 132 -62 125 L-62 117 Q-62 110 -54 109 Z" fill="#F4F1E6"/><path d="M0 -140 C10 -140 16 -133 17 -120 C19 -100 22 -80 23 -60 C24 -30 23 -10 21 10 C17 50 11 95 6 138 L-6 138 C-11 95 -17 50 -21 10 C-23 -10 -24 -30 -23 -60 C-22 -80 -19 -100 -17 -120 C-16 -133 -10 -140 0 -140 Z" fill="#F4F1E6"/><path d="M-34 -146 Q0 -150 34 -146 Q0 -142.5 -34 -146 Z" fill="#F4F1E6"/><circle cx="0" cy="-140" r="7" fill="#F4F1E6"/><path d="M-17 -96 Q0 -106 17 -96 L19 -80 Q0 -87 -19 -80 Z" fill="#1F4FA3"/></g></svg>';
@@ -1230,7 +1242,7 @@ function rateCard(c,r){
 function exitSession(){
   stopTimer();try{window.speechSynthesis&&window.speechSynthesis.cancel()}catch(e){}if(ses&&ses.type==='quiz')logQuiz();
   var back=ses&&ses.topic!==null&&ses.topic!==undefined&&ses.topic>=0?'topic':null;
-  ses=null;syResume();if(!back&&['subject','today','topic','practice','progress','radio','radioref','labs','sheet'].indexOf(ui.view)<0)ui.view='today';render();try{window.scrollTo(0,0)}catch(e){}}
+  ses=null;syResume();if(!back&&['subject','today','topic','practice','progress','radio','radioref','labs','sheet'].indexOf(ui.view)<0){ui.view='today';navStack=[]}render();try{window.scrollTo(0,0)}catch(e){}}
 
 /* ---------- actions ---------- */
 function act(a,d){
