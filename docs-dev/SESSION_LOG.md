@@ -8,7 +8,7 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-04, late)
+## Current state (updated 2026-12-04, night)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
@@ -16,12 +16,20 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - `main` protected: PR + green `check` required (ruleset "protect main")
   - the design refinement pass and mock-up E, `mockups/refined/` (PR #6)
   - plugins for Claude sessions: ponytail (PR #8), Matt Pocock's skills (PR #9)
-- **On a branch, waiting for review:** `claude/trusting-feynman-tqer5c` = PR #10: 10 code-review fixes and the startup speed fixes. `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
+  - 10 code-review fixes and startup speed (PR #10)
+- **On a branch, waiting for review:** `claude/elegant-mayer-ryi9qv` = PR #3 (another session): `ui-ux-pro-max` plugin. Opened before CI, so it has no `check` result: needs `main` merged in (or closing) before it can merge.
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
+- **Back gesture:** `claude/brave-curie-s89t5h`: back moves back inside the app (`t_back.py`); merges once CI is green (Harry's say-so).
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-04 (night) · `claude/brave-curie-s89t5h` → PR (see Current state)
+- **Done:** Harry: the back swipe closed the app. Only sessions had a history entry (PR #10), so back on any other screen left the app. Now `hub.html` keeps a back stack (`navStack`, `navPush` in `go()`; `hsSync` keeps one history entry while there is anywhere to go back to). Back closes an open kneeboard, leaves a session (a mock exam asks first), or returns to the previous screen with its scroll position; main tabs sit straight above Today; an in-app Back button counts as a step back; from Today with nothing open, back leaves the app. `history.scrollRestoration='manual'` (Chrome's own scroll restore undid ours). Decision recorded (Default).
+- **Tests:** new `t_back.py` (asserting, in the `ci` group): phone 430 px and tablet 800 px with touch, every back case, reload mid-trail, no page errors. It caught the scroll bug. `run.py ci` 13 PASS.
+- **Left:** try the real swipe on the tablet and phone after merging (Playwright drives the browser back button, which fires the same event, not the gesture).
+- **Questions:** tabs: back from any tab goes to Today (Android style). Keep, or retrace every tab visited?
 
 ### 2026-12-04 (late) · `claude/trusting-feynman-tqer5c` → PR #10
 - **Done:** reviewed PR #8 (ponytail): merged `main` into it, so it can merge. Measured app speed on a simulated tablet (4× slower CPU): first screen after 0.8–1.05 s, with ~0.6–0.95 s of startup work before it; tabs switch in 65–200 ms. Biggest startup costs: the glass tab bar lens (~120 ms), every diagram drawn at startup (~150 ms), the airspace map data (~35 ms), and the Google Fonts stylesheet holding up the first screen. Not fixed yet. Then a code review of `hub.html`, `labs1.js` and `labs62.js`, and fixed all 10 findings:
@@ -104,18 +112,5 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** `t_content` PASS, `t_codemap` PASS, settings JSON valid. Build and `t_smoke` not run (no source change). Plugin installed by hand in this session; that it loads from project settings in a fresh session is not yet seen.
 - **Left:** check the plugin's skills appear in the next session's skill list. PR 2a / 2b as before.
 - **Questions:** none.
-
-### 2026-12-01 (late) · `claude/magical-cray-h55fj3` (restarted from `main` after PR 1 merged) → PR 2a (draft)
-- **Done:**
-  - Stable ids: every topic (`id`), section (`[heading, bullets, sid]`), card and MCQ (`id`) has a frozen id; progress keys are now `topicId/itemId`. No text changed in any topic file.
-  - `content.py`: `H` (FNV-1a → 6 base-36 chars), `assign_ids` (`--assign-ids`, one-off `--migrate-ids`), `check_ids` (missing/duplicate/retired/lock). Files: `ids_lock.json`, `topic_map.json` (frozen), `retired_ids.json`, `id_exceptions.json` (empty: no collisions).
-  - `hub.html`: `idMigrate` on load, backup restore and every sync copy; safety copy `ppl-hub-v1-premig`; new quiz/blurt records carry `t`; own cards get `u`+timestamp+random ids (migrated ones a deterministic id so two devices agree); mistakes list looks questions up by id.
-  - Tools: `drift.py` no longer unpacks sections as pairs (would have broken), `assemble.py` assigns ids, `content.load()` honours a changed `ROOT`.
-  - Tests: `t_ids.py`, `t_idsync.py` (old version from `origin/main` vs this one), `t_sec3.py`; helpers `_variant.py`, `check_backup.py`.
-  - Docs: CLAUDE decision 1, GUIDELINES, CONTENT_SCHEMA (stable ids section), ARCHITECTURE, CODEMAP, TESTING, DECISIONS, skills.
-- **Tests:** `t_ids` ALL PASS (1,505 old keys hash the same in Python and JS; every old key migrates; stats identical for all 39 topics; renamed topic; old backup), `t_idsync` ALL PASS, `t_sec3` ALL PASS (156 views × 3 shapes), `t_content`, `t_codemap`, `t_assemble`, `t_drift`, `t_md2sec`, `t_sync`, `t_backup`, `t_prog`, `t_ref`, `t_mock`, `t_caa`, `t_stb`, `t_secdg`, `t_kb`, `t_wx`, `t_scan`, `t_dark`: pass. `t_smoke`/`t_min`/`t_labs1`: only the blocked CDN errors. `t_sp`: the old 6 px Tapping/Speaking note.
-- **Real-data check:** Harry's tablet backup (synced first, so it includes the phone): cards 101→101, mistakes 4→4, quiz records 24→24, steps 8→8; per-topic stats identical for all 5 studied topics; same-day repeats kept. 14 orphaned cards (Aviation Law "Article N?" cards etc.), orphaned since the 28 Nov rewording (`2841dde`), not by this change; kept untouched. File read from the upload only, never stored or committed.
-- **Left:** PR 2b. Optional: recover the 14 orphaned cards' progress with a confirmed old→new wording table.
-- **Questions:** Harry: reopen the app on tablet and phone after merge; recover the 14 orphaned cards?
 
 Older history: `SESSION_LOG_ARCHIVE.md`.
