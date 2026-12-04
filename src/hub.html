@@ -842,6 +842,7 @@ function render(){
 /* Back gesture/button: while there is somewhere to go back to (a session, an open kneeboard or a screen on navStack), one extra history entry sits on top.
    Back pops it and we go back one step inside the app; on Today with nothing open the entry is removed, so back leaves the app. */
 var hsIgn=false;
+try{history.scrollRestoration='manual'}catch(e){} /* we restore scroll ourselves (go); the browser's own restore would undo it */
 function hsSync(){try{var want=!!(ses||navStack.length),on=!!(history.state&&history.state.ppls);if(want&&!on)history.pushState({ppls:1},'');else if(!want&&on&&!hsIgn){hsIgn=true;history.back()}}catch(e){}}
 window.addEventListener('popstate',function(){
   if(hsIgn){hsIgn=false;hsSync();return}

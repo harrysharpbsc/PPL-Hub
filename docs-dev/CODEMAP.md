@@ -143,6 +143,7 @@ Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.
 | `t_smoke.py` | Opens every tab, subject and lab in the minified build; **fails** on any page error except blocked model downloads (shared code `_smoke.py`). |
 | `t_min.py` | Same walk (kept for the build/minifier row in TESTING). |
 | `t_err.py` | Error handler and Progress → Error log: logging, toast once a minute, ignored noise, cap of 20, Copy/Clear, layout at 430/800/1280 light and dark. |
+| `t_back.py` | Back gesture/button at 430 and 800 px (touch): screens retrace with scroll restored, in-app Back counts as a step, tabs sit above Today, sessions, mock exam prompt, kneeboard, reload, leaving the app from Today. |
 | `t_codemap.py` | This page names every file in `src/` and `tests/` (no browser). |
 | `t_content.py` | Content lint, `radio.js` lint and id checks, with a self-test of every rule (no browser). |
 | `t_ids.py` | Stable ids: lint self-tests, Python/JS hash agree, every old key migrates with identical stats, renamed topic, old backup restore. |
