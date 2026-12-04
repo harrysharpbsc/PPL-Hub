@@ -22,10 +22,10 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 
 ## Entries
 
-### 2026-12-04 (evening) · `claude/lucid-albattani-n6uahv` → branch
+### 2026-12-04 (evening) · `claude/lucid-albattani-n6uahv` → PR #9
 - **Done:** Harry asked for Matt Pocock's skills. `/setup-matt-pocock-skills` wasn't installed; added the GitHub repo `mattpocock/skills` as marketplace `mattpocock` and enabled `mattpocock-skills@mattpocock` in `.claude/settings.json` (next to `ui-ux-pro-max`), so new sessions load it. Decision recorded.
 - **Tests:** none needed (settings only; JSON checked).
-- **Left:** open the PR when Harry says; then try `/setup-matt-pocock-skills` in a new session.
+- **Left:** Harry merges PR #9; then try `/setup-matt-pocock-skills` in a new session.
 - **Questions:** none.
 
 ### 2026-12-04 · `claude/keen-bardeen-27hvr7` → PR (see below)
