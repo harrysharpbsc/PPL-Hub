@@ -31,6 +31,8 @@ def run(br, dev, vp):
     def tap(sel):
         pg.locator(sel).first.click(); pg.wait_for_timeout(200)
     def tab(v): tap('#tabbar [data-v=%s]' % v)
+    def area(g):  # open a Labs drop-down (left open if it already is)
+        pg.evaluate("document.querySelector('#main details.lgrp[data-g=%s]').open=true" % g); pg.wait_for_timeout(100)
     def back():
         pg.go_back(wait_until='commit'); pg.wait_for_timeout(300)
     c = lambda name, ok, info='': check('%s: %s' % (dev, name), ok, info)
@@ -78,12 +80,12 @@ def run(br, dev, vp):
     back(); c('back from any tab -> Today (tabs do not stack)', scr() == 'Today' and not trap(), (scr(), trap()))
 
     # radio reference and drills live in Labs
-    tab('labs'); tap('#main details.lgrp[data-g=radio] summary'); tap('#main [data-a=nav][data-v=radioref]')
+    tab('labs'); area('radio'); tap('#main [data-a=nav][data-v=radioref]')
     c('radio reference open', scr() == 'Reference', scr())
     back(); c('back from reference -> Labs', scr() == 'Labs', scr())
     tap('#main [data-a=rstart][data-m=alpha]'); c('radio drill started from Labs', scr() == 'session', scr())
     back(); c('back from radio drill -> Labs', scr() == 'Labs', scr())
-    tap('#main [data-a=rstart][data-m^=sc]'); c('radio scenario started from Labs', scr() == 'session', scr())
+    area('fly'); tap('#main [data-a=rstart][data-m^=sc]'); c('radio scenario started from Labs', scr() == 'session', scr())
     tap('[data-a=end]'); c('radio scenario close -> Labs', scr() == 'Labs', scr())
     back(); c('back from Labs -> Today', scr() == 'Today', scr())
 
@@ -98,7 +100,7 @@ def run(br, dev, vp):
     back()
 
     # lab and kneeboard
-    tab('labs'); tap('#main details.lgrp[data-g=fly] summary'); tap('#main [data-a=lab][data-id=inf]')
+    tab('labs'); area('fly'); tap('#main [data-a=lab][data-id=inf]')
     c('flight lab open', scr() == 'session', scr())
     pg.locator('#kb-fab').dispatch_event('click'); pg.wait_for_timeout(300)
     kb = lambda: pg.evaluate("!document.getElementById('kb').hidden")

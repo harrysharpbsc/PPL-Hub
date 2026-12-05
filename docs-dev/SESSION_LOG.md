@@ -31,7 +31,7 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 ### 2026-12-05 (later) · `claude/tender-goldberg-adjt3e` → PR (see Current state)
 - **Done:** PR #15 merged; branch restarted from `main`. Harry asked for each Labs area to be a drop-down; he chose all closed on open, several open at once.
   - `labs1.js` `vLabs`: five `details.how.lgrp` areas (title + count line), content unchanged inside. `hub.html`: `.lgrp` CSS, focus ring on `details.how summary`, `ui.labOpen` + a `toggle` listener so re-renders keep open areas; `radioBlocks` drills no longer carry their own heading.
-- **Tests:** new `t_labacc.py` (in `ci`). 47 test lines that click the Labs tab now open every area first (they click lab buttons inside); `t_back` opens the area it needs.
+- **Tests:** new `t_labacc.py` (in `ci`). 47 test lines that click the Labs tab now open every area first (they click lab buttons inside); `t_back` opens the area it needs (its first run failed: the radio scenario sat in the closed Fly and talk area; test fixed). `run.py ci layout flights`: all asserting tests PASS, print-only logs read (no overflow, only blocked model downloads).
 - **Left:** try it on the tablet and phone after merging.
 - **Questions:** none.
 
