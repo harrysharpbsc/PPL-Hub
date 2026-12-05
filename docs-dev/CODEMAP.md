@@ -57,7 +57,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
 
 ## Core app (`src/hub.html`)
 - **Views:**
-  - `vToday`, `vSubjects`, `vSubject`, `vTopic`, `vRead`, `vPractice`, `radioBlocks` (radio drills + scenarios for `vLabs`), `vRadioRef`, `vProgress`, `vMock`, `vCalc`, `vSession`
+  - `vToday` (top area: `weekMini`, `weekStatsRow`; compact sync chip `syShort`), `vSubjects`, `vSubject`, `vTopic`, `vRead`, `vPractice`, `radioBlocks` (radio drills + scenarios for `vLabs`), `vRadioRef`, `vProgress`, `vMock`, `vCalc`, `vSession`
   - `render()` draws the current view; `go()` navigates.
 - **Study and spacing:** `isDue`, `nextBox`, `ivl`, `buildReview`, `streak`, `readiness`, `heatmap`, `weekStats`.
 - **Quiz and mock:**
@@ -163,6 +163,7 @@ Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.
 | `t_prog.py` | Progress page (including the empty state). |
 | `t_wx.py`, `t_wx2.py` | METAR/TAF practice. |
 | `t_backup.py` | Backup and restore. |
+| `t_todaytop.py` | Today's top area at 430, 800 and 1280 px, light and dark: sync chip and theme button top right (44 px, 8 px apart), mini week chart beside the title, figures row values, empty week, sync off, no overflow. |
 | `t_labacc.py` | Labs tab drop-downs at 430, 800 and 1280 px: five areas closed on open, several open at once, Enter/Space, focus ring, area stays open after a drill and the listening toggle, no overflow, 8 px gaps. |
 | `t_sync.py` | Sync merge rules, plus two "devices" syncing through a mocked Drive. |
 | `t_dark.py` | Dark theme in labs. |

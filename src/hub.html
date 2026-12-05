@@ -72,7 +72,7 @@ body.focus .tabbar{display:none}
 .head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}
 .sychip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:6px 14px;font:500 .86rem/1.3 var(--f-body);min-height:36px;cursor:pointer;max-width:100%}
 .sychip i{width:8px;height:8px;border-radius:50%;background:var(--ink-2);flex:none}.sychip.ok i{background:var(--good)}.sychip.paused i,.sychip.err i{background:var(--mid)}.sychip.busy i{background:var(--accent)}
-.syrow{margin:-8px 0 22px}.systat{display:flex;align-items:center;gap:8px;font-weight:600;margin:0 0 6px}.systat i{width:10px;height:10px;border-radius:50%;background:var(--ink-2)}.systat.ok i{background:var(--good)}.systat.paused i,.systat.err i{background:var(--mid)}.systat.busy i{background:var(--accent)}
+.systat{display:flex;align-items:center;gap:8px;font-weight:600;margin:0 0 6px}.systat i{width:10px;height:10px;border-radius:50%;background:var(--ink-2)}.systat.ok i{background:var(--good)}.systat.paused i,.systat.err i{background:var(--mid)}.systat.busy i{background:var(--accent)}
 .pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:600;background:var(--warm-soft);color:var(--warm);white-space:nowrap}
 .sec-t{font:700 1.15rem/1.3 var(--f-display);margin:32px 0 12px}
 .m{color:var(--ink-2);font-size:.88rem}
@@ -571,6 +571,28 @@ body{font-size:17px;line-height:1.55}
 .wday.now{color:var(--ink);font-weight:600}
 .wday.now .wc{outline:2px solid var(--warm);outline-offset:2px}
 .wsum{padding:14px 18px;border-top:1px solid var(--line);color:var(--ink-2);font-size:.95rem}
+/* Today top area (Dec 2026): controls top right, week chart beside the title, figures in one row */
+.tbar{display:flex;align-items:center;gap:8px;min-height:44px;margin:0 0 18px}
+.tbar .mbrand{margin:0;min-width:0}.tbar .mbrand b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tctl{margin-left:auto;display:flex;align-items:center;gap:8px;min-width:0}
+.sychip.mini{border:0;background:none;color:var(--ink-3);min-height:44px;padding:0 6px;gap:6px;font-size:.8rem;min-width:0}
+.sychip.mini span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sychip.mini i{width:6px;height:6px}
+.sychip.mini svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tbar .mthm.thm{border:0;background:none}
+.head.thead{align-items:flex-end;margin-bottom:20px}
+.wmini{display:grid;grid-template-columns:repeat(7,14px);gap:6px;align-items:end;flex:none}
+.wmini div{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:11px;line-height:1;color:var(--ink-3)}
+.wmini .wc{width:14px;height:44px;border-radius:4px;background:var(--surface-2);position:relative;overflow:hidden;box-sizing:border-box}
+.wmini .wc i{position:absolute;left:0;right:0;bottom:0;background:var(--accent);border-radius:3px}
+.wmini .now{color:var(--accent);font-weight:700}.wmini .now .wc{border:1.5px solid var(--accent)}
+@media(min-width:700px){.wmini{grid-template-columns:repeat(7,18px);gap:8px}.wmini .wc{width:18px;height:52px}}
+.tstats{display:grid;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin:0 0 24px}
+.tstats>div{display:flex;flex-direction:column;gap:3px;padding:0 10px;border-left:1px solid var(--line);min-width:0}
+.tstats>div:first-child{padding-left:0;border-left:0}
+.tstats b{font:600 1.5rem/1 var(--f-display);color:var(--ink)}.tstats b small{font-size:.95rem;color:var(--ink-3);font-weight:500}
+.tstats span{font-size:.78rem;line-height:1.25;color:var(--ink-2)}.tstats .up{color:var(--good);font-weight:600}.tstats .dn{color:var(--ink-2);font-weight:600}
+.tstats.none{display:block;color:var(--ink-2);font-size:var(--fs-s)}
 details.how{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin-top:28px}
 details.how summary{list-style:none;display:flex;align-items:center;gap:12px;min-height:64px;padding:14px 18px;cursor:pointer}
 details.how summary::-webkit-details-marker{display:none}
@@ -785,6 +807,15 @@ function weekCard(){var k=weekStats(),t=today(),mx=1,ds=[],i;for(i=6;i>=0;i--){v
   var cols=ds.map(function(x){return'<div class="wday'+(x.d===t?' now':'')+'"><div class="wc"><i style="height:'+Math.round(100*x.v/mx)+'%"></i></div>'+new Date(x.d*864e5).toLocaleDateString('en-GB',{weekday:'short',timeZone:'UTC'})+'</div>'}).join('');
   var dl=k.w-k.p,sm=(!k.w&&!k.p)?'Nothing yet this week. A short review today starts it.':k.w+' answer'+(k.w===1?'':'s')+' this week'+(k.p?' ('+(dl>=0?'+':'')+dl+' on last week)':'')+', '+k.act+' of 7 days studied, '+k.sec+' card'+(k.sec===1?'':'s')+' now secure'+(k.q===null?'':', quiz average '+k.q+'%')+'.';
   return'<h2 class="sec-t">Your week</h2><div class="list"><div class="week" role="img" aria-label="Answers each day this week">'+cols+'</div><p class="wsum">'+sm+'</p></div>'}
+/* Today's top area: a mini week chart beside the title, and the week's figures in one row (Today only; Progress keeps weekCard) */
+function weekMini(){var t=today(),mx=1,ds=[],i;for(i=6;i>=0;i--){var v=S.days[t-i]||0;if(v>mx)mx=v;ds.push({d:t-i,v:v})}
+  return'<div class="wmini" role="img" aria-label="Answers each day this week: '+ds.map(function(x){return new Date(x.d*864e5).toLocaleDateString('en-GB',{weekday:'long',timeZone:'UTC'})+' '+x.v}).join(', ')+'">'+ds.map(function(x){return'<div'+(x.d===t?' class="now"':'')+'><span class="wc"><i style="height:'+Math.round(100*x.v/mx)+'%"></i></span>'+new Date(x.d*864e5).toLocaleDateString('en-GB',{weekday:'narrow',timeZone:'UTC'})+'</div>'}).join('')+'</div>'}
+function weekStatsRow(){var k=weekStats(),sk=streak(),dl=k.w-k.p;
+  if(!k.w&&!k.p)return'<p class="tstats none">Nothing yet this week. A short review today starts it.</p>';
+  var c=[['<b>'+k.w+'</b>','answer'+(k.w===1?'':'s')+' this week'+(k.p?'</span><span class="'+(dl>=0?'up':'dn')+'">'+(dl>=0?'+':'')+dl+' on last week':'')],
+    ['<b>'+k.act+'<small>/7</small></b>','days studied'],['<b>'+k.sec+'</b>','card'+(k.sec===1?'':'s')+' now secure']];
+  if(sk)c.push(['<b>'+sk+'</b>','day streak']);if(k.q!==null)c.push(['<b>'+k.q+'<small>%</small></b>','quiz average']);
+  return'<div class="tstats" style="grid-template-columns:minmax(0,1.4fr) repeat('+(c.length-1)+',minmax(0,1fr))">'+c.map(function(x){return'<div>'+x[0]+'<span>'+x[1]+'</span></div>'}).join('')+'</div>'}
 function isoFrom(d){return new Date(d*864e5).toISOString().slice(0,10)}
 function planLine(){return S.plan&&S.plan>today()?' · Exam in '+(S.plan-today())+' days · '+dailyNew()+' new cards a day':''}
 function heatmap(){var t=today(),dow=(new Date(t*864e5).getUTCDay()+6)%7,start=t-dow-77,cells='',n=0;for(var d=start;d<=t+(6-dow);d++){if(d>t){cells+='<i class="f"></i>';continue}var v=S.days[d]||0;if(v)n++;var l=v===0?'':v<=5?' l1':v<=15?' l2':v<=30?' l3':' l4';cells+='<i class="'+l.trim()+'"></i>'}return'<div class="heat" role="img" aria-label="'+n+' days studied in the last 12 weeks">'+cells+'</div><div class="hleg">Less <i></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</div>'}
@@ -871,6 +902,7 @@ var IC={
  back:'<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
  x:'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
  chev:'<svg class="chev" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg>',
+ sync:'<svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 01-14 5.3M4 12a8 8 0 0114-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>',
  sun:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>',
  moon:'<svg viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 119.5 4a7 7 0 0010.5 10.5z"/></svg>',
  check:'<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'};
@@ -943,7 +975,7 @@ function vToday(){
   var close=subs.length?'<div><h2 class="sec-t">Closest to the pass mark</h2><div class="list">'+subs.slice(0,3).map(function(x){return subRow(x.i)}).join('')+'</div></div>':'';
   var wk=weak.length?'<h2 class="sec-t">Needs attention</h2><div class="list">'+weak.map(function(n){var t=tStats(n),lq=lastQuiz(n.tid);return'<button class="sc" data-a="topic" data-i="'+n.id+'"><span class="lr-m"><span class="lr-t">'+n.topic+'</span><span class="lr-s">'+t.secure+' of '+t.total+' cards secure'+(lq?', last quiz '+Math.round(100*lq.s/lq.n)+'%':'')+'</span>'+meter(t.pct,0,1)+'</span><span class="lr-e">'+t.pct+'%</span></button>'}).join('')+'</div>':'';
   var how='<details class="how"><summary><span class="lr-m"><span class="lr-t">How this hub teaches</span><span class="lr-s">Test first, space it out, mix it up, know what you know</span></span>'+CHV+'</summary><div class="explain"><div><b>Test first</b><p>Pre-tests make you try before you read. The effort of guessing primes your memory for the answer.</p></div><div><b>Space it out</b><p>Cards you know come back later. Cards you miss come back sooner. You see each one just before you would forget it.</p></div><div><b>Mix it up</b><p>Daily review mixes topics and subjects. It feels harder and works better than studying one topic at a time.</p></div><div><b>Know what you know</b><p>Rating how sure you are shows where you are overconfident, which is where exams catch people out.</p></div></div></details>';
-  return'<div class="mbrand">'+LOGO+'<b>PPL Study Hub</b></div><div class="head"><div><h1 class="h1">Today</h1><p class="lede">'+new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+planLine()+'</p></div>'+(sk?'<span class="pill">'+sk+' day streak</span>':'')+thmBtn('mthm')+'</div>'+(syOn()?'<div class="syrow">'+syChip()+'</div>':'')+weekCard()+route+vReading()+close+wk+how}
+  return'<div class="tbar"><div class="mbrand">'+LOGO+'<b>PPL Study Hub</b></div><div class="tctl">'+(syOn()?syChip():'')+thmBtn('mthm')+'</div></div><div class="head thead"><div><h1 class="h1">Today</h1><p class="lede">'+new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+planLine()+'</p></div>'+weekMini()+'</div>'+weekStatsRow()+route+vReading()+close+wk+how}
 
 function vSubjects(){var h=[0,1,2,3,4].map(subRow).join(''),h2=[5,6,7,8].filter(function(i){return i<SUBJECTS.length}).map(subRow).join('');
   return'<div class="head"><div><h1 class="h1">Subjects</h1><p class="lede">The nine UK PPL(A) exams. The magenta mark on each bar is the 75% pass mark. Subjects fill in as you add notes to Obsidian.</p></div></div><div class="cols2"><div class="list">'+h+'</div><div class="list">'+h2+'</div></div>'}
@@ -1489,7 +1521,8 @@ function syWhen(){var a=+syGet('at');if(!a)return'';var d=new Date(a),now=new Da
 function syState(){var st=SY.st;if(!st||st==='ok')st=syTok()?(syGet('at')?'ok':'busy'):'paused';return st}
 function syText(){var st=syState(),w=syWhen();
   return st==='busy'?'Syncing…':st==='loading'?'Connecting to Google…':st==='wait'?'Syncs when you finish this session':st==='err'?'Sync failed: tap to try again':st==='paused'?'Tap to sync'+(w?' (last '+w+')':''):'Synced'+(w?' '+w:'')}
-function syChip(){var st=syState();return'<button id="sy-chip" class="sychip '+st+'" data-a="sync" aria-label="Sync progress: '+esc(syText())+'"><i></i><span>'+esc(syText())+'</span></button>'}
+function syShort(){var st=syState(),w=syWhen();return st==='busy'?'Syncing…':st==='loading'?'Connecting…':st==='wait'?'Syncs after this session':st==='err'?'Sync failed · tap to retry':st==='paused'?'Tap to sync'+(w?' · '+w:''):'Synced'+(w?' '+w:'')}
+function syChip(){var st=syState();return'<button id="sy-chip" class="sychip mini '+st+'" data-a="sync" aria-label="Sync progress: '+esc(syText())+'"><i></i><span>'+esc(syShort())+'</span>'+IC.sync+'</button>'}
 function syCard(){if(!SYNC_CID)return'';setTimeout(function(){syLoadGis()},0);
   if(!syOn())return'<h2 class="sec-t">Sync between devices</h2><div class="card" id="sy-card"><p>Keep your progress the same on your phone and tablet. It is saved privately in a hidden app folder in your Google Drive, which only this app can open.</p><p class="m" style="margin-top:6px">Voices, keyboard or voice answering, dark mode and the kneeboard stay separate on each device.</p><div class="acts"><button class="btn" data-a="sync">Connect Google account</button></div></div>';
   var st=syState();
