@@ -60,6 +60,7 @@ Dates come from the commit log. A decision without a date was made before the hi
 ## Design
 - **2026-12-05 · Harry.** **Today's top area** (mock-up "After v2"): sync status and theme button sit at the top right of the brand row (sync as a compact "● Synced 4 Dec 23:27 ⟳" button, full wording in its label); a mini 7-bar week chart sits beside "Today"; the week's figures (answers + change on last week, days studied, cards secure, streak, quiz average when there is one) are one row between hairlines. No "Your week" card or streak pill on Today; Progress keeps its "Your week" card.
   - **Why:** the old header was cluttered on the phone; the new one is about 40% shorter, so the route starts higher.
+  - **Default (5 Dec, later):** the app name is never cut. On phones the sync status goes on two short lines ("Tap to sync" / time); under 420 px the logo and name are a little smaller and the small sync icon is hidden.
   - **Default:** today's bar is marked in the accent blue, not magenta (magenta is only for the route and the 75% tick).
 - **2026-12-05 · Harry.** **Labs areas are drop-downs**: Radio drills, Fly and talk, Look and decide, Plan and calculate, Games and challenges, each a collapsible header with a count. **All closed** when the app opens; **several can be open** at once. Open/closed is remembered only while the app is open (`ui.labOpen`), so coming back from a lab keeps your area open. Same `details.how` pattern as "How this hub teaches" on Today.
   - **Why:** the long Labs page made each area slow to reach.

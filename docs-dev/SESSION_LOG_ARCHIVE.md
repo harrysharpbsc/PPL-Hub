@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-04 · `claude/keen-bardeen-27hvr7` → PR (see below)
+- …
+
 ### 2026-12-04 (later) · `claude/affectionate-rubin-jd4rnz` → branch only
 - Refinement pass at the end of the CSS in `hub.html` (one radius scale, one panel shadow, two small-text sizes, focus rings, `--ink-3` darkened for contrast); later shipped in PR #6.
 
