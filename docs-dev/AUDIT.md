@@ -51,7 +51,7 @@ audit asserts aviation facts; where accuracy is uncertain it is flagged.
 | Progress: streak, heatmap, readiness, week stats | `vProgress` | `t_prog` |
 | Backup / restore file | `backupSave`, `backupLoad` | `t_backup` |
 | Google Drive sync, three-way merge | `sy*` | `t_sync` (mocked Drive) |
-| Radio drills: facts, words, read-backs, call building, emergencies, scenarios | `vRadio`, `vRq`, `vRb`, `radio.js` | `t_grade`, `t_fl` |
+| Radio drills: facts, words, read-backs, call building, emergencies, scenarios | `radioBlocks` (in the Labs tab since 5 Dec), `vRq`, `vRb`, `radio.js` | `t_grade`, `t_fl` |
 | Fly-and-talk flights (cross-country, circuit, Class D in/out, joining) with transcripts | `flightLab`, `labs60`, `labs62` | `t_rnd*`, `t_ops*`, `t_circ`, `t_xc2`, `t_tf*` |
 | Spoken ATC (Piper/Kokoro) and speech recognition (Moonshine / Chrome) | `labs64tts`, `labs65asr` | `t_ntts*`, `t_asr*` (mocked; models can't be reached from the sandbox) |
 | 25 labs (W&B, wind triangle, altimeter, airspace map/quiz, signs, diversion, infringement, ...) | `labs*.js` | `t_labs1–4` and per-lab tests |

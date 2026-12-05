@@ -57,7 +57,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
 
 ## Core app (`src/hub.html`)
 - **Views:**
-  - `vToday`, `vSubjects`, `vSubject`, `vTopic`, `vRead`, `vPractice`, `vRadio`, `vProgress`, `vMock`, `vCalc`, `vSession`
+  - `vToday`, `vSubjects`, `vSubject`, `vTopic`, `vRead`, `vPractice`, `radioBlocks` (radio drills + scenarios for `vLabs`), `vRadioRef`, `vProgress`, `vMock`, `vCalc`, `vSession`
   - `render()` draws the current view; `go()` navigates.
 - **Study and spacing:** `isDue`, `nextBox`, `ivl`, `buildReview`, `streak`, `readiness`, `heatmap`, `weekStats`.
 - **Quiz and mock:**

@@ -21,7 +21,7 @@ with sync_playwright() as p:
         def end():
             l=pg.locator('button:has-text("End")')
             if l.count(): l.first.click();pg.wait_for_timeout(150)
-        for t in ['Today','Practice','Radio','Labs','Progress','Subjects']: nav(t);scan(t)
+        for t in ['Today','Practice','Labs','Progress','Subjects']: nav(t);scan(t)
         nav('Subjects');pg.locator('button.sc[data-a="sub"]').first.click();scan('subject')
         pg.locator('button.sc[data-a="topic"]').first.click();scan('topic')
         pg.locator('[data-a="step"]').first.click();pg.wait_for_timeout(200);scan('pretest')

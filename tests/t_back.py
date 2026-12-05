@@ -73,14 +73,19 @@ def run(br, dev, vp):
     back(); c('then back -> subject', scr() == sub, scr())
 
     # main tabs sit straight above Today
-    tab('labs'); tab('radio'); tab('progress')
+    c('five tabs, no Radio tab (merged into Labs)', pg.locator('#tabbar [data-a=nav][data-v=radio]').count() == 0 and pg.locator('#tabbar [data-a=nav]').count() == 5)
+    tab('labs'); tab('practice'); tab('progress')
     back(); c('back from any tab -> Today (tabs do not stack)', scr() == 'Today' and not trap(), (scr(), trap()))
 
-    # radio reference
-    tab('radio'); tap('#main [data-a=nav][data-v=radioref]')
+    # radio reference and drills live in Labs
+    tab('labs'); tap('#main [data-a=nav][data-v=radioref]')
     c('radio reference open', scr() == 'Reference', scr())
-    back(); c('back from reference -> Radio', scr() == 'Radio', scr())
-    back(); c('back from Radio -> Today', scr() == 'Today', scr())
+    back(); c('back from reference -> Labs', scr() == 'Labs', scr())
+    tap('#main [data-a=rstart][data-m=alpha]'); c('radio drill started from Labs', scr() == 'session', scr())
+    back(); c('back from radio drill -> Labs', scr() == 'Labs', scr())
+    tap('#main [data-a=rstart][data-m^=sc]'); c('radio scenario started from Labs', scr() == 'session', scr())
+    tap('[data-a=end]'); c('radio scenario close -> Labs', scr() == 'Labs', scr())
+    back(); c('back from Labs -> Today', scr() == 'Today', scr())
 
     # mock exam asks first
     tab('practice'); tap('#main [data-a=mock]')

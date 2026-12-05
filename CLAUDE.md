@@ -78,7 +78,7 @@ Agent `.claude/agents/aviation-reviewer.md`: independent, read-only fact check o
 against UK sources (used by `ppl-content-review`).
 
 ## Where things are (details: [CODEMAP](docs-dev/CODEMAP.md), [ARCHITECTURE](docs-dev/ARCHITECTURE.md))
-- `src/hub.html`: shell, all CSS, core app (Today, Subjects, Practice, Radio, Labs, Progress), quiz/mock
+- `src/hub.html`: shell, all CSS, core app (Today, Subjects, Practice, Labs (radio drills included), Progress), quiz/mock
   engine, backup and sync, in one IIFE.
 - `src/content/<NN-subject>/<seq>-<slug>.json`: one topic per file; linted on every build.
 - `src/labs*.js`: labs and diagrams, concatenated in filename order (a file can only use earlier files' globals).

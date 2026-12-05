@@ -49,10 +49,10 @@ function inAir(a,x,y){return a.t==='c'?Math.hypot(x-a.x,y-a.y)<a.r:(x>a.x&&x<a.x
 function mkPath(p){var c=[0],i;for(i=1;i<p.length;i++)c.push(c[i-1]+Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]));
   return{len:c[c.length-1],at:function(d){d=Math.max(0,Math.min(d,c[c.length-1]));for(var k=1;k<p.length;k++)if(d<=c[k]||k===p.length-1){var t=(d-c[k-1])/((c[k]-c[k-1])||1),dx=p[k][0]-p[k-1][0],dy=p[k][1]-p[k-1][1];return{x:p[k-1][0]+dx*t,y:p[k-1][1]+dy*t,h:(Math.atan2(dx,-dy)*180/Math.PI+360)%360,seg:k-1}}}}}
 function vLabs(){
-  var G={fly:'Fly and talk',look:'Look and decide',calc:'Plan and calculate',game:'Games and challenges'};
-  var out='<div class="head"><div><h1 class="h1">Labs</h1><p class="lede">Hands-on practice. Maps and aircraft here are fictional but realistic, so nothing replaces a current chart, but the skills transfer.</p></div></div>';
-  ['fly','look','calc','game'].forEach(function(g){var L=LABLIST.filter(function(x){return x.grp===g});if(!L.length)return;
-    out+='<h2 class="sec-t">'+G[g]+'</h2><div class="card">'+L.map(function(x){return'<button class="pick" data-a="lab" data-id="'+x.id+'"><span><b>'+esc(x.name)+'</b><br><span class="m" style="font-family:var(--f-body);font-size:.84rem">'+esc(x.sub)+'</span></span><span class="m">'+labStat(x.id)+'</span></button>'}).join('')+'</div>'});
+  var G={fly:'Fly and talk',look:'Look and decide',calc:'Plan and calculate',game:'Games and challenges'},rb=radioBlocks();
+  var out='<div class="head"><div><h1 class="h1">Labs</h1><p class="lede">Hands-on practice: radio drills first, then flights where you talk to ATC, then labs to look, decide and calculate. Maps and aircraft here are fictional but realistic, so nothing replaces a current chart, but the skills transfer.</p></div></div>'+rb.drills;
+  ['fly','look','calc','game'].forEach(function(g){var L=LABLIST.filter(function(x){return x.grp===g});if(!L.length&&g!=='fly')return;
+    out+='<h2 class="sec-t">'+G[g]+'</h2>'+(g==='fly'?'<p class="m">You are the pilot: fly a route and make the calls, or answer the controller in a radio scenario.</p>':'')+'<div class="card">'+L.map(function(x){return'<button class="pick" data-a="lab" data-id="'+x.id+'"><span><b>'+esc(x.name)+'</b><br><span class="m" style="font-family:var(--f-body);font-size:.84rem">'+esc(x.sub)+'</span></span><span class="m">'+labStat(x.id)+'</span></button>'}).join('')+(g==='fly'?rb.scen:'')+'</div>'});
   return out}
 function labSummary(s,title,items,pct,again){
   return labHead(title)+'<div class="card sum"><p class="m">Finished</p><p class="score">'+pct+'%</p><ul>'+items.map(function(r){return'<li>'+(r.ok?'<span class="chip ok">Right</span> ':'<span class="chip no">Review</span> ')+esc(r.t)+(r.n?'<br><span class="m">'+r.n+'</span>':'')+'</li>'}).join('')+'</ul><div class="acts"><button class="btn" data-a="lx" data-k="again">Fly again</button><button class="btn alt" data-a="end">Done</button></div></div>'}

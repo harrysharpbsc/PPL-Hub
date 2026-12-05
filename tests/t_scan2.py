@@ -13,7 +13,7 @@ with sync_playwright() as p:
         def scan(name):
             r=pg.evaluate(JS)
             if r: res[name]=r[:6]
-        for page in ['Practice','Radio','Today']:
+        for page in ['Practice','Labs','Today']:
             nav(page)
             items=pg.evaluate("[].map.call(document.querySelectorAll('#main button[data-a]'),function(b,i){return [i,b.dataset.a,b.textContent.trim().slice(0,24)]})")
             for i,a,t in items:
