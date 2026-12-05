@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={'width':1000,'height':900});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
     pg.goto('file://'+os.getcwd()+'/hub_test.html')
-    pg.locator('button.nv:visible:has-text("Labs")').first.click()
+    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
     shots=[]
     for lid,want in [('row',3),('join',3),('diag',12)]:
         pg.locator('[data-id="%s"]'%lid).click();pg.locator('[data-k="go"]').click()

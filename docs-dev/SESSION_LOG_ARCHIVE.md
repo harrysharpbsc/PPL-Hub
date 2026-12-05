@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-04 · `claude/affectionate-rubin-jd4rnz` → branch only
+- Design mock-up D "Taxiway" (`mockups/taxiway/`): aerodrome signage as wayfinding; not adopted (branch later deleted by Harry).
+
 ### 2026-12-02 (evening) · `claude/magical-cray-h55fj3` → PR
 - PR 2b merged; Harry created the "protect main" ruleset (PR + green `check`) after the session proxy refused the API call; read back and corrected with him.
 

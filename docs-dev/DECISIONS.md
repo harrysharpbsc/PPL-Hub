@@ -58,6 +58,8 @@ Dates come from the commit log. A decision without a date was made before the hi
 - **Harry.** Quiz questions are written in the style of his textbooks' practice questions, but never copied word for word, because the repo is public.
 
 ## Design
+- **2026-12-05 · Harry.** **Labs areas are drop-downs**: Radio drills, Fly and talk, Look and decide, Plan and calculate, Games and challenges, each a collapsible header with a count. **All closed** when the app opens; **several can be open** at once. Open/closed is remembered only while the app is open (`ui.labOpen`), so coming back from a lab keeps your area open. Same `details.how` pattern as "How this hub teaches" on Today.
+  - **Why:** the long Labs page made each area slow to reach.
 - **2026-12-05 · Harry.** **Radio is merged into Labs**: five tabs (Today, Subjects, Practice, Labs, Progress). Labs is laid out by skill: Radio drills (listening toggle, warm up, say it right, build the call, quick questions, reference sheet), then Fly and talk (the radio flights *and* the radio scenarios together), then Look and decide, Plan and calculate, Games. Nothing removed.
   - **Why:** fewer tabs, and radio practice and flights belong together.
 - **2026-12-05 · Harry.** **"Your week" sits at the top of Today**, above the route, so the week can be checked at a glance. "Closest to the pass mark" now takes the full width below the reading. Progress keeps its own copy of "Your week".

@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={'width':1100,'height':1000});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
     pg.goto('file://'+os.getcwd()+'/hub_test.html')
-    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.locator('[data-id="circ"]').click()
+    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})");pg.locator('[data-id="circ"]').click()
     pg.locator('.vtog button:has-text("Speaking")').first.click();pg.locator('[data-k="go"]').click();n=0
     while n<30:
         pg.wait_for_timeout(80)

@@ -20,12 +20,20 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
 - **Also live:** back gesture inside the app (PR #11), logo-design plugin (PR #12).
-- **On a branch, waiting for review:** `claude/tender-goldberg-adjt3e`: Radio merged into Labs (5 tabs); "Your week" at the top of Today.
+- **Also live:** Radio merged into Labs (5 tabs); "Your week" at the top of Today (PR #15).
+- **On a branch, waiting for review:** `claude/tender-goldberg-adjt3e` (restarted from `main`): Labs areas as drop-downs.
 - **Branches:** Harry deleted every old `claude/*` branch on 4 Dec (logo and design mock-ups included; PR #13 closed).
 - **On a branch, waiting for review:** `claude/epic-dirac-bzjmxw`: notes on Today ("Today's reading", ~10 min a day in course order; Subjects → Read without drop-downs). Fact check of the first fortnight in `docs-dev/READING_CHECK.md`: 21 provisionally wrong bullets waiting for Harry.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-05 (later) · `claude/tender-goldberg-adjt3e` → PR (see Current state)
+- **Done:** PR #15 merged; branch restarted from `main`. Harry asked for each Labs area to be a drop-down; he chose all closed on open, several open at once.
+  - `labs1.js` `vLabs`: five `details.how.lgrp` areas (title + count line), content unchanged inside. `hub.html`: `.lgrp` CSS, focus ring on `details.how summary`, `ui.labOpen` + a `toggle` listener so re-renders keep open areas; `radioBlocks` drills no longer carry their own heading.
+- **Tests:** new `t_labacc.py` (in `ci`). 47 test lines that click the Labs tab now open every area first (they click lab buttons inside); `t_back` opens the area it needs.
+- **Left:** try it on the tablet and phone after merging.
+- **Questions:** none.
 
 ### 2026-12-05 · `claude/tender-goldberg-adjt3e` → PR (see Current state)
 - **Done:** Harry asked to merge Radio and Labs and to put weekly progress at the top of Today. He chose: keep the name **Labs**, lay it out **by skill**, "Your week" **above the route**.
@@ -109,9 +117,3 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Then:** at Harry's request, removed the Taxiway mock-up (`mockups/taxiway/`, its surface brief, and the claude.ai canvas) and added mock-up E, `mockups/refined/` (screens and before/after of this version; the clickable version is the built app).
 - **Left:** open the PR when Harry says.
 - **Questions:** none.
-
-### 2026-12-04 · `claude/affectionate-rubin-jd4rnz` → branch only (no PR yet)
-- **Done:** new design draft, mock-up D "Taxiway" (`mockups/taxiway/`): aerodrome signage as the app's wayfinding (location / direction / mandatory signs, holding-point marking before mock exams), Archivo font, concrete/asphalt themes. Today, quiz with feedback, Air Law subject page and the Rules of the Air note, built from real content; progress is sample data. Harry picked the direction from three (Taxiway signs, Circular, Logbook). Direction notes in `.impeccable/surfaces/taxiway.md`.
-- **Tests:** screenshots at 430, 800 (light and dark) and 1280 px; no console errors; no overflow. Live app untouched, so no app tests run.
-- **Left:** Radio, Labs, Progress screens if he likes it. The design tool's launcher wouldn't run in this session, so its automated checks and reviewer weren't used.
-- **Questions:** drop magenta and the glass bar? Keep or recolour the logo? Open a PR for the mock-up? The two older mock-up branches (`brave-sagan`, `nice-hopper`) are still unmerged.

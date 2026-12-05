@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={'width':430,'height':1000});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
     pg.goto('file://'+os.getcwd()+'/hub_test.html')
-    pg.locator('button.nv:visible:has-text("Labs")').first.click()
+    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
     tiles=[];print('SR in chromium:',pg.evaluate("!!(window.SpeechRecognition||window.webkitSpeechRecognition)"))
     for lid,reps in [('xc',3),('circ',1),('ctlarr',1),('ctldep',1)]:
         for rep in range(reps):

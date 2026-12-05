@@ -8,7 +8,7 @@ with sync_playwright() as p:
             pg=b.new_page(viewport={'width':w,'height':h});errs=[]
             pg.on('pageerror',lambda e:errs.append(str(e)))
             pg.goto('file://'+os.getcwd()+'/hub_test.html')
-            pg.locator('button.nv:visible:has-text("Labs")').first.click()
+            pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
             n=pg.locator('[data-id="%s"]'%i).count()
             if n:
                 pg.locator('[data-id="%s"]'%i).first.click();pg.wait_for_timeout(300)

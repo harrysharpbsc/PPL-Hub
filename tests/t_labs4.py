@@ -16,7 +16,7 @@ async def main():
       pg=await b.new_page(viewport={'width':w,'height':hh})
       errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
       await pg.goto('file://'+os.getcwd()+'/hub_test.html')
-      await pg.locator('button.nv:visible:has-text("Labs")').first.click()
+      await pg.locator('button.nv:visible:has-text("Labs")').first.click();await pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
       print(w,'count',await pg.locator('.pick').count())
       await quiz(pg,'sort',w,('s4_sort.png',1))
       await quiz(pg,'daily',w,('s4_daily.png',1))

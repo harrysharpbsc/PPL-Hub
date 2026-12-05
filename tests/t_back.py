@@ -78,7 +78,7 @@ def run(br, dev, vp):
     back(); c('back from any tab -> Today (tabs do not stack)', scr() == 'Today' and not trap(), (scr(), trap()))
 
     # radio reference and drills live in Labs
-    tab('labs'); tap('#main [data-a=nav][data-v=radioref]')
+    tab('labs'); tap('#main details.lgrp[data-g=radio] summary'); tap('#main [data-a=nav][data-v=radioref]')
     c('radio reference open', scr() == 'Reference', scr())
     back(); c('back from reference -> Labs', scr() == 'Labs', scr())
     tap('#main [data-a=rstart][data-m=alpha]'); c('radio drill started from Labs', scr() == 'session', scr())
@@ -98,7 +98,7 @@ def run(br, dev, vp):
     back()
 
     # lab and kneeboard
-    tab('labs'); tap('#main [data-a=lab][data-id=inf]')
+    tab('labs'); tap('#main details.lgrp[data-g=fly] summary'); tap('#main [data-a=lab][data-id=inf]')
     c('flight lab open', scr() == 'session', scr())
     pg.locator('#kb-fab').dispatch_event('click'); pg.wait_for_timeout(300)
     kb = lambda: pg.evaluate("!document.getElementById('kb').hidden")

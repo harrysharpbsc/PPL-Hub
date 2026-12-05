@@ -19,7 +19,7 @@ with sync_playwright() as p:
     ctx.route(re.compile(r'https://cdn\.jsdelivr\.net/npm/@huggingface/transformers.*'),lambda r:r.fulfill(status=200,body=FAKE_TF,headers={'content-type':'application/javascript','access-control-allow-origin':'*'}))
     pg=ctx.new_page();errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
     pg.goto('http://localhost:8768/hub_test.html');pg.wait_for_timeout(300)
-    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.locator('[data-id="circ"]').click()
+    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})");pg.locator('[data-id="circ"]').click()
     pg.locator('.vtog button:has-text("Speaking")').first.click();pg.wait_for_timeout(500)
     print('asr state',pg.evaluate("__T.ASR.st+' '+__T.ASR.dev"),'| kb mode',pg.evaluate("document.querySelector('.vx-kb')!=null"))
     pg.locator('[data-k="go"]').click();pg.wait_for_timeout(500)

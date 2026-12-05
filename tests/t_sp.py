@@ -5,7 +5,7 @@ with sync_playwright() as p:
     for w,h in [(1280,900),(430,900)]:
         pg=b.new_page(viewport={'width':w,'height':h});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
         pg.goto('file://'+os.getcwd()+'/hub_test.html')
-        def nav(t): pg.locator('button.nv:visible:has-text("%s")'%t).first.click();pg.wait_for_timeout(150)
+        def nav(t): pg.locator('button.nv:visible:has-text("%s")'%t).first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})");pg.wait_for_timeout(150)
         shots=[]
         for t in ['Today','Practice','Labs','Progress']:
             nav(t);f='sp_%s_%d.png'%(t,w);pg.screenshot(path=f,full_page=True);shots.append(f)

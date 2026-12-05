@@ -5,7 +5,7 @@ with sync_playwright() as p:
     for w,h in [(1280,800),(800,1100)]:
         pg=b.new_page(viewport={'width':w,'height':h},has_touch=False);errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
         pg.goto('file://'+os.getcwd()+'/hub_test.html')
-        pg.locator('button.nv:visible:has-text("Labs")').first.click()
+        pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
         print('fab on labs page:',pg.locator('#kb-fab:visible').count())
         pg.locator('[data-id="xc"]').click();pg.wait_for_timeout(200)
         print('fab in fly lab:',pg.locator('#kb-fab:visible').count())
@@ -35,7 +35,7 @@ with sync_playwright() as p:
         n=pg.evaluate("KB.s.length") if False else None
         pg.locator('button:has-text("End")').first.click();pg.wait_for_timeout(200)
         hid=pg.locator('#kb:visible').count()==0;errs=[e for e in errs if 'importScripts' not in e];print(w,'kb hidden after end:',hid,errs);assert hid and not errs
-        pg.reload();pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.locator('[data-id="circ"]').click();pg.wait_for_timeout(300)
+        pg.reload();pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})");pg.locator('[data-id="circ"]').click();pg.wait_for_timeout(300)
         print('persisted open & strokes visible:',pg.locator('#kb:visible').count())
         pg.screenshot(path='kbd_p_%d.png'%w)
 print('PASS')

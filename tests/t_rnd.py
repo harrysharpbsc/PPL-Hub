@@ -20,7 +20,7 @@ with sync_playwright() as p:
     for w in (1024,390):
         pg=b.new_page(viewport={'width':w,'height':800});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
         pg.goto('file://'+os.getcwd()+'/hub_test.html')
-        pg.locator('button.nv:visible:has-text("Labs")').first.click()
+        pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
         for lid in ['xc','circ','ctlarr','ctldep']:  # random scenarios live inside these labs
             seen=set()
             for rep in range(4):

@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={'width':800,'height':900})
     pg.goto('file://'+os.getcwd()+'/hub_test.html')
-    pg.locator('button.nv:visible:has-text("Labs")').first.click()
+    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
     for lid in ['xc','circ','ctlarr','ctldep']:
         for rep in range(2):
             pg.locator('[data-id="%s"]'%lid).click();pg.locator('[data-k="go"]').click()

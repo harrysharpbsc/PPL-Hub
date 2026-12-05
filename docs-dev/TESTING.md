@@ -27,7 +27,7 @@ sandbox; `PPL_TEST_LOGS` and `PPL_VARIANT_DIR` say where logs and variant builds
 
 ## CI
 `.github/workflows/check.yml` runs on every pull request and every push to `main`: build, fail if
-`docs/index.html` is out of date, then `run.py ci` (quick + `t_idsync`, `t_sync`, `t_ref`, notes tools, `t_back`, `t_rseq`, `t_today_read`).
+`docs/index.html` is out of date, then `run.py ci` (quick + `t_idsync`, `t_sync`, `t_ref`, notes tools, `t_back`, `t_rseq`, `t_today_read`, `t_labacc`).
 Logs are kept as the run's `test-logs` artifact. A red Check must be fixed before Harry merges.
 
 ## Which tests to run
@@ -52,6 +52,7 @@ Logs are kept as the run's `test-logs` artifact. A red Check must be fixed befor
 | Build / minifier | `t_min.py` |
 | Error handler, Progress error log | `t_err.py` |
 | Navigation, back gesture | `t_back.py` |
+| Labs tab layout (drop-downs) | `t_labacc.py` |
 | `radio.js` | `t_content.py` (radio lint), then `ppl-rt-scenario`'s tests |
 | `.claude/hooks/session_start.py` | Run it by hand from the repo root (`python3 .claude/hooks/session_start.py`): under 3 s, exit 0, and in a fresh `git clone` |
 

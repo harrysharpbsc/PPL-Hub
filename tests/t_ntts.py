@@ -4,7 +4,7 @@ with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={'width':1100,'height':1000});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
     pg.route('**cdn.jsdelivr.net/**',lambda r:r.abort())
     pg.goto('file://'+os.getcwd()+'/hub_test.html')
-    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.locator('[data-id="xc"]').click()
+    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})");pg.locator('[data-id="xc"]').click()
     pg.locator('[data-k="fs"][data-f="eng"][data-v="fast"]').click();pg.wait_for_timeout(1500)
     print('status:',pg.locator('#ntts-st').inner_text())
     pg.locator('[data-k="go"]').click();pg.wait_for_timeout(800)
