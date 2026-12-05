@@ -18,13 +18,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Tests that exit non-zero on failure. Everything else is print-only for now (BACKLOG "Next": convert them).
 ASSERTING = {'t_asr', 't_assemble', 't_back', 't_codemap', 't_content', 't_dgsize', 't_dgtext', 't_drift', 't_err', 't_ids',
-             't_idsync', 't_kb', 't_labacc', 't_kbd', 't_md2sec', 't_min', 't_ntts', 't_piper', 't_ref', 't_rnd', 't_sec3',
+             't_idsync', 't_kb', 't_labacc', 't_todaytop', 't_kbd', 't_md2sec', 't_min', 't_ntts', 't_piper', 't_ref', 't_rnd', 't_sec3',
              't_rseq', 't_secdg', 't_smoke', 't_sync', 't_today_read', 't_voice_asr'}
 
 GROUPS = {
     'quick':     ['t_content', 't_codemap', 't_ids', 't_sec3', 't_err', 't_smoke'],
     'ci':        ['t_content', 't_codemap', 't_ids', 't_sec3', 't_err', 't_smoke', 't_idsync', 't_sync', 't_ref',
-                  't_md2sec', 't_drift', 't_assemble', 't_back', 't_rseq', 't_today_read', 't_labacc'],
+                  't_md2sec', 't_drift', 't_assemble', 't_back', 't_rseq', 't_today_read', 't_labacc', 't_todaytop'],
     'reading':   ['t_rseq', 't_today_read', 't_secdg'],
     'content':   ['t_content', 't_ref', 't_ids'],
     'notes':     ['t_md2sec', 't_drift', 't_assemble'],

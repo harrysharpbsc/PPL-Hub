@@ -21,12 +21,19 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
 - **Also live:** back gesture inside the app (PR #11), logo-design plugin (PR #12).
 - **Also live:** Radio merged into Labs (5 tabs); "Your week" at the top of Today (PR #15).
-- **On a branch, waiting for review:** `claude/tender-goldberg-adjt3e` (restarted from `main`): Labs areas as drop-downs.
+- **Also live:** Labs areas as drop-downs (PR #16).
+- **On a branch, waiting for review:** `claude/tender-goldberg-adjt3e` (restarted from `main`): cleaner Today top area.
 - **Branches:** Harry deleted every old `claude/*` branch on 4 Dec (logo and design mock-ups included; PR #13 closed).
 - **On a branch, waiting for review:** `claude/epic-dirac-bzjmxw`: notes on Today ("Today's reading", ~10 min a day in course order; Subjects → Read without drop-downs). Fact check of the first fortnight in `docs-dev/READING_CHECK.md`: 21 provisionally wrong bullets waiting for Harry.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-05 (afternoon) · `claude/tender-goldberg-adjt3e` → PR (see Current state)
+- **Done:** PR #16 merged. Harry's screenshot showed a cluttered Today header; mock-ups on a design canvas (https://claude.ai/artifact/AASC5eStL9zpVz29PzZCMM: Before, After, After v2). He chose v2; built it in `hub.html`: `.tbar` (brand + sync chip + theme top right), `weekMini()` beside the title, `weekStatsRow()` figures row; `syChip` shows a short label (`syShort`) with a sync icon (`IC.sync`), full text stays in its aria-label. `weekCard` now only on Progress; `.syrow` CSS removed.
+- **Tests:** new `t_todaytop.py` (in `ci`); `run.py ci layout`: 17 PASS, 5 print-only (logs read: no overflow, only blocked model downloads); `t_sync` passes with the short label.
+- **Left:** check it on the tablet and phone after merging.
+- **Questions:** none.
 
 ### 2026-12-05 (later) · `claude/tender-goldberg-adjt3e` → PR (see Current state)
 - **Done:** PR #15 merged; branch restarted from `main`. Harry asked for each Labs area to be a drop-down; he chose all closed on open, several open at once.
@@ -110,10 +117,3 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - UK IPO and EUIPO, classes 9 and 41
   - Companies House and the app stores
 - **Questions:** none new. Older open questions are unchanged (PR #3, the old 4 Nov branches, the 14 orphaned cards).
-
-### 2026-12-04 (later) · `claude/affectionate-rubin-jd4rnz` → branch only (no PR yet)
-- **Done:** Harry didn't like mock-up D; he asked for the current app to look better with layout, structure and content unchanged. Added a "Refinement pass" block at the end of the CSS in `src/hub.html` (plus `--ink-3` darkened to #5E6A80 for contrast): one radius scale (panels 16, inner 12, chips round), one panel shadow, small text on two sizes (14/13.8 px), shared heading face and weight, tabular numbers, 18 px panel padding, hover/press states on every button kind, focus rings that aren't clipped inside panels, one pill style for every right/wrong-style switch (options 8 px apart), faint colour fills on Again/Hard/Good/Easy, tab bar labels in `--ink-2`. No markup or JS changed. Also published a clickable Taxiway canvas (claude.ai artifact) before that; superseded.
-- **Tests:** `run.py ci` 12 PASS; `layout` group: `t_sp` now reports no tight buttons (the old Tapping/Speaking gap is fixed); diagrams group 3 PASS. Screens checked at 430 and 800 px, light and dark.
-- **Then:** at Harry's request, removed the Taxiway mock-up (`mockups/taxiway/`, its surface brief, and the claude.ai canvas) and added mock-up E, `mockups/refined/` (screens and before/after of this version; the clickable version is the built app).
-- **Left:** open the PR when Harry says.
-- **Questions:** none.
