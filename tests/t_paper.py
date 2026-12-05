@@ -4,7 +4,7 @@ from PIL import Image
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={'width':700,'height':900});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
     pg.goto('file://'+os.getcwd()+'/hub_test.html')
-    def labs(): pg.locator('button.nv:visible:has-text("Labs")').first.click()
+    def labs(): pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
     labs();shots=[]
     # row side view: find item
     pg.locator('[data-id="row"]').click();pg.locator('[data-k="go"]').click()

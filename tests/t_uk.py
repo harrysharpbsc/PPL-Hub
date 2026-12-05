@@ -7,7 +7,7 @@ async def main():
       pg=await b.new_page(viewport={'width':w,'height':hh})
       errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
       await pg.goto('file://'+os.getcwd()+'/hub_test.html')
-      await pg.locator('button.nv:visible:has-text("Labs")').first.click()
+      await pg.locator('button.nv:visible:has-text("Labs")').first.click();await pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
       await pg.locator('[data-id="ukmap"]').click()
       await pg.wait_for_timeout(300)
       await pg.screenshot(path='uk0_%d.png'%w)

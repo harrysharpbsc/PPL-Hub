@@ -7,7 +7,7 @@ async def main():
       pg=await b.new_page(viewport={'width':w,'height':hh})
       errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
       await pg.goto('file://'+os.getcwd()+'/hub_test.html')
-      await pg.locator('button.nv:visible:has-text("Labs")').first.click()
+      await pg.locator('button.nv:visible:has-text("Labs")').first.click();await pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
       for lid in ['row','chart','alt','inst']:
         await pg.locator('[data-id="%s"]'%lid).click(); await pg.locator('[data-k="go"]').click()
         for q in range(12):

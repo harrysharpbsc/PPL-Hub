@@ -10,7 +10,7 @@ window.SpeechRecognition=window.webkitSpeechRecognition=R})()"""
 with sync_playwright() as p:
     b=p.chromium.launch();ctx=b.new_context(viewport={'width':430,'height':1000});ctx.add_init_script(FAKE);pg=ctx.new_page();errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
     pg.goto('file://'+os.getcwd()+'/hub_test.html')
-    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.locator('[data-id="circ"]').click()
+    pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})");pg.locator('[data-id="circ"]').click()
     pg.locator('.vtog button:has-text("Speaking")').first.click();pg.locator('[data-k="go"]').click();pg.wait_for_timeout(400)
     for case,gap,hold,phr in [('3 phrases, 1.5s gaps',1500,'normal',['Wycombe Information','Golf Victor Oscar','Cessna 172 at the hold runway two four ready for departure']),
                              ('tap mode, 6s gap',6000,'tap',['Wycombe Information','Golf Victor Oscar ready for departure'])]:

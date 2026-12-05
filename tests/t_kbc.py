@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={'width':1280,'height':800});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
     pg.goto('file://'+os.getcwd()+'/hub_test.html')
-    def labs(): pg.locator('button.nv:visible:has-text("Labs")').first.click()
+    def labs(): pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
     def scribble():
         bx=pg.locator('#kb-cv').bounding_box();pg.mouse.move(bx['x']+80,bx['y']+40);pg.mouse.down();pg.mouse.move(bx['x']+200,bx['y']+80,steps=8);pg.mouse.up()
         pg.locator('[data-kbt="type"]').click();pg.locator('#kb-txt').fill('QNH 1009');pg.locator('[data-kbt="draw"]').click()

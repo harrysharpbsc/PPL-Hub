@@ -578,6 +578,12 @@ details.how summary .chev2{transition:transform .15s}
 details.how[open] summary .chev2{transform:rotate(90deg)}
 details.how .explain{padding:0 18px 18px}
 details.how .explain div{border:0;background:var(--surface-2)}
+details.how summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:inherit}
+details.how.lgrp{margin-top:12px}
+.lgrp .lgb{padding:0 12px 14px}
+.lgrp .lgb>.card+.card{margin-top:8px}
+.lgrp .lgb>p.m:first-child{margin:0 6px 10px}
+.lgrp .lgb>.sub-t:first-of-type{margin-top:4px}
 .mthm.thm{width:44px;height:44px;min-height:44px;padding:0;justify-content:center;flex:none}
 .mthm.thm span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .mthm.thm svg{width:20px;height:20px}
@@ -848,7 +854,7 @@ function startCalc(k){var keys=Object.keys(CALC),items=[];for(var i=0;i<8;i++){v
 function numOk(typed,it){var v=parseFloat(String(typed).replace(',','.'));return!isNaN(v)&&Math.abs(v-it.ans)<=it.tol}
 
 /* ---------- state ---------- */
-var ui={view:'today',sub:null,topic:null,listen:false},ses=null,resetArm=false;
+var ui={view:'today',sub:null,topic:null,listen:false,labOpen:{}},ses=null,resetArm=false;
 
 /* ---------- theme ---------- */
 function curTheme(){var t=document.documentElement.getAttribute('data-theme');if(t)return t;try{return window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){return'light'}}
@@ -1211,7 +1217,7 @@ function vRb(s){
 function radioBlocks(){
   var pk=function(m,sub){return'<button class="pick" data-a="rstart" data-m="'+m+'"><span><b>'+RMODES[m]+'</b>'+(sub?'<br><span class="m" style="font-family:var(--f-body);font-size:.84rem">'+sub+'</span>':'')+'</span><span class="m">'+rstat(m)+'</span></button>'};
   var tts=ttsOk();
-  var drills='<h2 class="sec-t">Radio drills</h2><p class="m">Practise radiotelephony from CAP 413 (Edition 24, effective 1 July 2026) until the words come naturally.</p>'
+  var drills='<p class="m">Practise radiotelephony from CAP 413 (Edition 24, effective 1 July 2026) until the words come naturally.</p>'
   +(tts?'<div class="card"><div class="row"><div><h3>Listening practice</h3><p class="m">'+(ui.listen?'Controller messages are hidden until you ask. Listen first, then reply.':'Controller messages show as text. Switch on to train your ear.')+'</p></div><button class="btn sm '+(ui.listen?'':'alt')+'" data-a="rlisten">'+(ui.listen?'On':'Off')+'</button></div></div>':'')
   +'<h3 class="sub-t">Warm up</h3><div class="card">'+pk('alpha','Letters to words and back')+pk('spell','Build G-xxxx in phonetics')+pk('num','Frequencies, QNH, altitude, headings')+'</div>'
   +'<h3 class="sub-t">Say it right</h3><div class="card">'+pk('prow','Roger, wilco, affirm, unable and more')+pk('rbk','Choose the correct readback')+'</div>'
@@ -1503,6 +1509,8 @@ function backupLoad(f){var r=new FileReader();r.onload=function(){try{var j=JSON
   if(!n)throw 0;toast('Backup added to this device, reloading…');setTimeout(function(){location.reload()},900)}catch(e){toast('That file is not a PPL Study Hub backup')}};r.readAsText(f)}
 document.addEventListener('change',function(e){if(e.target&&e.target.id==='restore-file'&&e.target.files&&e.target.files[0]){backupLoad(e.target.files[0]);e.target.value=''}});
 document.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(b)act(b.dataset.a,b.dataset)});
+/* Labs areas: remember which drop-downs are open while the app is open, so a re-render keeps them (not saved) */
+document.addEventListener('toggle',function(e){var d=e.target;if(d&&d.matches&&d.matches('details.lgrp'))ui.labOpen[d.dataset.g]=d.open},true);
 document.addEventListener('input',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.a==='lxr')labOn({k:'r',v:t.value,f:t.dataset.f})});
 document.addEventListener('keydown',function(e){
   if(!ses)return;

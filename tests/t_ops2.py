@@ -33,7 +33,7 @@ async def main():
       pg=await b.new_page(viewport={'width':w,'height':800})
       errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
       await pg.goto('file://'+os.getcwd()+'/hub_test.html')
-      await pg.locator('button.nv:visible:has-text("Labs")').first.click()
+      await pg.locator('button.nv:visible:has-text("Labs")').first.click();await pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
       for l in ['ctlarr','ctldep']: await flight(pg,l)
       for l in ['join','signs','divert','join','signs','divert']: await quiz(pg,l)
       print(w,errs)

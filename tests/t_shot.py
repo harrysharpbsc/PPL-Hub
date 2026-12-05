@@ -5,7 +5,7 @@ async def main():
     b=await p.chromium.launch()
     pg=await b.new_page(viewport={'width':390,'height':844})
     await pg.goto('file://'+os.getcwd()+'/hub_test.html')
-    await pg.locator('button.nv:visible:has-text("Labs")').first.click()
+    await pg.locator('button.nv:visible:has-text("Labs")').first.click();await pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
     await pg.screenshot(path='s_list.png')
     await pg.locator('[data-id="xc"]').click(); await pg.locator('[data-k="go"]').click()
     await pg.wait_for_selector('.lev .chipb'); 

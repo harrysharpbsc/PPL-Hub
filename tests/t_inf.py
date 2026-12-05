@@ -11,7 +11,7 @@ async def main():
     b=await p.chromium.launch(); pg=await b.new_page()
     errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
     await pg.goto('file://'+os.getcwd()+'/hub_test.html')
-    await pg.locator('button.nv:visible:has-text("Labs")').first.click()
+    await pg.locator('button.nv:visible:has-text("Labs")').first.click();await pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
     await pg.locator('[data-id="inf"]').click()
     for ix in range(4):
       await pg.locator('[data-k="go"]').click()

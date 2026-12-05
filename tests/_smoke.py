@@ -19,7 +19,7 @@ def run(f='hub_download.html'):
         pg.goto('file://' + os.getcwd() + '/' + f); pg.wait_for_timeout(500)
         def nav(t):
             l = pg.locator('button.nv:visible:has-text("%s")' % t)
-            if l.count(): l.first.click(); pg.wait_for_timeout(150)
+            if l.count(): l.first.click(); pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})"); pg.wait_for_timeout(150)
         def end():
             l = pg.locator('button:has-text("End")')
             if l.count(): l.first.click(); pg.wait_for_timeout(150)

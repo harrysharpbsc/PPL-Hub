@@ -5,7 +5,7 @@ with sync_playwright() as p:
     b=p.chromium.launch()
     for w,h in [(430,1000),(1280,900)]:
         pg=b.new_page(viewport={'width':w,'height':h});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
-        pg.goto('file://'+os.getcwd()+'/hub_test.html');pg.locator('button.nv:visible:has-text("Labs")').first.click()
+        pg.goto('file://'+os.getcwd()+'/hub_test.html');pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
         pg.locator('[data-id="articles"]').click();pg.wait_for_timeout(100)
         if w==430: pg.screenshot(path=OUT+'/art_menu.png',full_page=True)
         for bi in ['0','1','2','3','4','all']:

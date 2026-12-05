@@ -14,7 +14,7 @@ with sync_playwright() as p:
         res={}
         def nav(t):
             l=pg.locator('button.nv:visible:has-text("%s")'%t)
-            if l.count(): l.first.click();pg.wait_for_timeout(150)
+            if l.count(): l.first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})");pg.wait_for_timeout(150)
         def scan(name):
             r=pg.evaluate(JS)
             if r: res[name]=r[:6]

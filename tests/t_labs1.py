@@ -9,7 +9,7 @@ async def main():
       pg.on('pageerror',lambda e:errs.append(str(e)))
       pg.on('console',lambda m:errs.append(m.text) if m.type=='error' and 'fonts' not in m.text and 'ERR_' not in m.text else None)
       await pg.goto('file://'+__import__('os').getcwd()+'/hub_test.html')
-      await pg.locator('button.nv:visible:has-text("Labs")').first.click()
+      await pg.locator('button.nv:visible:has-text("Labs")').first.click();await pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
       print(w,'labs list', (await pg.locator('.pick').count()))
       # xc lab
       await pg.locator('[data-id="xc"]').click()

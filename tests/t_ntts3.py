@@ -10,7 +10,7 @@ with sync_playwright() as p:
     ctx.route('**huggingface.co/**',hf)
     pg.goto('file://'+os.getcwd()+'/hub_test.html')
     for run in range(2):
-        pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.locator('[data-id="xc"]').click();pg.wait_for_timeout(4000)
+        pg.locator('button.nv:visible:has-text("Labs")').first.click();pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})");pg.locator('[data-id="xc"]').click();pg.wait_for_timeout(4000)
         st=pg.locator('#ntts-st').inner_text() if pg.locator('#ntts-st').count() else None
         print('run',run,'status:',st,'| hf fetches so far:',hits['hf'],'| vmap:',pg.evaluate("JSON.stringify(__T.NTTS.vmap)")[:200])
         pg.reload()

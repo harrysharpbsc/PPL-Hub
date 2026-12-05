@@ -7,7 +7,7 @@ async def main():
       pg=await b.new_page(viewport={'width':w,'height':hh})
       errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
       await pg.goto('file://'+os.getcwd()+'/hub_test.html')
-      await pg.locator('button.nv:visible:has-text("Labs")').first.click()
+      await pg.locator('button.nv:visible:has-text("Labs")').first.click();await pg.evaluate("document.querySelectorAll('#main details.lgrp').forEach(function(d){d.open=true})")
       # wb
       await pg.locator('[data-id="wb"]').click()
       if w==390: await pg.screenshot(path='s3_wb.png',full_page=True)
