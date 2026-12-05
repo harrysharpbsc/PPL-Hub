@@ -42,7 +42,7 @@ src/labs*.js (sorted by filename; labs50data packed) ───────┤ /*
   frozen `IDTMAP` (old topic name → id), so a device updated months later still migrates. Safety copy:
   localStorage `ppl-hub-v1-premig`.
 - **Rendering:** `render()` rebuilds the main view as an HTML string from `ui`/`ses` (`vToday`, `vSubjects`,
-  `vTopic`, `vPractice`, `vRadio`, `vProgress`, `vMock`, ...). `go(view, opts)` navigates.
+  `vTopic`, `vPractice`, `radioBlocks` (radio drills, shown in Labs), `vProgress`, `vMock`, ...). `go(view, opts)` navigates.
 - **Events:** one delegated click listener: any element with `data-a` calls `act(action, dataset)`. Labs use
   `data-a="lx" data-k=... data-v=...` and their own `on` handler.
 - **Spaced repetition:** Leitner boxes 0–5 (`nextBox`, `isDue`, `INT` intervals), daily new-card quota

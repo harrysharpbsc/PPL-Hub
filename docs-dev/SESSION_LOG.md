@@ -20,11 +20,20 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Blocked:** CAP 413 can't be fetched (`www.caa.co.uk` blocked). Syllabus list and per-subject mock figures wait for Harry's CAA material.
 - **Name:** the platform will be called **Fledgeway** (DECISIONS, 2026-12-04). It isn't renamed yet: Harry's domain and trademark checks come first.
 - **Also live:** back gesture inside the app (PR #11), logo-design plugin (PR #12).
+- **On a branch, waiting for review:** `claude/tender-goldberg-adjt3e`: Radio merged into Labs (5 tabs); "Your week" at the top of Today.
 - **Branches:** Harry deleted every old `claude/*` branch on 4 Dec (logo and design mock-ups included; PR #13 closed).
 - **On a branch, waiting for review:** `claude/epic-dirac-bzjmxw`: notes on Today ("Today's reading", ~10 min a day in course order; Subjects → Read without drop-downs). Fact check of the first fortnight in `docs-dev/READING_CHECK.md`: 21 provisionally wrong bullets waiting for Harry.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-05 · `claude/tender-goldberg-adjt3e` → PR (see Current state)
+- **Done:** Harry asked to merge Radio and Labs and to put weekly progress at the top of Today. He chose: keep the name **Labs**, lay it out **by skill**, "Your week" **above the route**.
+  - `hub.html`: Radio tab removed (`TABS`, `navHtml`, view map, `exitSession`, tab bar 6→5 columns, unused `IC.radio` removed); `vRadio` → `radioBlocks()` returns the drills block and the scenario buttons; reference sheet's Back goes to Labs; new `.sub-t` sub-heading style; `vToday` puts `weekCard()` first.
+  - `labs1.js` `vLabs`: Radio drills, then Fly and talk (flight labs + radio scenarios), Look and decide, Plan and calculate, Games.
+- **Tests:** `t_back` updated (5 tabs, no Radio tab; reference, drill and scenario from Labs return to Labs) and tab lists in `_smoke`, `t_scan`, `t_scan2`, `t_sp`. `run.py ci layout`: 15 PASS, 5 print-only (logs read: no overflow, only the blocked model downloads). Screenshots at 430/800 (light, dark)/1280: no overflow, tab labels fit.
+- **Left:** look at it on the tablet and phone after merging.
+- **Questions:** none.
 
 ### 2026-12-04 (late night) · `claude/epic-dirac-bzjmxw` → PR (see Current state)
 - **Done:** Harry deleted all outstanding branches (the session proxy refused my deletes, so he did it on GitHub). Then: notes moved onto Today (Harry chose course order, ~10 min a day, same reader under Subjects, fact check of the first fortnight).
@@ -106,9 +115,3 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** screenshots at 430, 800 (light and dark) and 1280 px; no console errors; no overflow. Live app untouched, so no app tests run.
 - **Left:** Radio, Labs, Progress screens if he likes it. The design tool's launcher wouldn't run in this session, so its automated checks and reviewer weren't used.
 - **Questions:** drop magenta and the glass bar? Keep or recolour the logo? Open a PR for the mock-up? The two older mock-up branches (`brave-sagan`, `nice-hopper`) are still unmerged.
-
-### 2026-12-02 (evening) · `claude/magical-cray-h55fj3` (reset to `main` after PR 2b merged) → PR
-- **Done:** PR 2b merged; its first Check runs (PR and push to `main`) were green in under 3 minutes. Branch protection: the API call to create the ruleset was refused by the session proxy (twice, also after Harry reconnected GitHub), so Harry created "protect main" in GitHub settings; read back and corrected with him (it was saved disabled, without the `check` status, and with "extra approval for unattributed changes" on). Now active and correct. Recorded in DECISIONS; BACKLOG "Now" cleared.
-- **Tests:** none needed (docs only); this PR's own Check run proves the ruleset requires `check`.
-- **Left:** PR #3 needs `main` merged in or closing (Harry's call). Next work from BACKLOG "Next".
-- **Questions:** the two old 4 Nov branches; recovering the 14 orphaned Aviation Law cards.

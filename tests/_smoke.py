@@ -23,7 +23,7 @@ def run(f='hub_download.html'):
         def end():
             l = pg.locator('button:has-text("End")')
             if l.count(): l.first.click(); pg.wait_for_timeout(150)
-        for t in ['Today', 'Practice', 'Radio', 'Labs', 'Progress', 'Subjects']: nav(t)
+        for t in ['Today', 'Practice', 'Labs', 'Progress', 'Subjects']: nav(t)
         nav('Subjects'); n = pg.locator('button.sc[data-a="sub"]').count()
         for i in range(n):
             nav('Subjects'); pg.locator('button.sc[data-a="sub"]').nth(i).click(); pg.wait_for_timeout(100)

@@ -58,6 +58,9 @@ Dates come from the commit log. A decision without a date was made before the hi
 - **Harry.** Quiz questions are written in the style of his textbooks' practice questions, but never copied word for word, because the repo is public.
 
 ## Design
+- **2026-12-05 · Harry.** **Radio is merged into Labs**: five tabs (Today, Subjects, Practice, Labs, Progress). Labs is laid out by skill: Radio drills (listening toggle, warm up, say it right, build the call, quick questions, reference sheet), then Fly and talk (the radio flights *and* the radio scenarios together), then Look and decide, Plan and calculate, Games. Nothing removed.
+  - **Why:** fewer tabs, and radio practice and flights belong together.
+- **2026-12-05 · Harry.** **"Your week" sits at the top of Today**, above the route, so the week can be checked at a glance. "Closest to the pass mark" now takes the full width below the reading. Progress keeps its own copy of "Your week".
 - **2026-12-04 · Harry.** Notes are read on **Today**, not in drop-downs. Today has a "Today's reading" leg and block: about **10 minutes** of notes a day, in **course order** (subject 1→9; within a subject his notes by number, then CAA-guidance topics; sections top to bottom), carrying on from the first unread section, with "Read more" to carry on. Subjects → topic → Read shows the same plain reader (every section open, read ones ticked). Diagrams sit under their section.
   - **Why:** reading one section at a time from a drop-down was hard going; a daily, ordered read fits short sessions on the tablet.
   - **How:** the build only generates the order (`RSEQ`); the text is rendered straight from the topic files, so nothing is rewritten. Reading progress is `S.rd` keyed on stable section ids and syncs; finishing every section of a topic ticks its "Read the note" step.

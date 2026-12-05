@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-02 (evening) · `claude/magical-cray-h55fj3` → PR
+- PR 2b merged; Harry created the "protect main" ruleset (PR + green `check`) after the session proxy refused the API call; read back and corrected with him.
+
 ### 2026-12-02 · `claude/magical-cray-h55fj3` → PR 2b
 - `radio.js` lint, error log (`ppl-errlog`, Progress → Error log), `tests/run.py` with PASS / FAIL / NO SIGNAL, CI workflow `check.yml`; `t_smoke`/`t_min` now fail on real errors.
 
