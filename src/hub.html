@@ -673,7 +673,8 @@ textarea{border-radius:var(--r-inner)}
 .chev2{stroke:var(--ink-2)}
 
 /* Lessons (Dec 2026) */
-.les{max-width:72ch;min-width:0}
+.les-page{max-width:72ch;margin-inline:auto;min-width:0}
+.les{min-width:0}
 .les-hd{margin-bottom:8px}
 .les-win{font-size:1.1rem;margin-top:8px}
 .les-meta{margin-top:6px}
@@ -1073,7 +1074,7 @@ function render(){
   var sk=streak();
   $('rail').innerHTML='<div class="brand">'+LOGO+'<b>PPL Study Hub</b><span>UK CAA PPL(A) · 9 exam subjects</span></div><nav class="navl" aria-label="Main">'+navHtml()+'</nav>'+thmBtn()+'<div class="streak">'+(sk?sk+' day streak':'Start a streak today')+'<small>'+(S.days[today()]||0)+' answers today</small></div>';
   $('tabbar').innerHTML=navHtml();
-  var f=ses?vSession:({today:vToday,practice:vPractice,radioref:vRadioRef,labs:vLabs,sheet:vSheet,subjects:vSubjects,subject:vSubject,topic:vTopic,read:vRead,lesson:vLesson,progress:vProgress}[ui.view]);
+  var f=ses?vSession:({today:vToday,practice:vPractice,radioref:vRadioRef,labs:vLabs,sheet:vSheet,subjects:vSubjects,subject:vSubject,topic:vTopic,read:vRead,lesson:function(){return'<div class="les-page">'+vLesson()+'</div>'},progress:vProgress}[ui.view]);
   $('main').innerHTML=f();
   var lt=!ses&&ui.view==='lesson'&&LESSONS[ui.lesson];document.title=lt?lt.num+'. '+plain(lmIn(lt.title))+' \u00b7 PPL Study Hub':'PPL Study Hub';
   rdFill();lesAfter();
