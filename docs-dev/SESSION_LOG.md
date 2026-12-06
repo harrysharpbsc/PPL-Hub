@@ -22,12 +22,19 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Also live:** back gesture inside the app (PR #11), logo-design plugin (PR #12).
 - **Also live:** Radio merged into Labs (5 tabs); "Your week" at the top of Today (PR #15).
 - **Also live:** Labs areas as drop-downs (PR #16).
-- **On a branch, waiting for review:** `claude/tender-goldberg-adjt3e` (restarted from `main`): cleaner Today top area.
+- **Also live:** cleaner Today top area (PR #17).
+- **On a branch, waiting for review:** `claude/tender-goldberg-adjt3e` (restarted from `main`): app name no longer cut off beside "Tap to sync".
 - **Branches:** Harry deleted every old `claude/*` branch on 4 Dec (logo and design mock-ups included; PR #13 closed).
 - **On a branch, waiting for review:** `claude/epic-dirac-bzjmxw`: notes on Today ("Today's reading", ~10 min a day in course order; Subjects → Read without drop-downs). Fact check of the first fortnight in `docs-dev/READING_CHECK.md`: 21 provisionally wrong bullets waiting for Harry.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-05 (late afternoon) · `claude/tender-goldberg-adjt3e` → PR (see Current state)
+- **Done:** PR #17 merged. "PPL Study Hub" was cut off beside "Tap to sync" on the phone. `hub.html`: the name no longer shrinks (`.tbar .mbrand{flex:none}`, no ellipsis); `syShort()` now returns two parts and `syChip()` shows them on two short lines under 600 px ("Tap to sync" / "4 Dec 23:46"), one line with " · " above; under 420 px the logo is 32 px, the name 1.1rem and the small sync icon hidden (the dot stays). Same words; full wording still in the aria-label.
+- **Tests:** `t_todaytop` now also 360 and 390 px, checks the name is never cut and the label lines, plus a real "Tap to sync" state (stubbed sign-in refusal). `run.py quick`, `t_sync`: pass. Below 360 px the sync lines (not the name) get an ellipsis.
+- **Left:** check on the phone after merging.
+- **Questions:** none.
 
 ### 2026-12-05 (afternoon) · `claude/tender-goldberg-adjt3e` → PR (see Current state)
 - **Done:** PR #16 merged. Harry's screenshot showed a cluttered Today header; mock-ups on a design canvas (https://claude.ai/artifact/AASC5eStL9zpVz29PzZCMM: Before, After, After v2). He chose v2; built it in `hub.html`: `.tbar` (brand + sync chip + theme top right), `weekMini()` beside the title, `weekStatsRow()` figures row; `syChip` shows a short label (`syShort`) with a sync icon (`IC.sync`), full text stays in its aria-label. `weekCard` now only on Progress; `.syrow` CSS removed.
@@ -103,17 +110,3 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** none needed (settings only; JSON checked).
 - **Left:** Harry merges PR #9; then try `/setup-matt-pocock-skills` in a new session.
 - **Questions:** none.
-
-### 2026-12-04 · `claude/keen-bardeen-27hvr7` → PR (see below)
-- **Done:**
-  - Naming session for the platform: interviewed Harry (product, audience, tone, constraints), then went through several rounds of invented names.
-  - Each name was checked by web search. The quick checks missed several names that turned out to be taken, so every name was then given an extended search.
-  - Harry chose **Fledgeway**. Recorded in DECISIONS ("Name and brand", new section), with the reasons, the checks done, what is still unchecked, and the rejected names.
-  - BACKLOG: name checks (Waiting for Harry); rename the app (Later).
-- **Tests:** `run.py quick`: 6 PASS (content, codemap, ids, sections, error log, smoke). Docs-only change.
-- **Left:** the app is not renamed yet. First Harry checks:
-  - domains (blocked from cloud sessions)
-  - social handles
-  - UK IPO and EUIPO, classes 9 and 41
-  - Companies House and the app stores
-- **Questions:** none new. Older open questions are unchanged (PR #3, the old 4 Nov branches, the 14 orphaned cards).

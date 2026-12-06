@@ -573,10 +573,12 @@ body{font-size:17px;line-height:1.55}
 .wsum{padding:14px 18px;border-top:1px solid var(--line);color:var(--ink-2);font-size:.95rem}
 /* Today top area (Dec 2026): controls top right, week chart beside the title, figures in one row */
 .tbar{display:flex;align-items:center;gap:8px;min-height:44px;margin:0 0 18px}
-.tbar .mbrand{margin:0;min-width:0}.tbar .mbrand b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tbar .mbrand{margin:0;flex:none}.tbar .mbrand b{white-space:nowrap}
 .tctl{margin-left:auto;display:flex;align-items:center;gap:8px;min-width:0}
 .sychip.mini{border:0;background:none;color:var(--ink-3);min-height:44px;padding:0 6px;gap:6px;font-size:.8rem;min-width:0}
-.sychip.mini span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sychip.mini .syl{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sychip.mini .syl b{font-weight:inherit}
+@media(max-width:599.98px){.sychip.mini .syl{display:flex;flex-direction:column;align-items:flex-end;line-height:1.15;text-align:right}.sychip.mini .syl b{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sychip.mini .syl .sep{display:none}}
+@media(max-width:419.98px){.tbar .mbrand{gap:8px}.tbar .mbrand svg{width:32px;height:32px}.tbar .mbrand b{font-size:1.1rem}.sychip.mini{padding:0 4px;gap:5px}.sychip.mini svg{display:none}}
 .sychip.mini i{width:6px;height:6px}
 .sychip.mini svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .tbar .mthm.thm{border:0;background:none}
@@ -1521,8 +1523,9 @@ function syWhen(){var a=+syGet('at');if(!a)return'';var d=new Date(a),now=new Da
 function syState(){var st=SY.st;if(!st||st==='ok')st=syTok()?(syGet('at')?'ok':'busy'):'paused';return st}
 function syText(){var st=syState(),w=syWhen();
   return st==='busy'?'Syncing…':st==='loading'?'Connecting to Google…':st==='wait'?'Syncs when you finish this session':st==='err'?'Sync failed: tap to try again':st==='paused'?'Tap to sync'+(w?' (last '+w+')':''):'Synced'+(w?' '+w:'')}
-function syShort(){var st=syState(),w=syWhen();return st==='busy'?'Syncing…':st==='loading'?'Connecting…':st==='wait'?'Syncs after this session':st==='err'?'Sync failed · tap to retry':st==='paused'?'Tap to sync'+(w?' · '+w:''):'Synced'+(w?' '+w:'')}
-function syChip(){var st=syState();return'<button id="sy-chip" class="sychip mini '+st+'" data-a="sync" aria-label="Sync progress: '+esc(syText())+'"><i></i><span>'+esc(syShort())+'</span>'+IC.sync+'</button>'}
+/* short sync label in two parts: one line on wider screens, two short lines on a phone so the app name beside it is never cut (Dec 2026) */
+function syShort(){var st=syState(),w=syWhen();return st==='busy'?['Syncing…']:st==='loading'?['Connecting…']:st==='wait'?['Syncs after','this session',' ']:st==='err'?['Sync failed','tap to retry']:st==='paused'?(w?['Tap to sync',w]:['Tap to sync']):(w?['Synced',w,' ']:['Synced'])}
+function syChip(){var st=syState();return'<button id="sy-chip" class="sychip mini '+st+'" data-a="sync" aria-label="Sync progress: '+esc(syText())+'"><i></i><span class="syl">'+(function(p){return'<b>'+esc(p[0])+'</b>'+(p[1]?'<b class="sep">'+(p[2]||' · ')+'</b><b>'+esc(p[1])+'</b>':'')})(syShort())+'</span>'+IC.sync+'</button>'}
 function syCard(){if(!SYNC_CID)return'';setTimeout(function(){syLoadGis()},0);
   if(!syOn())return'<h2 class="sec-t">Sync between devices</h2><div class="card" id="sy-card"><p>Keep your progress the same on your phone and tablet. It is saved privately in a hidden app folder in your Google Drive, which only this app can open.</p><p class="m" style="margin-top:6px">Voices, keyboard or voice answering, dark mode and the kneeboard stay separate on each device.</p><div class="acts"><button class="btn" data-a="sync">Connect Google account</button></div></div>';
   var st=syState();
