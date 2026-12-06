@@ -73,6 +73,7 @@ shuffled at run time, so never write "all of the above". How to write good ones:
 | `ppl-diagram` | Any diagram work. |
 | `ppl-rt-scenario` | Adding or changing a radio drill, fly-and-talk flight or `radio.js` item. |
 | `ppl-ship` | End of every session: tests, docs, session log, PR. |
+| `teach` | Writing a lesson (`src/lessons/`) from a topic's notes and diagrams. Workspace and how it maps to the app: `docs-dev/teach/README.md`. |
 
 Agent `.claude/agents/aviation-reviewer.md`: independent, read-only fact check of cards and questions
 against UK sources (used by `ppl-content-review`).
@@ -82,6 +83,7 @@ against UK sources (used by `ppl-content-review`).
   engine, backup and sync, in one IIFE.
 - `src/content/<NN-subject>/<seq>-<slug>.json`: one topic per file; linted on every build.
 - `src/labs*.js`: labs and diagrams, concatenated in filename order (a file can only use earlier files' globals).
+- `src/lessons/<NN>-<lessonId>.json`: lessons (Today's lesson), written with `teach`; linted on every build.
 - `src/radio.js`: radio drill bank (`RB`). `src/syllabus.py`: coverage report.
 - `docs/` = **the published site**. `docs/index.html` is generated: never edit it. **Never put dev docs in
   `docs/`**: they would be public. Dev docs live in `docs-dev/`.

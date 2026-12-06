@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-04 (evening) · `claude/lucid-albattani-n6uahv` → PR #9
+- Enabled Matt Pocock's skills plugin (`mattpocock-skills@mattpocock`) in `.claude/settings.json`. (On 6 Dec it turned out plugins don't install in cloud sessions; `teach` was copied into `.claude/skills`.)
+
 ### 2026-12-04 · `claude/keen-bardeen-27hvr7` → PR (see below)
 - …
 

@@ -7,6 +7,7 @@ format and lints `radio.js`; the lab formats are not linted yet.
 | Content | File | Linted? |
 |---|---|---|
 | Topics: notes (sections), summaries, cards, MCQs | `src/content/<NN-subject>/<seq>-<slug>.json` | Yes, on every build |
+| Lessons (written with the `teach` skill) | `src/lessons/<NN>-<lessonId>.json` | Yes, on every build |
 | Known wrong facts and house rules | `src/content/errata.json` | Used by the lint |
 | Radio drill bank (`RB`) | `src/radio.js` | Yes (no refs; see below) |
 | Fly-and-talk flights (random scenarios) | `src/labs62.js` (`RND.*`), run by `flightLab` in `labs1.js` | No (tests: `t_rnd*`, `t_grade`) |
@@ -70,6 +71,29 @@ format and lints `radio.js`; the lab formats are not linted yet.
 ### `errata.json`
 `[{"re": regex, "unless"?: regex, "msg": why it's wrong}]`. Add an entry whenever a wrong fact is found
 (e.g. a textbook answer key error), so it can't come back.
+
+## Lessons (`src/lessons/<NN>-<lessonId>.json`, Dec 2026)
+A short lesson built from one topic's note sections and diagrams, written with the `teach` skill
+(`docs-dev/teach/README.md` says how). Shown on Today ("Today's lesson") and as a topic's "Take the lesson" step.
+```json
+{"id": "operations-of-aircraft", "topic": "operations-of-aircraft", "part": 1,
+ "title": "...", "win": "the one thing you can do afterwards", "why": "why it matters", "minutes": 6,
+ "sections": [{"h": "heading", "md": "lesson markup", "notes": ["s3d4kk2"], "check": "lthahkk"}],
+ "quiz": [{"id": "lthahkk", "q": "...", "o": ["4 options, same number of words"], "a": 1, "why": "...", "ref": {"sec": "..."}}],
+ "primary": {"title": "The Air Navigation Order 2016", "url": "optional https://...", "note": "what to read there"}}
+```
+- `id`: stable lesson id (progress key, `S.les[id]`). `topic`: the topic id. `part`: order within the topic (default 1).
+  Lessons are numbered in course order (as Today's reading) by `content.py`, so numbers are never stored.
+- `notes`: section ids of the topic whose diagrams show with this lesson section. `check`: a quick-check question
+  asked after the section (write the question's index until `--assign-ids` swaps in its id).
+- Questions: ids `l` + 6 chars, from `python3 content.py --assign-ids` (locked as `lesson/<lessonId>/<id>`; retire
+  deleted ones in `retired_ids.json`). Questions not used as quick checks make the lesson check (at least 3).
+- Markup: blocks split by a blank line: paragraph; list (`- `); table (`|` rows, second row `---`); callout
+  (`!trap `, `!tip `, `!note `). Inline: `**bold**`, `*italic*`, `` `key figure` ``, `\*`. No HTML (lint error).
+  Straight quotes are curled when shown.
+- Lint errors: shape; unknown topic, note section or `ref.sec`; quick check missing or used twice; no quick check;
+  fewer than 3 lesson-check questions; options not 4 distinct or not the same number of words; "all of the above";
+  `errata.json` hits. Warning: the right answer always in the same position.
 
 ## Radio drill bank (`src/radio.js`, `var RB = {...}`)
 Linted on every build (Dec 2026, `content.lint_radio`); no `ref`s (Harry: lint only for now).

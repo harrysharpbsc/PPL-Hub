@@ -28,7 +28,8 @@ SUBJECT_LONGEST = 0.35  # at most this share of a subject's questions may have t
 SUBJECT_LONGEST_MIN = 0.15  # below this, 'never pick the longest' becomes the trick (chance is 25%)
 CARD_MAX = 160          # longer card answers are rarely one fact
 TOPIC_ID = re.compile(r'^[a-z0-9][a-z0-9-]{1,47}$')
-ITEM_ID = {'c': re.compile(r'^c[0-9a-z]{6}$'), 'q': re.compile(r'^q[0-9a-z]{6}$'), 's': re.compile(r'^s[0-9a-z]{6}$')}
+ITEM_ID = {'c': re.compile(r'^c[0-9a-z]{6}$'), 'q': re.compile(r'^q[0-9a-z]{6}$'), 's': re.compile(r'^s[0-9a-z]{6}$'),
+           'l': re.compile(r'^l[0-9a-z]{6}$')}
 KEY_ORDER = ['seq', 'id', 's', 'topic', 'num', 'order', 'conf', 'status', 'summary', 'src', 'note', 'sections', 'sum',
              'cards', 'quiz']
 
@@ -114,6 +115,20 @@ def assign_ids(ts=None, migrate=False):
                     (L['migrated'].__setitem__(kind + '|' + name + '|' + x['q'], tid + '/' + iid) if migrate
                      else L['added'].append(tid + '/' + iid))
         if dirty: write_topic(t); changed += 1
+    for ls in load_lessons():   # lesson questions: 'l' + H(lessonId|question); locked as lesson/<lessonId>/<id>
+        used = {x.get('id') for x in ls.get('quiz', [])} | {r.rsplit('/', 1)[1] for r in ret if r.startswith('lesson/%s/' % ls.get('id'))}
+        dirty = False
+        if ('lesson/' + ls.get('id', '')) not in L['added'] and ls.get('id'):
+            L['added'].append('lesson/' + ls['id'])
+        for x in ls.get('quiz', []):
+            if not x.get('id'):
+                iid = _item_id('l', ls['id'] + '|' + x['q'], used, exc); used.add(iid)
+                x2 = {'id': iid}; x2.update(x); x.clear(); x.update(x2); dirty = True
+                L['added'].append('lesson/%s/%s' % (ls['id'], iid))
+        for sec in ls.get('sections', []):   # a check may be written as the question's index until ids exist
+            if isinstance(sec, dict) and isinstance(sec.get('check'), int) and 0 <= sec['check'] < len(ls.get('quiz', [])):
+                sec['check'] = ls['quiz'][sec['check']]['id']; dirty = True
+        if dirty: write_lesson(ls); changed += 1
     _jsave('ids_lock.json', L); _jsave('id_exceptions.json', exc)
     if migrate: _jsave('topic_map.json', tmap)
     if not os.path.exists(os.path.join(ROOT, 'retired_ids.json')): _jsave('retired_ids.json', [])
@@ -139,6 +154,19 @@ def check_ids(ts):
                 if iid in seen: E.append(('id', w, 'id %s used twice in this topic' % iid))
                 if tid + '/' + iid in ret: E.append(('id', w, 'id %s/%s is retired and must not be reused' % (tid, iid)))
                 seen.add(iid); have.add(tid + '/' + iid)
+    lids = set()
+    for ls in load_lessons():
+        w = 'lessons/' + ls.get('_file', '?'); lid = ls.get('id', '')
+        if not TOPIC_ID.match(lid): E.append(('id', w, 'lesson id missing or malformed')); continue
+        if lid in lids: E.append(('id', w, 'lesson id %s used twice' % lid))
+        if 'lesson/' + lid in ret: E.append(('id', w, 'lesson id %s is retired and must not be reused' % lid))
+        lids.add(lid); have.add('lesson/' + lid); seen = set()
+        for x in ls.get('quiz', []):
+            iid = x.get('id', '')
+            if not ITEM_ID['l'].match(iid): E.append(('id', w, 'lesson question without a valid id (run python3 content.py --assign-ids): %r' % x.get('q', iid)[:60])); continue
+            if iid in seen: E.append(('id', w, 'id %s used twice in this lesson' % iid))
+            if 'lesson/%s/%s' % (lid, iid) in ret: E.append(('id', w, 'id lesson/%s/%s is retired and must not be reused' % (lid, iid)))
+            seen.add(iid); have.add('lesson/%s/%s' % (lid, iid))
     for old, new in L.get('migrated', {}).items():
         if new not in have and new not in ret: E.append(('id-lock', old[:80], 'locked id %s is missing: restore it, or add it to retired_ids.json if the item was deleted' % new))
         kind, rest = old.split('|', 1)
@@ -161,6 +189,123 @@ def load(root=None):
         ts.append(t)
     ts.sort(key=lambda t: t.get('seq', 1e9))
     return ts
+
+
+# ---------- lessons (Dec 2026): src/lessons/<NN>-<lessonId>.json, written with the teach skill ----------
+LESSONS = os.environ.get('PPL_LESSONS') or os.path.join(HERE, 'lessons')
+LESSON_KEYS = ['id', 'topic', 'part', 'title', 'win', 'why', 'minutes', 'sections', 'quiz', 'primary']
+LESSON_REQUIRED = ['id', 'topic', 'title', 'win', 'why', 'minutes', 'sections', 'quiz']
+LESSON_MIN_QUIZ = 3     # lesson-check questions (not counting quick checks)
+
+
+def load_lessons(root=None):
+    root = root or LESSONS
+    out = []
+    for f in sorted(glob.glob(os.path.join(root, '*.json'))):
+        x = json.load(open(f, encoding='utf-8'))
+        x['_file'] = os.path.basename(f)
+        out.append(x)
+    return out
+
+
+def write_lesson(x):
+    xx = {k: x[k] for k in LESSON_KEYS if k in x}
+    open(os.path.join(LESSONS, x['_file']), 'w', encoding='utf-8').write(json.dumps(xx, ensure_ascii=False, indent=1) + '\n')
+
+
+def _nwords(s):
+    return len(_strip(s).split())
+
+
+def lint_lessons(ts, LS=None):
+    """Lesson problems (all errors, never baselined): shape, links to the topic (sections, refs, note sids),
+    quick checks, at least 3 lesson-check questions, four distinct options with the same number of words."""
+    LS = load_lessons() if LS is None else LS
+    E, W = [], []
+    errata = [(re.compile(e['re'], re.I), e.get('unless') and re.compile(e['unless'], re.I), e['msg']) for e in _errata()]
+    by = {t['id']: t for t in ts}
+    seen_id, seen_part = {}, {}
+    for x in LS:
+        w = 'lessons/' + x.get('_file', '?')
+        bad = [k for k in LESSON_REQUIRED if k not in x] + ['unknown key ' + k for k in x if not k.startswith('_') and k not in LESSON_KEYS]
+        if bad: E.append(('lesson-shape', w, ', '.join(bad))); continue
+        t = by.get(x['topic'])
+        if not t: E.append(('lesson-topic', w, 'no topic with id ' + x['topic'])); continue
+        if x['id'] in seen_id: E.append(('lesson-dup', w, 'lesson id also in ' + seen_id[x['id']]))
+        seen_id[x['id']] = w
+        part = (x['topic'], x.get('part', 1))
+        if part in seen_part: E.append(('lesson-dup', w, 'part %d of %s also in %s' % (part[1], part[0], seen_part[part])))
+        seen_part[part] = w
+        if not (isinstance(x['minutes'], int) and 1 <= x['minutes'] <= 30): E.append(('lesson-shape', w, 'minutes should be 1..30'))
+        for k in ('title', 'win', 'why'):
+            if not isinstance(x[k], str) or not x[k].strip(): E.append(('lesson-shape', w, k + ' should be text'))
+        hl = [s[0] for s in t['sections']]; sids = {s[2] for s in t['sections'] if len(s) > 2}
+        qids = {q.get('id') for q in x['quiz'] if isinstance(q, dict)}
+        checks = []
+        if not isinstance(x['sections'], list) or not x['sections']: E.append(('lesson-shape', w, 'no sections')); continue
+        for i, s in enumerate(x['sections']):
+            sw = '%s | section %d' % (w, i + 1)
+            if not (isinstance(s, dict) and isinstance(s.get('h'), str) and isinstance(s.get('md'), str)
+                    and set(s) <= {'h', 'md', 'notes', 'check'}):
+                E.append(('lesson-shape', sw, 'section should be {h, md, [notes], [check]}')); continue
+            if '<' in s['md'] or '<' in s['h']: E.append(('lesson-html', sw, 'no HTML in lesson text: use the lesson markup'))
+            for sid in s.get('notes', []):
+                if sid not in sids: E.append(('lesson-notes', sw, 'note section %s is not in topic %s' % (sid, t['id'])))
+            if isinstance(s.get('check'), int): E.append(('lesson-check', sw, 'check is a question index: run python3 content.py --assign-ids')); continue
+            if 'check' in s:
+                if s['check'] not in qids: E.append(('lesson-check', sw, 'check %s is not one of this lesson\'s questions' % s['check']))
+                if s['check'] in checks: E.append(('lesson-check', sw, 'check %s used twice' % s['check']))
+                checks.append(s['check'])
+        if not checks: E.append(('lesson-check', w, 'no section has a quick check'))
+        if len([q for q in x['quiz'] if isinstance(q, dict) and q.get('id') not in checks]) < LESSON_MIN_QUIZ:
+            E.append(('lesson-quiz', w, 'needs at least %d lesson-check questions besides the quick checks' % LESSON_MIN_QUIZ))
+        apos, seenq = [], set()
+        for q in x['quiz']:
+            qw = '%s | %s' % (w, (q.get('q', '?') if isinstance(q, dict) else '?')[:60])
+            if not (isinstance(q, dict) and isinstance(q.get('q'), str) and isinstance(q.get('o'), list) and isinstance(q.get('a'), int)
+                    and isinstance(q.get('why'), str) and set(q) <= {'id', 'q', 'o', 'a', 'why', 'ref'}):
+                E.append(('lesson-shape', qw, 'question should be {id, q, o, a, why, ref}')); continue
+            if q['q'] in seenq: E.append(('lesson-dup', qw, 'same question twice'))
+            seenq.add(q['q'])
+            if len(q['o']) != 4 or len({o.strip().lower() for o in q['o']}) != 4 or not 0 <= q['a'] < 4:
+                E.append(('quiz-shape', qw, 'needs 4 distinct options and a valid answer index')); continue
+            apos.append(q['a'])
+            if len({_nwords(o) for o in q['o']}) != 1: E.append(('lesson-words', qw, 'options should all have the same number of words: %s' % [_nwords(o) for o in q['o']]))
+            if any(re.search(r'\b(all|none|both) of the (above|these)\b', o, re.I) for o in q['o']): E.append(('all-above', qw, 'options are shuffled'))
+            if any('<' in v for v in [q['q'], q['why']] + q['o']): E.append(('lesson-html', qw, 'no HTML in lesson questions'))
+            r = q.get('ref')
+            if not r: E.append(('no-ref', qw, 'no ref to the note section it comes from'))
+            elif _check_ref(r, w, 'ref'): E += _check_ref(r, w, qw)
+            elif not any(h.startswith(r['sec']) for h in hl): E.append(('bad-ref', qw, 'ref.sec "%s" matches no section of %s' % (r['sec'], t['id'])))
+            right = q['o'][q['a']] + ' ' + q['why']
+            for rx, un, msg in errata:
+                if rx.search(q['o'][q['a']]) and not (un and un.search(right)): E.append(('errata', qw, msg))
+        if len(apos) >= 4 and len(set(apos)) == 1: W.append(('lesson-apos', w, 'the right answer is always option %d' % apos[0]))
+        if 'primary' in x:
+            p = x['primary']
+            if not (isinstance(p, dict) and isinstance(p.get('title'), str) and isinstance(p.get('note'), str) and set(p) <= {'title', 'url', 'note'}
+                    and (('url' not in p) or re.match(r'^https://', p['url']))):
+                E.append(('lesson-shape', w, 'primary should be {title, [url https://...], note}'))
+    return E, W
+
+
+def lessons_js(ts, LS=None):
+    """LESSONS in course order (the order of Today's reading: subject, note number, then part), numbered 1..n.
+    Each: {id, n: NOTES index, tid, num, title, win, why, min, secs: [{h, md, notes: [section index], check}], quiz: [[q, o, a, why, ref, id]], primary}."""
+    LS = load_lessons() if LS is None else LS
+    idx = {t['id']: i for i, t in enumerate(ts)}
+    rank = {t['id']: r for r, t in enumerate(sorted(ts, key=lambda t: (t['s'], 0 if t.get('num') else 1, t.get('num') or 0, t['order'])))}
+    LS = sorted([x for x in LS if x.get('topic') in idx], key=lambda x: (rank[x['topic']], x.get('part', 1)))
+    out = []
+    for k, x in enumerate(LS):
+        t = ts[idx[x['topic']]]; si = {s[2]: i for i, s in enumerate(t['sections']) if len(s) > 2}
+        o = {'id': x['id'], 'n': idx[x['topic']], 'tid': x['topic'], 'num': k + 1, 'title': x['title'], 'win': x['win'], 'why': x['why'],
+             'min': x['minutes'], 'secs': [dict({'h': s['h'], 'md': s['md'], 'notes': [si[i] for i in s.get('notes', []) if i in si]},
+                                               **({'check': s['check']} if 'check' in s else {})) for s in x['sections']],
+             'quiz': [_quiz(q) for q in x['quiz']]}
+        if 'primary' in x: o['primary'] = x['primary']
+        out.append(o)
+    return 'var LESSONS=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';'
 
 
 def _strip(s):
@@ -323,6 +468,7 @@ def to_js(ts):
         mn = {c['q']: c['m'] for c in t['cards'] if c.get('m')}
         if mn: out.append('Object.assign(MN,' + json.dumps(mn, ensure_ascii=False, separators=(',', ':')) + ');')
     out.append('var RSEQ=' + json.dumps(reading_seq(ts), separators=(',', ':')) + ';')
+    out.append(lessons_js(ts))
     return '\n'.join(out)
 
 
@@ -433,6 +579,7 @@ def gate(ts=None, verbose=False):
         sys.exit('content: %d schema problem(s)' % len(P))
     E, W = lint(ts)
     rE, rW = lint_radio(load_radio()); E += rE; W += rW
+    lE, lW = lint_lessons(ts); E += lE; W += lW
     base = baseline()
     new = [e for e in E if e[1] not in set(base.get(e[0], []))]
     if verbose or new:

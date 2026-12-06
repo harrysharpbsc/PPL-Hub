@@ -42,9 +42,9 @@ def delete(root, tt):
     t = first(tt); t['quiz'].pop(0); content.write_topic(t)
 def delete_retire(root, tt):
     t = first(tt); gone = t['quiz'].pop(0); content.write_topic(t)
-    json.dump([t['id'] + '/' + gone['id']], open(os.path.join(root, 'retired_ids.json'), 'w'))
+    rf = os.path.join(root, 'retired_ids.json'); json.dump(json.load(open(rf)) + [t['id'] + '/' + gone['id']], open(rf, 'w'))
 def reuse(root, tt):
-    t = first(tt); json.dump([t['id'] + '/' + t['cards'][0]['id']], open(os.path.join(root, 'retired_ids.json'), 'w'))
+    t = first(tt); rf = os.path.join(root, 'retired_ids.json'); json.dump(json.load(open(rf)) + [t['id'] + '/' + t['cards'][0]['id']], open(rf, 'w'))
 def changed(root, tt):
     t = first(tt); t['cards'][0]['id'] = 'czzzzzz'; content.write_topic(t)
 def reworded(root, tt):
