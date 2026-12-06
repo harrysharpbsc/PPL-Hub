@@ -25,7 +25,7 @@ with sync_playwright() as p:
                 except Exception: continue
                 pg.wait_for_timeout(250);scan(page+':'+t)
                 for step in range(3):
-                    o=pg.locator('#main .opt:visible')
+                    o=pg.locator('#main .opt:visible:not([aria-disabled="true"])')
                     if o.count():
                         o.first.click();pg.wait_for_timeout(120);scan(page+':'+t+':ans')
                     nb=pg.locator('#main button:has-text("Show answer"),#main button:has-text("Next"),#main button:has-text("Reveal")')
