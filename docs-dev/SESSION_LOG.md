@@ -8,7 +8,7 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-04, late night)
+## Current state (updated 2026-12-06)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
@@ -23,12 +23,23 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Also live:** Radio merged into Labs (5 tabs); "Your week" at the top of Today (PR #15).
 - **Also live:** Labs areas as drop-downs (PR #16).
 - **Also live:** cleaner Today top area (PR #17).
-- **On a branch, waiting for review:** `claude/tender-goldberg-adjt3e` (restarted from `main`): app name no longer cut off beside "Tap to sync".
+- **Also live:** the app name kept in full beside "Tap to sync" (PR #18).
 - **Branches:** Harry deleted every old `claude/*` branch on 4 Dec (logo and design mock-ups included; PR #13 closed).
-- **On a branch, waiting for review:** `claude/epic-dirac-bzjmxw`: notes on Today ("Today's reading", ~10 min a day in course order; Subjects → Read without drop-downs). Fact check of the first fortnight in `docs-dev/READING_CHECK.md`: 21 provisionally wrong bullets waiting for Harry.
+- **Also live:** Today's reading (notes on Today in course order; Subjects → Read). Its fact check, `docs-dev/READING_CHECK.md`, may still hold provisionally wrong bullets for Harry.
+- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk`: lessons on Today (lesson page, lesson 1 Operations of Aircraft, `teach` skill installed).
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-06 · `claude/stoic-dijkstra-cq9wlk` → PR (see Current state)
+- **Done:** Harry asked for a **lesson** in place of "read note" on Today, made with the `/teach` skill from the subject's notes and diagrams, following a lessons guide from his other app.
+  - `teach` (Matt Pocock's skills) wasn't loaded: the plugin enabled in PR #9 doesn't install in cloud sessions. Copied it unchanged into `.claude/skills/teach` (MIT, `SOURCE.md`); its workspace is `docs-dev/teach/` (README says how it maps to the app, plus MISSION, RESOURCES, NOTES).
+  - Lessons are JSON in `src/lessons/`; `content.py` loads, lints (same-word-count options, quick checks, refs, note sections) and gives them stable ids (`l…`, locked as `lesson/<id>/<qid>`), and writes `LESSONS` in course order.
+  - `hub.html`: lesson page (`vLesson`): one section at a time with diagrams, quick checks (keys 1–4, Enter), lesson check, wrap-up (score vs 75%, topic's flashcards, Next/Retake, primary source, reference, Ask Claude prompt with Copy). Today: "Today's lesson" leg replaces Today's reading (which returns once every lesson is done); topic step "Take the lesson"; "Read the whole note" card on the topic page; a finished lesson's new cards come first in review from the next day. `S.les`, `S.lans` sync (first completion kept, answers add).
+  - Lesson 1, Operations of Aircraft. The aviation-reviewer flagged two claims from note 01 itself (ANO "enacted by parliament"; UK SERA = Rules of the Air Regulations 2015): left out of the lesson, listed in BACKLOG "Waiting for Harry". Fixed the unfair options it found; one question replaced (id retired).
+- **Tests:** new `t_lesson.py` (in `ci`, `reading`); `t_back` and `t_today_read` updated for lessons. `run.py ci layout`: see Current state. Screenshots at 430 and 800 (dark) px checked.
+- **Left:** Harry reviews the lesson format; then lessons for the other topics. The "new cards first" test is weak (Operations of Aircraft is first in course order anyway).
+- **Questions:** the two note 01 facts (BACKLOG "Waiting for Harry").
 
 ### 2026-12-05 (late afternoon) · `claude/tender-goldberg-adjt3e` → PR (see Current state)
 - **Done:** PR #17 merged. "PPL Study Hub" was cut off beside "Tap to sync" on the phone. `hub.html`: the name no longer shrinks (`.tbar .mbrand{flex:none}`, no ellipsis); `syShort()` now returns two parts and `syChip()` shows them on two short lines under 600 px ("Tap to sync" / "4 Dec 23:46"), one line with " · " above; under 420 px the logo is 32 px, the name 1.1rem and the small sync icon hidden (the dot stays). Same words; full wording still in the aria-label.
@@ -103,10 +114,4 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** `run.py quick`: 6 PASS (needed `npm install` and `pip install playwright==1.63.0` first). No app code changed.
 - **Left:** the plugin loads from the next session after merge; check its "smallest change" style doesn't skip house steps (refs, ids, tests, ppl-ship).
 - **Then:** after PR #9 merged, `main` merged into this branch: conflicts in `settings.json` (all three plugins kept) and the session log resolved.
-- **Questions:** none.
-
-### 2026-12-04 (evening) · `claude/lucid-albattani-n6uahv` → PR #9
-- **Done:** Harry asked for Matt Pocock's skills. `/setup-matt-pocock-skills` wasn't installed; added the GitHub repo `mattpocock/skills` as marketplace `mattpocock` and enabled `mattpocock-skills@mattpocock` in `.claude/settings.json` (next to `ui-ux-pro-max`), so new sessions load it. Decision recorded.
-- **Tests:** none needed (settings only; JSON checked).
-- **Left:** Harry merges PR #9; then try `/setup-matt-pocock-skills` in a new session.
 - **Questions:** none.

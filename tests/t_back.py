@@ -18,6 +18,7 @@ serve(8776); URL = 'http://localhost:8776/hub_test.html'
 SCREEN = """(function(){var m=document.getElementById('main'),h=m.querySelector('h1');
   if(document.body.classList.contains('focus'))return'session';
   if(m.querySelector('[data-a=markread]'))return'read';
+  if(m.querySelector('.les'))return'lesson';
   if(m.querySelector('[data-a=step]'))return'topic';
   return h?h.textContent.trim():'?'})()"""
 
@@ -42,6 +43,9 @@ def run(br, dev, vp):
     # screens stack and come back in order
     tab('subjects'); tap('#main [data-a=sub]'); sub = scr()
     tap('#main [data-a=topic]'); tap('#main [data-a=step][data-k=read]')
+    c('topic step opens the lesson', scr() == 'lesson', scr())
+    back(); c('back from lesson -> topic', scr() == 'topic', scr())
+    tap('#main [data-a=step][data-k=readnote]')
     c('reached the notes', scr() == 'read', scr())
     back(); c('back from notes -> topic', scr() == 'topic', scr())
     back(); c('back from topic -> subject', scr() == sub, scr())
@@ -49,9 +53,14 @@ def run(br, dev, vp):
     back(); c('back from Subjects -> Today, extra entry gone', scr() == 'Today' and not trap(), (scr(), trap()))
 
     # in-app Back button counts as a step back
-    tab('subjects'); tap('#main [data-a=sub]'); tap('#main [data-a=topic]'); tap('#main [data-a=step][data-k=read]')
+    tab('subjects'); tap('#main [data-a=sub]'); tap('#main [data-a=topic]'); tap('#main [data-a=step][data-k=readnote]')
     tap('#main .back'); c('in-app Back from notes -> topic', scr() == 'topic', scr())
     back(); c('then system back -> subject, not the notes', scr() == sub, scr())
+
+    # a lesson from Today: in-app Back returns to Today
+    tab('today'); tap('#main .route [data-a=lesson]'); c('Today opens the lesson', scr() == 'lesson', scr())
+    tap('#main .back'); c('in-app Back from lesson -> Today', scr() == 'Today', scr())
+    tab('subjects'); tap('#main [data-a=sub]')
 
     # scroll position restored
     last = pg.locator('#main [data-a=topic]').last

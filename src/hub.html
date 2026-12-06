@@ -671,6 +671,60 @@ textarea{border-radius:var(--r-inner)}
 /* quiet surfaces: secondary text one step lighter than body, never fainter than ink-3 */
 .list>.sc.idle,.lr-e{color:var(--ink-2)}
 .chev2{stroke:var(--ink-2)}
+
+/* Lessons (Dec 2026) */
+.les{max-width:72ch;min-width:0}
+.les-hd{margin-bottom:8px}
+.les-win{font-size:1.1rem;margin-top:8px}
+.les-meta{margin-top:6px}
+.les-why{margin-top:16px;padding:14px 16px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 var(--r-inner) var(--r-inner) 0}
+.les-why h2{font:600 .8rem/1.3 var(--f-display);letter-spacing:.05em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.les-sec{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:16px;min-width:0}
+.les-h{font:700 1.35rem/1.25 var(--f-display);margin-bottom:10px}
+.les-md{font-size:1.06rem;line-height:1.65}
+.les-md>*+*{margin-top:12px}
+.les-md ul{padding-left:22px}.les-md li{margin-block:6px}.les-md li::marker{color:var(--accent)}
+.lkf{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lco{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;padding:12px 14px;border-radius:var(--r-inner);background:var(--surface-2)}
+.lco-i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font:700 .9rem var(--f-body);background:var(--ink-3);color:var(--surface)}
+.lco-trap{background:color-mix(in srgb,var(--bad) 10%,var(--surface))}.lco-trap .lco-i{background:var(--bad)}
+.lco-tip{background:color-mix(in srgb,var(--good) 10%,var(--surface))}.lco-tip .lco-i{background:var(--good)}
+.lco-note{background:var(--accent-soft)}.lco-note .lco-i{background:var(--accent);color:var(--on-accent)}
+.ltbl{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-inner);background:var(--surface)}
+.ltbl:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ltbl table{border-collapse:collapse;width:100%;font-size:.98rem}
+.ltbl th,.ltbl td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line);min-width:7em}
+.ltbl tr:last-child>*{border-bottom:0}
+.ltbl thead th{font-weight:600;background:var(--surface-2)}
+.ltbl tbody th{font-weight:600}
+.les-sec .dgs{margin-top:14px}
+.lcd{margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:var(--r-panel);background:var(--surface-2)}
+.lcd.live{background:var(--surface);box-shadow:0 6px 18px var(--lg-sh)}
+.lcd-ctx{font:600 .8rem/1.3 var(--f-display);letter-spacing:.05em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.lcd-q{font-weight:600;font-size:1.06rem}
+.lcd-o{list-style:none;padding:0;margin:4px 0 0}
+.lcd .opt{grid-template-columns:28px minmax(0,1fr) auto;min-height:48px}
+.lcd .opt.dim{color:var(--ink-3)}
+.lcd .opt[aria-disabled="true"]{cursor:default}
+.lcd-m{display:inline-flex;align-items:center}
+.lcd-m svg{width:20px;height:20px;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.opt.ok .lcd-m svg{stroke:var(--good)}.opt.bad .lcd-m svg{stroke:var(--bad)}
+.lfb{margin-top:12px}
+.lnx{display:flex;justify-content:flex-end;margin-top:14px}
+.les-part{margin-top:12px;text-align:right}
+.lwrap{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:16px}
+.lw-h{font:700 1.6rem/1.2 var(--f-display)}
+.lw-sc{margin-top:8px;font-size:1.06rem}
+.lw-mem{margin-top:12px}.lw-mem .meter{margin-block:8px}
+.lw-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.lw-acts .btn{margin:0}
+.lw-pn{margin-top:20px}
+.lw-ref .pick+.pick{margin-top:8px}
+.lw-ask{margin-top:12px}
+.lprompt{margin:10px 0 12px;padding:12px 14px;border-radius:var(--r-inner);background:var(--surface-2);font-size:.95rem}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lnew{animation:lrise .25s ease-out}.lfb.lnew{animation-duration:.22s}
+@keyframes lrise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.lnew{animation:none}}
 </style>
 
 <div class="shell" id="shell">
@@ -709,7 +763,7 @@ function today(){var d=new Date();return Math.floor((d.getTime()-d.getTimezoneOf
 
 /* ---------- progress store (this browser only) ---------- */
 var KEY='ppl-hub-v1';
-function freshS(){return{cards:{},quiz:{},miss:{},blurt:{},cloze:{},steps:{},days:{},newd:{d:0,n:0},cal:{cw:0,cr:0,gr:0,gw:0},custom:[],plan:0,pq:{d:0,v:10},mock:[],calc:{},ms:{},sec:{},radio:{},lab:{},rd:{},rdr:0}}
+function freshS(){return{cards:{},quiz:{},miss:{},blurt:{},cloze:{},steps:{},days:{},newd:{d:0,n:0},cal:{cw:0,cr:0,gr:0,gw:0},custom:[],plan:0,pq:{d:0,v:10},mock:[],calc:{},ms:{},sec:{},radio:{},lab:{},rd:{},rdr:0,les:{},lans:{}}}
 var S=freshS();
 try{var raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw)for(var k in raw)S[k]=raw[k]}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}sySched()}
@@ -770,6 +824,9 @@ function buildReview(extra){
   var due=[],nw=[];
   NOTES.forEach(function(n){n.cl.forEach(function(c){if(isDue(c.key))due.push(c);else if(getc(c.key).b===0)nw.push(c)})});
   due.sort(function(a,b){return getc(a.key).d-getc(b.key).d});
+  /* a topic's new cards come first from the day after its lesson is finished (stable sort keeps course order) */
+  var lpri=function(c){var ls=LBYTOP[NOTES[c.n].tid];return ls&&ls.some(function(l){var r=lesRec(l);return r&&r.d<today()})?0:1};
+  if(typeof LBYTOP!=='undefined')nw.sort(function(a,b){return lpri(a)-lpri(b)});
   var picked=due.slice(0,30),take=nw.slice(0,Math.min(quota()+(extra||0),Math.max(0,30-picked.length)));
   return{all:shuffle(picked.concat(take)),dueN:due.length,newN:take.length,newAvail:nw.length}}
 function nextDue(){var best=null,cnt=0,t=today();NOTES.forEach(function(n){n.cl.forEach(function(c){var x=getc(c.key);if(x.b>0&&x.d>t){if(best===null||x.d<best){best=x.d;cnt=1}else if(x.d===best)cnt++}})});return best===null?null:{days:best-t,n:cnt}}
@@ -789,6 +846,8 @@ function stepList(n){
   var st=S.steps[n.tid]||{},ts=tStats(n),lq=lastQuiz(n.tid);
   return[
    {k:'pre',t:'Pre-test',d:'Try four questions before you read. Getting them wrong still helps the reading stick.',done:!!st.pre,note:st.pre?'Last score '+st.pre.s+' of '+st.pre.n:'',cta:st.pre?'Retake':'Start'},
+   LBYTOP[n.tid]?(function(){var tl=LBYTOP[n.tid],dn=tl.filter(function(l){return!!lesRec(l)}),lr=dn.length?lesRec(dn[dn.length-1]):null,ok=dn.length===tl.length;
+     return{k:'read',t:'Take the lesson',d:(tl.length>1?tl.length+' short lessons':'A short lesson')+' built from this note and its diagrams, with quick checks as you go.',done:ok||!!st.read,note:lr?'Last check '+lr.s+' of '+lr.n:'',cta:ok?'Open lesson':dn.length?'Continue':'Start'}})():
    {k:'read',t:'Read the note',d:n.sections.length+' sections, each with a one-line summary you can scan first.',done:!!st.read,note:'',cta:st.read?'Read again':'Read'},
    {k:'recall',t:'Recall the cards',d:n.cl.length+' flashcards, scheduled so you see each one just before you would forget it.',done:ts.total>0&&ts.secure===ts.total,note:ts.secure+' of '+ts.total+' secure',cta:(ts.new+ts.due>0)?'Study':'Practise'},
    {k:'test',t:'Test yourself',d:'Up to ten questions. You rate how sure you are before the answer appears.',done:!!lq,note:lq?'Last score '+lq.s+' of '+lq.n:'',cta:lq?'Retake':'Start'}]}
@@ -877,6 +936,91 @@ function vReading(){var ch=rdMore||rdChunk(),q=rdQueue(),tot=RSEQ.length,done=to
   if(!ch.length){var nx=rdChunk(1);return'<section class="rd">'+hd+'<div class="card"><h3>Today\'s reading is done</h3><p class="m" style="margin:6px 0 14px">Next: '+NOTES[nx[0][0]].topic+', '+esc(plain(NOTES[nx[0][0]].sections[nx[0][1]][0]))+'.</p><button class="btn alt" data-a="rdmore">Read more (about '+rdMin(nx)+' min)</button></div></section>'}
   return'<section class="rd">'+hd+'<p class="m rd-meta">About '+rdMin(ch)+' min, '+ch.length+' section'+(ch.length>1?'s':'')+', in course order.</p>'+rdGroups(ch).map(function(g){return noteHTML(NOTES[g.n],g.sis)}).join('')+'<div class="rd-end"><button class="btn" data-a="rddone">Done: mark as read</button></div></section>'}
 
+/* ---------- Lessons (Dec 2026): short lessons written with the teach skill from each topic's notes and diagrams
+   (src/lessons/*.json, docs-dev/teach). LESSONS comes from content.py in course order, numbered 1..n.
+   Progress: S.les[lessonId]={c: first completed (ms), d: that day, t: last completed (ms), s: score, n: out of};
+   S.lans['lessonId/questionId']={r, w}. Page state (LP) is in memory only. ---------- */
+var LBYTOP={};LESSONS.forEach(function(l,i){l.i=i;(LBYTOP[l.tid]=LBYTOP[l.tid]||[]).push(l)});
+function lesRec(l){return S.les&&S.les[l.id]}
+function lesNext(){for(var i=0;i<LESSONS.length;i++)if(!lesRec(LESSONS[i]))return LESSONS[i];return null}
+function lesTopicDone(n){var ls=LBYTOP[n.tid];return!!ls&&ls.every(function(l){return!!lesRec(l)})}
+function lesTodayN(){var t=today(),k=0;Object.keys(S.les||{}).forEach(function(id){var r=S.les[id];if(r&&r.t&&rdDay(r.t)===t)k++});return k}
+function lesQ(l,id){for(var i=0;i<l.quiz.length;i++)if(l.quiz[i][5]===id)return l.quiz[i];return null}
+function lesChecks(l){var c={};l.secs.forEach(function(s){if(s.check)c[s.check]=1});return l.quiz.filter(function(q){return!c[q[5]]})}
+/* lesson markup (docs-dev/CONTENT_SCHEMA.md → Lessons): text is escaped first, so it can never inject HTML */
+function lmQ(s){var o='',p=' ';for(var i=0;i<s.length;i++){var c=s.charAt(i);if(c==='"'||c==="'"){var op=/[\s(\[{–—-]/.test(p);o+=c==='"'?(op?'“':'”'):(op?'‘':'’')}else o+=c;p=c}return o}
+function lmIn(s){var cs=[];s=String(s).replace(/`([^`]+)`/g,function(m,c){cs.push(c);return'\u0002'+(cs.length-1)+'\u0003'});
+  return esc(lmQ(s.replace(/\\\*/g,'\u0001'))).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*([^*]+?)\*/g,'<i>$1</i>').replace(/\u0001/g,'*')
+    .replace(/\u0002(\d+)\u0003/g,function(m,i){return'<b class="lkf">'+esc(cs[+i])+'</b>'})}
+var LCALL={trap:['Exam trap.','!'],tip:['Remember.','✓'],note:['Note.','i']};
+function lmd(md,label){return String(md).split(/\n[ \t]*\n/).map(function(b){b=b.replace(/^\s+|\s+$/g,'');if(!b)return'';var ls=b.split('\n'),m=/^!(trap|tip|note) ([\s\S]*)$/.exec(b);
+  if(m){var c=LCALL[m[1]];return'<div class="lco lco-'+m[1]+'"><span class="lco-i" aria-hidden="true">'+c[1]+'</span><p><b>'+c[0]+'</b> '+lmIn(m[2].replace(/\n/g,' '))+'</p></div>'}
+  if(ls.every(function(x){return/^- /.test(x)}))return'<ul>'+ls.map(function(x){return'<li>'+lmIn(x.slice(2))+'</li>'}).join('')+'</ul>';
+  if(ls.every(function(x){return/^\|/.test(x)})){var rows=ls.filter(function(x,i){return i!==1}).map(function(x){return x.replace(/^\|\s*/,'').replace(/\s*\|\s*$/,'').split(/\s*\|\s*/)});
+    return'<div class="ltbl" tabindex="0" role="region" aria-label="'+esc(plain(lmIn(label||'Table')))+', table">'+'<table><thead><tr>'+rows[0].map(function(c){return'<th scope="col">'+lmIn(c)+'</th>'}).join('')+'</tr></thead><tbody>'
+      +rows.slice(1).map(function(r){return'<tr>'+r.map(function(c,i){return i?'<td>'+lmIn(c)+'</td>':'<th scope="row">'+lmIn(c)+'</th>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>'}
+  return'<p>'+lmIn(ls.join(' '))+'</p>'}).join('')}
+var LP=null;
+function lesState(l){if(!LP||LP.id!==l.id){var r=lesRec(l);LP={id:l.id,step:r?l.secs.length:1,phase:r?'done':'reading',qi:0,score:0,run:0,fresh:false,cards:{},anim:null,focus:null,picked:null}}return LP}
+function lesQKey(q){return'q'+LP.run+'-'+q[5]}
+function lesActive(l){if(LP.phase==='reading'){var s=l.secs[LP.step-1];return s&&s.check?'c-'+s.check:null}if(LP.phase==='quiz'){var qs=lesChecks(l);return qs[LP.qi]?lesQKey(qs[LP.qi]):null}return null}
+function lesCard(l,q,key,o){var c=LP.cards[key]||(LP.cards[key]={ord:shuffle([0,1,2,3]),pick:null}),done=c.pick!==null,ok=done&&c.pick===q[2],live=o.active&&!done;
+  return'<div class="lcd'+(live?' live':'')+'" data-key="'+key+'">'+(o.ctx?'<p class="lcd-ctx">'+o.ctx+'</p>':'')+'<p class="lcd-q" id="lq-'+key+'">'+lmIn(q[0])+'</p><ol class="lcd-o" aria-labelledby="lq-'+key+'">'
+    +c.ord.map(function(oi,pos){var cl='opt',mk='';
+      if(done){if(oi===q[2]){cl+=' ok';mk='<span class="lcd-m">'+IC.check+'<span class="vh"> (right answer)</span></span>'}else if(oi===c.pick){cl+=' bad';mk='<span class="lcd-m">'+IC.x+'<span class="vh"> (your answer)</span></span>'}else cl+=' dim'}
+      return'<li><button class="'+cl+'" data-a="lpick" data-key="'+key+'" data-o="'+oi+'"'+(done?' aria-disabled="true"':'')+'><span class="k">'+(pos+1)+'</span><span>'+lmIn(q[1][oi])+'</span>'+mk+'</button></li>'}).join('')
+    +'</ol><div class="lcd-v" aria-live="polite">'+(done?'<div class="fb lfb'+(LP.picked===key?' lnew':'')+'"><h3 class="'+(ok?'good':'badt')+'">'+(ok?'Correct.':'Not quite.')+'</h3><p>'+lmIn(q[3])+'</p></div>':'')+'</div>'
+    +(done&&o.next?'<div class="lnx"><button class="btn" data-a="'+o.nextA+'">'+o.next+'</button></div>':'')+'</div>'}
+function lesPick(key,oi){var l=LESSONS[ui.lesson],c=LP&&LP.cards[key];if(!l||!c||c.pick!==null)return;var qid=key.slice(key.indexOf('-')+1),q=lesQ(l,qid);if(!q)return;
+  c.pick=oi;var ok=oi===q[2],a=S.lans[l.id+'/'+qid]||(S.lans[l.id+'/'+qid]={r:0,w:0});if(ok)a.r++;else a.w++;
+  if(LP.phase==='quiz'&&key===lesActive(l)&&ok)LP.score++;
+  S.days[today()]=(S.days[today()]||0)+1;save();LP.picked=key;if(key===lesActive(l))LP.focus=key;render()}
+function lesAdvance(){var l=LESSONS[ui.lesson];if(!l||!LP)return;
+  if(LP.phase==='reading'){if(LP.step<l.secs.length){LP.step++;LP.anim='ls-'+(LP.step-1)}else{LP.phase='quiz';LP.qi=0;LP.score=0;LP.anim='lquiz'}}
+  else if(LP.phase==='quiz'){var qs=lesChecks(l);if(LP.qi<qs.length-1){LP.qi++;LP.anim='lquiz'}else{var r=lesRec(l),now=Date.now();
+    S.les[l.id]={c:r&&r.c||now,d:r&&r.d||today(),t:now,s:LP.score,n:qs.length};save();LP.phase='done';LP.fresh=true;LP.anim='lwrap'}}
+  render()}
+function lesRetake(){LP.run++;LP.qi=0;LP.score=0;LP.phase='quiz';LP.fresh=false;LP.anim='lquiz';render()}
+function lesAfter(){if(ui.view!=='lesson'||ses||!LP)return;var rm=false;try{rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+  if(LP.anim){var el=$(LP.anim);if(el){if(!rm)el.classList.add('lnew');el.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})}LP.anim=null}
+  if(LP.focus){var b=document.querySelector('.lcd[data-key="'+LP.focus+'"] .lnx .btn');if(b)try{b.focus({preventScroll:true})}catch(e){b.focus()}LP.focus=null}
+  LP.picked=null}
+function lesPrompt(l){return'I\'m studying for the UK PPL(A) '+SUBJECTS[NOTES[l.n].s]+' exam and just finished a lesson on “'+l.title+'”. Ask me five exam-style questions on it, one at a time. After each answer, explain what I got wrong and name the regulation or CAA document it comes from.'}
+function lesCopy(btn){var l=LESSONS[ui.lesson];if(!l||!navigator.clipboard)return;navigator.clipboard.writeText(lesPrompt(l)).then(function(){
+  btn.textContent='Copied';var lv=$('lcopy-live');if(lv)lv.textContent='Prompt copied to clipboard';setTimeout(function(){btn.textContent='Copy prompt';if(lv)lv.textContent=''},2000)},function(){})}
+function lesWrap(l){var n=NOTES[l.n],r=lesRec(l)||{s:LP.score,n:lesChecks(l).length},t=tStats(n),nx=LESSONS[l.i+1],p=r.n?r.s/r.n:0;
+  var line=r.s===r.n?'All right. Well done.':p>=0.75?'Above the 75% pass mark.':'Below the 75% pass mark. Your daily review will close the gap.';
+  var h='<section class="lwrap" id="lwrap"><h2 class="lw-h">'+(LP.fresh?'Lesson complete':'You’ve done this lesson')+'</h2>'
+    +'<p class="lw-sc"><b>'+r.s+'/'+r.n+'</b> on the lesson check. '+line+'</p>'
+    +'<div class="lw-mem"><p class="m">Flashcards on '+esc(n.topic)+': '+t.secure+' of '+t.total+' secure'+(t.new?', '+t.new+' not started':'')+'.</p>'+meter(t.pct,0,1)
+    +(t.new?'<p class="m">The new ones come first in your daily review from tomorrow.</p>':'')+'</div>'
+    +'<div class="lw-acts">'+(nx?'<button class="btn" data-a="lesson" data-i="'+nx.i+'">Next: '+esc(nx.title)+'</button>':'<button class="btn" data-a="nav" data-v="practice">Go to Practice</button>')
+    +'<button class="btn alt" data-a="lretake">Retake the check</button></div>'
+    +'<div class="two lw-pn">';
+  if(l.primary)h+='<div class="card"><h3>Primary source</h3><p>'+(l.primary.url?'<a href="'+esc(l.primary.url)+'" target="_blank" rel="noopener">'+lmIn(l.primary.title)+'<span class="vh"> (opens in a new tab)</span></a>':'<b>'+lmIn(l.primary.title)+'</b>')+'</p><p class="m">'+lmIn(l.primary.note)+'</p></div>';
+  h+='<div class="card"><h3>Reference</h3><div class="lw-ref"><button class="pick" data-a="lread"><b>Read the whole note</b><span class="m">'+n.sections.length+' sections</span></button><button class="pick" data-a="sheet" data-i="'+n.s+'"><b>Cheat sheet</b><span class="m">'+SUBJECTS[n.s]+'</span></button><button class="pick" data-a="topic" data-i="'+n.id+'"><b>Topic page</b><span class="m">cards and quizzes</span></button></div></div></div>'
+    +'<div class="card lw-ask"><h3>Still unsure? Ask Claude</h3><p class="m">Copy this into Claude and it will quiz you on this lesson.</p><p class="lprompt">'+esc(lesPrompt(l))+'</p><button class="btn alt sm" data-a="lcopy">Copy prompt</button><span class="vh" id="lcopy-live" aria-live="polite"></span></div></section>';
+  return h}
+function vLesson(){var l=LESSONS[ui.lesson];
+  if(!l)return'<button class="back" data-a="lback">'+IC.back+'Back</button><h1 class="h1">Lesson not found</h1><p class="lede">This lesson is no longer in the app.</p><div class="row" style="margin-top:16px;justify-content:flex-start"><button class="btn" data-a="nav" data-v="today">Back to Today</button></div>';
+  var n=NOTES[l.n],st=lesState(l),secs=l.secs.length,last=secs-1;
+  var h='<button class="back" data-a="lback">'+IC.back+'Back</button><article class="les"><header class="les-hd"><p class="rd-kick">Lesson '+l.num+' · '+SUBJECTS[n.s]+'</p><h1 class="h1">'+lmIn(l.title)+'</h1>'
+    +'<p class="les-win"><b>By the end</b> you can '+lmIn(l.win.charAt(0).toLowerCase()+l.win.slice(1))+'</p>'
+    +'<p class="m les-meta">About '+l.min+' min · From your note'+(n.num?' '+(n.num<10?'0':'')+n.num:'')+', '+esc(n.topic)+(n.num?'':' (CAA guidance)')+'</p>'
+    +'<div class="les-why"><h2>Why it matters</h2><p>'+lmIn(l.why)+'</p></div></header>';
+  for(var i=0;i<st.step;i++){var s=l.secs[i],wait=st.phase==='reading'&&i===st.step-1,lab=i===last?'Start the lesson check':'Continue';
+    h+='<section class="les-sec" id="ls-'+i+'"><h2 class="les-h">'+lmIn(s.h)+'</h2><div class="les-md">'+lmd(s.md,s.h)+'</div>'+s.notes.map(function(si){return secFigs(n.topic,n.sections[si][0])}).join('');
+    if(s.check){var q=lesQ(l,s.check);if(q)h+=lesCard(l,q,'c-'+s.check,{active:wait,ctx:'Quick check',next:wait?lab:'',nextA:'lnext'})}
+    else if(wait)h+='<div class="lnx"><button class="btn" data-a="lnext">'+lab+'</button></div>';
+    h+='</section>'}
+  if(st.phase==='reading')h+='<p class="m les-part">Part '+st.step+' of '+secs+'</p>';
+  if(st.phase==='quiz'){var qs=lesChecks(l),q2=qs[st.qi];h+='<section class="les-sec les-quiz" id="lquiz"><h2 class="les-h">Lesson check</h2>'+lesCard(l,q2,lesQKey(q2),{active:true,ctx:'Question '+(st.qi+1)+' of '+qs.length,next:st.qi<qs.length-1?'Next question':'Finish lesson',nextA:'lnext'})+'</section>'}
+  if(st.phase==='done')h+=lesWrap(l);
+  return h+'</article>'}
+/* Today: the next unfinished lesson in course order */
+function vLessonToday(){var nl=lesNext(),done=LESSONS.length-LESSONS.filter(function(l){return!lesRec(l)}).length;if(!nl||!lesTodayN())return'';var n=NOTES[nl.n];
+  return'<section class="rd" id="reading"><div class="rd-hd"><h2 class="sec-t">Today\'s lesson is done</h2><span class="m">'+done+' of '+LESSONS.length+' lessons done</span></div><div class="card"><p class="rd-kick">Next: lesson '+nl.num+' · '+SUBJECTS[n.s]+'</p><h3>'+lmIn(nl.title)+'</h3><p class="m" style="margin:6px 0 14px">About '+nl.min+' min. You can start it now if you have time.</p><button class="btn alt" data-a="lesson" data-i="'+nl.i+'">Start the next lesson</button></div></section>'}
+
 var tmr=null;
 function stopTimer(){if(tmr){clearInterval(tmr);tmr=null}if(ses&&ses.stop){try{ses.stop()}catch(e){}ses.stop=null}}
 function startTimer(){stopTimer();tmr=setInterval(function(){if(!ses||ses.mode!=='mock'||ses.done){stopTimer();return}var left=Math.max(0,Math.round((ses.end-Date.now())/1000)),el=$('mock-timer');if(el)el.textContent=fmt(left);if(left<=0)finishMock(true)},1000)}
@@ -887,7 +1031,7 @@ function startCalc(k){var keys=Object.keys(CALC),items=[];for(var i=0;i<8;i++){v
 function numOk(typed,it){var v=parseFloat(String(typed).replace(',','.'));return!isNaN(v)&&Math.abs(v-it.ans)<=it.tol}
 
 /* ---------- state ---------- */
-var ui={view:'today',sub:null,topic:null,listen:false,labOpen:{}},ses=null,resetArm=false;
+var ui={view:'today',sub:null,topic:null,lesson:null,listen:false,labOpen:{}},ses=null,resetArm=false;
 
 /* ---------- theme ---------- */
 function curTheme(){var t=document.documentElement.getAttribute('data-theme');if(t)return t;try{return window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){return'light'}}
@@ -913,15 +1057,15 @@ function ring(p,s){return'<div class="ring" style="--p:'+p+';--s:'+(s||56)+'px" 
 /* ---------- navigation ---------- */
 /* in-app back stack: a main tab sits straight above Today (Android bottom-tab style); other screens stack. Opening the screen on top (an in-app Back button) pops it. */
 var navStack=[],TABS=['today','subjects','practice','labs','progress'];
-function navPush(v,o){var t={v:v,sub:o.sub!==undefined?o.sub:ui.sub,topic:o.topic!==undefined?o.topic:ui.topic},top=navStack[navStack.length-1];
-  function eq(a,b){return a.v===b.v&&(TABS.indexOf(a.v)>=0||a.sub===b.sub&&a.topic===b.topic)}
+function navPush(v,o){var t={v:v,sub:o.sub!==undefined?o.sub:ui.sub,topic:o.topic!==undefined?o.topic:ui.topic,lesson:o.lesson!==undefined?o.lesson:ui.lesson},top=navStack[navStack.length-1];
+  function eq(a,b){return a.v===b.v&&(TABS.indexOf(a.v)>=0||a.sub===b.sub&&a.topic===b.topic&&(a.v!=='lesson'||a.lesson===b.lesson))}
   if(TABS.indexOf(v)>=0)navStack=v==='today'?[]:[{v:'today',y:0}];
   else if(top&&eq(top,t))navStack.pop();
-  else if(!eq({v:ui.view,sub:ui.sub,topic:ui.topic},t))navStack.push({v:ui.view,sub:ui.sub,topic:ui.topic,y:window.scrollY||0})}
-function go(v,o,fromBack){o=o||{};if(!fromBack)navPush(v,o);stopTimer();ses=null;resetArm=false;ui.view=v;if(o.sub!==undefined)ui.sub=o.sub;if(o.topic!==undefined)ui.topic=o.topic;render();syResume();try{window.scrollTo(0,o.y||0)}catch(e){}}
+  else if(!eq({v:ui.view,sub:ui.sub,topic:ui.topic,lesson:ui.lesson},t))navStack.push({v:ui.view,sub:ui.sub,topic:ui.topic,lesson:ui.lesson,y:window.scrollY||0})}
+function go(v,o,fromBack){o=o||{};if(!fromBack)navPush(v,o);if(v==='lesson'&&!fromBack)LP=null;stopTimer();ses=null;resetArm=false;ui.view=v;if(o.sub!==undefined)ui.sub=o.sub;if(o.topic!==undefined)ui.topic=o.topic;if(o.lesson!==undefined)ui.lesson=o.lesson;render();syResume();try{window.scrollTo(0,o.y||0)}catch(e){}}
 function toast(m){var t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(function(){t.hidden=true},2400)}
 function navHtml(){
-  var act=(ui.view==='subject'||ui.view==='topic'||ui.view==='read')?'subjects':ui.view==='radioref'?'labs':ui.view;
+  var act=(ui.view==='subject'||ui.view==='topic'||ui.view==='read')?'subjects':ui.view==='radioref'?'labs':ui.view==='lesson'?'today':ui.view;
   return[['today','Today'],['subjects','Subjects'],['practice','Practice'],['labs','Labs'],['progress','Progress']].map(function(x){return'<button class="nv'+(x[0]===act?' on':'')+'" data-a="nav" data-v="'+x[0]+'"'+(x[0]===act?' aria-current="page"':'')+'>'+IC[x[0]]+'<span>'+x[1]+'</span></button>'}).join('')}
 function render(){
   document.body.classList.toggle('focus',!!ses);
@@ -929,9 +1073,10 @@ function render(){
   var sk=streak();
   $('rail').innerHTML='<div class="brand">'+LOGO+'<b>PPL Study Hub</b><span>UK CAA PPL(A) · 9 exam subjects</span></div><nav class="navl" aria-label="Main">'+navHtml()+'</nav>'+thmBtn()+'<div class="streak">'+(sk?sk+' day streak':'Start a streak today')+'<small>'+(S.days[today()]||0)+' answers today</small></div>';
   $('tabbar').innerHTML=navHtml();
-  var f=ses?vSession:({today:vToday,practice:vPractice,radioref:vRadioRef,labs:vLabs,sheet:vSheet,subjects:vSubjects,subject:vSubject,topic:vTopic,read:vRead,progress:vProgress}[ui.view]);
+  var f=ses?vSession:({today:vToday,practice:vPractice,radioref:vRadioRef,labs:vLabs,sheet:vSheet,subjects:vSubjects,subject:vSubject,topic:vTopic,read:vRead,lesson:vLesson,progress:vProgress}[ui.view]);
   $('main').innerHTML=f();
-  rdFill();
+  var lt=!ses&&ui.view==='lesson'&&LESSONS[ui.lesson];document.title=lt?lt.num+'. '+plain(lmIn(lt.title))+' \u00b7 PPL Study Hub':'PPL Study Hub';
+  rdFill();lesAfter();
   if(typeof kbSync==='function')kbSync();
   hsSync();
 }
@@ -945,7 +1090,7 @@ window.addEventListener('popstate',function(){
   if(hsIgn){hsIgn=false;hsSync();return}
   if(ses&&ses.type==='lab'&&typeof KB!=='undefined'&&KB.open&&KB.inFly){KB.open=false;kbSave();kbSync();hsSync();return}
   if(ses){if(ses.mode==='mock'&&!ses.done&&!confirm('Leave this mock exam? Your answers will not be saved.')){hsSync();return}exitSession();return}
-  if(navStack.length){var e=navStack.pop();go(e.v,{sub:e.sub,topic:e.topic,y:e.y},1)}});
+  if(navStack.length){var e=navStack.pop();go(e.v,{sub:e.sub,topic:e.topic,lesson:e.lesson,y:e.y},1)}});
 
 /* ---------- views ---------- */
 var LOGO='<svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#16284A"/><circle cx="256" cy="256" r="184" fill="none" stroke="#F4F1E6" stroke-width="7"/><line x1="256.0" y1="72.0" x2="256.0" y2="100.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="415.3" y1="164.0" x2="402.4" y2="171.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="440.0" y1="256.0" x2="412.0" y2="256.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="415.3" y1="348.0" x2="402.4" y2="340.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="348.0" y1="415.3" x2="340.5" y2="402.4" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="256.0" y1="440.0" x2="256.0" y2="412.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="164.0" y1="415.3" x2="171.5" y2="402.4" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="96.7" y1="348.0" x2="109.6" y2="340.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="72.0" y1="256.0" x2="100.0" y2="256.0" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="96.7" y1="164.0" x2="109.6" y2="171.5" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><line x1="164.0" y1="96.7" x2="171.5" y2="109.6" stroke="#F4F1E6" stroke-width="7" stroke-linecap="round"/><g transform="rotate(30 256 256)"><path d="M256 112 L238 80 L274 80 Z" fill="#E0479E"/></g><g transform="translate(256 256) rotate(30) scale(0.7)"><path d="M-20 -66 L20 -66 L176 -60 Q186 -59 186 -50 L186 -27 Q186 -19 177 -19 L20 -14 L-20 -14 L-177 -19 Q-186 -19 -186 -27 L-186 -50 Q-186 -59 -176 -60 Z" fill="#F4F1E6"/><path d="M-8 104 L8 104 L54 109 Q62 110 62 117 L62 125 Q62 132 54 132 L8 134 L-8 134 L-54 132 Q-62 132 -62 125 L-62 117 Q-62 110 -54 109 Z" fill="#F4F1E6"/><path d="M0 -140 C10 -140 16 -133 17 -120 C19 -100 22 -80 23 -60 C24 -30 23 -10 21 10 C17 50 11 95 6 138 L-6 138 C-11 95 -17 50 -21 10 C-23 -10 -24 -30 -23 -60 C-22 -80 -19 -100 -17 -120 C-16 -133 -10 -140 0 -140 Z" fill="#F4F1E6"/><path d="M-34 -146 Q0 -150 34 -146 Q0 -142.5 -34 -146 Z" fill="#F4F1E6"/><circle cx="0" cy="-140" r="7" fill="#F4F1E6"/><path d="M-17 -96 Q0 -106 17 -96 L19 -80 Q0 -87 -19 -80 Z" fill="#1F4FA3"/></g></svg>';
@@ -958,8 +1103,10 @@ function vToday(){
   var rv=buildReview(),total=rv.all.length,mis=Object.keys(S.miss).length,nd=nextDue(),sk=streak(),ans=S.days[today()]||0,legs=[];
   if(total)legs.push({w:'Daily review',d:total+' card'+(total>1?'s':''),y:rv.dueN+' due and '+rv.newN+' new, mixed across subjects on purpose: switching topics makes memory stronger.',a:'data-a="review"',cta:'Start review'});
   else legs.push({done:true,w:ans?'Daily review done':'Review all clear',y:nd?'Your next cards are due '+whenLabel(nd.days)+' ('+nd.n+' card'+(nd.n>1?'s':'')+').':'Add notes in Obsidian, sync, and ask Claude to refresh the hub.'});
-  var rch=rdMore||rdChunk(),rq=rdQueue();
-  if(rch.length){var rn=NOTES[rch[0][0]];legs.push({w:'Today\'s reading',d:'~'+rdMin(rch)+' min',y:rn.topic+(rdGroups(rch).length>1?' and more':'')+', '+rch.length+' section'+(rch.length>1?'s':'')+' of your notes, in course order.',a:'data-a="rdgo"',cta:'Read now'})}
+  var nl=lesNext(),lt=lesTodayN(),rch=nl?[]:rdMore||rdChunk(),rq=nl?[]:rdQueue();
+  if(nl&&!lt){var ln=NOTES[nl.n];legs.push({w:'Today\'s lesson',d:'~'+nl.min+' min',y:'Lesson '+nl.num+', '+lmIn(nl.title)+'. '+SUBJECTS[ln.s]+', from your note on '+ln.topic+'.',a:'data-a="lesson" data-i="'+nl.i+'"',cta:'Start lesson'})}
+  else if(nl)legs.push({done:true,w:'Today\'s lesson done',y:'Next up: lesson '+nl.num+', '+lmIn(nl.title)+'. Start it below if you have time.'});
+  else if(rch.length){var rn=NOTES[rch[0][0]];legs.push({w:'Today\'s reading',d:'~'+rdMin(rch)+' min',y:rn.topic+(rdGroups(rch).length>1?' and more':'')+', '+rch.length+' section'+(rch.length>1?'s':'')+' of your notes, in course order.',a:'data-a="rdgo"',cta:'Read now'})}
   else if(rq.length)legs.push({done:true,w:'Today\'s reading done',y:'Next up: '+NOTES[rq[0][0]].topic+'. Read more below if you have time.'});
   var pick=null;NOTES.forEach(function(n){if(pick===null&&nextStep(n)>=0)pick=n});
   if(pick){var st=stepList(pick)[nextStep(pick)];legs.push({w:pick.topic,y:SUBJECTS[pick.s]+', next step: '+st.t.toLowerCase(),a:'data-a="topic" data-i="'+pick.id+'"',cta:st.cta})}
@@ -977,7 +1124,7 @@ function vToday(){
   var close=subs.length?'<div><h2 class="sec-t">Closest to the pass mark</h2><div class="list">'+subs.slice(0,3).map(function(x){return subRow(x.i)}).join('')+'</div></div>':'';
   var wk=weak.length?'<h2 class="sec-t">Needs attention</h2><div class="list">'+weak.map(function(n){var t=tStats(n),lq=lastQuiz(n.tid);return'<button class="sc" data-a="topic" data-i="'+n.id+'"><span class="lr-m"><span class="lr-t">'+n.topic+'</span><span class="lr-s">'+t.secure+' of '+t.total+' cards secure'+(lq?', last quiz '+Math.round(100*lq.s/lq.n)+'%':'')+'</span>'+meter(t.pct,0,1)+'</span><span class="lr-e">'+t.pct+'%</span></button>'}).join('')+'</div>':'';
   var how='<details class="how"><summary><span class="lr-m"><span class="lr-t">How this hub teaches</span><span class="lr-s">Test first, space it out, mix it up, know what you know</span></span>'+CHV+'</summary><div class="explain"><div><b>Test first</b><p>Pre-tests make you try before you read. The effort of guessing primes your memory for the answer.</p></div><div><b>Space it out</b><p>Cards you know come back later. Cards you miss come back sooner. You see each one just before you would forget it.</p></div><div><b>Mix it up</b><p>Daily review mixes topics and subjects. It feels harder and works better than studying one topic at a time.</p></div><div><b>Know what you know</b><p>Rating how sure you are shows where you are overconfident, which is where exams catch people out.</p></div></div></details>';
-  return'<div class="tbar"><div class="mbrand">'+LOGO+'<b>PPL Study Hub</b></div><div class="tctl">'+(syOn()?syChip():'')+thmBtn('mthm')+'</div></div><div class="head thead"><div><h1 class="h1">Today</h1><p class="lede">'+new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+planLine()+'</p></div>'+weekMini()+'</div>'+weekStatsRow()+route+vReading()+close+wk+how}
+  return'<div class="tbar"><div class="mbrand">'+LOGO+'<b>PPL Study Hub</b></div><div class="tctl">'+(syOn()?syChip():'')+thmBtn('mthm')+'</div></div><div class="head thead"><div><h1 class="h1">Today</h1><p class="lede">'+new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+planLine()+'</p></div>'+weekMini()+'</div>'+weekStatsRow()+route+(lesNext()?vLessonToday():vReading())+close+wk+how}
 
 function vSubjects(){var h=[0,1,2,3,4].map(subRow).join(''),h2=[5,6,7,8].filter(function(i){return i<SUBJECTS.length}).map(subRow).join('');
   return'<div class="head"><div><h1 class="h1">Subjects</h1><p class="lede">The nine UK PPL(A) exams. The magenta mark on each bar is the 75% pass mark. Subjects fill in as you add notes to Obsidian.</p></div></div><div class="cols2"><div class="list">'+h+'</div><div class="list">'+h2+'</div></div>'}
@@ -1002,7 +1149,7 @@ function vTopic(){
   h+='<h2 class="sec-t">Learning path</h2><div class="steps">'+sl.map(function(s,i){
     return'<div class="step'+(s.done?' done':'')+(i===nx?' next':'')+'"><div class="n">'+(s.done?IC.check:(i+1))+'</div><div><h3>'+s.t+'</h3><p>'+s.d+'</p>'+(s.note?'<div class="note">'+s.note+'</div>':'')+'</div><div class="go"><button class="btn sm'+(i===nx?'':' alt')+'" data-a="step" data-k="'+s.k+'">'+s.cta+'</button></div></div>'}).join('')+'</div>';
   var cz=clozePool(n).length;
-  h+='<h2 class="sec-t">More ways to practise</h2><div class="two"><div class="card"><h3>Blurt it out</h3><p class="m" style="margin:6px 0 14px">Write everything you remember about one section, then compare with your notes and tick what you got.</p><button class="btn sm alt" data-a="blurt">Pick a section</button></div><div class="card"><h3>Fill the gaps</h3><p class="m" style="margin:6px 0 14px">Type the missing key term from your own notes. '+cz+' sentences available.</p><button class="btn sm alt" data-a="cloze"'+(cz?'':' disabled')+'>Start</button></div><div class="card"><h3>Your own cards</h3><p class="m" style="margin:6px 0 14px">Add a question and answer in your own words, with an optional memory aid. It joins this topic\'s reviews.</p><button class="btn sm alt" data-a="newcard">Add a card</button></div></div>';
+  h+='<h2 class="sec-t">More ways to practise</h2><div class="two"><div class="card"><h3>Blurt it out</h3><p class="m" style="margin:6px 0 14px">Write everything you remember about one section, then compare with your notes and tick what you got.</p><button class="btn sm alt" data-a="blurt">Pick a section</button></div><div class="card"><h3>Fill the gaps</h3><p class="m" style="margin:6px 0 14px">Type the missing key term from your own notes. '+cz+' sentences available.</p><button class="btn sm alt" data-a="cloze"'+(cz?'':' disabled')+'>Start</button></div><div class="card"><h3>Your own cards</h3><p class="m" style="margin:6px 0 14px">Add a question and answer in your own words, with an optional memory aid. It joins this topic\'s reviews.</p><button class="btn sm alt" data-a="newcard">Add a card</button></div>'+(LBYTOP[n.tid]?'<div class="card"><h3>Read the whole note</h3><p class="m" style="margin:6px 0 14px">All '+n.sections.length+' sections in one page, with the diagrams, for a straight read-through.</p><button class="btn sm alt" data-a="step" data-k="readnote">Read</button></div>':'')+'</div>';
   return h}
 
 function vRead(){
@@ -1387,13 +1534,21 @@ function act(a,d){
    case'sheet':go('sheet',{sub:+d.i});return;
    case'print':try{window.print()}catch(e){toast('Printing is not available here. Use the browser menu.')}return;
    case'topic':go('topic',{topic:+d.i,sub:NOTES[+d.i].s});return;
+   case'lesson':go('lesson',{lesson:+d.i});return;
+   case'lpick':lesPick(d.key,+d.o);return;
+   case'lnext':lesAdvance();return;
+   case'lretake':lesRetake();return;
+   case'lcopy':{var cb=document.querySelector('[data-a="lcopy"]');if(cb)lesCopy(cb);return}
+   case'lback':if(navStack.length)history.back();else go('today',{});return;
+   case'lread':{var ln=LESSONS[ui.lesson];if(ln)go('read',{topic:ln.n,sub:NOTES[ln.n].s});return}
    case'mix':{var si=+d.i,pool=[];NOTES.forEach(function(n){if(n.s===si)n.quiz.forEach(function(q){pool.push(mkQ(n,q))})});startQuiz(shuffle(pool).slice(0,12),'mix',null,si);return}
    case'review':{var rv=buildReview();if(!rv.all.length){toast('Nothing due today');return}startReviewSession(rv.all,'Daily review','daily');return}
    case'more':{var r2=buildReview(10);startReviewSession(r2.all,'Daily review','daily');return}
    case'fix':mistakeQuiz();return;
    case'step':{var n=NOTES[ui.topic];
      if(d.k==='pre')topicQuiz(n,4,'pretest');
-     else if(d.k==='read')go('read',{});
+     else if(d.k==='readnote')go('read',{});
+     else if(d.k==='read'){var tl=LBYTOP[n.tid];if(tl){var nl=tl.filter(function(l){return!lesRec(l)})[0]||tl[0];go('lesson',{lesson:nl.i})}else go('read',{})}
      else if(d.k==='recall'){var cs=n.cl.filter(function(c){return getc(c.key).b===0||isDue(c.key)}).slice(0,20);if(cs.length)startReviewSession(shuffle(cs),n.topic,'topic');else startReviewSession(shuffle(n.cl.slice()),n.topic+' practice','topic',true)}
      else if(d.k==='test')topicQuiz(n,10,'quiz');
      return}
@@ -1452,6 +1607,8 @@ function syRule(p){var t=p[0],n=p.length,l=p[n-1];
   if(n===2&&(t==='days'||t==='sec'||t==='cal'))return'add';
   if(n===3&&(t==='cloze'||t==='calc'||t==='radio'))return'add';
   if(n===3&&(t==='lab'||t==='miss')&&l==='n')return'add';
+  if(n===3&&t==='lans')return'add';
+  if(n===3&&t==='les'&&(l==='c'||l==='d'))return'min';
   if((n===3&&t==='lab'&&l==='best')||(n===2&&t==='ms')||(n===2&&t==='rd')||(n===1&&t==='rdr'))return'max';
   if((n===2&&(t==='quiz'||t==='blurt'))||(n===1&&(t==='mock'||t==='custom')))return'bag';
   if(n===2&&t==='cards')return'card';
@@ -1472,6 +1629,7 @@ function syMerge(b,l,r,hb,p){p=p||[];
   if(l===undefined)return r;if(r===undefined)return l;
   if(ru==='add'&&num)return hb?Math.max(0,l+r-(typeof b==='number'?b:0)):Math.max(l,r);
   if(ru==='max'&&num)return Math.max(l,r);
+  if(ru==='min'&&num)return Math.min(l,r);
   if(ru==='bag'&&Array.isArray(l)&&Array.isArray(r))return syBag(hb&&Array.isArray(b)?b:[],l,r,hb);
   if(ru==='card'&&l&&r)return(r.n||0)>(l.n||0)||((r.n||0)===(l.n||0)&&(r.d||0)>(l.d||0))?r:l;
   if(ru==='dated'&&l&&r){if(p[0]==='newd'&&l.d===r.d){var bn=hb&&b&&b.d===l.d?b.n||0:0;return{d:l.d,n:hb?Math.max(0,(l.n||0)+(r.n||0)-bn):Math.max(l.n||0,r.n||0)}}return(r.d||0)>(l.d||0)?r:l}
@@ -1549,6 +1707,8 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-a]')
 document.addEventListener('toggle',function(e){var d=e.target;if(d&&d.matches&&d.matches('details.lgrp'))ui.labOpen[d.dataset.g]=d.open},true);
 document.addEventListener('input',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.a==='lxr')labOn({k:'r',v:t.value,f:t.dataset.f})});
 document.addEventListener('keydown',function(e){
+  if(!ses&&ui.view==='lesson'&&LP&&e.key&&'1234'.indexOf(e.key)>=0&&!e.ctrlKey&&!e.altKey&&!e.metaKey){var tg=e.target;if(tg&&(tg.tagName==='INPUT'||tg.tagName==='TEXTAREA'||tg.isContentEditable))return;
+    var lk=LESSONS[ui.lesson]&&lesActive(LESSONS[ui.lesson]),lc=lk&&LP.cards[lk];if(lc&&lc.pick===null){e.preventDefault();lesPick(lk,lc.ord[+e.key-1])}return}
   if(!ses)return;
   if(e.target&&e.target.id==='cl-in'&&e.key==='Enter'){e.preventDefault();act('clcheck',{});return}
   if(e.target&&e.target.id==='calc-in'&&e.key==='Enter'){e.preventDefault();act('calccheck',{});return}

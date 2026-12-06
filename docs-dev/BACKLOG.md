@@ -6,7 +6,7 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - The `ppl-ship` skill updates this file at the end of a session; the SessionStart hook prints "Now".
 
 ## Now
-_Nothing in progress. Pick from "Next"; recommended: a new subject from scans (`ppl-scans`)._
+- **Lessons for every topic** (Harry, 6 Dec 2026). The lesson page and lesson 1 (Operations of Aircraft) are on `claude/stoic-dijkstra-cq9wlk`, waiting for his review of the format. Then write the rest with the `teach` skill (`docs-dev/teach/README.md`), in course order: Aviation Law and organisations next. Today goes back to Today's reading once every lesson is done, so topics without a lesson are still read.
 
 ## Next
 - **Note facts flagged by the reading check (4 Dec):** 21 provisionally wrong and ~53 possibly wrong bullets in Air Law notes 01–16 and Skyway Code 29–30 (`docs-dev/READING_CHECK.md`). Harry rules on each; fix via `ppl-content-review` plus `errata.json`. Needs legislation.gov.uk / CAA regulatory library reachable for a definitive check. (Reading check)
@@ -30,6 +30,10 @@ _Nothing in progress. Pick from "Next"; recommended: a new subject from scans (`
 - **Radiotelephony (CAP 413) topic has no diagrams.** (Audit)
 
 ## Waiting for Harry
+- **Two facts in note 01 (Operations of Aircraft), flagged by the aviation-reviewer on 6 Dec** (from memory: legislation.gov.uk is blocked here). The lesson leaves both out; the note, cards and quiz still say them.
+  - "ANO 2016: enacted by parliament" (also in note 02). Reviewer: the ANO 2016 is an Order in Council made under the Civil Aviation Act 1982, laid before Parliament but not enacted by it.
+  - "UK rules of the air regulations 2015 (SERA UK)". Reviewer: UK SERA is retained Reg. 923/2012; the Rules of the Air Regulations 2015 are a separate UK instrument that adds UK rules. The Skyway Code topic (29) also says "UK SERA plus the Rules of the Air Regulations 2015".
+  - Also from the reviewer: ANO Schedule 5 is equipment (Part 5 is operations); gyroplanes are non-Part-21 only up to a mass limit (Basic Regulation Annex I, to confirm). Fix the note and add `errata.json` entries once Harry confirms.
 - **Name checks for "Fledgeway"** (chosen 2026-12-04, see DECISIONS "Name and brand").
   - Domains: .com, .co.uk and .app. Domain lookups are blocked from cloud sessions.
   - Social handles.

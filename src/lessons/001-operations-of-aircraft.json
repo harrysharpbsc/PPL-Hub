@@ -1,0 +1,184 @@
+{
+ "id": "operations-of-aircraft",
+ "topic": "operations-of-aircraft",
+ "title": "Which rule book covers your flying",
+ "win": "Name the rule book for your licence, your flying and the rules of the air, for any aircraft you might fly.",
+ "why": "Almost every Air Law question rests on a regulation. Knowing which book covers what tells you where each rule comes from, and the exam asks it directly.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "Three labels for every flight",
+   "md": "EASA sorts every flight three ways at once. Each label answers a different question.\n\n| Question | Label |\n| --- | --- |\n| Is anyone paid? | Commercial or non-commercial |\n| What is the flight for? | Air transport or specialised operation |\n| Which aircraft is it? | Complex or other-than-complex motor-powered |\n\n!trap Commercial or non-commercial depends on **remuneration**. Air transport or specialised depends on the **activity**. Don't swap the two.",
+   "notes": [
+    "s3d4kk2"
+   ],
+   "check": "lthahkk"
+  },
+  {
+   "h": "What makes an aeroplane complex",
+   "md": "An aeroplane is complex if it meets any one of these:\n\n- maximum certificated take-off mass **over** `5,700 kg`\n- certified for **more than** `19` passenger seats\n- certified for a minimum crew of at least `2` pilots\n- at least `one` turbojet, or **more than** `one` turboprop\n\n!trap Read the limits exactly. `5,700 kg` itself is not over the limit, and `19` seats is not more than 19. One turbojet is enough, but one turboprop is not.\n\n!tip A typical PPL training single meets none of these, so it is other-than-complex.",
+   "notes": [
+    "s3n4691"
+   ],
+   "check": "lr6tk9l"
+  },
+  {
+   "h": "Part-21 or non-Part-21",
+   "md": "Next, ask what kind of aircraft it is.\n\n- **Part-21**: most modern factory-built aircraft.\n- **Non-Part-21**: vintage, ex-military and amateur-built aircraft, microlights and gyroplanes.\n\n!note Microlights and gyroplanes are non-Part-21 even when they come from a factory.",
+   "notes": [
+    "s2965s6"
+   ],
+   "check": "legcg4k"
+  },
+  {
+   "h": "Which rule book covers what",
+   "md": "The Basic Regulation branches into parts. Three matter to you: **Part-FCL** (flight crew licensing), **Part-NCO** (operations) and **SERA** (the rules of the air). Which book applies depends on the aircraft.\n\n| You need | Part-21 aeroplane | Non-Part-21 aircraft |\n| --- | --- | --- |\n| Rules of the air | UK SERA | UK SERA |\n| Licensing | Part-FCL | ANO 2016 Part 6 and Schedule 8 |\n| Operations | Part-NCO | ANO 2016 Part 5 and Schedule 5 |\n\n**Part-NCO** covers Part-21 aircraft that are other-than-complex, like a typical training single.\n\n**UK SERA** sets the rules of the air. Every aircraft in UK airspace must follow it, whichever column it is in.\n\n**ANO 2016** sets safety rules for all aircraft in UK airspace and the people involved, in both columns.",
+   "notes": [
+    "s2t5d64",
+    "s334yv3"
+   ],
+   "check": "l4ncjp6"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lthahkk",
+   "q": "What decides whether a flight is commercial?",
+   "o": [
+    "Whether passengers are carried",
+    "Whether remuneration is present",
+    "Which aircraft is used",
+    "Who owns the aircraft"
+   ],
+   "a": 1,
+   "why": "Commercial or non-commercial depends on remuneration. Carrying passengers is tempting, but it doesn't decide the label.",
+   "ref": {
+    "sec": "EASA classifies civil aviation activity"
+   }
+  },
+  {
+   "id": "lr6tk9l",
+   "q": "Which single feature makes an aeroplane complex?",
+   "o": [
+    "One turboprop engine fitted",
+    "Exactly 5,700 kg MTOM",
+    "One turbojet engine fitted",
+    "Nineteen passenger seats fitted"
+   ],
+   "a": 2,
+   "why": "One turbojet is enough. Turboprops count only when there is more than one, and the mass and seat limits are 'over 5,700 kg' and 'more than 19'.",
+   "ref": {
+    "sec": "Definition of complex (air operations)"
+   }
+  },
+  {
+   "id": "legcg4k",
+   "q": "Which of these is a non-Part-21 aircraft?",
+   "o": [
+    "A factory-built gyroplane",
+    "A factory-built airliner",
+    "A factory-built twin",
+    "A factory-built helicopter"
+   ],
+   "a": 0,
+   "why": "Gyroplanes and microlights are non-Part-21 even when factory-built. Most other modern factory-built aircraft, airliners and twins included, are Part-21.",
+   "ref": {
+    "sec": "Part-21 or non-Part-21?"
+   }
+  },
+  {
+   "id": "l4ncjp6",
+   "q": "Which rules cover the pilot licence for a microlight?",
+   "o": [
+    "Part-FCL, as for aeroplanes",
+    "Part-NCO, as for aeroplanes",
+    "ANO 2016 Part 6",
+    "ANO 2016 Part 5"
+   ],
+   "a": 2,
+   "why": "A microlight is non-Part-21, so its licensing is in ANO 2016 Part 6 and Schedule 8. Part 5 is the operating rules, not licensing.",
+   "ref": {
+    "sec": "Documents for a UK pilot in a G-registered aeroplane"
+   }
+  },
+  {
+   "id": "l71rkhj",
+   "q": "Which rules of the air must every aircraft in UK airspace follow?",
+   "o": [
+    "Part-NCO",
+    "SERA",
+    "Part-FCL",
+    "Part-21"
+   ],
+   "a": 1,
+   "why": "UK SERA applies to every aircraft in UK airspace. Part-NCO is the operating rules and Part-FCL the licensing rules, both for Part-21 aircraft.",
+   "ref": {
+    "sec": "Documents for a UK pilot in a G-registered aeroplane"
+   }
+  },
+  {
+   "id": "l1q43or",
+   "q": "You fly a factory-built piston single, privately. Which part sets its operating rules?",
+   "o": [
+    "Part-FCL",
+    "SERA",
+    "Part-21",
+    "Part-NCO"
+   ],
+   "a": 3,
+   "why": "Part-NCO holds the operating rules for Part-21 other-than-complex aircraft. Part-FCL is the licensing book, not operations.",
+   "ref": {
+    "sec": "Documents for a UK pilot in a G-registered aeroplane"
+   }
+  },
+  {
+   "id": "lqa1gwt",
+   "q": "An aeroplane has an MTOM of 5,700 kg, 19 passenger seats, one pilot and one turboprop. Is it complex?",
+   "o": [
+    "Yes, the mass decides",
+    "No, it meets none",
+    "Yes, the seats decide",
+    "Yes, the turboprop decides"
+   ],
+   "a": 1,
+   "why": "None passes a limit: the mass is not over 5,700 kg, 19 seats is not more than 19, one pilot is below two, and one turboprop is not more than one.",
+   "ref": {
+    "sec": "Definition of complex (air operations)"
+   }
+  },
+  {
+   "id": "l57sd4g",
+   "q": "What decides whether a flight is air transport or a specialised operation?",
+   "o": [
+    "The aircraft used",
+    "Whether anyone pays",
+    "The activity performed",
+    "The crew size"
+   ],
+   "a": 2,
+   "why": "Air transport or specialised depends on the activity performed. Payment decides commercial or non-commercial, a different label.",
+   "ref": {
+    "sec": "EASA classifies civil aviation activity"
+   }
+  },
+  {
+   "id": "l0woq80",
+   "q": "In UK airspace, which aircraft must follow UK SERA?",
+   "o": [
+    "Only Part-21 aircraft",
+    "Every aircraft there",
+    "Only non-Part-21 aircraft",
+    "Only commercial flights"
+   ],
+   "a": 1,
+   "why": "UK SERA applies to all aircraft in UK airspace. It is the licensing and operating rules, not the rules of the air, that split by Part-21 or not.",
+   "ref": {
+    "sec": "Documents for a UK pilot in a G-registered aeroplane"
+   }
+  }
+ ],
+ "primary": {
+  "title": "The Air Navigation Order 2016",
+  "note": "The UK's main aviation law. Skim its contents page to see where Part 5 (operations) and Part 6 (licensing) sit."
+ }
+}

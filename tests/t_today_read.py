@@ -27,6 +27,8 @@ with sync_playwright() as p:
         ctx = br.new_context(viewport={'width': w, 'height': h}); pg = ctx.new_page(); errs = []
         pg.on('pageerror', lambda e: errs.append(str(e)))
         pg.goto(URL); pg.evaluate("localStorage.clear()"); pg.evaluate("localStorage.setItem('ppl-hub-theme',%r)" % theme)
+        # Today's reading shows once every lesson is done (lessons replace it until then): mark them done long ago
+        pg.evaluate("localStorage.setItem('ppl-hub-v1',JSON.stringify({les:__T.les.L.reduce(function(o,l){o[l.id]={c:1,d:1,t:1,s:1,n:1};return o},{})}))")
         pg.reload(); pg.wait_for_timeout(500)
         tag = '%d %s: ' % (w, theme)
         n = pg.locator('#main .rd-sec').count(); figs = pg.locator('#main .rd-sec .rd-figs figure').count()
@@ -43,7 +45,7 @@ with sync_playwright() as p:
         pg.reload(); pg.wait_for_timeout(400)
         check(tag + 'reload keeps the place', pg.locator('#main h3:has-text("reading is done")').count() == 1)
         pg.locator('button.nv:visible:has-text("Subjects")').first.click(); pg.locator('button.sc[data-a="sub"]').first.click()
-        pg.locator('button.sc[data-a="topic"]').first.click(); pg.locator('[data-a="step"][data-k="read"]').click(); pg.wait_for_timeout(300)
+        pg.locator('button.sc[data-a="topic"]').first.click(); pg.locator('[data-a="step"][data-k="readnote"]').first.click(); pg.wait_for_timeout(300)
         tot = pg.evaluate("__T.NOTES[%s].sections.length" % pg.evaluate("__T.rd.RSEQ[0][0]"))
         check(tag + 'Subjects reader: every section, read ones ticked', pg.locator('#main .rd-sec').count() == tot and pg.locator('#main .rd-sec .rd-ok').count() == tot)
         check(tag + 'Subjects reader layout', not pg.evaluate(LAYOUT), pg.evaluate(LAYOUT)[:5])
