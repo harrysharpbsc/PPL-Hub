@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-04 (late) · `claude/trusting-feynman-tqer5c` → PR #10
+- Reviewed PR #8 and merged `main` into it; measured startup on a simulated slow tablet (first screen 0.8–1.05 s) and made startup faster (diagrams built when first shown, among others), with code-review fixes.
+
 ### 2026-12-04 (evening) · `claude/stoic-meitner-gajzqm` → PR #8
 - Added the `ponytail` plugin ("smallest complete change" mode, marketplace `DietrichGebert/ponytail`) to `.claude/settings.json`. (Plugins don't install in cloud sessions, found 6 Dec.)
 
