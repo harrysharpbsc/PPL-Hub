@@ -70,7 +70,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
   `rdFill` (puts section diagrams in after paint), `vReading` (the block on Today, only once every lesson is done), `vRead`.
 - **Lessons:** `LESSONS` (from `content.lessons_js`), `LBYTOP`, `lesNext`, `lesRec`; markup renderer `lmd`/`lmIn`/`lmQ`;
   page `vLesson` with state `LP` (memory only), `lesCard` (answer card), `lesPick`, `lesAdvance`, `lesRetake`, `lesWrap`, `lesAfter`
-  (reveal animation, focus), `lesPrompt`/`lesCopy`; `vLessonToday` (Today panel once today's lesson is done). Keys 1-4 in the `keydown` handler.
+  (reveal animation, focus), `vLessonToday` (Today panel once today's lesson is done). Keys 1-4 in the `keydown` handler.
 - **Radio drills and weather:**
   - `startRadio`, `startRq`, `startRb`, `mk*` generators
   - METAR/TAF: `mkMetar*`, `mkTaf*`
@@ -179,7 +179,7 @@ Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.
 | `t_dgtext.py` | Labels stay inside their boxes (real Barlow fonts). |
 | `t_secdg.py` | Diagrams sit in their note sections (in the reader). |
 | `t_rseq.py` | Today's reading: `RSEQ` covers every section once in course order; the reader shows every heading, summary and bullet exactly as in the topic files; every section diagram under one section; the daily chunk is ~10 min and moves on in order. |
-| `t_lesson.py` | Lessons at 430/800/1280 px: Today's lesson leg, one section at a time, quick checks by keys 1-4 (lock, verdict, focus, Enter), lesson check skips quick checks, completion and wrap-up, retake keeps first completion, return visit, not found, renderer escaping and quotes, topic step, copy prompt, `S.les`/`S.lans` sync merge. |
+| `t_lesson.py` | Lessons at 430/800/1280 px: Today's lesson leg, one section at a time, quick checks by keys 1-4 (lock, verdict, focus, Enter), lesson check skips quick checks, completion and wrap-up, retake keeps first completion, return visit, not found, renderer escaping and quotes, topic step, no Ask Claude section, `S.les`/`S.lans` sync merge. |
 | `t_today_read.py` | Today's reading at 430/800/1280 px (light and dark): no overflow, buttons 8 px apart, mark as read, read more, reload, Subjects → Read with ticks, `S.rd` sync merge. |
 | `t_labs1.py`–`t_labs4.py` | Basic runs of the labs in `labs1.js`–`labs4.js`. |
 | `t_inf.py` | Infringement trainer. |

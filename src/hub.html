@@ -720,8 +720,6 @@ textarea{border-radius:var(--r-inner)}
 .lw-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.lw-acts .btn{margin:0}
 .lw-pn{margin-top:20px}
 .lw-ref .pick+.pick{margin-top:8px}
-.lw-ask{margin-top:12px}
-.lprompt{margin:10px 0 12px;padding:12px 14px;border-radius:var(--r-inner);background:var(--surface-2);font-size:.95rem}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .lnew{animation:lrise .25s ease-out}.lfb.lnew{animation-duration:.22s}
 @keyframes lrise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -986,9 +984,6 @@ function lesAfter(){if(ui.view!=='lesson'||ses||!LP)return;var rm=false;try{rm=w
   if(LP.anim){var el=$(LP.anim);if(el){if(!rm)el.classList.add('lnew');el.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})}LP.anim=null}
   if(LP.focus){var b=document.querySelector('.lcd[data-key="'+LP.focus+'"] .lnx .btn');if(b)try{b.focus({preventScroll:true})}catch(e){b.focus()}LP.focus=null}
   LP.picked=null}
-function lesPrompt(l){return'I\'m studying for the UK PPL(A) '+SUBJECTS[NOTES[l.n].s]+' exam and just finished a lesson on “'+l.title+'”. Ask me five exam-style questions on it, one at a time. After each answer, explain what I got wrong and name the regulation or CAA document it comes from.'}
-function lesCopy(btn){var l=LESSONS[ui.lesson];if(!l||!navigator.clipboard)return;navigator.clipboard.writeText(lesPrompt(l)).then(function(){
-  btn.textContent='Copied';var lv=$('lcopy-live');if(lv)lv.textContent='Prompt copied to clipboard';setTimeout(function(){btn.textContent='Copy prompt';if(lv)lv.textContent=''},2000)},function(){})}
 function lesWrap(l){var n=NOTES[l.n],r=lesRec(l)||{s:LP.score,n:lesChecks(l).length},t=tStats(n),nx=LESSONS[l.i+1],p=r.n?r.s/r.n:0;
   var line=r.s===r.n?'All right. Well done.':p>=0.75?'Above the 75% pass mark.':'Below the 75% pass mark. Your daily review will close the gap.';
   var h='<section class="lwrap" id="lwrap"><h2 class="lw-h">'+(LP.fresh?'Lesson complete':'You’ve done this lesson')+'</h2>'
@@ -1000,7 +995,7 @@ function lesWrap(l){var n=NOTES[l.n],r=lesRec(l)||{s:LP.score,n:lesChecks(l).len
     +'<div class="two lw-pn">';
   if(l.primary)h+='<div class="card"><h3>Primary source</h3><p>'+(l.primary.url?'<a href="'+esc(l.primary.url)+'" target="_blank" rel="noopener">'+lmIn(l.primary.title)+'<span class="vh"> (opens in a new tab)</span></a>':'<b>'+lmIn(l.primary.title)+'</b>')+'</p><p class="m">'+lmIn(l.primary.note)+'</p></div>';
   h+='<div class="card"><h3>Reference</h3><div class="lw-ref"><button class="pick" data-a="lread"><b>Read the whole note</b><span class="m">'+n.sections.length+' sections</span></button><button class="pick" data-a="sheet" data-i="'+n.s+'"><b>Cheat sheet</b><span class="m">'+SUBJECTS[n.s]+'</span></button><button class="pick" data-a="topic" data-i="'+n.id+'"><b>Topic page</b><span class="m">cards and quizzes</span></button></div></div></div>'
-    +'<div class="card lw-ask"><h3>Still unsure? Ask Claude</h3><p class="m">Copy this into Claude and it will quiz you on this lesson.</p><p class="lprompt">'+esc(lesPrompt(l))+'</p><button class="btn alt sm" data-a="lcopy">Copy prompt</button><span class="vh" id="lcopy-live" aria-live="polite"></span></div></section>';
+    +'</section>';
   return h}
 function vLesson(){var l=LESSONS[ui.lesson];
   if(!l)return'<button class="back" data-a="lback">'+IC.back+'Back</button><h1 class="h1">Lesson not found</h1><p class="lede">This lesson is no longer in the app.</p><div class="row" style="margin-top:16px;justify-content:flex-start"><button class="btn" data-a="nav" data-v="today">Back to Today</button></div>';
@@ -1539,7 +1534,6 @@ function act(a,d){
    case'lpick':lesPick(d.key,+d.o);return;
    case'lnext':lesAdvance();return;
    case'lretake':lesRetake();return;
-   case'lcopy':{var cb=document.querySelector('[data-a="lcopy"]');if(cb)lesCopy(cb);return}
    case'lback':if(navStack.length)history.back();else go('today',{});return;
    case'lread':{var ln=LESSONS[ui.lesson];if(ln)go('read',{topic:ln.n,sub:NOTES[ln.n].s});return}
    case'mix':{var si=+d.i,pool=[];NOTES.forEach(function(n){if(n.s===si)n.quiz.forEach(function(q){pool.push(mkQ(n,q))})});startQuiz(shuffle(pool).slice(0,12),'mix',null,si);return}

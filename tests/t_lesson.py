@@ -5,7 +5,7 @@ one pick, shows the verdict and focuses Continue (Enter moves on); the lesson ch
 counts right answers; finishing saves S.les and shows the wrap-up; Today then shows the lesson done and the next one;
 a return visit shows every section and "You've done this lesson"; Retake keeps the first completion time; nothing
 overflows, buttons keep 8 px apart. Also: the markup renderer escapes HTML and curls quotes, unknown lesson ids show
-"Lesson not found", the topic step says "Take the lesson", and S.les / S.lans merge sensibly when syncing."""
+"Lesson not found", the topic step says "Take the lesson", no Ask Claude section, and S.les / S.lans merge sensibly when syncing."""
 import os, sys
 from playwright.sync_api import sync_playwright
 
@@ -128,10 +128,8 @@ with sync_playwright() as p:
     pg.evaluate("__T.les.go(0)"); pg.wait_for_timeout(100)
     pg.evaluate("__T.S.les[__T.les.L[0].id]={c:1,d:1,t:1,s:1,n:1}"); pg.evaluate("__T.les.go(0)")
     pg.evaluate("__T.render()"); pg.wait_for_timeout(100)
-    pg.locator('[data-a="lcopy"]').click(); pg.wait_for_timeout(200)
-    check('copy prompt shows Copied', pg.locator('[data-a="lcopy"]').inner_text() == 'Copied')
-    clip = pg.evaluate("navigator.clipboard.readText()")
-    check('prompt copied', 'UK PPL(A)' in clip and 'five exam-style questions' in clip, clip)
+    w = pg.locator('#lwrap').inner_text()
+    check('wrap-up has no Ask Claude section (Harry, 6 Dec)', 'Ask Claude' not in w and pg.locator('[data-a="lcopy"]').count() == 0, w[-200:])
     pg.evaluate("localStorage.clear()"); pg.reload(); pg.wait_for_timeout(200)
     last = pg.evaluate("__T.les.L[__T.les.L.length-1]")
     pg.evaluate("__T.S.les[%r]={c:1,d:1,t:1,s:1,n:1}" % last['id'])

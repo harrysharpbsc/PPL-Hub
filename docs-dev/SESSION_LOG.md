@@ -27,12 +27,20 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Branches:** Harry deleted every old `claude/*` branch on 4 Dec (logo and design mock-ups included; PR #13 closed).
 - **Also live:** Today's reading (notes on Today in course order; Subjects → Read). Its fact check, `docs-dev/READING_CHECK.md`, may still hold provisionally wrong bullets for Harry.
 - **Also live:** lessons on Today (lesson page, lesson 1 Operations of Aircraft, `teach` skill installed) (PR #19).
-- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk` (restarted from `main`): lesson page centred.
+- **Also live:** lesson page centred (PR #20).
+- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk` (restarted from `main`): Ask Claude section removed from the lesson wrap-up.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
 
-### 2026-12-06 (later) · `claude/stoic-dijkstra-cq9wlk` → PR (see Current state)
+### 2026-12-06 (late) · `claude/stoic-dijkstra-cq9wlk` → PR (see Current state)
+- **Done:** PR #20 merged; branch restarted from `main`. Harry tried a lesson on the tablet and asked to remove the "Still unsure? Ask Claude" section: removed from `lesWrap` with `lesPrompt`, `lesCopy`, its action and CSS. Decision recorded.
+- **Harry asked:** is there a Next lesson button? Yes, "Next: <title>"; he saw "Go to Practice" only because lesson 1 is the only lesson. Is progress saved? A finished lesson (score, first completion) and every answer are saved and synced; a half-done lesson is not: it starts again at section 1 (page state is in memory only).
+- **Tests:** `t_lesson` now checks the section is gone; `t_lesson`, `t_codemap`, `t_content` pass.
+- **Left:** Harry to say whether a half-done lesson should resume where he left off (BACKLOG "Waiting for Harry"); more lessons.
+- **Questions:** resume half-done lessons? The two note 01 facts.
+
+### 2026-12-06 (later) · `claude/stoic-dijkstra-cq9wlk` → PR #20
 - **Done:** PR #19 merged; branch restarted from `main`. Harry asked for the lesson page to be centred: `hub.html` wraps the lesson view in `.les-page` (max 72ch, `margin-inline:auto`), so the Back link, header, sections and wrap-up sit in one centred column in the main area.
 - **Tests:** `t_lesson` now checks the column is centred (430/800/1280 px); `t_lesson`, `t_content`, `t_codemap`, `t_smoke`, `t_back` pass. Screenshot at 1280 px checked.
 - **Left:** Harry reviews the lesson format; then lessons for the other topics.
@@ -97,21 +105,3 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** new `t_back.py` (asserting, in the `ci` group): phone 430 px and tablet 800 px with touch, every back case, reload mid-trail, no page errors. It caught the scroll bug. `run.py ci` 13 PASS.
 - **Left:** try the real swipe on the tablet and phone after merging (Playwright drives the browser back button, which fires the same event, not the gesture).
 - **Questions:** tabs: back from any tab goes to Today (Android style). Keep, or retrace every tab visited?
-
-### 2026-12-04 (late) · `claude/trusting-feynman-tqer5c` → PR #10
-- **Done:** reviewed PR #8 (ponytail): merged `main` into it, so it can merge. Measured app speed on a simulated tablet (4× slower CPU): first screen after 0.8–1.05 s, with ~0.6–0.95 s of startup work before it; tabs switch in 65–200 ms. Biggest startup costs: the glass tab bar lens (~120 ms), every diagram drawn at startup (~150 ms), the airspace map data (~35 ms), and the Google Fonts stylesheet holding up the first screen. Not fixed yet. Then a code review of `hub.html`, `labs1.js` and `labs62.js`, and fixed all 10 findings:
-  - random cross-country: a zone is moved further along the route when its transit request would come before the previous unit's last call (was 1 flight in 60; 0 in 5,000 now)
-  - one mock exam = one record (`sub` −1 for all subjects), shown as "All subjects" in the history
-  - a sync put off during a session now runs when the session ends, and also on a finished session's summary screen
-  - "Show options instead" no longer carries over into the next flight
-  - custom cards are rebuilt when progress is replaced (erase, sync)
-  - Android back gesture leaves the session instead of the app; during a mock it asks first
-  - circuit final call: the explanation now says callsign, position, intention (it asked for the runway, which isn't marked)
-  - flights spell J as "Juliett", as the alphabet drill does
-  - `esc()` escapes double quotes (a `"` typed in an answer box was lost on Hint)
-  - removed the unused `makeXC` and unused variables in `labs62.js`
-- **Tests:** `run.py ci` 12 PASS; `flights` group: `t_rnd` PASS, print-only logs read (all 100%, no wrong or duplicate options; only the blocked voice model downloads). Browser check of the back gesture, mock record and quote handling.
-- **Then (speed, Harry: "implement step 1 fixes"):** diagrams are built the first time one is shown (`DSECQ`/`dsecAll`); airspace map data decoded when the map or airspace quiz opens (`ukLoad`, `ukPrep`); the glass tab bar lens is built after the first screen, and only for its rim (same pixels, checked); Google Fonts no longer hold up the first screen; `sw.js` now opens from the saved copy and fetches the page in the background, showing an "Update ready: tap to reload" button when it changed. On a simulated tablet (4× slower CPU): first screen 0.5–0.6 s (was 0.8–1.05 s), the startup block 228 ms (was 947 ms). Opening the first topic with diagrams after launch now takes ~150 ms longer, once.
-- **Tests (speed):** `run.py ci` 12 PASS; diagrams, uk and build groups; browser checks: 12 diagrams on Altimeter, 38 topics with diagrams, map lab 740 airspace shapes, airspace quiz, lens applied. Service worker on a local server: opens offline, button appears after the page changes (430/800/1280 px), tapping it loads the new version.
-- **Left:** check the update button on the real site after merging (the sandbox can't reach github.io); `/simplify` pass.
-- **Questions:** none (Harry asked for the PR).
