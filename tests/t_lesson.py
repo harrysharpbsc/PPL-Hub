@@ -1,6 +1,6 @@
 """Lessons (Dec 2026): Today's lesson leg, the lesson page and its wrap-up. Run from src/ after build.py.
 Phone 430 px, tablet 800 px (dark) and desktop 1280 px: Today offers lesson 1 instead of Today's reading; the lesson
-shows one section at a time with "Part n of m"; a quick check answers by key 1-4 (only the current card), locks after
+is centred, shows one section at a time with "Part n of m"; a quick check answers by key 1-4 (only the current card), locks after
 one pick, shows the verdict and focuses Continue (Enter moves on); the lesson check skips quick-check questions and
 counts right answers; finishing saves S.les and shows the wrap-up; Today then shows the lesson done and the next one;
 a return visit shows every section and "You've done this lesson"; Retake keeps the first completion time; nothing
@@ -44,6 +44,8 @@ with sync_playwright() as p:
         check(tag + ': lesson page opens with section 1 only', pg.locator('.les-sec').count() == 1, pg.locator('.les-sec').count())
         check(tag + ': Part 1 of n', ('Part 1 of %d' % L[0]['secs']) in pg.locator('.les-part').inner_text())
         check(tag + ': page title', pg.title().startswith('1. '), pg.title())
+        cen = pg.evaluate("(function(){var a=document.getElementById('main').getBoundingClientRect(),b=document.querySelector('.les-page').getBoundingClientRect();return[b.left-a.left,a.right-b.right]})()")
+        check(tag + ': lesson column centred', abs(cen[0] - cen[1]) <= 1, cen)
         check(tag + ': layout at start', not pg.evaluate(LAYOUT), pg.evaluate(LAYOUT))
         picked = 0; first = True
         for i in range(L[0]['secs']):

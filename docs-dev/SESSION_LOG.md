@@ -26,12 +26,19 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Also live:** the app name kept in full beside "Tap to sync" (PR #18).
 - **Branches:** Harry deleted every old `claude/*` branch on 4 Dec (logo and design mock-ups included; PR #13 closed).
 - **Also live:** Today's reading (notes on Today in course order; Subjects → Read). Its fact check, `docs-dev/READING_CHECK.md`, may still hold provisionally wrong bullets for Harry.
-- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk`: lessons on Today (lesson page, lesson 1 Operations of Aircraft, `teach` skill installed).
+- **Also live:** lessons on Today (lesson page, lesson 1 Operations of Aircraft, `teach` skill installed) (PR #19).
+- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk` (restarted from `main`): lesson page centred.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
 
-### 2026-12-06 · `claude/stoic-dijkstra-cq9wlk` → PR (see Current state)
+### 2026-12-06 (later) · `claude/stoic-dijkstra-cq9wlk` → PR (see Current state)
+- **Done:** PR #19 merged; branch restarted from `main`. Harry asked for the lesson page to be centred: `hub.html` wraps the lesson view in `.les-page` (max 72ch, `margin-inline:auto`), so the Back link, header, sections and wrap-up sit in one centred column in the main area.
+- **Tests:** `t_lesson` now checks the column is centred (430/800/1280 px); `t_lesson`, `t_content`, `t_codemap`, `t_smoke`, `t_back` pass. Screenshot at 1280 px checked.
+- **Left:** Harry reviews the lesson format; then lessons for the other topics.
+- **Questions:** the two note 01 facts (BACKLOG "Waiting for Harry").
+
+### 2026-12-06 · `claude/stoic-dijkstra-cq9wlk` → PR #19
 - **Done:** Harry asked for a **lesson** in place of "read note" on Today, made with the `/teach` skill from the subject's notes and diagrams, following a lessons guide from his other app.
   - `teach` (Matt Pocock's skills) wasn't loaded: the plugin enabled in PR #9 doesn't install in cloud sessions. Copied it unchanged into `.claude/skills/teach` (MIT, `SOURCE.md`); its workspace is `docs-dev/teach/` (README says how it maps to the app, plus MISSION, RESOURCES, NOTES).
   - Lessons are JSON in `src/lessons/`; `content.py` loads, lints (same-word-count options, quick checks, refs, note sections) and gives them stable ids (`l…`, locked as `lesson/<id>/<qid>`), and writes `LESSONS` in course order.
@@ -108,10 +115,3 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests (speed):** `run.py ci` 12 PASS; diagrams, uk and build groups; browser checks: 12 diagrams on Altimeter, 38 topics with diagrams, map lab 740 airspace shapes, airspace quiz, lens applied. Service worker on a local server: opens offline, button appears after the page changes (430/800/1280 px), tapping it loads the new version.
 - **Left:** check the update button on the real site after merging (the sandbox can't reach github.io); `/simplify` pass.
 - **Questions:** none (Harry asked for the PR).
-
-### 2026-12-04 (evening) · `claude/stoic-meitner-gajzqm` → PR #8
-- **Done:** at Harry's request, added the `ponytail` plugin ("lazy senior dev" mode: smallest complete change, no unrequested extras; marketplace `DietrichGebert/ponytail`, MIT) to `.claude/settings.json`, alongside `ui-ux-pro-max`. Read its hooks before adding: it runs Node scripts at session start, on each prompt and when helper agents start; it writes a local task board CSV under `~/.config/ponytail/`; its webhook is off (empty) by default, so nothing leaves the machine.
-- **Tests:** `run.py quick`: 6 PASS (needed `npm install` and `pip install playwright==1.63.0` first). No app code changed.
-- **Left:** the plugin loads from the next session after merge; check its "smallest change" style doesn't skip house steps (refs, ids, tests, ppl-ship).
-- **Then:** after PR #9 merged, `main` merged into this branch: conflicts in `settings.json` (all three plugins kept) and the session log resolved.
-- **Questions:** none.
