@@ -28,12 +28,19 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Also live:** Today's reading (notes on Today in course order; Subjects → Read). Its fact check, `docs-dev/READING_CHECK.md`, may still hold provisionally wrong bullets for Harry.
 - **Also live:** lessons on Today (lesson page, lesson 1 Operations of Aircraft, `teach` skill installed) (PR #19).
 - **Also live:** lesson page centred (PR #20).
-- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk` (restarted from `main`): Ask Claude section removed from the lesson wrap-up.
+- **Also live:** Ask Claude section removed from lessons (PR #21).
+- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk` (restarted from `main`): half-done lessons reopen where left off.
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
 
-### 2026-12-06 (late) · `claude/stoic-dijkstra-cq9wlk` → PR (see Current state)
+### 2026-12-07 · `claude/stoic-dijkstra-cq9wlk` → PR (see Current state)
+- **Done:** PR #21 merged; branch restarted from `main`. Harry: half-done lessons should reopen where left off. `hub.html`: `S.lpos[lessonId]` saves the section reached or the lesson-check question, score and answered cards on every answer and Continue; `lesState` restores it (`lesPos` ignores a place out of range or older than the last completion) and jumps to it; finishing clears it; sync keeps the newest. Today's lesson leg says "Carry on from part N of M"; the topic step says "Continue".
+- **Tests:** `t_lesson` covers resume after a reload, at a section and in the lesson check, clearing on finish, a stale place ignored, and the sync rule. `t_lesson`, `t_sync`, `t_idsync`, `t_back`, `t_smoke`, `t_today_read`, `t_content`, `t_codemap` pass.
+- **Left:** Harry decides on the two note 01 facts; more lessons.
+- **Questions:** the two note 01 facts (BACKLOG "Waiting for Harry").
+
+### 2026-12-06 (late) · `claude/stoic-dijkstra-cq9wlk` → PR #21
 - **Done:** PR #20 merged; branch restarted from `main`. Harry tried a lesson on the tablet and asked to remove the "Still unsure? Ask Claude" section: removed from `lesWrap` with `lesPrompt`, `lesCopy`, its action and CSS. Decision recorded.
 - **Harry asked:** is there a Next lesson button? Yes, "Next: <title>"; he saw "Go to Practice" only because lesson 1 is the only lesson. Is progress saved? A finished lesson (score, first completion) and every answer are saved and synced; a half-done lesson is not: it starts again at section 1 (page state is in memory only).
 - **Tests:** `t_lesson` now checks the section is gone; `t_lesson`, `t_codemap`, `t_content` pass.
@@ -99,9 +106,3 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** `run.py quick` 6 PASS (content, codemap, ids, sec3, err, smoke).
 - **Left:** check `logo-design` appears in the skill list of the next session after merging.
 - **Questions:** none.
-
-### 2026-12-04 (night) · `claude/brave-curie-s89t5h` → PR (see Current state)
-- **Done:** Harry: the back swipe closed the app. Only sessions had a history entry (PR #10), so back on any other screen left the app. Now `hub.html` keeps a back stack (`navStack`, `navPush` in `go()`; `hsSync` keeps one history entry while there is anywhere to go back to). Back closes an open kneeboard, leaves a session (a mock exam asks first), or returns to the previous screen with its scroll position; main tabs sit straight above Today; an in-app Back button counts as a step back; from Today with nothing open, back leaves the app. `history.scrollRestoration='manual'` (Chrome's own scroll restore undid ours). Decision recorded (Default).
-- **Tests:** new `t_back.py` (asserting, in the `ci` group): phone 430 px and tablet 800 px with touch, every back case, reload mid-trail, no page errors. It caught the scroll bug. `run.py ci` 13 PASS.
-- **Left:** try the real swipe on the tablet and phone after merging (Playwright drives the browser back button, which fires the same event, not the gesture).
-- **Questions:** tabs: back from any tab goes to Today (Android style). Keep, or retrace every tab visited?

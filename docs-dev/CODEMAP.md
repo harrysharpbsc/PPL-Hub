@@ -69,8 +69,8 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
   `rdChunk` (~10 min, `RWPM` 150 words a minute), `rdMark`, `rdDone`, `noteHTML` (the one note renderer),
   `rdFill` (puts section diagrams in after paint), `vReading` (the block on Today, only once every lesson is done), `vRead`.
 - **Lessons:** `LESSONS` (from `content.lessons_js`), `LBYTOP`, `lesNext`, `lesRec`; markup renderer `lmd`/`lmIn`/`lmQ`;
-  page `vLesson` with state `LP` (memory only), `lesCard` (answer card), `lesPick`, `lesAdvance`, `lesRetake`, `lesWrap`, `lesAfter`
-  (reveal animation, focus), `vLessonToday` (Today panel once today's lesson is done). Keys 1-4 in the `keydown` handler.
+  page `vLesson` with state `LP` (in memory; the place in a half-done lesson is saved in `S.lpos`), `lesCard` (answer card), `lesPick`, `lesAdvance`, `lesRetake`, `lesWrap`, `lesAfter`
+  (reveal animation, focus, jump to the resumed place), `lesPos`/`lesSave` (half-done lessons resume), `vLessonToday` (Today panel once today's lesson is done). Keys 1-4 in the `keydown` handler.
 - **Radio drills and weather:**
   - `startRadio`, `startRq`, `startRb`, `mk*` generators
   - METAR/TAF: `mkMetar*`, `mkTaf*`
@@ -84,7 +84,7 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
 ## Storage keys
 | Key | Kind | What |
 |---|---|---|
-| `ppl-hub-v1` | localStorage | All progress (`v: 2` = keyed on stable ids). This is the only key that syncs. Includes `rd` (`topicId/sectionId` → time read), `rdr` (time of "Start again"), `les` (lesson id → `{c, d, t, s, n}`: first completed, its day, last completed, score) and `lans` (`lessonId/questionId` → `{r, w}`). |
+| `ppl-hub-v1` | localStorage | All progress (`v: 2` = keyed on stable ids). This is the only key that syncs. Includes `rd` (`topicId/sectionId` → time read), `rdr` (time of "Start again"), `les` (lesson id → `{c, d, t, s, n}`: first completed, its day, last completed, score) `lans` (`lessonId/questionId` → `{r, w}`) and `lpos` (lesson id → the place in a half-done lesson `{t, step, phase, qi, score, run, cards}`; newest wins when syncing; cleared on finishing). |
 | `ppl-hub-v1-premig` | localStorage | Untouched copy of the progress from before the stable-id migration (written once, never synced or restored). |
 | `pplsync-*` | localStorage | Sync state, including `pplsync-base` (the last synced copy). |
 | `ppl-hub-sync-part` | Drive | Sync file part. |
@@ -179,7 +179,7 @@ Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.
 | `t_dgtext.py` | Labels stay inside their boxes (real Barlow fonts). |
 | `t_secdg.py` | Diagrams sit in their note sections (in the reader). |
 | `t_rseq.py` | Today's reading: `RSEQ` covers every section once in course order; the reader shows every heading, summary and bullet exactly as in the topic files; every section diagram under one section; the daily chunk is ~10 min and moves on in order. |
-| `t_lesson.py` | Lessons at 430/800/1280 px: Today's lesson leg, one section at a time, quick checks by keys 1-4 (lock, verdict, focus, Enter), lesson check skips quick checks, completion and wrap-up, retake keeps first completion, return visit, not found, renderer escaping and quotes, topic step, no Ask Claude section, `S.les`/`S.lans` sync merge. |
+| `t_lesson.py` | Lessons at 430/800/1280 px: Today's lesson leg, one section at a time, quick checks by keys 1-4 (lock, verdict, focus, Enter), lesson check skips quick checks, completion and wrap-up, retake keeps first completion, half-done lesson resumes (also after reload, stale place ignored), return visit, not found, renderer escaping and quotes, topic step, no Ask Claude section, `S.les`/`S.lans` sync merge. |
 | `t_today_read.py` | Today's reading at 430/800/1280 px (light and dark): no overflow, buttons 8 px apart, mark as read, read more, reload, Subjects → Read with ticks, `S.rd` sync merge. |
 | `t_labs1.py`–`t_labs4.py` | Basic runs of the labs in `labs1.js`–`labs4.js`. |
 | `t_inf.py` | Infringement trainer. |

@@ -30,7 +30,6 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - **Radiotelephony (CAP 413) topic has no diagrams.** (Audit)
 
 ## Waiting for Harry
-- **Resume a half-done lesson?** Today a lesson left part-way starts again at section 1 (finished lessons and every answer are saved and synced). Option: save the section reached and the lesson-check place in `S.les`, so it reopens where he left off. (Raised 6 Dec after his question.)
 - **Two facts in note 01 (Operations of Aircraft), flagged by the aviation-reviewer on 6 Dec** (from memory: legislation.gov.uk is blocked here). The lesson leaves both out; the note, cards and quiz still say them.
   - "ANO 2016: enacted by parliament" (also in note 02). Reviewer: the ANO 2016 is an Order in Council made under the Civil Aviation Act 1982, laid before Parliament but not enacted by it.
   - "UK rules of the air regulations 2015 (SERA UK)". Reviewer: UK SERA is retained Reg. 923/2012; the Rules of the Air Regulations 2015 are a separate UK instrument that adds UK rules. The Skyway Code topic (29) also says "UK SERA plus the Rules of the Air Regulations 2015".

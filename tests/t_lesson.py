@@ -3,7 +3,7 @@ Phone 430 px, tablet 800 px (dark) and desktop 1280 px: Today offers lesson 1 in
 is centred, shows one section at a time with "Part n of m"; a quick check answers by key 1-4 (only the current card), locks after
 one pick, shows the verdict and focuses Continue (Enter moves on); the lesson check skips quick-check questions and
 counts right answers; finishing saves S.les and shows the wrap-up; Today then shows the lesson done and the next one;
-a return visit shows every section and "You've done this lesson"; Retake keeps the first completion time; nothing
+a half-done lesson resumes where it was left (also after a reload); a return visit shows every section and "You've done this lesson"; Retake keeps the first completion time; nothing
 overflows, buttons keep 8 px apart. Also: the markup renderer escapes HTML and curls quotes, unknown lesson ids show
 "Lesson not found", the topic step says "Take the lesson", no Ask Claude section, and S.les / S.lans merge sensibly when syncing."""
 import os, sys
@@ -139,6 +139,35 @@ with sync_playwright() as p:
     pg.evaluate("document.querySelector('[data-a=\"review\"]').click()"); pg.wait_for_timeout(150)
     keys = pg.evaluate("(__T.ses&&__T.ses.q||[]).map(function(c){return c.key})")
     check('lesson topic cards come first in review', keys and any(k.startswith(first + '/') for k in keys), (first, keys[:5] if keys else keys))
+    # a half-done lesson reopens where it was left (Harry, 7 Dec), also after a reload
+    pg.evaluate("localStorage.clear()"); pg.reload(); pg.wait_for_timeout(250)
+    pg.locator('#main .route [data-a="lesson"]').first.click(); pg.wait_for_timeout(150)
+    k1 = pg.evaluate(ACTIVE); n1 = pg.evaluate(RIGHT + "(%r)" % k1); pg.keyboard.press(str(n1)); pg.wait_for_timeout(80)
+    pg.keyboard.press('Enter'); pg.wait_for_timeout(150)
+    pg.locator('button.nv:visible:has-text("Today")').first.click(); pg.wait_for_timeout(150)
+    check('Today says where to carry on', 'Carry on from part 2 of' in pg.locator('#main .route').inner_text(), pg.locator('#main .route').inner_text()[:300])
+    pg.reload(); pg.wait_for_timeout(300)
+    pg.locator('#main .route [data-a="lesson"]').first.click(); pg.wait_for_timeout(200)
+    check('resumes at section 2 after a reload', pg.locator('.les-sec').count() == 2 and 'Part 2 of' in pg.locator('.les-part').inner_text(), pg.locator('.les-sec').count())
+    check('earlier quick check keeps its answer', pg.locator('.lcd[data-key="%s"] .opt.ok' % k1).count() == 1)
+    # into the lesson check, one answer, leave and come back
+    for i in range(10):
+        if pg.locator('#lquiz').count(): break
+        k = pg.evaluate(ACTIVE)
+        if k: pg.keyboard.press(str(pg.evaluate(RIGHT + "(%r)" % k))); pg.wait_for_timeout(60)
+        pg.locator('.lnx .btn').last.click(); pg.wait_for_timeout(100)
+    k = pg.evaluate(ACTIVE); pg.keyboard.press(str(pg.evaluate(RIGHT + "(%r)" % k))); pg.wait_for_timeout(60); pg.keyboard.press('Enter'); pg.wait_for_timeout(100)
+    pg.reload(); pg.wait_for_timeout(300); pg.locator('#main .route [data-a="lesson"]').first.click(); pg.wait_for_timeout(200)
+    qt = pg.locator('#lquiz').inner_text().lower() if pg.locator('#lquiz').count() else ''
+    check('resumes at lesson-check question 2', 'question 2 of' in qt, qt[:80])
+    while pg.locator('#lquiz').count():
+        k = pg.evaluate(ACTIVE); pg.keyboard.press(str(pg.evaluate(RIGHT + "(%r)" % k))); pg.wait_for_timeout(60); pg.keyboard.press('Enter'); pg.wait_for_timeout(100)
+    lid = pg.evaluate("__T.les.L[0].id"); st = pg.evaluate("[__T.S.les[%r],__T.S.lpos[%r]]" % (lid, lid))
+    check('finishing saves the full score and clears the saved place', st[0] and st[0]['s'] == st[0]['n'] and st[1] is None, st)
+    pg.evaluate("__T.S.lpos[%r]={t:1,step:2,phase:'reading',qi:0,score:0,run:0,cards:{}}" % lid); pg.evaluate("__T.les.go(0)"); pg.wait_for_timeout(100)
+    check('a stale saved place older than the completion is ignored', pg.locator('#lwrap').count() == 1)
+    m2 = pg.evaluate("""__T.sync.merge(null,{lpos:{a:{t:5,step:2}}},{lpos:{a:{t:9,step:3},b:{t:1,step:1}}},false)""")
+    check('sync: newest saved place wins', m2['lpos']['a']['step'] == 3 and 'b' in m2['lpos'], m2)
     m = pg.evaluate("""__T.sync.merge({les:{a:{c:5,d:2,t:5,s:1,n:4}},lans:{'a/x':{r:1,w:0}}},
         {les:{a:{c:5,d:2,t:9,s:4,n:4}},lans:{'a/x':{r:2,w:1}}},{les:{a:{c:3,d:1,t:7,s:2,n:4}},lans:{'a/x':{r:1,w:2}}},true)""")
     check('sync keeps the first completion', m['les']['a']['c'] == 3 and m['les']['a']['d'] == 1, m)
