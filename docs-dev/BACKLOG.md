@@ -32,12 +32,13 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 
 ## Waiting for Harry
 - **Source check of all notes and lessons (7 Dec, against UK AIP, ANO 2016, SERA, Part-FCL/NCO, CAP 413, Skyway Code, Safety Sense).** About 25 topics corrected in the app (see SESSION_LOG). Harry: update the matching bullets in your Obsidian notes, or the next notes sync will bring the old wording back. Still to confirm:
-  - SS09 and crosswind topics: tailwind ×1.2 "for both"; the reviewer recalls ×1.4 for landing (SS07/SS09 factor table).
-  - Skyway Code topics: squawk 2000 described as "IFR conspicuity"; UK AIP ENR 1.6 to confirm.
-  - Old UK ground signals in the aerodromes note that are not in SERA or the Rules of the Air 2015: keep as "historic", or remove?
-  - Logbook retention: note says 2 years; the ANO wording found gives 12/36 months depending on the record. Needs Harry's textbook check.
-  - Practice instrument approaches with a "competent observer": no current UK source found.
-  - Whether the CAA exam bank still uses 45 h for the PPL (law is 40 h, 35 h at an ATO).
+  Checked against sources on 7 Dec (report only, nothing changed yet):
+  - Tailwind ×1.2: **app right.** Safety Sense 9 (Aug 2024) table gives ×1.2 for both take-off and landing. The ×1.4 was from an older leaflet.
+  - Squawk 2000 "IFR conspicuity": **app right** (UK AIP ENR 1.6 2.2.2.3.3). ENR 1.6 also uses 2000 when entering UK airspace from a region without transponder rules, and for Mode S aircraft on the ground under tow or parked.
+  - Old ground signals: **not in current law.** SERA App 1 and RoA 2015 rules 19–21 have none of: white disc / black ball, dumb-bell with red L / white L, red or green circuit flags, two red balls, red-and-yellow chequered flag, white cross at each end (storage), cross and bar (disused), the "much larger double cross", or "crosses at 45°, 300 m apart". Missing from the note: white H (helicopters only) and runway numerals on a yellow board (RoA rule 21). Tow-rope cross: RoA rule 20(7) says pick up and drop only in that area. Harry to decide: mark "older textbook signals" or remove.
+  - Logbook: **app right.** ANO art. 235(5): produce it for two years from the last entry. (No 12/36-month rule found.)
+  - Practice approaches with a "competent observer": **no current source.** RoA 2015, SERA and the ANO have no such rule (it looks like an old UK rule). The "competent observer" in SERA.3220 is for simulated instrument flight: dual controls, a safety pilot, and an observer if the safety pilot's view is limited. Practice approaches are arranged with the aerodrome (often PPR). Note 02 bullet, card and quiz need rewording.
+  - 45 h in the exam bank: **can't check** (the bank isn't public). The CAA PPL(A) page says 40 h, 35 h at an ATO; the app says the same.
 - **Name checks for "Fledgeway"** (chosen 2026-12-04, see DECISIONS "Name and brand").
   - Domains: .com, .co.uk and .app. Domain lookups are blocked from cloud sessions.
   - Social handles.
