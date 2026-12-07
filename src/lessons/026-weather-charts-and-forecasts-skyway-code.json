@@ -1,0 +1,168 @@
+{
+ "id": "weather-charts-and-forecasts-skyway-code",
+ "topic": "weather-charts-and-forecasts-skyway-code",
+ "title": "Reading the weather forecasts",
+ "win": "Use the F215, F214, GAMET, TAFs and METARs to decide whether a flight is on.",
+ "why": "These are the products you'll check before every flight. Misreading a cloud height is an easy way into trouble.",
+ "minutes": 7,
+ "sections": [
+  {
+   "h": "The low-level charts",
+   "md": "| Product | Gives |\n| --- | --- |\n| F215 | weather below `10,000 ft` for the British Isles, over a `9-hour` period |\n| F214 | upper winds and temperatures at spot positions |\n| GAMET | a plain-text low-level forecast, `4` times a day for `4` UK regions |\n\nOn the F215, cloud heights are **above mean sea level**.",
+   "notes": [
+    "su0zd5b"
+   ],
+   "check": "l2uqk1i"
+  },
+  {
+   "h": "TAFs and METARs",
+   "md": "A **TAF** is a forecast; a **METAR** is a report of actual weather.\n\n| Code | Means |\n| --- | --- |\n| `34008KT` | wind from 340° at 8 kt |\n| `9999` | visibility 10 km or more |\n| `SCT025` | 3–4 oktas at 2,500 ft above aerodrome level |\n| TEMPO | a temporary change |\n| PROB30, PROB40 | the only probabilities used in the UK |\n\n!trap TAF and METAR cloud heights are **above the aerodrome**. A 1,500 ft ceiling there can hide hill tops on your route.",
+   "notes": [
+    "stqzrgc"
+   ],
+   "check": "lyhgfpw"
+  },
+  {
+   "h": "Ceiling, minima and the decision",
+   "md": "The **ceiling** is the lowest cloud covering more than half the sky: BKN or OVC. FEW and SCT don't count.\n\n- Legal VFR minima are **limits, not targets**.\n- A surface visibility under `5 km` is not recommended for VFR.\n- Winds above about `35 kt` aloft often mean a bumpy ride.\n- Without an instrument qualification you must not enter cloud.",
+   "notes": [
+    "suayyua"
+   ],
+   "check": "l7fzj45"
+  },
+  {
+   "h": "Icing",
+   "md": "Airframe ice may form in visible moisture at `0°C` or below; the worst is usually between `0°C` and `−15°C`.\n\nCarb ice often forms **outside** visible moisture, in humid air, and is more likely at low power. Use carb heat as your flight manual says.",
+   "notes": [
+    "sukykj9"
+   ],
+   "check": "lv04it9"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l2uqk1i",
+   "q": "On the F215, how are cloud heights given?",
+   "o": [
+    "Above mean sea level",
+    "Above the aerodrome level",
+    "Above the ground level",
+    "As standard flight levels"
+   ],
+   "a": 0,
+   "why": "F215 heights are above mean sea level. TAF and METAR heights are above aerodrome level.",
+   "ref": {
+    "sec": "F215, F214 and GAMET"
+   }
+  },
+  {
+   "id": "lyhgfpw",
+   "q": "In a METAR, what does SCT025 mean?",
+   "o": [
+    "3–4 oktas at 2,500 ft",
+    "5–7 oktas at 2,500 ft",
+    "3–4 oktas at 250 ft",
+    "1–2 oktas at 2,500 ft"
+   ],
+   "a": 0,
+   "why": "SCT is scattered, 3 to 4 oktas, at 2,500 ft above aerodrome level.",
+   "ref": {
+    "sec": "Reading TAFs and METARs"
+   }
+  },
+  {
+   "id": "l7fzj45",
+   "q": "Which cloud amounts make a ceiling?",
+   "o": [
+    "BKN or OVC",
+    "FEW or SCT",
+    "SCT or BKN",
+    "FEW or OVC"
+   ],
+   "a": 0,
+   "why": "A ceiling is the lowest cloud covering more than half the sky: BKN or OVC.",
+   "ref": {
+    "sec": "Making the weather decision"
+   }
+  },
+  {
+   "id": "ljzlptc",
+   "q": "How often is the GAMET issued?",
+   "o": [
+    "Twice a day",
+    "Four times daily",
+    "Every single hour",
+    "Once a day"
+   ],
+   "a": 1,
+   "why": "Four times a day, for four UK regions.",
+   "ref": {
+    "sec": "F215, F214 and GAMET"
+   }
+  },
+  {
+   "id": "lkmbd65",
+   "q": "Which product gives upper winds and temperatures?",
+   "o": [
+    "F214",
+    "F215",
+    "GAMET",
+    "METAR"
+   ],
+   "a": 0,
+   "why": "F214 gives forecast upper winds and temperatures. F215 is the weather below 10,000 ft.",
+   "ref": {
+    "sec": "F215, F214 and GAMET"
+   }
+  },
+  {
+   "id": "lys135f",
+   "q": "What does 9999 mean in a METAR?",
+   "o": [
+    "10 km or more",
+    "Exactly 9,999 metres visibility",
+    "Visibility was not reported",
+    "Less than 10 km"
+   ],
+   "a": 0,
+   "why": "9999 means visibility of 10 km or more.",
+   "ref": {
+    "sec": "Reading TAFs and METARs"
+   }
+  },
+  {
+   "id": "lu39bpz",
+   "q": "What should you treat the legal VFR minima as?",
+   "o": [
+    "Limits, not targets",
+    "Targets aimed for",
+    "Optional advice only",
+    "Night flying only"
+   ],
+   "a": 0,
+   "why": "Legal minima are limits, not targets: the cloud height often forces dangerously low flight at the minimum.",
+   "ref": {
+    "sec": "Making the weather decision"
+   }
+  },
+  {
+   "id": "lv04it9",
+   "q": "When is carburettor ice more likely?",
+   "o": [
+    "At full power",
+    "At low power",
+    "In dry air",
+    "Above 10,000 ft"
+   ],
+   "a": 1,
+   "why": "Carb ice is more likely at low power, and often forms outside visible moisture in humid air.",
+   "ref": {
+    "sec": "Icing in the Skyway Code"
+   }
+  }
+ ],
+ "primary": {
+  "title": "Met Office aviation briefing service",
+  "note": "Look at today's F215 and a GAMET, then compare them with the METARs on your route."
+ }
+}

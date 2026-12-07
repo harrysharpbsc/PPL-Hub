@@ -1,0 +1,133 @@
+{
+ "id": "accident-investigation-regulations",
+ "topic": "accident-investigation-regulations",
+ "title": "Accidents, incidents and reporting",
+ "win": "Decide whether an event is an accident or an incident, and who you must tell.",
+ "why": "After an accident the commander has legal duties. Reporting incidents is how everyone else learns from them.",
+ "minutes": 5,
+ "sections": [
+  {
+   "h": "What counts as an accident",
+   "md": "An occurrence between anyone boarding **with the intention of flight** and everyone getting off, in which:\n\n- someone is **killed or seriously injured** by the aircraft, including parts that fall off, or jet blast\n- the aircraft has damage that needs **major repair**\n- the aircraft is **missing**\n\nDamage only to the engine, propeller, wingtips, aerials, tyres, brakes or small dents is **not** an accident.\n\nSerious injury includes more than `48 hours` in hospital starting within `7 days`, and most fractures.",
+   "notes": [
+    "sz3gc0n",
+    "sytgqbo"
+   ],
+   "check": "lic5iv5"
+  },
+  {
+   "h": "Who to tell",
+   "md": "The commander (or the operator, if the commander can't) tells, by the **quickest means**:\n\n- the **AAIB** (Chief Inspector of Air Accidents)\n- the **local police**, if it happened in or over the UK\n\nThe state where the accident happens investigates.",
+   "notes": [
+    "sznfjel"
+   ],
+   "check": "lq68l3f"
+  },
+  {
+   "h": "Incidents and reporting",
+   "md": "An **incident** affected, or could have affected, safety, without being an accident: an Airprox, a runway overrun, crew incapacitation. A **serious incident** almost resulted in an accident.\n\nAn investigation exists only to find the cause and prevent a repeat, **never to blame**.\n\nReport **all** bird strikes, damage or not. Mandatory occurrences go to the CAA; **CHIRP** takes confidential reports.",
+   "notes": [
+    "szdfxpm",
+    "sxzhx8r",
+    "syjh4mp"
+   ],
+   "check": "ldgarjk"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lic5iv5",
+   "q": "A propeller tip is damaged in a ground strike and nobody is hurt. Is it an accident?",
+   "o": [
+    "Yes, it always is",
+    "No, not by itself",
+    "Only if it's reported",
+    "Only if it's airborne"
+   ],
+   "a": 1,
+   "why": "Damage limited to the propeller doesn't count as an accident.",
+   "ref": {
+    "sec": "What counts as an accident"
+   }
+  },
+  {
+   "id": "lq68l3f",
+   "q": "Who must the commander tell after an accident in the UK?",
+   "o": [
+    "The AAIB and police",
+    "The CAA and insurer",
+    "The ATSU and owner",
+    "The RCC and coastguard"
+   ],
+   "a": 0,
+   "why": "The Chief Inspector of Air Accidents (AAIB) and the local police, by the quickest means.",
+   "ref": {
+    "sec": "Notifying an accident"
+   }
+  },
+  {
+   "id": "ldgarjk",
+   "q": "What is the purpose of an accident investigation?",
+   "o": [
+    "To prevent a repeat",
+    "To decide who pays",
+    "To prosecute the pilot",
+    "To set the fines"
+   ],
+   "a": 0,
+   "why": "Only to find the cause and prevent recurrence, never to apportion blame or liability.",
+   "ref": {
+    "sec": "Purpose of an investigation"
+   }
+  },
+  {
+   "id": "l340zo3",
+   "q": "Which bird strikes must you report?",
+   "o": [
+    "Only damaging ones",
+    "All of them",
+    "Above 500 ft",
+    "Only at night"
+   ],
+   "a": 1,
+   "why": "Report all bird strikes, damage or not.",
+   "ref": {
+    "sec": "Reporting"
+   }
+  },
+  {
+   "id": "luxufya",
+   "q": "A part falls off an aircraft in flight and injures someone on the ground. Is it an accident?",
+   "o": [
+    "Yes, it is",
+    "No, it isn't",
+    "Only if fatal",
+    "Only if reported"
+   ],
+   "a": 0,
+   "why": "Injury by direct contact with any part of the aircraft, including parts that have come off, makes it an accident.",
+   "ref": {
+    "sec": "What counts as an accident"
+   }
+  },
+  {
+   "id": "lvoqsn2",
+   "q": "How long in hospital makes an injury serious?",
+   "o": [
+    "Over 12 hours",
+    "Over 24 hours",
+    "Over 48 hours",
+    "Over 7 days"
+   ],
+   "a": 2,
+   "why": "More than 48 hours, starting within 7 days of the injury.",
+   "ref": {
+    "sec": "Serious injury"
+   }
+  }
+ ],
+ "primary": {
+  "title": "AAIB reports",
+  "note": "Read one recent GA report to see how an investigation finds causes without blame."
+ }
+}

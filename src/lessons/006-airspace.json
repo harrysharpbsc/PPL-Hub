@@ -1,0 +1,183 @@
+{
+ "id": "airspace",
+ "topic": "airspace",
+ "title": "Reading UK airspace",
+ "win": "Look at a chart and say what airspace you are in, whether you need a clearance, and what the ATZs, MATZs and Danger Areas around you mean.",
+ "why": "Airspace infringements are the most common mistake GA pilots make. Knowing the classes and zones keeps you legal and safe.",
+ "minutes": 9,
+ "sections": [
+  {
+   "h": "FIRs and airspace classes",
+   "md": "UK airspace is split into the **London** and **Scottish FIRs**, from the surface to `FL245`.\n\n| Class | UK use |\n| --- | --- |\n| A | airways, London and Manchester TMAs: **no VFR** |\n| B | not used |\n| C | everything above `FL195`, plus some CTAs |\n| D | most CTRs and CTAs |\n| E | some lower airspace, e.g. parts of the Scottish TMA |\n| F | not used |\n| G | the Open-FIR, uncontrolled |\n\nA to E are controlled; F and G are not. VFR in C and D needs an ATC clearance.",
+   "notes": [
+    "s8ef0ev",
+    "s84fepw",
+    "sk11db0"
+   ],
+   "check": "ln1ypw1"
+  },
+  {
+   "h": "CTRs, CTAs, TMAs and airways",
+   "md": "- **Control Zone (CTR):** from the **surface** up, around an aerodrome. Most UK CTRs are Class D.\n- **Control Area (CTA):** from a **base** up to an upper limit.\n- **TMA:** a CTA where routes meet near major aerodromes.\n- **Airway:** a CTA corridor, `5 nm` each side of the centreline.\n\nWithout an instrument rating, you may fly **beneath** an airway whose base is a flight level, but not enter it.\n\n!trap Surface upwards is a Control Zone. From a base upwards is a Control Area.",
+   "notes": [
+    "s8ye7st",
+    "s8oem3u",
+    "s70gzy0"
+   ],
+   "check": "lg2ml50"
+  },
+  {
+   "h": "Special VFR",
+   "md": "An ATC authorisation to fly in a **Control Zone** in weather below VMC.\n\n- Clear of cloud and in sight of the surface.\n- Flight visibility at least `1,500 m`, speed `140 kt` or less.\n- No take-off or landing if ground visibility is below `1,500 m` or the cloud ceiling below `600 ft`.\n- You are responsible for obstacle clearance. ATC separates you from other SVFR and IFR traffic.\n\n!note Only in Control Zones. No flight plan is needed, but ATC approval is.",
+   "notes": [
+    "s7aglmz"
+   ],
+   "check": "lp8trwn"
+  },
+  {
+   "h": "ATZs and MATZs",
+   "md": "| | ATZ | MATZ |\n| --- | --- | --- |\n| Height | surface to `2,000 ft` aal | surface to `3,000 ft` aal |\n| Radius | `2 nm`, or `2.5 nm` if the longest runway is over `1,850 m` | `5 nm` |\n| Stubs | none | `4 nm` wide, `5 nm` long, `1,000–3,000 ft` aal |\n| Must you call? | **yes** (Rule 11) | strongly advised |\n\nIn an ATZ, get permission from ATC, or enough information from AFIS or A/G radio. Report **position and height** on entering and leaving.\n\n!trap A MATZ is not regulated airspace, but the ATZ inside it always is.",
+   "notes": [
+    "s7kg7by",
+    "s66i6v3",
+    "s5wil64"
+   ],
+   "check": "ledeudq"
+  },
+  {
+   "h": "Danger Areas and hazards",
+   "md": "- **Prohibited:** no flight. **Restricted:** flight only under conditions. **Danger:** dangerous activity may happen.\n- A **solid** red outline is active in its published hours; a **pecked** one only when notified by NOTAM.\n- **D129/1.75:** the first digit is the latitude band; after the slash is the upper limit in thousands of feet amsl, here `1,750 ft`.\n\nOther hazards in Class G:\n\n- winch-launched glider cables up to `2,000 ft` agl\n- parachuting up to `FL150`, within `1.5 nm` of the drop zone\n- military low flying, busiest `250–500 ft` agl",
+   "notes": [
+    "skb0yzz",
+    "skv06dx"
+   ],
+   "check": "lqsbkfp"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ln1ypw1",
+   "q": "Which UK airspace class is closed to VFR flights?",
+   "o": [
+    "Class A",
+    "Class C",
+    "Class D",
+    "Class E"
+   ],
+   "a": 0,
+   "why": "Class A is closed to VFR. VFR in C and D is allowed with a clearance.",
+   "ref": {
+    "sec": "UK airspace classes"
+   }
+  },
+  {
+   "id": "lg2ml50",
+   "q": "Which kind of controlled airspace starts at the surface?",
+   "o": [
+    "A Control Area",
+    "A Control Zone",
+    "A terminal area",
+    "An airway corridor"
+   ],
+   "a": 1,
+   "why": "A Control Zone starts at the surface. Control Areas, TMAs and airways start from a base.",
+   "ref": {
+    "sec": "Control Zones, TMAs, CTAs and Airways"
+   }
+  },
+  {
+   "id": "lp8trwn",
+   "q": "What is the minimum flight visibility for Special VFR?",
+   "o": [
+    "800 m",
+    "1,500 m",
+    "3 km",
+    "5 km"
+   ],
+   "a": 1,
+   "why": "SVFR needs a flight visibility of at least 1,500 m, at 140 kt or less.",
+   "ref": {
+    "sec": "Special VFR"
+   }
+  },
+  {
+   "id": "ledeudq",
+   "q": "An aerodrome's longest runway is 1,600 m. What is the radius of its ATZ?",
+   "o": [
+    "2 nm",
+    "2.5 nm",
+    "3 nm",
+    "5 nm"
+   ],
+   "a": 0,
+   "why": "2 nm for a longest runway of 1,850 m or less; 2.5 nm above that. 5 nm is a MATZ.",
+   "ref": {
+    "sec": "Aerodrome Traffic Zones"
+   }
+  },
+  {
+   "id": "lqsbkfp",
+   "q": "Danger Area D129/1.75: what is its upper limit?",
+   "o": [
+    "1,750 ft amsl",
+    "1,750 ft agl",
+    "Flight level 175",
+    "17,500 ft amsl"
+   ],
+   "a": 0,
+   "why": "After the slash is the upper limit in thousands of feet amsl: 1.75 is 1,750 ft amsl.",
+   "ref": {
+    "sec": "Prohibited, Restricted and Danger Areas"
+   }
+  },
+  {
+   "id": "llt564c",
+   "q": "What is the upper limit of a MATZ?",
+   "o": [
+    "2,000 ft aal",
+    "3,000 ft aal",
+    "3,000 ft amsl",
+    "5,000 ft aal"
+   ],
+   "a": 1,
+   "why": "A MATZ runs from the surface to 3,000 ft aal. An ATZ goes to 2,000 ft aal.",
+   "ref": {
+    "sec": "Military Aerodrome Traffic Zones"
+   }
+  },
+  {
+   "id": "lx6pwoy",
+   "q": "Entering an ATZ, what must you report?",
+   "o": [
+    "Heading and intentions",
+    "Position and height",
+    "Callsign and type",
+    "Speed and altitude"
+   ],
+   "a": 1,
+   "why": "Rule 11: report position and height on entering and leaving. It's not heading or intentions.",
+   "ref": {
+    "sec": "Rule 11: flying in an ATZ"
+   }
+  },
+  {
+   "id": "lkyuthg",
+   "q": "A Danger Area has a pecked red outline. When is it active?",
+   "o": [
+    "Always, day and night",
+    "Only in published hours",
+    "When notified by NOTAM",
+    "Only at weekends here"
+   ],
+   "a": 2,
+   "why": "A pecked outline means inactive unless notified by NOTAM. A solid one is active in its published hours.",
+   "ref": {
+    "sec": "Prohibited, Restricted and Danger Areas"
+   }
+  }
+ ],
+ "primary": {
+  "title": "UK VFR chart, 1:500,000",
+  "note": "Find your home aerodrome's ATZ, the nearest MATZ and a Danger Area, and read their limits."
+ }
+}

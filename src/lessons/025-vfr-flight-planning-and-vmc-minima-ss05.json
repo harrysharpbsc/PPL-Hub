@@ -1,0 +1,131 @@
+{
+ "id": "vfr-flight-planning-and-vmc-minima-ss05",
+ "topic": "vfr-flight-planning-and-vmc-minima-ss05",
+ "title": "Planning and flying a VFR cross-country",
+ "win": "Plan a VFR flight with the right fuel reserves, and keep it on track with FREDA and Take 2.",
+ "why": "Most VFR accidents and infringements start with planning that was rushed or skipped.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "Planning",
+   "md": "Use threat and error management: spot the threats, then plan how to handle them.\n\n- Brief the weather for departure, route, destination and alternates. Avoid en-route flight below `1,500 ft` agl.\n- Get NOTAMs and check airspace.\n- Check weight, balance and performance for the real load and runway.\n- Carry a paper chart as a backup.",
+   "notes": [
+    "stzaagy"
+   ],
+   "check": "l3gk47o"
+  },
+  {
+   "h": "Fuel reserves",
+   "md": "Legal reserves for Part-21 aeroplanes:\n\n| When | Reserve |\n| --- | --- |\n| By day, in sight of the aerodrome | `10` minutes |\n| By day, otherwise | `30` minutes |\n| By night | `45` minutes |\n\nThese are minima: plan to land with more.",
+   "notes": [
+    "su99w5x"
+   ],
+   "check": "lrkd3c5"
+  },
+  {
+   "h": "In flight",
+   "md": "- Spend about `80%` of your time looking outside.\n- Do **FREDA** checks about every `10` minutes: Fuel, Radio, Engine, Direction, Altimeter.\n- **Take 2:** keep `2 NM` or `200 ft` clear of controlled airspace.\n- Call your destination about `10` minutes before arrival.",
+   "notes": [
+    "stpaorz",
+    "ssvbvp2"
+   ],
+   "check": "l2g4kl2"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lrkd3c5",
+   "q": "What is the legal day fuel reserve for a Part-21 aeroplane not in sight of the aerodrome?",
+   "o": [
+    "10 minutes",
+    "20 minutes",
+    "30 minutes",
+    "45 minutes"
+   ],
+   "a": 2,
+   "why": "30 minutes by day; 10 minutes in sight of the aerodrome; 45 minutes at night.",
+   "ref": {
+    "sec": "Fuel reserves"
+   }
+  },
+  {
+   "id": "lm0f1fb",
+   "q": "What does Take 2 mean?",
+   "o": [
+    "2 NM or 200 ft clear",
+    "2 more minutes of extra fuel",
+    "2 extra checks on every flight",
+    "2 alternate aerodromes planned in advance"
+   ],
+   "a": 0,
+   "why": "Keep 2 NM or 200 ft clear of controlled airspace edges.",
+   "ref": {
+    "sec": "In-flight monitoring"
+   }
+  },
+  {
+   "id": "l2g4kl2",
+   "q": "What does the D in FREDA stand for?",
+   "o": [
+    "Direction",
+    "Descent",
+    "Distance",
+    "Destination"
+   ],
+   "a": 0,
+   "why": "Fuel, Radio, Engine, Direction, Altimeter.",
+   "ref": {
+    "sec": "In-flight monitoring"
+   }
+  },
+  {
+   "id": "l4a2tjd",
+   "q": "What is the night fuel reserve for a Part-21 aeroplane?",
+   "o": [
+    "10 minutes",
+    "30 minutes",
+    "45 minutes",
+    "60 minutes"
+   ],
+   "a": 2,
+   "why": "45 minutes by night.",
+   "ref": {
+    "sec": "Fuel reserves"
+   }
+  },
+  {
+   "id": "lpwxwri",
+   "q": "How often should you do FREDA checks?",
+   "o": [
+    "About every 10 minutes",
+    "About every 30 minutes",
+    "Only just before landing",
+    "Once per leg only"
+   ],
+   "a": 0,
+   "why": "About every 10 minutes.",
+   "ref": {
+    "sec": "In-flight monitoring"
+   }
+  },
+  {
+   "id": "l3gk47o",
+   "q": "Below what height should you avoid flying en route?",
+   "o": [
+    "500 ft agl",
+    "1,000 ft agl",
+    "1,500 ft agl",
+    "3,000 ft agl"
+   ],
+   "a": 2,
+   "why": "Avoid en-route flight below 1,500 ft agl.",
+   "ref": {
+    "sec": "Pre-flight planning"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAA Safety Sense Leaflet 5: VFR flight planning",
+  "note": "Its planning checklist is a good habit for every cross-country."
+ }
+}

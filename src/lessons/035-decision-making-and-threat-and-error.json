@@ -1,0 +1,130 @@
+{
+ "id": "decision-making-and-threat-and-error",
+ "topic": "decision-making-and-threat-and-error",
+ "title": "Making good decisions: PAVE and TEM",
+ "win": "Assess a flight with PAVE before you go, and sort the risks you meet into threats, errors and undesired states.",
+ "why": "Most accidents begin with a decision, often the decision to go at all. These tools make you stop and think it through.",
+ "minutes": 5,
+ "sections": [
+  {
+   "h": "Before you go: PAVE",
+   "md": "| Letter | Covers |\n| --- | --- |\n| P | Pilot: recency, fitness, I AM SAFE |\n| A | Aircraft: airworthiness, limits |\n| V | EnVironment: weather, aerodrome, terrain |\n| E | External pressures: time, delays, passengers |\n\nThe decision to start the flight is often the most critical. Ask **\"what if?\"**, and plan diversions, not just a return home.",
+   "notes": [
+    "svvi5z3"
+   ],
+   "check": "l2gz9fn"
+  },
+  {
+   "h": "In the air",
+   "md": "- Stressed, tired or unsure? Defer, or fly with an instructor.\n- Think a few minutes ahead of the aircraft.\n- Being forced lower by the weather means you need a new plan.\n- In most non-normal situations, **pause and assess** before reacting, unless the aircraft is in immediate danger.",
+   "notes": [
+    "svlika4"
+   ],
+   "check": "lguoxkg"
+  },
+  {
+   "h": "Threat and error management",
+   "md": "TEM is defensive flying. It aims to **manage** threats and errors, not eliminate them.\n\n| Element | Examples |\n| --- | --- |\n| Threats | poor forecast, short runway, busy traffic, time pressure |\n| Errors | handling, procedural, communication |\n| Undesired aircraft states | an unsafe attitude, configuration or location |\n\nA common cause of every type of error is **distraction and overload**.",
+   "notes": [
+    "swfhdd1"
+   ],
+   "check": "li904kh"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l2gz9fn",
+   "q": "In PAVE, what does the E stand for?",
+   "o": [
+    "External pressures",
+    "Engine checks",
+    "Emergency drills",
+    "En-route weather"
+   ],
+   "a": 0,
+   "why": "E is external pressures: time, delays, passengers. Weather is under V, environment.",
+   "ref": {
+    "sec": "Pre-flight decisions"
+   }
+  },
+  {
+   "id": "lguoxkg",
+   "q": "A non-normal situation arises but there is no immediate danger. What should you do first?",
+   "o": [
+    "Act at once",
+    "Call a Mayday",
+    "Pause and assess",
+    "Land straight away"
+   ],
+   "a": 2,
+   "why": "In most non-normal situations, pause and assess before reacting, unless the aircraft is in immediate danger.",
+   "ref": {
+    "sec": "Stress and in-flight decisions"
+   }
+  },
+  {
+   "id": "li904kh",
+   "q": "What does TEM aim to do with threats and errors?",
+   "o": [
+    "Manage them",
+    "Eliminate them",
+    "Ignore them",
+    "Report them"
+   ],
+   "a": 0,
+   "why": "TEM aims to manage threats and errors, not to eliminate them.",
+   "ref": {
+    "sec": "Threat and error management"
+   }
+  },
+  {
+   "id": "le45vb2",
+   "q": "A runway that is shorter than you're used to is which TEM element?",
+   "o": [
+    "An error",
+    "Undesired state",
+    "A threat",
+    "Latent error"
+   ],
+   "a": 2,
+   "why": "A short runway is an anticipated threat, outside your direct influence.",
+   "ref": {
+    "sec": "Threat and error management"
+   }
+  },
+  {
+   "id": "lkilks8",
+   "q": "What is a common cause of every type of error?",
+   "o": [
+    "Distraction and task overload",
+    "Bad weather and wind",
+    "Old engines and airframes",
+    "Busy airspace and radio"
+   ],
+   "a": 0,
+   "why": "Distraction and overload; reduce them with planning, anticipation and removing distractions.",
+   "ref": {
+    "sec": "Threat and error management"
+   }
+  },
+  {
+   "id": "l7evtpy",
+   "q": "Which decision is often the most critical?",
+   "o": [
+    "Choosing the runway",
+    "Picking cruise level",
+    "Starting the flight",
+    "Selecting carb heat"
+   ],
+   "a": 2,
+   "why": "The decision to start the flight is often the most critical.",
+   "ref": {
+    "sec": "Pre-flight decisions"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Pages 122 to 125: decision making and TEM."
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "winter-weather-and-icing-ss03",
+ "topic": "winter-weather-and-icing-ss03",
+ "title": "Flying safely in winter",
+ "win": "Spot the winter weather risks, clear frost properly, and know what to do if you pick up ice.",
+ "why": "Winter brings fog, frost and ice, short days and soft runways. Each one has caught out pilots who didn't plan for it.",
+ "minutes": 7,
+ "sections": [
+  {
+   "h": "Fog and mist",
+   "md": "| Term | Visibility | METAR code |\n| --- | --- | --- |\n| Fog | below `1,000 m` | FG |\n| Mist | `1,000` to `5,000 m` | BR |\n\nMost inland winter fog is **radiation fog**: it forms after sunset under clear skies, with cold temperatures and light winds. The key warning is **temperature and dew point converging**. It clears slowly, often taking most of the morning.",
+   "notes": [
+    "stsctzx",
+    "stid8ay"
+   ],
+   "check": "lwzodlb"
+  },
+  {
+   "h": "Fronts",
+   "md": "- **Cold front:** showers, winter thunderstorms, sudden visibility drops. Often good flying in the clear air behind.\n- **Warm front:** stratus and rain, with the cloud base and visibility falling as it arrives.\n- **Depression:** a warm front first, then a cold front.",
+   "notes": [
+    "st8dmlz"
+   ],
+   "check": "lp2sw6h"
+  },
+  {
+   "h": "Frost and runways",
+   "md": "Remove **all** frost, ice and snow before flight. Even light frost can cut lift by up to `30%` and raise drag by up to `40%`.\n\nUse **Type I** de-icing fluid on light aircraft. It has little or no hold-over time.\n\nOn grass or snow, apply the surface factors and then the general factor. Check the strip's condition with the operator: frost, thaw and mud change through the day.",
+   "notes": [
+    "ssye0x0",
+    "ssoef81"
+   ],
+   "check": "l8gc6wu"
+  },
+  {
+   "h": "Airframe ice",
+   "md": "Airframe ice needs **visible moisture** and `0°C` or below. Most forms between `0°C` and `−10°C`.\n\nIf you pick up ice:\n\n- descend into warmer air, if the terrain allows\n- **keep the speed up**: the stall speed rises by an unknown amount\n- on approach, add `20%` or more to the speed and divert to a long runway\n- if you can't shed it, tell ATC and consider a Mayday",
+   "notes": [
+    "sseetj2",
+    "ss4f7u3"
+   ],
+   "check": "l5vkc85"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lwzodlb",
+   "q": "What is the visibility in fog?",
+   "o": [
+    "Below 1,000 m",
+    "Below 1,500 m",
+    "Below 3,000 m",
+    "Below 5,000 m"
+   ],
+   "a": 0,
+   "why": "Fog is below 1,000 m; mist is 1,000 to 5,000 m.",
+   "ref": {
+    "sec": "Fog, mist and reporting"
+   }
+  },
+  {
+   "id": "lskznsk",
+   "q": "What is the key warning sign of radiation fog?",
+   "o": [
+    "Temperature and dew point converging",
+    "Pressure falling quickly all day",
+    "Wind increasing steadily after sunset",
+    "Cloud thickening from the west"
+   ],
+   "a": 0,
+   "why": "Watch temperature and dew point closing together under clear skies and light winds.",
+   "ref": {
+    "sec": "Radiation fog and high pressure"
+   }
+  },
+  {
+   "id": "l8gc6wu",
+   "q": "By how much can even light frost cut lift?",
+   "o": [
+    "Up to 10%",
+    "Up to 20%",
+    "Up to 30%",
+    "Up to 50%"
+   ],
+   "a": 2,
+   "why": "Up to 30% less lift and 40% more drag.",
+   "ref": {
+    "sec": "Frost, snow and de-icing"
+   }
+  },
+  {
+   "id": "l5vkc85",
+   "q": "Between which temperatures does most airframe ice form?",
+   "o": [
+    "+10°C and 0°C",
+    "0°C and −10°C",
+    "−20°C and −30°C",
+    "−30°C and −40°C"
+   ],
+   "a": 1,
+   "why": "Most airframe ice forms between 0°C and −10°C, in visible moisture.",
+   "ref": {
+    "sec": "Carb ice and airframe ice"
+   }
+  },
+  {
+   "id": "lsqgk3v",
+   "q": "You pick up airframe ice. What should you do with your airspeed?",
+   "o": [
+    "Keep it up",
+    "Reduce it slightly",
+    "Hold it exactly",
+    "Ignore it completely"
+   ],
+   "a": 0,
+   "why": "Keep the speed up: the stall speed rises by an unknown amount, and the stall warner may be frozen.",
+   "ref": {
+    "sec": "If you pick up ice"
+   }
+  },
+  {
+   "id": "lp2sw6h",
+   "q": "What weather does a cold front usually bring?",
+   "o": [
+    "Showers and sudden visibility drops",
+    "Steady rain and lowering stratus",
+    "Fog and very calm winds",
+    "Clear skies and thick haze"
+   ],
+   "a": 0,
+   "why": "Cold fronts bring showers and sudden visibility drops. Steady rain and lowering stratus come with a warm front.",
+   "ref": {
+    "sec": "Fronts and depressions"
+   }
+  },
+  {
+   "id": "lnhyppr",
+   "q": "Which de-icing fluid suits a light aircraft?",
+   "o": [
+    "Type I fluid",
+    "Type II fluid",
+    "Type IV fluid",
+    "Screen wash fluid"
+   ],
+   "a": 0,
+   "why": "Type I. Types II and IV won't flow off at light aircraft speeds.",
+   "ref": {
+    "sec": "Frost, snow and de-icing"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAA Safety Sense Leaflet 3: Winter flying",
+  "note": "Read it at the start of every winter."
+ }
+}

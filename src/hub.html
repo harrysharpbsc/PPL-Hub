@@ -762,7 +762,7 @@ function today(){var d=new Date();return Math.floor((d.getTime()-d.getTimezoneOf
 
 /* ---------- progress store (this browser only) ---------- */
 var KEY='ppl-hub-v1';
-function freshS(){return{cards:{},quiz:{},miss:{},blurt:{},cloze:{},steps:{},days:{},newd:{d:0,n:0},cal:{cw:0,cr:0,gr:0,gw:0},custom:[],plan:0,pq:{d:0,v:10},mock:[],calc:{},ms:{},sec:{},radio:{},lab:{},rd:{},rdr:0,les:{},lans:{}}}
+function freshS(){return{cards:{},quiz:{},miss:{},blurt:{},cloze:{},steps:{},days:{},newd:{d:0,n:0},cal:{cw:0,cr:0,gr:0,gw:0},custom:[],plan:0,pq:{d:0,v:10},mock:[],calc:{},ms:{},sec:{},radio:{},lab:{},rd:{},rdr:0,les:{},lans:{},lpos:{}}}
 var S=freshS();
 try{var raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw)for(var k in raw)S[k]=raw[k]}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}sySched()}
@@ -846,7 +846,7 @@ function stepList(n){
   return[
    {k:'pre',t:'Pre-test',d:'Try four questions before you read. Getting them wrong still helps the reading stick.',done:!!st.pre,note:st.pre?'Last score '+st.pre.s+' of '+st.pre.n:'',cta:st.pre?'Retake':'Start'},
    LBYTOP[n.tid]?(function(){var tl=LBYTOP[n.tid],dn=tl.filter(function(l){return!!lesRec(l)}),lr=dn.length?lesRec(dn[dn.length-1]):null,ok=dn.length===tl.length;
-     return{k:'read',t:'Take the lesson',d:(tl.length>1?tl.length+' short lessons':'A short lesson')+' built from this note and its diagrams, with quick checks as you go.',done:ok||!!st.read,note:lr?'Last check '+lr.s+' of '+lr.n:'',cta:ok?'Open lesson':dn.length?'Continue':'Start'}})():
+     return{k:'read',t:'Take the lesson',d:(tl.length>1?tl.length+' short lessons':'A short lesson')+' built from this note and its diagrams, with quick checks as you go.',done:ok||!!st.read,note:lr?'Last check '+lr.s+' of '+lr.n:'',cta:ok?'Open lesson':(dn.length||tl.some(lesPos))?'Continue':'Start'}})():
    {k:'read',t:'Read the note',d:n.sections.length+' sections, each with a one-line summary you can scan first.',done:!!st.read,note:'',cta:st.read?'Read again':'Read'},
    {k:'recall',t:'Recall the cards',d:n.cl.length+' flashcards, scheduled so you see each one just before you would forget it.',done:ts.total>0&&ts.secure===ts.total,note:ts.secure+' of '+ts.total+' secure',cta:(ts.new+ts.due>0)?'Study':'Practise'},
    {k:'test',t:'Test yourself',d:'Up to ten questions. You rate how sure you are before the answer appears.',done:!!lq,note:lq?'Last score '+lq.s+' of '+lq.n:'',cta:lq?'Retake':'Start'}]}
@@ -960,7 +960,17 @@ function lmd(md,label){return String(md).split(/\n[ \t]*\n/).map(function(b){b=b
       +rows.slice(1).map(function(r){return'<tr>'+r.map(function(c,i){return i?'<td>'+lmIn(c)+'</td>':'<th scope="row">'+lmIn(c)+'</th>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>'}
   return'<p>'+lmIn(ls.join(' '))+'</p>'}).join('')}
 var LP=null;
-function lesState(l){if(!LP||LP.id!==l.id){var r=lesRec(l);LP={id:l.id,step:r?l.secs.length:1,phase:r?'done':'reading',qi:0,score:0,run:0,fresh:false,cards:{},anim:null,focus:null,picked:null}}return LP}
+function lesState(l){if(!LP||LP.id!==l.id){var r=lesRec(l),p=lesPos(l);LP={id:l.id,step:r?l.secs.length:1,phase:r?'done':'reading',qi:0,score:0,run:0,fresh:false,cards:{},anim:null,focus:null,picked:null};
+  if(p){LP.step=p.step;LP.phase=p.phase;LP.qi=p.qi;LP.score=p.score;LP.run=p.run;LP.cards=p.cards;LP.jump=p.phase==='quiz'?'lquiz':'ls-'+(p.step-1)}}return LP}
+/* a half-done lesson reopens where it was left (Harry, 7 Dec): S.lpos[lessonId] = {t, step, phase, qi, score, run, cards}; cleared on finishing.
+   Ignored if out of range for the lesson, or older than the last completion (a stale copy from another device). */
+function lesPos(l){var p=S.lpos&&S.lpos[l.id],r=lesRec(l),nq=lesChecks(l).length;
+  if(!p||typeof p!=='object'||(r&&r.t>=(p.t||0)))return null;
+  if(!(p.phase==='reading'||p.phase==='quiz')||!(p.step>=1&&p.step<=l.secs.length)||!(p.qi>=0&&p.qi<nq))return null;
+  return{step:p.step,phase:p.phase,qi:p.qi,score:+p.score||0,run:+p.run||0,cards:p.cards&&typeof p.cards==='object'?JSON.parse(JSON.stringify(p.cards)):{}}}
+function lesSave(l){if(!S.lpos)S.lpos={};if(LP.phase==='done'){delete S.lpos[l.id];return}
+  var cs={};Object.keys(LP.cards).forEach(function(k){var c=LP.cards[k];if(c.pick!==null||k===lesActive(l))cs[k]={ord:c.ord,pick:c.pick}});
+  S.lpos[l.id]={t:Date.now(),step:LP.step,phase:LP.phase,qi:LP.qi,score:LP.score,run:LP.run,cards:cs}}
 function lesQKey(q){return'q'+LP.run+'-'+q[5]}
 function lesActive(l){if(LP.phase==='reading'){var s=l.secs[LP.step-1];return s&&s.check?'c-'+s.check:null}if(LP.phase==='quiz'){var qs=lesChecks(l);return qs[LP.qi]?lesQKey(qs[LP.qi]):null}return null}
 function lesCard(l,q,key,o){var c=LP.cards[key]||(LP.cards[key]={ord:shuffle([0,1,2,3]),pick:null}),done=c.pick!==null,ok=done&&c.pick===q[2],live=o.active&&!done;
@@ -973,14 +983,15 @@ function lesCard(l,q,key,o){var c=LP.cards[key]||(LP.cards[key]={ord:shuffle([0,
 function lesPick(key,oi){var l=LESSONS[ui.lesson],c=LP&&LP.cards[key];if(!l||!c||c.pick!==null)return;var qid=key.slice(key.indexOf('-')+1),q=lesQ(l,qid);if(!q)return;
   c.pick=oi;var ok=oi===q[2],a=S.lans[l.id+'/'+qid]||(S.lans[l.id+'/'+qid]={r:0,w:0});if(ok)a.r++;else a.w++;
   if(LP.phase==='quiz'&&key===lesActive(l)&&ok)LP.score++;
-  S.days[today()]=(S.days[today()]||0)+1;save();LP.picked=key;if(key===lesActive(l))LP.focus=key;render()}
+  S.days[today()]=(S.days[today()]||0)+1;lesSave(l);save();LP.picked=key;if(key===lesActive(l))LP.focus=key;render()}
 function lesAdvance(){var l=LESSONS[ui.lesson];if(!l||!LP)return;
   if(LP.phase==='reading'){if(LP.step<l.secs.length){LP.step++;LP.anim='ls-'+(LP.step-1)}else{LP.phase='quiz';LP.qi=0;LP.score=0;LP.anim='lquiz'}}
   else if(LP.phase==='quiz'){var qs=lesChecks(l);if(LP.qi<qs.length-1){LP.qi++;LP.anim='lquiz'}else{var r=lesRec(l),now=Date.now();
-    S.les[l.id]={c:r&&r.c||now,d:r&&r.d||today(),t:now,s:LP.score,n:qs.length};save();LP.phase='done';LP.fresh=true;LP.anim='lwrap'}}
-  render()}
-function lesRetake(){LP.run++;LP.qi=0;LP.score=0;LP.phase='quiz';LP.fresh=false;LP.anim='lquiz';render()}
+    S.les[l.id]={c:r&&r.c||now,d:r&&r.d||today(),t:now,s:LP.score,n:qs.length};LP.phase='done';LP.fresh=true;LP.anim='lwrap'}}
+  lesSave(l);save();render()}
+function lesRetake(){var l=LESSONS[ui.lesson];LP.run++;LP.qi=0;LP.score=0;LP.phase='quiz';LP.fresh=false;LP.anim='lquiz';if(l){lesSave(l);save()}render()}
 function lesAfter(){if(ui.view!=='lesson'||ses||!LP)return;var rm=false;try{rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+  if(LP.jump){var ej=$(LP.jump);if(ej)ej.scrollIntoView({block:'start'});LP.jump=null}
   if(LP.anim){var el=$(LP.anim);if(el){if(!rm)el.classList.add('lnew');el.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})}LP.anim=null}
   if(LP.focus){var b=document.querySelector('.lcd[data-key="'+LP.focus+'"] .lnx .btn');if(b)try{b.focus({preventScroll:true})}catch(e){b.focus()}LP.focus=null}
   LP.picked=null}
@@ -1100,7 +1111,7 @@ function vToday(){
   if(total)legs.push({w:'Daily review',d:total+' card'+(total>1?'s':''),y:rv.dueN+' due and '+rv.newN+' new, mixed across subjects on purpose: switching topics makes memory stronger.',a:'data-a="review"',cta:'Start review'});
   else legs.push({done:true,w:ans?'Daily review done':'Review all clear',y:nd?'Your next cards are due '+whenLabel(nd.days)+' ('+nd.n+' card'+(nd.n>1?'s':'')+').':'Add notes in Obsidian, sync, and ask Claude to refresh the hub.'});
   var nl=lesNext(),lt=lesTodayN(),rch=nl?[]:rdMore||rdChunk(),rq=nl?[]:rdQueue();
-  if(nl&&!lt){var ln=NOTES[nl.n];legs.push({w:'Today\'s lesson',d:'~'+nl.min+' min',y:'Lesson '+nl.num+', '+lmIn(nl.title)+'. '+SUBJECTS[ln.s]+', from your note on '+ln.topic+'.',a:'data-a="lesson" data-i="'+nl.i+'"',cta:'Start lesson'})}
+  if(nl&&!lt){var ln=NOTES[nl.n];legs.push({w:'Today\'s lesson',d:'~'+nl.min+' min',y:(function(){var lp=lesPos(nl);return lp?'Carry on from '+(lp.phase==='quiz'?'the lesson check':'part '+lp.step+' of '+nl.secs.length)+': ':''})()+'Lesson '+nl.num+', '+lmIn(nl.title)+'. '+SUBJECTS[ln.s]+', from your note on '+ln.topic+'.',a:'data-a="lesson" data-i="'+nl.i+'"',cta:lesPos(nl)?'Continue lesson':'Start lesson'})}
   else if(nl)legs.push({done:true,w:'Today\'s lesson done',y:'Next up: lesson '+nl.num+', '+lmIn(nl.title)+'. Start it below if you have time.'});
   else if(rch.length){var rn=NOTES[rch[0][0]];legs.push({w:'Today\'s reading',d:'~'+rdMin(rch)+' min',y:rn.topic+(rdGroups(rch).length>1?' and more':'')+', '+rch.length+' section'+(rch.length>1?'s':'')+' of your notes, in course order.',a:'data-a="rdgo"',cta:'Read now'})}
   else if(rq.length)legs.push({done:true,w:'Today\'s reading done',y:'Next up: '+NOTES[rq[0][0]].topic+'. Read more below if you have time.'});
@@ -1603,6 +1614,7 @@ function syRule(p){var t=p[0],n=p.length,l=p[n-1];
   if(n===3&&(t==='cloze'||t==='calc'||t==='radio'))return'add';
   if(n===3&&(t==='lab'||t==='miss')&&l==='n')return'add';
   if(n===3&&t==='lans')return'add';
+  if(n===2&&t==='lpos')return'newest';
   if(n===3&&t==='les'&&(l==='c'||l==='d'))return'min';
   if((n===3&&t==='lab'&&l==='best')||(n===2&&t==='ms')||(n===2&&t==='rd')||(n===1&&t==='rdr'))return'max';
   if((n===2&&(t==='quiz'||t==='blurt'))||(n===1&&(t==='mock'||t==='custom')))return'bag';
@@ -1625,6 +1637,7 @@ function syMerge(b,l,r,hb,p){p=p||[];
   if(ru==='add'&&num)return hb?Math.max(0,l+r-(typeof b==='number'?b:0)):Math.max(l,r);
   if(ru==='max'&&num)return Math.max(l,r);
   if(ru==='min'&&num)return Math.min(l,r);
+  if(ru==='newest'&&l&&r)return(r.t||0)>(l.t||0)?r:l;
   if(ru==='bag'&&Array.isArray(l)&&Array.isArray(r))return syBag(hb&&Array.isArray(b)?b:[],l,r,hb);
   if(ru==='card'&&l&&r)return(r.n||0)>(l.n||0)||((r.n||0)===(l.n||0)&&(r.d||0)>(l.d||0))?r:l;
   if(ru==='dated'&&l&&r){if(p[0]==='newd'&&l.d===r.d){var bn=hb&&b&&b.d===l.d?b.n||0:0;return{d:l.d,n:hb?Math.max(0,(l.n||0)+(r.n||0)-bn):Math.max(l.n||0,r.n||0)}}return(r.d||0)>(l.d||0)?r:l}

@@ -1,0 +1,155 @@
+{
+ "id": "stalls-spins-and-loss-of-control-ss30",
+ "topic": "stalls-spins-and-loss-of-control-ss30",
+ "title": "Stalls: why they happen and how to recover",
+ "win": "Explain what causes a stall, work out the stall speed in a turn, and recite the recovery.",
+ "why": "Loss of control is the biggest killer in GA, and it usually starts with a stall the pilot didn't expect.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "What a stall is",
+   "md": "A stall depends on the wing's **angle of attack**, not on airspeed or attitude alone. So it can happen at **any** speed and **any** attitude.\n\nIf there's a lot of yaw at the stall, a **spin** can follow. Recovering from a spin needs far more height.",
+   "notes": [
+    "sftca4h"
+   ],
+   "check": "l773mnu"
+  },
+  {
+   "h": "Stall speed in a turn",
+   "md": "Stall speed rises with the **square root** of the load factor.\n\nIn a level turn at `60°` of bank the load factor is `2 g`, so the stall speed goes up by `√2`, about `1.4`.\n\n*Example:* a stall speed of `50 kt` becomes about `70 kt`.",
+   "notes": [
+    "sfjcofi"
+   ],
+   "check": "liqg2fc"
+  },
+  {
+   "h": "When stalls happen",
+   "md": "- **Distraction:** traffic, warnings, a late turn onto final with too much bank.\n- **Engine failure after take-off:** speed falls fast. Lower the nose at once. Turning back or stretching the glide often causes a stall.\n- **Go-around:** watch the airspeed, even at full power.\n\nSigns of a developed stall: buffet, nose drop, a wing dropping, sloppy controls and a high rate of descent.",
+   "notes": [
+    "sf9d2qj",
+    "sezdh1k"
+   ],
+   "check": "llms95b"
+  },
+  {
+   "h": "The recovery",
+   "md": "1. Move the control column **forward** to reduce the angle of attack.\n2. **Level the wings** with aileron, only once the angle of attack is reduced.\n3. Apply **full power**, if available, and hold off any pitch-up.\n4. Accelerate, and retract flap and gear as needed.\n5. Balance with **rudder**.\n\n!tip Act at the first stall warning and you'll lose very little height. Always follow your flight manual's technique.",
+   "notes": [
+    "sgxaowd",
+    "sgnb37e"
+   ],
+   "check": "lcbmhyt"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l773mnu",
+   "q": "What decides whether a wing stalls?",
+   "o": [
+    "Angle of attack",
+    "Airspeed taken alone",
+    "Nose pitch attitude",
+    "Engine power setting"
+   ],
+   "a": 0,
+   "why": "A stall depends on angle of attack, so it can happen at any speed or attitude.",
+   "ref": {
+    "sec": "What a stall is"
+   }
+  },
+  {
+   "id": "liqg2fc",
+   "q": "Stall speed is 50 kt. About what is it in a 60° banked level turn?",
+   "o": [
+    "50 kt",
+    "60 kt",
+    "70 kt",
+    "100 kt"
+   ],
+   "a": 2,
+   "why": "60° bank is 2 g; stall speed rises by √2 (about 1.4): 50 × 1.4 = 70 kt.",
+   "ref": {
+    "sec": "Load factor and stall speed"
+   }
+  },
+  {
+   "id": "lcbmhyt",
+   "q": "What is the first action in a stall recovery?",
+   "o": [
+    "Move the column forward",
+    "Level the wings first",
+    "Apply full engine power",
+    "Apply full opposite rudder"
+   ],
+   "a": 0,
+   "why": "First reduce the angle of attack by moving the column forward. Level the wings only after that.",
+   "ref": {
+    "sec": "Recovery"
+   }
+  },
+  {
+   "id": "llms95b",
+   "q": "Your engine fails just after take-off. What do you do first?",
+   "o": [
+    "Lower the nose",
+    "Turn straight back",
+    "Raise the flaps",
+    "Call ATC first"
+   ],
+   "a": 0,
+   "why": "Speed decays fast, so lower the nose at once. Turning back often causes a stall.",
+   "ref": {
+    "sec": "Common causes"
+   }
+  },
+  {
+   "id": "ladgv6g",
+   "q": "How does stall speed change with load factor?",
+   "o": [
+    "With its square root",
+    "In exact direct proportion",
+    "With its full square",
+    "It stays the same"
+   ],
+   "a": 0,
+   "why": "Stall speed rises with the square root of load factor.",
+   "ref": {
+    "sec": "Load factor and stall speed"
+   }
+  },
+  {
+   "id": "l15mnov",
+   "q": "When should you level the wings in a stall recovery?",
+   "o": [
+    "After reducing angle of attack",
+    "Before anything else is done",
+    "Before applying any full power",
+    "Only once you're fully recovered"
+   ],
+   "a": 0,
+   "why": "Level the wings with aileron only after the angle of attack has been reduced.",
+   "ref": {
+    "sec": "Recovery"
+   }
+  },
+  {
+   "id": "l3ocm2t",
+   "q": "A spin can follow a stall when there is significant what?",
+   "o": [
+    "Yaw",
+    "Pitch",
+    "Power",
+    "Flap"
+   ],
+   "a": 0,
+   "why": "A spin can follow if there is significant yaw during a stall, and it needs far more height to recover.",
+   "ref": {
+    "sec": "What a stall is"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAA Safety Sense Leaflet 30: Stalls and spins",
+  "note": "Go through its stall recovery steps with your instructor."
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "id": "rules-of-the-air",
+ "topic": "rules-of-the-air",
+ "title": "Who gives way, and how low you may fly",
+ "win": "Decide who gives way in any encounter, read another aircraft's lights, and know the minimum heights and the interception signals.",
+ "why": "These are the rules that stop collisions, and they come up in almost every Air Law paper.",
+ "minutes": 9,
+ "sections": [
+  {
+   "h": "Avoiding a collision",
+   "md": "There is a collision risk when another aircraft is at your level or approaching, its range is closing and its **relative bearing stays constant**.\n\nWhatever ATC has cleared you to do, the commander must take all possible measures to avoid a collision.\n\n- The aircraft with right of way **keeps its heading and speed**.\n- The one giving way avoids passing over, under or ahead of the other, unless well clear.\n- No formation flying unless the commanders have agreed.",
+   "notes": [
+    "skixtjo"
+   ],
+   "check": "ldyg8w3"
+  },
+  {
+   "h": "Right of way",
+   "md": "| Situation | Rule |\n| --- | --- |\n| Head-on | Both turn **right** |\n| Overtaking | The overtaker keeps clear, turning **right** |\n| Converging, same category | The one with the other on its **right** gives way |\n\nOvertaking means approaching within `70°` of the other aircraft's centreline.\n\nConverging, different categories: power-driven aircraft give way to airships, sailplanes and balloons; airships give way to sailplanes and balloons; sailplanes give way to balloons. Power-driven aircraft also give way to aircraft towing.\n\n!tip The least manoeuvrable has right of way. A balloon has right of way over every other converging category.",
+   "notes": [
+    "sksxf8n"
+   ],
+   "check": "lkmcc2l"
+  },
+  {
+   "h": "Near an aerodrome",
+   "md": "- Join the pattern other aircraft are flying, or keep clear of it. Turns are **left** unless ground signals say otherwise.\n- An aircraft landing or on final has right of way. When two approach, the **lower** one has priority, but it must not cut in front of one on final.\n- Give way to an aircraft making an emergency landing.\n- Without ground signals, take off and land into wind.\n- After landing, clear the landing area as soon as possible.\n\n!trap \"Land after\" is not a landing clearance. The decision to land is yours, and it is never given at night.",
+   "notes": [
+    "sjyym5q",
+    "sk8y7up"
+   ],
+   "check": "leootgb"
+  },
+  {
+   "h": "Reading lights at night",
+   "md": "| Light | Where | Shows through |\n| --- | --- | --- |\n| Green | right wing | `110°` from dead ahead |\n| Red | left wing | `110°` from dead ahead |\n| White | tail | `70°` either side of dead astern |\n\n- Red **and** green both visible: it is heading straight at you.\n- White only: it is flying away.\n- Red to red, or green to green: your paths will not cross. Red to green is unsafe.\n\nIf a required light fails in flight and can't be fixed, land as soon as it is safe, unless ATC lets you continue.\n\n!note UK night runs from `30` minutes after sunset to `30` minutes before sunrise.",
+   "notes": [
+    "sjoz0gr"
+   ],
+   "check": "ldfknpw"
+  },
+  {
+   "h": "Low flying",
+   "md": "**Congested areas** (UK and EASA): not below `1,000 ft` above the highest fixed object within `600 m`, **and** high enough to land clear if the engine fails. Landing clear is the pilot's responsibility, not ATC's.\n\n**Elsewhere, UK by day:** not closer than `500 ft` to any person, vehicle, vessel or structure.\n\n**Open-air assemblies:** UK rules apply over more than `1,000` persons. Don't take off or land within `1,000 m` of one, except under notified procedures.\n\nTaking off and landing by normal practice are exempt. Aerobatics are never allowed over a congested area.\n\n!trap The 1,000 ft rule is measured from the highest object within 600 m, not from the ground below you.",
+   "notes": [
+    "siv07du",
+    "sj4zt2t",
+    "sbuf347",
+    "sbkfhf8"
+   ],
+   "check": "lcjr704"
+  },
+  {
+   "h": "If you are intercepted",
+   "md": "- Follow the interceptor's visual signals precisely.\n- Call on `121.50 MHz` with your callsign and the nature of your flight.\n- Squawk `7700` unless ATS tells you otherwise.\n- If ATC contradicts the interceptor, ask for clarification but **obey the interceptor**.\n\n| Interceptor does | Means | You do |\n| --- | --- | --- |\n| Rocks wings ahead, slow left turn | Follow me | Rock wings and follow |\n| Abrupt climbing break-away of 90° or more | You may proceed | Rock wings |\n| Circles, gear down, overflies runway | Land here | Follow and land if safe |\n\n!note The procedures are in **AIP ENR 1.12**. Carry them on international flights.",
+   "notes": [
+    "sceeai5",
+    "sc4eot6",
+    "saqgocb"
+   ],
+   "check": "lgzx55g"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ldyg8w3",
+   "q": "Another aircraft's relative bearing stays constant and its range is closing. What does that mean?",
+   "o": [
+    "It will pass behind you",
+    "There is a collision risk",
+    "It is climbing away now",
+    "It has right of way"
+   ],
+   "a": 1,
+   "why": "A steady bearing with closing range is the classic collision sign. It says nothing about who has right of way.",
+   "ref": {
+    "sec": "Collision avoidance"
+   }
+  },
+  {
+   "id": "lkmcc2l",
+   "q": "Two aeroplanes converge at the same level. Which one gives way?",
+   "o": [
+    "The one with it on its left",
+    "The faster of the two converging aircraft",
+    "The one with it on its right",
+    "The higher of the two converging aircraft"
+   ],
+   "a": 2,
+   "why": "The aircraft that has the other on its right gives way. Speed and height don't decide it.",
+   "ref": {
+    "sec": "Right of way"
+   }
+  },
+  {
+   "id": "leootgb",
+   "q": "Two aircraft approach to land. Which has priority?",
+   "o": [
+    "The higher one",
+    "The faster one",
+    "The heavier one",
+    "The lower one"
+   ],
+   "a": 3,
+   "why": "The lower aircraft has right of way, but it must not cut in front of one already on final.",
+   "ref": {
+    "sec": "Order of landing and take-off"
+   }
+  },
+  {
+   "id": "ldfknpw",
+   "q": "At night you see another aircraft's red and green lights together. What is it doing?",
+   "o": [
+    "Heading straight at you",
+    "Flying away from you",
+    "Crossing left to right",
+    "Crossing right to left"
+   ],
+   "a": 0,
+   "why": "Both wing lights show only from ahead, so it is coming towards you. A white light alone means it is flying away.",
+   "ref": {
+    "sec": "Lights on aircraft"
+   }
+  },
+  {
+   "id": "lcjr704",
+   "q": "What is the minimum height over a congested area?",
+   "o": [
+    "500 ft above highest object within 150 m",
+    "1,000 ft above the ground directly below you",
+    "500 ft above the ground directly below you",
+    "1,000 ft above highest object within 600 m"
+   ],
+   "a": 3,
+   "why": "The rule is 1,000 ft above the highest fixed object within 600 m, plus being able to land clear. The 500 ft figures apply elsewhere.",
+   "ref": {
+    "sec": "Low flying prohibitions"
+   }
+  },
+  {
+   "id": "lgzx55g",
+   "q": "ATC gives an instruction that contradicts the interceptor's signals. What do you do?",
+   "o": [
+    "Ask, but obey the interceptor",
+    "Obey ATC and ignore it",
+    "Squawk 7600 and then hold",
+    "Land at the nearest aerodrome"
+   ],
+   "a": 0,
+   "why": "Ask for clarification at once, but obey the interceptor's visual instructions.",
+   "ref": {
+    "sec": "Interception: what to do"
+   }
+  },
+  {
+   "id": "l6snndm",
+   "q": "A powered aeroplane and a sailplane converge. Which gives way?",
+   "o": [
+    "The sailplane gives way",
+    "The aeroplane gives way",
+    "The higher one does",
+    "The faster one does"
+   ],
+   "a": 1,
+   "why": "Power-driven heavier-than-air aircraft give way to sailplanes, airships and balloons.",
+   "ref": {
+    "sec": "Right of way"
+   }
+  },
+  {
+   "id": "laxyk6c",
+   "q": "Which way do you turn to overtake another aircraft?",
+   "o": [
+    "Left, keeping it in sight",
+    "Right, keeping out of way",
+    "Up, staying above it always",
+    "Down, staying below it always"
+   ],
+   "a": 1,
+   "why": "The overtaker keeps out of the way by turning right, whether climbing, descending or level.",
+   "ref": {
+    "sec": "Right of way"
+   }
+  },
+  {
+   "id": "lbw385x",
+   "q": "What does \"land after\" from ATC mean?",
+   "o": [
+    "You are cleared to land",
+    "You may only land later",
+    "The landing decision is yours",
+    "You must go around now"
+   ],
+   "a": 2,
+   "why": "\"Land after\" is not a landing clearance: you decide whether the separation is enough. It is never given at night.",
+   "ref": {
+    "sec": "Order of landing and take-off"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Read the rules of the air chapter: right of way and low flying, with pictures."
+ }
+}

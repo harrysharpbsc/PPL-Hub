@@ -1,0 +1,202 @@
+{
+ "id": "altimeter-setting-procedures",
+ "topic": "altimeter-setting-procedures",
+ "title": "Which pressure to set, and when",
+ "win": "Choose the right altimeter setting for each stage of a flight, and convert between flight levels and altitudes.",
+ "why": "The wrong setting puts you hundreds of feet lower than you think, near hills or under controlled airspace. Altimetry sums are in every Air Law and Navigation paper.",
+ "minutes": 9,
+ "sections": [
+  {
+   "h": "Three settings, three readings",
+   "md": "The altimeter is a barometer marked in feet. It reads height above whatever pressure you set.\n\n| Set | Reads | Use it for |\n| --- | --- | --- |\n| QNH | altitude above mean sea level | terrain and obstacles |\n| QFE | height above the aerodrome | the circuit |\n| 1013 hPa | flight level | separation at higher levels |\n\nBelow `5,000 ft`, `1 hPa` is about `30 ft`.\n\n!tip Pressure altitude 3,500 ft on 1013 is **FL35**: drop the last two zeros.",
+   "notes": [
+    "s6zfrjy",
+    "s79fd8x"
+   ],
+   "check": "l4kqr68"
+  },
+  {
+   "h": "Regional Pressure Setting",
+   "md": "The UK has `20` **Altimeter Setting Regions**. Each has a **Regional Pressure Setting** (RPS): the **lowest forecast QNH** in the region for that hour.\n\nBecause it is the lowest, you are at or slightly above the altitude shown. Ask for it by name, such as \"Chatham regional pressure setting\", and change it when you cross into another region.",
+   "notes": [
+    "s6fgk60"
+   ],
+   "check": "l3diujs"
+  },
+  {
+   "h": "Transition altitude",
+   "md": "The **transition altitude** is `3,000 ft` amsl over most of the UK. At or below it you fly altitudes on QNH. Above it, IFR flights and all flights in controlled airspace use flight levels on 1013; VFR outside controlled airspace may stay on the RPS.\n\nThe **transition level** is the lowest flight level above it. The gap between them is the **transition layer**.\n\n- Climbing through the TA: report a flight level.\n- Descending through the TL: report an altitude.\n\n| Stage of a typical cross-country | Setting |\n| --- | --- |\n| Circuit at either end | aerodrome QFE or QNH |\n| En route, below 3,000 ft | RPS |\n| Under a TMA | QNH of an aerodrome beneath it |\n| MATZ penetration | the aerodrome QFE, usually |",
+   "notes": [
+    "s6pg5uz",
+    "s83e6bu",
+    "s51ijp5"
+   ],
+   "check": "lqgs7y8"
+  },
+  {
+   "h": "High to low, beware below",
+   "md": "Fly into lower pressure without resetting, and the altimeter **over-reads**: you slowly descend while it shows the same figure.\n\n*Example:* cruising at `1,000 ft` on 1020 into an area where QNH is 1010. That is `10 hPa × 30 ft = 300 ft`, so you are really at about `700 ft`.\n\nCold air does the same: in very cold air you can be up to about `10%` lower than indicated.\n\n!trap The rule covers low **temperature** as well as low pressure.",
+   "notes": [
+    "s7jeyxw"
+   ],
+   "check": "l8oiqmd"
+  },
+  {
+   "h": "Flight levels on a low-pressure day",
+   "md": "When QNH is below 1013, the 1013 level is below sea level, so every flight level is lower than its number suggests.\n\n`altitude ≈ flight level × 100 + (QNH − 1013) × 30 ft`\n\n*Example:* QNH 996. `996 − 1013 = −17`, and `−17 × 30 ≈ −500 ft`. So FL40 is only about `3,500 ft` amsl.",
+   "notes": [
+    "s7tekmv"
+   ],
+   "check": "lxil4ip"
+  },
+  {
+   "h": "The semicircular rule",
+   "md": "It separates traffic going opposite ways, and it goes by **magnetic track**, not heading.\n\n| Magnetic track | IFR | VFR |\n| --- | --- | --- |\n| `000°–179°` (east) | odd thousands: FL50 | odd + 500: FL55 |\n| `180°–359°` (west) | even thousands: FL60 | even + 500: FL65 |\n\nRequired for IFR, strongly recommended for VFR. If you choose to fly VFR semicircular levels, set 1013.\n\n!tip East is odd, west is even, VFR adds 500.",
+   "notes": [
+    "sncskz7"
+   ],
+   "check": "l9e8son"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l4kqr68",
+   "q": "Which setting makes the altimeter read height above the aerodrome?",
+   "o": [
+    "QNH",
+    "QFE",
+    "1013",
+    "RPS"
+   ],
+   "a": 1,
+   "why": "QFE is the aerodrome pressure, so you read height above it. QNH gives altitude above mean sea level.",
+   "ref": {
+    "sec": "QNH, QFE and standard pressure"
+   }
+  },
+  {
+   "id": "l3diujs",
+   "q": "What is the Regional Pressure Setting?",
+   "o": [
+    "The highest forecast QNH",
+    "The lowest forecast QNH",
+    "The average forecast QNH",
+    "The latest actual QNH"
+   ],
+   "a": 1,
+   "why": "The RPS is the lowest forecast QNH in the region for the hour, so you are at or above the altitude shown.",
+   "ref": {
+    "sec": "Altimeter Setting Regions and the RPS"
+   }
+  },
+  {
+   "id": "lqgs7y8",
+   "q": "You climb through the transition altitude. How do you now report your vertical position?",
+   "o": [
+    "As a height",
+    "As an altitude",
+    "As flight level",
+    "As QFE height"
+   ],
+   "a": 2,
+   "why": "Climbing through the TA you report a flight level. Descending through the TL you report an altitude.",
+   "ref": {
+    "sec": "Transition altitude, layer and level"
+   }
+  },
+  {
+   "id": "l8oiqmd",
+   "q": "You cruise at 2,000 ft on QNH 1022 into an area where QNH is 1012. What is your true altitude about?",
+   "o": [
+    "2,300 ft",
+    "1,700 ft",
+    "2,000 ft",
+    "1,000 ft"
+   ],
+   "a": 1,
+   "why": "10 hPa × 30 ft = 300 ft. Flying from high to low pressure you are lower than shown: 2,000 − 300 = about 1,700 ft.",
+   "ref": {
+    "sec": "En route: high to low"
+   }
+  },
+  {
+   "id": "lxil4ip",
+   "q": "QNH is 1003 hPa. About what altitude is FL50?",
+   "o": [
+    "5,300 ft",
+    "5,000 ft",
+    "4,700 ft",
+    "4,000 ft"
+   ],
+   "a": 2,
+   "why": "1003 − 1013 = −10 hPa, × 30 ft = −300 ft. So FL50 is about 4,700 ft amsl.",
+   "ref": {
+    "sec": "Choosing a flight level when the QNH is low"
+   }
+  },
+  {
+   "id": "l9e8son",
+   "q": "You fly VFR on a magnetic track of 200° and want semicircular levels. Which level fits?",
+   "o": [
+    "FL55",
+    "FL50",
+    "FL60",
+    "FL65"
+   ],
+   "a": 3,
+   "why": "200° is westbound, so even thousands. VFR adds 500: FL65. FL55 would be eastbound VFR.",
+   "ref": {
+    "sec": "The semicircular rule"
+   }
+  },
+  {
+   "id": "llnm7br",
+   "q": "Flying under a TMA, which setting should you use?",
+   "o": [
+    "The Regional Pressure Setting",
+    "QNH of aerodrome beneath",
+    "Standard pressure of 1013",
+    "Your departure aerodrome QFE"
+   ],
+   "a": 1,
+   "why": "Use the QNH of an aerodrome under the TMA: it is what traffic above uses, and stops you climbing into it by mistake.",
+   "ref": {
+    "sec": "Outside controlled airspace"
+   }
+  },
+  {
+   "id": "ldq7z5f",
+   "q": "The semicircular rule is based on which direction?",
+   "o": [
+    "True heading",
+    "Magnetic heading",
+    "True track",
+    "Magnetic track"
+   ],
+   "a": 3,
+   "why": "It uses magnetic track, not heading, because aircraft on the same track can have different headings in a crosswind.",
+   "ref": {
+    "sec": "The semicircular rule"
+   }
+  },
+  {
+   "id": "lxrqwdy",
+   "q": "When should you change the Regional Pressure Setting en route?",
+   "o": [
+    "Only before taking off",
+    "Only just before landing",
+    "When ATC tells you",
+    "Entering a new region"
+   ],
+   "a": 3,
+   "why": "The RPS is updated hourly; change it whenever you cross into another Altimeter Setting Region.",
+   "ref": {
+    "sec": "Altimeter Setting Regions and the RPS"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "The altimeter settings section has a clear picture of QNH, QFE and flight levels."
+ }
+}

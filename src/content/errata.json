@@ -1,6 +1,28 @@
 [
- {"re": "\\b(ATC|air traffic control)\\b.*\\b(ultimately |legally )?responsible\\b.*\\bcollision", "msg": "The pilot in command, not ATC, is ultimately responsible for avoiding collisions (SERA.3201); the Rules of the Air book key gets this wrong."},
- {"re": "\\b27 ?ft (per|/|for each|a) ?hPa", "unless": "\\b30 ?ft", "msg": "House rule: 30 ft per hPa is the primary figure; give 27 ft only in brackets as the more precise value."},
- {"re": "\\bkeep (the )?(line feature|road|railway|coast\\w*|canal) on (the |your )?left\\b.*\\b(required|must|legal)", "msg": "Keeping a line feature on the left is a CAA recommendation, no longer a legal requirement under SERA."},
- {"re": "\\bOVER\\b.*\\bOUT\\b.*\\b(always|must)\\b", "msg": "OVER and OUT are not normally used on VHF (CAP 413)."}
+ {
+  "re": "\\b(ATC|air traffic control)\\b.*\\b(ultimately |legally )?responsible\\b.*\\bcollision",
+  "msg": "The pilot in command, not ATC, is ultimately responsible for avoiding collisions (SERA.3201); the Rules of the Air book key gets this wrong."
+ },
+ {
+  "re": "\\b27 ?ft (per|/|for each|a) ?hPa",
+  "unless": "\\b30 ?ft",
+  "msg": "House rule: 30 ft per hPa is the primary figure; give 27 ft only in brackets as the more precise value."
+ },
+ {
+  "re": "\\bkeep (the )?(line feature|road|railway|coast\\w*|canal) on (the |your )?left\\b.*\\b(required|must|legal)",
+  "msg": "Keeping a line feature on the left is a CAA recommendation, no longer a legal requirement under SERA."
+ },
+ {
+  "re": "\\bOVER\\b.*\\bOUT\\b.*\\b(always|must)\\b",
+  "msg": "OVER and OUT are not normally used on VHF (CAP 413)."
+ },
+ {
+  "re": "\\b(ANO|Air Navigation Order)\\b[^.]{0,80}\\b(enacted|passed) by parliament|\\b(enacted|passed) by parliament\\b[^.]{0,60}\\b(ANO|Air Navigation Order)\\b",
+  "unless": "not an Act|Civil Aviation Act",
+  "msg": "The ANO 2016 is an Order in Council (SI 2016/765) made under the Civil Aviation Act 1982, not an Act of Parliament (Harry confirmed the fix, 7 Dec 2026)."
+ },
+ {
+  "re": "\\bRules of the Air Regulations 2015\\b\\W{0,4}\\(?\\s*(UK )?SERA\\b|\\bSERA UK\\b|\\bUK SERA (is|=) the (UK )?Rules of the Air Regulations",
+  "msg": "UK SERA (retained Reg. 923/2012) and the UK Rules of the Air Regulations 2015 are separate: the 2015 Regulations add UK-only rules on top of SERA."
+ }
 ]

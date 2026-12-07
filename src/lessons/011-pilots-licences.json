@@ -1,0 +1,197 @@
+{
+ "id": "pilots-licences",
+ "topic": "pilots-licences",
+ "title": "Getting and keeping your PPL",
+ "win": "Know what it takes to get a PPL(A), how long your medical and SEP rating last, and when you may carry passengers.",
+ "why": "A licence is for life, but you can only use it with a valid medical, a valid rating and recent experience. The exam asks every one of these numbers.",
+ "minutes": 9,
+ "sections": [
+  {
+   "h": "Licences, ratings and medicals",
+   "md": "UK **Part-FCL** licences are issued by the CAA and do not expire. To use one you need a valid **rating** and a valid **medical**.\n\n- PPL(A): Class 2 medical (or Class 1).\n- Professional pilots: Class 1.\n\n!tip Revalidation extends a rating that is still valid. Renewal restores one that has expired.",
+   "notes": [
+    "s9vylst",
+    "s9lz03u",
+    "s91zspw"
+   ],
+   "check": "ly1e9uw"
+  },
+  {
+   "h": "Class 2 medical validity",
+   "md": "| Age when issued | Lasts |\n| --- | --- |\n| under 40 | `60` months |\n| 40 to 49 | `24` months |\n| 50 and over | `12` months |\n\nBut one issued before 40 is not valid after age `42`, and one issued before 50 is not valid after `51`. You can renew up to `45` days early without losing time.\n\nDon't fly if you think you are unfit. Rules of thumb: local anaesthetic `12 h`, general anaesthetic `48 h`, blood donation `24 h`.",
+   "notes": [
+    "s8s070x",
+    "s8i0lby"
+   ],
+   "check": "lckc10l"
+  },
+  {
+   "h": "Becoming a PPL(A)",
+   "md": "- Solo from `16`; licence from `17`.\n- **9 theory exams**, all within `18` months from the end of the month of your **first attempt**.\n- At least `45 h` flying: `25 h` dual and `10 h` supervised solo, with `5 h` solo cross-country including one flight of `150 nm` (`270 km`) with two full-stop landings at other aerodromes.\n- A skill test, and a radiotelephony practical.\n\nThe licence isn't valid until you sign it in ink.",
+   "notes": [
+    "s9bzeev",
+    "s880zmz"
+   ],
+   "check": "ler41qu"
+  },
+  {
+   "h": "What you may do with it",
+   "md": "- PIC on non-commercial flights. No pay, except as an instructor or examiner.\n- **Cost sharing:** up to `6` people on board including you, with everyone, you included, sharing the direct costs.\n- **Passengers:** `3` take-offs, approaches and landings in the last `90` days, in the same class. For night passengers, one of the three at night.",
+   "notes": [
+    "s7y1dy0",
+    "s7o1s91"
+   ],
+   "check": "lwaz5r0"
+  },
+  {
+   "h": "Keeping the SEP rating",
+   "md": "The SEP class rating lasts `24` months. Revalidate it by **either**:\n\n- a proficiency check with an examiner in the `3` months before expiry, **or**\n- in the `12` months before expiry: `12 h` in the class, including `6 h` PIC, `12` take-offs and `12` landings, and `1 h` with an instructor.\n\nIf it lapses: refresher training, then a proficiency check.",
+   "notes": [
+    "s0e9nkx",
+    "s04a1vy"
+   ],
+   "check": "lpw03ny"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lc297ci",
+   "q": "You are 35 when your Class 2 medical is issued. How long does it last?",
+   "o": [
+    "12 months",
+    "24 months",
+    "48 months",
+    "60 months"
+   ],
+   "a": 3,
+   "why": "Under 40 it lasts 60 months, but one issued before 40 is not valid after age 42.",
+   "ref": {
+    "sec": "Class 2 validity"
+   }
+  },
+  {
+   "id": "lckc10l",
+   "q": "You are 52. How long does your Class 2 medical last?",
+   "o": [
+    "12 months",
+    "24 months",
+    "36 months",
+    "60 months"
+   ],
+   "a": 0,
+   "why": "At 50 and over a Class 2 lasts 12 months. 24 months is for ages 40 to 49.",
+   "ref": {
+    "sec": "Class 2 validity"
+   }
+  },
+  {
+   "id": "ler41qu",
+   "q": "What is the minimum length of the qualifying solo cross-country flight?",
+   "o": [
+    "100 nm",
+    "150 nm",
+    "200 nm",
+    "270 nm"
+   ],
+   "a": 1,
+   "why": "One flight of at least 150 nm (270 km), with two full-stop landings at other aerodromes. 270 is the distance in km, not nm.",
+   "ref": {
+    "sec": "The PPL(A)"
+   }
+  },
+  {
+   "id": "lwaz5r0",
+   "q": "You want to take a friend flying. What recent experience do you need?",
+   "o": [
+    "3 landings in 90 days",
+    "3 landings in 30 days",
+    "1 landing in 90 days",
+    "5 landings in 60 days"
+   ],
+   "a": 0,
+   "why": "Three take-offs, approaches and landings in the preceding 90 days, in the same type or class.",
+   "ref": {
+    "sec": "Passenger recency"
+   }
+  },
+  {
+   "id": "lpw03ny",
+   "q": "How many hours with an instructor does SEP revalidation by experience need?",
+   "o": [
+    "Thirty minutes",
+    "One hour",
+    "Two hours",
+    "Six hours"
+   ],
+   "a": 1,
+   "why": "12 h in the class, with 6 h PIC, 12 take-offs and landings, and 1 h refresher training with an instructor.",
+   "ref": {
+    "sec": "Revalidating the SEP class rating"
+   }
+  },
+  {
+   "id": "lgk9wzs",
+   "q": "How many people may be on board a cost-shared private flight?",
+   "o": [
+    "Up to 4",
+    "Up to 6",
+    "Up to 8",
+    "Any number allowed"
+   ],
+   "a": 1,
+   "why": "Up to 6 people including the pilot, all sharing the direct costs.",
+   "ref": {
+    "sec": "Privileges"
+   }
+  },
+  {
+   "id": "lsnvgac",
+   "q": "At what age can a student pilot first fly solo?",
+   "o": [
+    "14",
+    "16",
+    "17",
+    "18"
+   ],
+   "a": 1,
+   "why": "Solo from 16; the PPL itself needs you to be 17.",
+   "ref": {
+    "sec": "Student pilots"
+   }
+  },
+  {
+   "id": "lxxebp7",
+   "q": "Within what period must you pass all nine PPL theory exams?",
+   "o": [
+    "12 months",
+    "18 months",
+    "24 months",
+    "36 months"
+   ],
+   "a": 1,
+   "why": "18 months from the end of the month of your first attempt at any exam, pass or fail. The credit then lasts 24 months for licence issue.",
+   "ref": {
+    "sec": "The PPL(A)"
+   }
+  },
+  {
+   "id": "ly1e9uw",
+   "q": "Which word means restoring a rating that has expired?",
+   "o": [
+    "Revalidation",
+    "Renewal",
+    "Extension",
+    "Re-issue"
+   ],
+   "a": 1,
+   "why": "Renewal restores an expired rating. Revalidation extends one that is still valid.",
+   "ref": {
+    "sec": "Part-FCL terms"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAA: Private Pilot Licence for aeroplanes",
+  "note": "The CAA's PPL(A) page sets out the requirements; compare them with these numbers."
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "airspace-atz-matz-and-transponders",
+ "topic": "airspace-atz-matz-and-transponders",
+ "title": "ATZs, MATZs, transits and your transponder",
+ "win": "Cross an ATZ or MATZ properly, ask for a zone transit, and set your transponder correctly.",
+ "why": "Most GA flights pass near an ATZ or MATZ, or ask for a transit. Doing it right keeps you out of the way of faster traffic and out of trouble.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "UK airspace for GA",
+   "md": "- Most controlled airspace you meet is **Class D**: CTRs and CTAs.\n- TMAs and airways are normally **Class A**: IFR only.\n- In Class D, VFR flights aren't separated from other traffic. They get traffic information.\n\nAerodromes without an ATZ may be marked with a circle and **T** (intensive training) or **U** (unusual activity).",
+   "notes": [
+    "slk1ugw",
+    "slu1g5v"
+   ],
+   "check": "l3dvrh6"
+  },
+  {
+   "h": "ATZ and MATZ",
+   "md": "| | ATZ | MATZ |\n| --- | --- | --- |\n| Radius | `2 NM` (runway ≤ `1,850 m`), else `2.5 NM` | `5 NM`, plus stubs |\n| Height | `2,000 ft` above the aerodrome | `3,000 ft` above the airfield |\n| Must you call? | yes, Rule 11 | strongly recommended |\n\nAsk for a **MATZ penetration service** about `10 minutes` ahead. No reply after two attempts: you may enter with caution. But never enter the ATZ inside it without a clearance.",
+   "notes": [
+    "slu1g5v",
+    "sm411uu"
+   ],
+   "check": "ls56czs"
+  },
+  {
+   "h": "Asking for a transit",
+   "md": "Start with the request: *\"Solent Radar, G-DOME, request Basic Service and zone transit.\"*\n\nOn \"pass your message\", give **type, route, position, altitude and QNH**. Read back the squawk, altitude limits and service.\n\n!trap Stay outside until you're cleared. If a clearance looks unlikely, turn away positively.",
+   "notes": [
+    "sme0njt"
+   ],
+   "check": "lwk4zgk"
+  },
+  {
+   "h": "Transponder",
+   "md": "Squawk `7000` VFR or `2000` IFR, with **Mode C (ALT)** at all times.\n\n- `7700` emergency, `7600` radio failure, `7500` unlawful interference, `0030` lost.\n- A **frequency monitoring code** shows you're listening on a frequency. Reset to 7000 afterwards.\n- **Mode S** is needed in Class A and C, above `FL100` and in TMZs.",
+   "notes": [
+    "smo098s"
+   ],
+   "check": "lir1wjh"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l3dvrh6",
+   "q": "What is the radius of an ATZ whose longest runway is 2,000 m?",
+   "o": [
+    "2 NM",
+    "2.5 NM",
+    "3 NM",
+    "5 NM"
+   ],
+   "a": 1,
+   "why": "Longer than 1,850 m, so 2.5 NM. Up to 1,850 m it's 2 NM.",
+   "ref": {
+    "sec": "ATZ and aerodromes without one"
+   }
+  },
+  {
+   "id": "ls56czs",
+   "q": "A MATZ unit doesn't answer after two calls. What may you do?",
+   "o": [
+    "Enter the MATZ with caution",
+    "Enter the ATZ inside it",
+    "Squawk 7600, then enter it",
+    "Never enter it, turn back"
+   ],
+   "a": 0,
+   "why": "After two attempts you may enter the MATZ with caution, but never the ATZ inside it without a clearance.",
+   "ref": {
+    "sec": "MATZ"
+   }
+  },
+  {
+   "id": "lwk4zgk",
+   "q": "Asking for a zone transit, what do you say first?",
+   "o": [
+    "Your request",
+    "Your position",
+    "Your altitude",
+    "Your route"
+   ],
+   "a": 0,
+   "why": "Start with the request, e.g. \"request Basic Service and zone transit\". Details follow on \"pass your message\".",
+   "ref": {
+    "sec": "Requesting a transit"
+   }
+  },
+  {
+   "id": "lir1wjh",
+   "q": "Which squawk means you are lost?",
+   "o": [
+    "7000",
+    "7600",
+    "0030",
+    "2000"
+   ],
+   "a": 2,
+   "why": "0030 is lost. 7600 is radio failure, 7000 VFR conspicuity and 2000 IFR.",
+   "ref": {
+    "sec": "Transponder"
+   }
+  },
+  {
+   "id": "lwpe621",
+   "q": "Where is Mode S needed?",
+   "o": [
+    "Class A and C, TMZs",
+    "Every ATZ in the UK",
+    "Only in Class D airspace",
+    "Only when flying at night"
+   ],
+   "a": 0,
+   "why": "Mode S is needed in Class A or C airspace, above FL100 and in TMZs.",
+   "ref": {
+    "sec": "Transponder"
+   }
+  },
+  {
+   "id": "lse8tb3",
+   "q": "What does a circle with a T on the chart mean at an aerodrome without an ATZ?",
+   "o": [
+    "Intensive training",
+    "Glider towing",
+    "Transponder mandatory",
+    "Tower available"
+   ],
+   "a": 0,
+   "why": "T is intensive training; U is unusual activity such as aerobatics.",
+   "ref": {
+    "sec": "ATZ and aerodromes without one"
+   }
+  },
+  {
+   "id": "l8v2mm6",
+   "q": "How far ahead should you call for a MATZ penetration?",
+   "o": [
+    "About 2 minutes",
+    "About 5 minutes",
+    "About 10 minutes",
+    "About 20 minutes"
+   ],
+   "a": 2,
+   "why": "Request a MATZ penetration service about 10 minutes flying time ahead.",
+   "ref": {
+    "sec": "MATZ"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Pages 68 to 72 and 84 to 89: airspace and transponders."
+ }
+}

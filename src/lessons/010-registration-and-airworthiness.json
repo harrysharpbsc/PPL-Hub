@@ -1,0 +1,159 @@
+{
+ "id": "registration-and-airworthiness",
+ "topic": "registration-and-airworthiness",
+ "title": "Is this aircraft legal to fly?",
+ "win": "Check an aircraft's registration marks, certificates and paperwork before you fly it.",
+ "why": "Flying an aircraft that isn't airworthy, or outside its certificate, can void the insurance and leaves the pilot open to prosecution.",
+ "minutes": 7,
+ "sections": [
+  {
+   "h": "Registration marks",
+   "md": "ICAO Annex 7 sets the marks. The **nationality mark** comes first, then the registration mark, with a hyphen if it starts with a letter: G-AGOH.\n\n| Where | Height |\n| --- | --- |\n| under the left wing | `50 cm` |\n| fuselage or fin | `30 cm` |\n\nEach character is two-thirds as wide as it is high. A **fireproof identification plate** goes near the main entrance.\n\nIn the UK the aircraft must be registered, and owners tell the CAA **in writing** of any change of ownership, destruction or withdrawal from use.",
+   "notes": [
+    "sh8pwia",
+    "sgyqatb",
+    "sgoqp4c",
+    "sger3fd",
+    "sg4rhqe"
+   ],
+   "check": "l4d54ib"
+  },
+  {
+   "h": "The certificate of airworthiness",
+   "md": "A **Part-21** aircraft's CofA does not expire. It is kept in force by an annual **Airworthiness Review Certificate** (ARC).\n\nThe CofA becomes **invalid** if the aircraft is modified, repaired or maintained in a non-approved way. That can also void the insurance.\n\nThe **Flight Manual** is part of the aircraft's equipment and must be available to you at all times. An aircraft with no valid CofA that must fly, for example on a test flight, needs a **Permit to Fly**.",
+   "notes": [
+    "sfksacg"
+   ],
+   "check": "lkqgdwi"
+  },
+  {
+   "h": "Maintenance and paperwork",
+   "md": "- **Technical log:** flight times, defects and maintenance. Enter a defect before the next pilot flies or at the end of the day, whichever is earlier.\n- **Certificate of Release to Service (CRS):** needed after any maintenance, repair or modification of a part needed for airworthiness. Only authorised people sign it.\n- **Logbooks** for the aircraft, engine and variable-pitch propeller are kept `2 years` after it is destroyed or withdrawn.\n- When a new weight schedule is made, keep the old one for `6 months`.",
+   "notes": [
+    "sjqmbr1",
+    "svzepja"
+   ],
+   "check": "l1y37yk"
+  },
+  {
+   "h": "Limitations and insurance",
+   "md": "Limits are in the Flight Manual, on placards and as instrument markings.\n\nFlying outside them (overweight, CG out of limits, non-permitted manoeuvres) can make the CofA invalid, void the insurance and leave you open to a fine or prison.\n\n**Insurance:** passenger and third-party liability cover is mandatory. Hull cover is not. You are still responsible for a safe and legal flight, whatever the insurance says.",
+   "notes": [
+    "sw9eb89",
+    "svffi5c"
+   ],
+   "check": "lutx6hv"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l4d54ib",
+   "q": "How high must the registration marks be under the wing of an aeroplane?",
+   "o": [
+    "15 cm",
+    "30 cm",
+    "50 cm",
+    "75 cm"
+   ],
+   "a": 2,
+   "why": "Under the wing they are 50 cm high. On the fuselage or fin it's 30 cm.",
+   "ref": {
+    "sec": "Size and lettering"
+   }
+  },
+  {
+   "id": "lkqgdwi",
+   "q": "What keeps a Part-21 certificate of airworthiness in force?",
+   "o": [
+    "New CofA every three years",
+    "An annual airworthiness review certificate",
+    "A release to service certificate",
+    "CAA flight test each year"
+   ],
+   "a": 1,
+   "why": "A Part-21 CofA doesn't expire, but it needs an annual ARC. A CRS follows maintenance; it doesn't keep the CofA alive.",
+   "ref": {
+    "sec": "Airworthiness"
+   }
+  },
+  {
+   "id": "l1y37yk",
+   "q": "When must a defect be entered in the technical log?",
+   "o": [
+    "Within ten days of flight",
+    "Within 24 hours of landing",
+    "Next flight or day's end",
+    "At the next annual check"
+   ],
+   "a": 2,
+   "why": "Enter it before the next pilot flies or at the end of the day, whichever is earlier.",
+   "ref": {
+    "sec": "Maintenance"
+   }
+  },
+  {
+   "id": "lutx6hv",
+   "q": "Which insurance is mandatory for a private flight?",
+   "o": [
+    "Hull cover",
+    "Third-party liability",
+    "Personal accident",
+    "Licence loss"
+   ],
+   "a": 1,
+   "why": "Passenger and third-party liability cover is mandatory. Hull cover is not, though going without it can be costly.",
+   "ref": {
+    "sec": "Equipment, noise and insurance"
+   }
+  },
+  {
+   "id": "lpc8awe",
+   "q": "How long must an aircraft's logbook be kept after it is permanently withdrawn?",
+   "o": [
+    "6 months",
+    "1 year",
+    "2 years",
+    "5 years"
+   ],
+   "a": 2,
+   "why": "Aircraft, engine and propeller logbooks are kept for 2 years after destruction or permanent withdrawal.",
+   "ref": {
+    "sec": "Maintenance"
+   }
+  },
+  {
+   "id": "lhrh7tw",
+   "q": "An aircraft is repaired in a non-approved way. What happens to its CofA?",
+   "o": [
+    "It becomes invalid",
+    "It stays valid",
+    "It gets extended",
+    "It moves category"
+   ],
+   "a": 0,
+   "why": "Non-approved modification, repair or maintenance makes the CofA invalid, and may void the insurance.",
+   "ref": {
+    "sec": "Airworthiness"
+   }
+  },
+  {
+   "id": "lv9y5fv",
+   "q": "Where does the nationality mark go in a registration?",
+   "o": [
+    "First",
+    "Last",
+    "Middle",
+    "Anywhere"
+   ],
+   "a": 0,
+   "why": "The nationality mark comes first, e.g. G in G-AGOH.",
+   "ref": {
+    "sec": "The marks"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAA G-INFO register",
+  "note": "Look up the aircraft you fly by registration to see its owner and CofA details."
+ }
+}

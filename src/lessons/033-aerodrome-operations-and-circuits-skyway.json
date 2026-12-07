@@ -1,0 +1,131 @@
+{
+ "id": "aerodrome-operations-and-circuits-skyway",
+ "topic": "aerodrome-operations-and-circuits-skyway",
+ "title": "The circuit and aerodrome rules",
+ "win": "Fly a circuit and depart from an aerodrome under ATC, AFIS or A/G radio by the rules.",
+ "why": "The circuit is where you'll spend most of your training, and where other traffic is closest.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "Operating rules",
+   "md": "- Watch for other traffic, and fit into the circuit or keep clear of it.\n- Turn **left** unless told otherwise.\n- Land and take off **into wind**.\n- Don't land on a runway occupied by another aircraft unless ATC authorises it.\n- In an ATZ during its hours, get **permission** (ATC) or **information** (AFIS or A/G), and report position and height entering and leaving.",
+   "notes": [
+    "sjjkcb8",
+    "sjtjy07"
+   ],
+   "check": "lix6u75"
+  },
+  {
+   "h": "The circuit",
+   "md": "The legs are **crosswind, downwind, base and final**.\n\n- Standard radio calls on downwind and final.\n- Joining aircraft give way to traffic already in the circuit.\n- Make your position calls even if you know of no other traffic: non-radio aircraft may be there.\n\n!note AFIS and A/G radio won't give instructions to aircraft in the air.",
+   "notes": [
+    "sk3jjp6"
+   ],
+   "check": "lg9hhu5"
+  },
+  {
+   "h": "Departing",
+   "md": "| Aerodrome | To taxi |\n| --- | --- |\n| ATC | request permission |\n| AFIS | request taxi instructions |\n| A/G radio | no clearance, but the person in charge must agree |\n\nDo your power and pre-take-off checks at the holding point, before saying \"ready for departure\". At an ATC aerodrome, don't enter the runway without clearance.\n\n!tip Stop at an angle at the holding point so you can see the approach.",
+   "notes": [
+    "skdj5e5"
+   ],
+   "check": "l2iyaz5"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lix6u75",
+   "q": "Which way are circuit turns, unless told otherwise?",
+   "o": [
+    "Left",
+    "Right",
+    "Upwind",
+    "Downwind"
+   ],
+   "a": 0,
+   "why": "All turns are to the left unless otherwise indicated.",
+   "ref": {
+    "sec": "Operating rules"
+   }
+  },
+  {
+   "id": "l8o836w",
+   "q": "At an AFIS aerodrome, what do you need to enter its ATZ?",
+   "o": [
+    "Permission from ATC",
+    "A filed plan",
+    "Information from AFIS",
+    "Nothing at all"
+   ],
+   "a": 2,
+   "why": "With AFIS or A/G, you need to have obtained information. Permission is needed from ATC.",
+   "ref": {
+    "sec": "ATZ rules"
+   }
+  },
+  {
+   "id": "lg9hhu5",
+   "q": "You are joining. Who gives way?",
+   "o": [
+    "You, the joining aircraft",
+    "The established circuit traffic",
+    "Whichever aircraft is faster",
+    "Whichever aircraft is higher"
+   ],
+   "a": 0,
+   "why": "Joining aircraft give way to traffic already established in the circuit.",
+   "ref": {
+    "sec": "The circuit"
+   }
+  },
+  {
+   "id": "l2iyaz5",
+   "q": "Where should you do your power checks before departure?",
+   "o": [
+    "On the runway itself",
+    "On the parking apron",
+    "At the holding point",
+    "Along the taxiway centreline"
+   ],
+   "a": 2,
+   "why": "Complete power and pre-take-off checks at the holding point before saying \"ready for departure\".",
+   "ref": {
+    "sec": "Departure procedures"
+   }
+  },
+  {
+   "id": "lfy4dgs",
+   "q": "At an A/G radio aerodrome, what do you need to taxi?",
+   "o": [
+    "The person in charge's permission",
+    "A taxi clearance from ATC",
+    "Taxi instructions from the AFIS",
+    "Nothing at all, ever needed"
+   ],
+   "a": 0,
+   "why": "No taxi clearance is needed, but you must have the permission of the person in charge.",
+   "ref": {
+    "sec": "Departure procedures"
+   }
+  },
+  {
+   "id": "l5n405u",
+   "q": "What do you report when entering and leaving an ATZ?",
+   "o": [
+    "Heading and speed",
+    "Type and callsign",
+    "Position and height",
+    "Fuel and endurance"
+   ],
+   "a": 2,
+   "why": "Transmit position and height on entering or leaving the ATZ.",
+   "ref": {
+    "sec": "ATZ rules"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Pages 96 to 99: the circuit and aerodrome rules."
+ }
+}

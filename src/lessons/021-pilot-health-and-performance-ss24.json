@@ -1,0 +1,156 @@
+{
+ "id": "pilot-health-and-performance-ss24",
+ "topic": "pilot-health-and-performance-ss24",
+ "title": "Are you fit to fly today?",
+ "win": "Run the I AM SAFE check on yourself, and know the effects of altitude, carbon monoxide and disorientation.",
+ "why": "You must self-assess before every flight. The commonest hidden risk on board is a pilot who isn't fully fit.",
+ "minutes": 7,
+ "sections": [
+  {
+   "h": "I AM SAFE",
+   "md": "| Letter | Check |\n| --- | --- |\n| I | Illness |\n| A | Attitude |\n| M | Medication |\n| S | Stress |\n| A | Alcohol |\n| F | Fatigue |\n| E | Eating |\n\n- Plan at least `8 hours` of sleep before flying.\n- No flying within `8 hours` of drinking, and up to `24 hours` after a lot. The UK limit is `20 mg` per `100 ml`.\n- Starting a new medicine: wait a few days before flying to see its effects.",
+   "notes": [
+    "s6l9zb9",
+    "s6badma",
+    "s5rb68c"
+   ],
+   "check": "le48u0h"
+  },
+  {
+   "h": "Medicals",
+   "md": "A private pilot needs a **Part-MED** certificate or, where allowed, a **Pilot Medical Declaration** (PMD).\n\nA PMD means you reasonably believe you meet the **DVLA Group 1** (car) standard. It has no examination and more limited privileges.\n\nGet aeromedical advice after surgery, regular medication, serious illness or injury, pregnancy, a hospital stay, or first needing glasses.",
+   "notes": [
+    "s61arxb"
+   ],
+   "check": "lbbyhpz"
+  },
+  {
+   "h": "Altitude, gas and carbon monoxide",
+   "md": "- Trapped gas expands as you climb: don't fly with a cold.\n- Above `8,000 ft`, contrast sensitivity falls. Above `10,000 ft`: confusion, clumsiness, drowsiness.\n- If you suspect **hypoxia, descend**.\n- **Carbon monoxide** is colourless and odourless, from exhaust and cabin heaters. Its symptoms resemble hypoxia.",
+   "notes": [
+    "s57byue",
+    "s4xcd5f"
+   ],
+   "check": "l5udgp8"
+  },
+  {
+   "h": "Spatial disorientation",
+   "md": "Your balance sense can disagree with the aircraft's real attitude. The risk is highest at night, in cloud, or with a false horizon.\n\nIf you enter cloud: **trust the instruments, level the wings, stabilise**, then look for visual references.\n\n!trap A pilot without an instrument qualification must never enter cloud deliberately.",
+   "notes": [
+    "s4ncrgg"
+   ],
+   "check": "l3gksmt"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "le48u0h",
+   "q": "In I AM SAFE, what does the F stand for?",
+   "o": [
+    "Fuel",
+    "Fatigue",
+    "Flying",
+    "Food"
+   ],
+   "a": 1,
+   "why": "F is fatigue. E is eating.",
+   "ref": {
+    "sec": "I AM SAFE"
+   }
+  },
+  {
+   "id": "lbbyhpz",
+   "q": "What does a Pilot Medical Declaration rely on?",
+   "o": [
+    "Meeting DVLA Group 1",
+    "A Class 2 examination",
+    "A Class 1 examination",
+    "A GP's written report"
+   ],
+   "a": 0,
+   "why": "A PMD means you reasonably believe you meet DVLA Group 1 (car) standards, with no examination.",
+   "ref": {
+    "sec": "Medical certificates and the PMD"
+   }
+  },
+  {
+   "id": "l5udgp8",
+   "q": "Why is carbon monoxide hard to detect?",
+   "o": [
+    "It's colourless and odourless",
+    "It smells of fuel",
+    "It makes you cough",
+    "It only affects passengers"
+   ],
+   "a": 0,
+   "why": "CO is colourless and odourless, and its symptoms resemble hypoxia.",
+   "ref": {
+    "sec": "Heat, cold, CO and G"
+   }
+  },
+  {
+   "id": "l6egzrk",
+   "q": "You suspect hypoxia. What should you do?",
+   "o": [
+    "Descend promptly",
+    "Climb promptly",
+    "Hold level",
+    "Speed up"
+   ],
+   "a": 0,
+   "why": "If hypoxia is suspected, descend.",
+   "ref": {
+    "sec": "Altitude and gas effects"
+   }
+  },
+  {
+   "id": "l3gksmt",
+   "q": "You enter cloud by mistake. What do you do first?",
+   "o": [
+    "Trust the instruments",
+    "Look for ground",
+    "Turn back sharply",
+    "Climb straight out"
+   ],
+   "a": 0,
+   "why": "Trust the instruments, level the wings and stabilise, then look for visual references.",
+   "ref": {
+    "sec": "Spatial disorientation"
+   }
+  },
+  {
+   "id": "l0vof8c",
+   "q": "How long after drinking should you wait before flying, at least?",
+   "o": [
+    "4 hours",
+    "8 hours",
+    "12 hours",
+    "48 hours"
+   ],
+   "a": 1,
+   "why": "At least 8 hours, and up to 24 hours after a lot.",
+   "ref": {
+    "sec": "I AM SAFE"
+   }
+  },
+  {
+   "id": "limkn0d",
+   "q": "Above what height does contrast sensitivity start to fall?",
+   "o": [
+    "5,000 ft",
+    "8,000 ft",
+    "10,000 ft",
+    "13,000 ft"
+   ],
+   "a": 1,
+   "why": "Above 8,000 ft, especially in low light. Above 10,000 ft come confusion and clumsiness.",
+   "ref": {
+    "sec": "Altitude and gas effects"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAA Safety Sense Leaflet 24: Pilot health",
+  "note": "Use its I AM SAFE checklist before every flight."
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "id": "altimeter-settings-skyway-code",
+ "topic": "altimeter-settings-skyway-code",
+ "title": "The four altimeter settings, in practice",
+ "win": "Pick the right altimeter setting near controlled airspace, and convert between QNH and 1013.",
+ "why": "A wrong setting near controlled airspace can put you inside it, or under it by far less than you think.",
+ "minutes": 5,
+ "sections": [
+  {
+   "h": "Four settings",
+   "md": "| Setting | On the ground it reads | Gives |\n| --- | --- | --- |\n| QNH | aerodrome elevation | altitude above mean sea level |\n| QFE | zero | height above the aerodrome |\n| RPS | – | the lowest forecast pressure in the region |\n| 1013 hPa | – | flight levels |\n\n`1 hPa` is about `30 ft` (27 ft more precisely). The RPS usually reads **lower** than your true altitude.",
+   "notes": [
+    "sda25w5"
+   ],
+   "check": "ljb3ar5"
+  },
+  {
+   "h": "Transition altitude",
+   "md": "Outside controlled airspace the UK transition altitude is normally `3,000 ft` amsl. Within and below controlled airspace it's normally `5,000` or `6,000 ft`.\n\nThe transition level is always at least `1,000 ft` above it. VFR flights in the UK don't have to change to flight levels; IFR flights do.\n\n*Example:* QNH 1000, at 3,000 ft. Set 1013 and the altimeter reads about `3,390 ft`: `13 × 30 = 390`.",
+   "notes": [
+    "sd02k76"
+   ],
+   "check": "l4fveik"
+  },
+  {
+   "h": "Which setting to use",
+   "md": "- Use the most relevant **QNH** for your route. Use the RPS only if no local QNH is available.\n- Near controlled airspace defined by **altitude**: use the QNH that applies to it.\n- Near controlled airspace defined by **flight level**: use `1013 hPa`.",
+   "notes": [
+    "scq2yi7"
+   ],
+   "check": "lbbzdlv"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ljb3ar5",
+   "q": "Which setting reads zero on the ground at the aerodrome?",
+   "o": [
+    "QFE",
+    "QNH",
+    "RPS",
+    "1013"
+   ],
+   "a": 0,
+   "why": "QFE reads zero on the aerodrome. QNH reads the aerodrome elevation.",
+   "ref": {
+    "sec": "Four pressure settings"
+   }
+  },
+  {
+   "id": "l4fveik",
+   "q": "QNH is 1000 hPa and you're at 3,000 ft. What does the altimeter read on 1013?",
+   "o": [
+    "About 2,610 ft",
+    "About 3,000 ft",
+    "About 3,390 ft",
+    "About 4,300 ft"
+   ],
+   "a": 2,
+   "why": "13 hPa × 30 ft = 390 ft. On a low-pressure day 1013 reads higher: about 3,390 ft.",
+   "ref": {
+    "sec": "Transition altitude and level"
+   }
+  },
+  {
+   "id": "lbbzdlv",
+   "q": "You fly under controlled airspace whose base is a flight level. Which setting?",
+   "o": [
+    "1013 hPa",
+    "Local QNH",
+    "The RPS",
+    "Aerodrome QFE"
+   ],
+   "a": 0,
+   "why": "Near controlled airspace defined by flight level, use 1013 hPa.",
+   "ref": {
+    "sec": "Recommended procedure"
+   }
+  },
+  {
+   "id": "ldjcwqg",
+   "q": "How does the RPS usually compare with your true altitude?",
+   "o": [
+    "It reads low",
+    "It reads high",
+    "It reads exactly",
+    "It reads zero"
+   ],
+   "a": 0,
+   "why": "The RPS is the lowest forecast pressure, so it normally reads lower than your actual altitude.",
+   "ref": {
+    "sec": "Four pressure settings"
+   }
+  },
+  {
+   "id": "l3pqda4",
+   "q": "How far above the transition altitude is the transition level, at least?",
+   "o": [
+    "500 ft",
+    "1,000 ft",
+    "1,500 ft",
+    "3,000 ft"
+   ],
+   "a": 1,
+   "why": "The transition level is always at least 1,000 ft above the TA.",
+   "ref": {
+    "sec": "Transition altitude and level"
+   }
+  },
+  {
+   "id": "leku0rb",
+   "q": "When should you use the RPS rather than a local QNH?",
+   "o": [
+    "When no local QNH exists",
+    "Always when above 3,000 ft",
+    "Near any controlled airspace boundary",
+    "Only when inside an ATZ"
+   ],
+   "a": 0,
+   "why": "Use the most relevant QNH; the RPS only if no local QNH is available.",
+   "ref": {
+    "sec": "Recommended procedure"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Pages 90 and 91: altimeter settings."
+ }
+}

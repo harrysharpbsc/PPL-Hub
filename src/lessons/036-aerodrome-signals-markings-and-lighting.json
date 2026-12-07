@@ -1,0 +1,130 @@
+{
+ "id": "aerodrome-signals-markings-and-lighting",
+ "topic": "aerodrome-signals-markings-and-lighting",
+ "title": "Signs, lights and the signal square",
+ "win": "Read the signal square, taxiway signs, stop bars and the PAPI at an aerodrome.",
+ "why": "Runway incursions often start with a misread sign or holding point. These signals keep you off an active runway.",
+ "minutes": 5,
+ "sections": [
+  {
+   "h": "The signal square",
+   "md": "| Signal | Means |\n| --- | --- |\n| White or orange T | land along the shaft, towards the cross-arm |\n| Right-hand arrow | right-hand circuit |\n| Red square, one yellow diagonal | take special care |\n| Red square, two yellow diagonals | landing prohibited |\n| White dumb-bell | use runways and taxiways only |\n| Double white cross | gliding in progress |\n| Black C on yellow | report here |",
+   "notes": [
+    "srqnre7"
+   ],
+   "check": "luh9n3f"
+  },
+  {
+   "h": "Runway lights and the PAPI",
+   "md": "A typical GA runway has **green** threshold lights, **white** edge lights and **red** end lights.\n\nThe **PAPI** shows if you're on the right approach angle, normally `3°` to `4°`. Most GA aerodromes have a two-light **APAPI**: on the correct slope, **one white and one red**.",
+   "notes": [
+    "srgo5p8"
+   ],
+   "check": "ldwdmk4"
+  },
+  {
+   "h": "Holding points and stop bars",
+   "md": "- **Mandatory signs** are white on red. Don't pass one without ATC permission (or, at an uncontrolled aerodrome, without checking the runway and approach are clear and announcing it).\n- **Guard lights:** pairs of alternately flashing yellow lights at a holding point.\n- **Stop bars:** red lights across the taxiway. **Never cross a red stop bar.**\n- **Hot spots** on charts mark holding points prone to runway incursions.",
+   "notes": [
+    "ssamys5"
+   ],
+   "check": "lr3vtmr"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "luh9n3f",
+   "q": "What does a red square with two yellow diagonals mean?",
+   "o": [
+    "Landing prohibited",
+    "Special care",
+    "Gliding underway",
+    "Right-hand circuit"
+   ],
+   "a": 0,
+   "why": "Two diagonals (a cross) means landing is prohibited. One diagonal means take special care.",
+   "ref": {
+    "sec": "Signal square"
+   }
+  },
+  {
+   "id": "ldwdmk4",
+   "q": "On a two-light APAPI, what shows you're on the correct slope?",
+   "o": [
+    "Both lights showing white",
+    "Both lights showing red",
+    "One white, one red",
+    "One green, one red"
+   ],
+   "a": 2,
+   "why": "One white and one red. Two whites is too high; two reds too low.",
+   "ref": {
+    "sec": "Runway lighting and PAPI"
+   }
+  },
+  {
+   "id": "lr3vtmr",
+   "q": "What colour are mandatory instruction signs?",
+   "o": [
+    "White on red",
+    "Yellow on black",
+    "Black on yellow",
+    "Red on white"
+   ],
+   "a": 0,
+   "why": "Mandatory signs are white on a red background.",
+   "ref": {
+    "sec": "Taxiway signs and holding points"
+   }
+  },
+  {
+   "id": "lv4wsqm",
+   "q": "A red stop bar is lit across the taxiway. What do you do?",
+   "o": [
+    "Cross if runway clear",
+    "Cross after a call",
+    "Stop and never cross",
+    "Cross with great caution"
+   ],
+   "a": 2,
+   "why": "Never cross a red stop bar. ATC switches it off when you're cleared.",
+   "ref": {
+    "sec": "Taxiway signs and holding points"
+   }
+  },
+  {
+   "id": "lbfgi1l",
+   "q": "What does a black C on a yellow board mark?",
+   "o": [
+    "Where to report",
+    "The control tower",
+    "A compass base",
+    "The circuit join"
+   ],
+   "a": 0,
+   "why": "A black C on yellow is where visiting pilots report to ATC or the person in charge.",
+   "ref": {
+    "sec": "Signal square"
+   }
+  },
+  {
+   "id": "l4rv07k",
+   "q": "What colour are runway edge lights on a typical GA runway?",
+   "o": [
+    "Green",
+    "Red",
+    "White",
+    "Blue"
+   ],
+   "a": 2,
+   "why": "Edge lights are white; threshold lights green; end lights red.",
+   "ref": {
+    "sec": "Runway lighting and PAPI"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 637 Visual Aids Handbook",
+  "note": "Compare the signal square pictures with your home aerodrome's."
+ }
+}

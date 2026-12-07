@@ -1,0 +1,177 @@
+{
+ "id": "radiotelephony-cap-413",
+ "topic": "radiotelephony-cap-413",
+ "title": "Talking on the radio",
+ "win": "Say numbers and callsigns the radio way, use the standard words correctly, and know what to read back.",
+ "why": "Clear, standard radio calls are how ATC and other pilots know where you are and what you'll do. The Communications exam tests exactly these rules.",
+ "minutes": 8,
+ "sections": [
+  {
+   "h": "Technique",
+   "md": "- Listen out first, so you don't talk over someone.\n- Speak at an even rate, no more than `100` words a minute.\n- Press the transmit switch fully before you speak, and release it only when you've finished. A stuck microphone blocks the frequency.\n- Wait at least `10 seconds` before calling again.\n- No more than `3` items in one message.",
+   "notes": [
+    "sujk233"
+   ],
+   "check": "laxgqv2"
+  },
+  {
+   "h": "Numbers and callsigns",
+   "md": "Say digits the radio way: TREE, FOWER, FIFE, AIT, NINER, and DAYSEEMAL for the decimal point.\n\n- Headings, wind, speeds, flight levels and frequencies: **one digit at a time**.\n- Whole hundreds and thousands of altitude, height, visibility and pressure use HUNDRED and TOUSAND: 2,500 ft is *TOO TOUSAND FIFE HUNDRED*.\n\nOn first contact use **full callsigns**. You may shorten yours (G-ABCD to **G-CD**) only after the ground station has shortened it first.",
+   "notes": [
+    "su9kge4",
+    "sutjns2"
+   ],
+   "check": "lplmabw"
+  },
+  {
+   "h": "Standard words",
+   "md": "| Word | Means |\n| --- | --- |\n| ROGER | I've received your last message |\n| WILCO | I understand and will comply |\n| AFFIRM | yes |\n| NEGATIVE | no, or not correct |\n| UNABLE | I can't comply, followed by a reason |\n| STANDBY | wait, I'll call you |\n\n!trap ROGER doesn't mean you'll comply. STANDBY is neither an approval nor a refusal.",
+   "notes": [
+    "sv3j9h1"
+   ],
+   "check": "lm2fynb"
+  },
+  {
+   "h": "Readbacks",
+   "md": "Read back in full, ending with your callsign:\n\n- taxi instructions; level, heading and speed instructions\n- route and approach clearances\n- runway in use, and clearances to enter, land on, take off from, cross or hold short of a runway\n- squawk codes, altimeter settings, frequency changes, type of service\n\nA route clearance is **not** permission to take off. The word TAKE-OFF is only used in the take-off clearance itself, or to cancel it; otherwise it's DEPARTURE.",
+   "notes": [
+    "stflnb7"
+   ],
+   "check": "leax26j"
+  },
+  {
+   "h": "Around the aerodrome",
+   "md": "- First call: station, your callsign, and what you want. Then wait for \"pass your message\".\n- Report **final** as you turn onto it. More than `4 NM` out, it's **long final**.\n- A landing clearance includes the runway. **Continue approach** isn't a clearance to land.\n- With an AFIS, you hear information like \"land at your discretion\", not clearances.",
+   "notes": [
+    "st5m1m8"
+   ],
+   "check": "lv1xoq7"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lm2fynb",
+   "q": "What does WILCO mean?",
+   "o": [
+    "I will comply",
+    "Message received only",
+    "Yes, that's right",
+    "Please say again"
+   ],
+   "a": 0,
+   "why": "WILCO means you understand and will comply. ROGER only means you received it.",
+   "ref": {
+    "sec": "Standard words and phrases"
+   }
+  },
+  {
+   "id": "lplmabw",
+   "q": "When may you shorten your callsign from G-ABCD to G-CD?",
+   "o": [
+    "After ATC shortens it",
+    "On your second call",
+    "Once you are airborne",
+    "When the frequency's busy"
+   ],
+   "a": 0,
+   "why": "Only after the ground station has abbreviated it first.",
+   "ref": {
+    "sec": "Callsigns and stations"
+   }
+  },
+  {
+   "id": "lnjl617",
+   "q": "How do you say a heading of 270?",
+   "o": [
+    "TOO SEVEN ZERO",
+    "TOO HUNDRED SEVENTY",
+    "TOO SEVEN TEN",
+    "TWENTY SEVENTY ZERO"
+   ],
+   "a": 0,
+   "why": "Headings are said one digit at a time: TOO SEVEN ZERO.",
+   "ref": {
+    "sec": "Letters, numbers and time"
+   }
+  },
+  {
+   "id": "leax26j",
+   "q": "Which of these must you read back?",
+   "o": [
+    "A squawk code",
+    "A weather report",
+    "Some traffic information",
+    "A wind check"
+   ],
+   "a": 0,
+   "why": "SSR codes must be read back. Traffic information and weather can be acknowledged.",
+   "ref": {
+    "sec": "Clearances and readbacks"
+   }
+  },
+  {
+   "id": "lv1xoq7",
+   "q": "You're turning onto final 6 NM from touchdown. What do you report?",
+   "o": [
+    "Long final",
+    "Final approach",
+    "Short final",
+    "Base leg"
+   ],
+   "a": 0,
+   "why": "Final is reported when you turn onto it; more than 4 NM out it's long final.",
+   "ref": {
+    "sec": "Aerodrome calls"
+   }
+  },
+  {
+   "id": "lksbkpc",
+   "q": "What does STANDBY mean?",
+   "o": [
+    "Wait, I will call you",
+    "You are cleared to proceed",
+    "Your request is now refused",
+    "Change over to another frequency"
+   ],
+   "a": 0,
+   "why": "STANDBY means wait and I will call you. It is neither approval nor denial.",
+   "ref": {
+    "sec": "Standard words and phrases"
+   }
+  },
+  {
+   "id": "laxgqv2",
+   "q": "How many items should one message contain, at most?",
+   "o": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "a": 1,
+   "why": "No more than three items (clearances, instructions or information).",
+   "ref": {
+    "sec": "Transmitting technique"
+   }
+  },
+  {
+   "id": "lfyhvln",
+   "q": "ATC says \"continue approach\". May you land?",
+   "o": [
+    "No, not yet",
+    "Yes, at once",
+    "Yes, if clear",
+    "Only on final"
+   ],
+   "a": 0,
+   "why": "CONTINUE APPROACH is not an invitation to land; wait for a landing clearance.",
+   "ref": {
+    "sec": "Aerodrome calls"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 413 Radiotelephony Manual",
+  "note": "Chapter 2 covers technique, numbers and the standard words."
+ }
+}

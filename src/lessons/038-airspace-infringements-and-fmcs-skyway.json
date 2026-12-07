@@ -1,0 +1,131 @@
+{
+ "id": "airspace-infringements-and-fmcs-skyway",
+ "topic": "airspace-infringements-and-fmcs-skyway",
+ "title": "Staying out of airspace you're not cleared into",
+ "win": "Plan and fly so you don't infringe, and use a Frequency Monitoring Code properly.",
+ "why": "Infringements are among the most common serious incidents in UK GA, and most happen to pilots who weren't using their moving map well.",
+ "minutes": 5,
+ "sections": [
+  {
+   "h": "What counts",
+   "md": "An infringement is unauthorised entry into notified airspace: controlled airspace, prohibited or restricted airspace, active danger areas, an **ATZ**, an **RMZ** (radio mandatory zone) or a **TMZ** (transponder mandatory zone).\n\nIn most infringements the pilot wasn't using a moving map, or wasn't using it correctly.",
+   "notes": [
+    "s7klg46"
+   ],
+   "check": "luoj3ih"
+  },
+  {
+   "h": "Prevention",
+   "md": "- Plan in detail, with a secondary plan.\n- Use an up-to-date moving map, with a paper chart as backup.\n- Keep `200 ft` below the base of controlled airspace, and `2 NM` from its edge. More in turbulence.\n- Watch where the base changes between an altitude and a flight level.\n- Get a UK FIS, or use a Frequency Monitoring Code.",
+   "notes": [
+    "s7ul1t5"
+   ],
+   "check": "l6vb59m"
+  },
+  {
+   "h": "Frequency Monitoring Codes",
+   "md": "An FMC shows ATC that you are listening on their frequency without having called them.\n\n1. Select the frequency and check the volume.\n2. Select the FMC with **ALT**.\n3. Listen for your callsign or position.\n4. When you stop monitoring, return to `7000`.\n\n!note ATC will try to warn you of a likely infringement, but it isn't guaranteed.\n\nIf you have a working transponder, keep it on with altitude reporting. Switching it off while infringing increases the likely sanction.",
+   "notes": [
+    "s70m8q8",
+    "s7aluf7"
+   ],
+   "check": "ly2sijs"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "luoj3ih",
+   "q": "Which of these counts as an infringement?",
+   "o": [
+    "Entering an ATZ without permission",
+    "Flying through a MATZ stub",
+    "Crossing a VRP down low",
+    "Flying over a gliding site"
+   ],
+   "a": 0,
+   "why": "An ATZ is notified airspace, so entering it without permission is an infringement.",
+   "ref": {
+    "sec": "What counts as an infringement"
+   }
+  },
+  {
+   "id": "l6vb59m",
+   "q": "What margin should you keep below the base of controlled airspace?",
+   "o": [
+    "100 ft",
+    "200 ft",
+    "500 ft",
+    "1,000 ft"
+   ],
+   "a": 1,
+   "why": "200 ft below, and 2 NM from the edge.",
+   "ref": {
+    "sec": "Prevention"
+   }
+  },
+  {
+   "id": "ly2sijs",
+   "q": "What do you squawk after you stop monitoring a frequency with an FMC?",
+   "o": [
+    "7000",
+    "7600",
+    "2000",
+    "0030"
+   ],
+   "a": 0,
+   "why": "Return to 7000 for VFR (2000 for IFR).",
+   "ref": {
+    "sec": "Frequency Monitoring Codes"
+   }
+  },
+  {
+   "id": "ltnfjwq",
+   "q": "Does an FMC guarantee ATC will warn you before you infringe?",
+   "o": [
+    "No, it depends on capacity",
+    "Yes, every time, without fail",
+    "Yes, whenever within 5 NM",
+    "Only in Class D airspace"
+   ],
+   "a": 0,
+   "why": "ATC will try to warn you, but it isn't guaranteed and depends on their capacity.",
+   "ref": {
+    "sec": "Frequency Monitoring Codes"
+   }
+  },
+  {
+   "id": "lwaqy99",
+   "q": "What does an RMZ require?",
+   "o": [
+    "Radio contact",
+    "A transponder",
+    "Flight plan",
+    "ATC clearance"
+   ],
+   "a": 0,
+   "why": "A Radio Mandatory Zone requires radio; a TMZ requires a transponder.",
+   "ref": {
+    "sec": "What counts as an infringement"
+   }
+  },
+  {
+   "id": "lzx73ir",
+   "q": "What does switching off your transponder while infringing do?",
+   "o": [
+    "Increases the likely sanction",
+    "Avoids you being identified",
+    "Has no legal effect",
+    "Cancels the infringement entirely"
+   ],
+   "a": 0,
+   "why": "Switching it off while infringing increases the likely sanction.",
+   "ref": {
+    "sec": "Transponder rules"
+   }
+  }
+ ],
+ "primary": {
+  "title": "Airspace & Safety Initiative (airspacesafety.com)",
+  "note": "Its infringement pages and FMC map show the codes near you."
+ }
+}

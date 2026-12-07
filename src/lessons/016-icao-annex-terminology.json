@@ -1,0 +1,154 @@
+{
+ "id": "icao-annex-terminology",
+ "topic": "icao-annex-terminology",
+ "title": "The ICAO words the exam uses",
+ "win": "Tell apart the ICAO terms the exam likes to swap: areas of an aerodrome, heights and levels, ceiling and visibility, CTR and CTA.",
+ "why": "Exam questions use ICAO definitions exactly. A wrong choice is often the right definition of the neighbouring term.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "Areas of an aerodrome",
+   "md": "| Term | Is |\n| --- | --- |\n| Manoeuvring area | for taxiing, take-off and landing, **excluding** aprons |\n| Movement area | the manoeuvring area **plus** aprons |\n| Apron | for parking, loading, refuelling and maintenance |\n| Aerodrome elevation | the highest point of the landing area |\n\n!trap Movement includes the aprons; manoeuvring doesn't.",
+   "notes": [
+    "sbjqthi"
+   ],
+   "check": "lgfu5tq"
+  },
+  {
+   "h": "Heights and levels",
+   "md": "| Term | Measured from |\n| --- | --- |\n| Altitude | mean sea level, for a point in the air |\n| Elevation | mean sea level, for a point on the ground |\n| Height | a specified datum, such as the aerodrome |\n| Flight level | the 1013.2 hPa pressure surface |\n\n**Level** is the general word for any of height, altitude or flight level.",
+   "notes": [
+    "sc3q0vg"
+   ],
+   "check": "l5alb8k"
+  },
+  {
+   "h": "Ceiling and visibility",
+   "md": "**Cloud ceiling:** the height above ground or water of the base of the lowest layer below `20,000 ft` covering **more than half** the sky.\n\n- **Flight visibility:** forward from the cockpit in flight.\n- **Ground visibility:** at an aerodrome, reported by an observer.\n- **RVR:** how far a pilot on the runway centreline can see the markings or lights.",
+   "notes": [
+    "scdpmkf"
+   ],
+   "check": "lexwk38"
+  },
+  {
+   "h": "Times and phases",
+   "md": "**Flight time** runs from when the aircraft **first moves** for the purpose of taking off until it comes to rest after the flight: chock to chock.\n\nFor VFR, **ETA** is arrival over the destination aerodrome.\n\nThe emergency phases are **uncertainty**, **alert** and **distress**.",
+   "notes": [
+    "sd7ofnc",
+    "sdho1cb"
+   ],
+   "check": "licvccf"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lgfu5tq",
+   "q": "Which area includes the aprons?",
+   "o": [
+    "Manoeuvring area",
+    "Movement area",
+    "Landing area",
+    "Runway strip"
+   ],
+   "a": 1,
+   "why": "The movement area is the manoeuvring area plus the aprons. The manoeuvring area excludes them.",
+   "ref": {
+    "sec": "Aerodromes"
+   }
+  },
+  {
+   "id": "l5alb8k",
+   "q": "What word describes the vertical distance of a point on the ground from mean sea level?",
+   "o": [
+    "Altitude",
+    "Elevation",
+    "Height",
+    "Level"
+   ],
+   "a": 1,
+   "why": "Elevation is for a point on the earth's surface. Altitude is for a point in the air.",
+   "ref": {
+    "sec": "Heights and levels"
+   }
+  },
+  {
+   "id": "lexwk38",
+   "q": "What is a cloud ceiling?",
+   "o": [
+    "Lowest layer covering over half",
+    "Highest layer covering over half",
+    "Lowest cloud of any amount",
+    "Average base of all cloud"
+   ],
+   "a": 0,
+   "why": "The base of the lowest layer below 20,000 ft covering more than half the sky.",
+   "ref": {
+    "sec": "Weather and visibility"
+   }
+  },
+  {
+   "id": "licvccf",
+   "q": "When does flight time start?",
+   "o": [
+    "When the aircraft first moves",
+    "At the take-off roll start",
+    "When the engine first starts",
+    "When the wheels leave ground"
+   ],
+   "a": 0,
+   "why": "Flight time runs from when the aircraft first moves for the purpose of taking off, chock to chock.",
+   "ref": {
+    "sec": "Flight plans and times"
+   }
+  },
+  {
+   "id": "lfqh4fa",
+   "q": "Aerodrome elevation is measured to which point?",
+   "o": [
+    "Highest point of landing area",
+    "The aerodrome reference point position",
+    "Base of control tower building",
+    "Average of all runway thresholds"
+   ],
+   "a": 0,
+   "why": "Aerodrome elevation is the elevation of the highest point of the landing area.",
+   "ref": {
+    "sec": "Aerodromes"
+   }
+  },
+  {
+   "id": "lignrxo",
+   "q": "Which controlled airspace starts at the surface?",
+   "o": [
+    "Control area",
+    "Control zone",
+    "Terminal area",
+    "Airway corridor"
+   ],
+   "a": 1,
+   "why": "A control zone runs from the surface; a control area starts above it.",
+   "ref": {
+    "sec": "ATS and airspace"
+   }
+  },
+  {
+   "id": "lh081ma",
+   "q": "For a VFR flight, what is the ETA?",
+   "o": [
+    "Arrival over the destination",
+    "Touchdown at the destination",
+    "Arrival at parking stand",
+    "Start of the approach"
+   ],
+   "a": 0,
+   "why": "For VFR, ETA is arrival over the destination aerodrome. For IFR it's arrival at the start of the instrument approach.",
+   "ref": {
+    "sec": "Flight plans and times"
+   }
+  }
+ ],
+ "primary": {
+  "title": "ICAO Annex 2 and Annex 11, definitions chapters",
+  "note": "Each Annex starts with its definitions: these are the exact words the exam uses."
+ }
+}

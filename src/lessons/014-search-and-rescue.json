@@ -1,0 +1,156 @@
+{
+ "id": "search-and-rescue",
+ "topic": "search-and-rescue",
+ "title": "Search and rescue: helping and being helped",
+ "win": "Make sure someone will look for you if you go missing, and know what to do if you see someone in distress.",
+ "why": "A flight plan and a call to your destination are what start a search. And one day you may be the first aircraft on scene.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "Who runs SAR",
+   "md": "A **Rescue Coordination Centre** (RCC) runs search and rescue. `121.5 MHz` is watched continuously. The ATSU last in contact with you normally starts alerting action.\n\n| Phase | Means |\n| --- | --- |\n| Uncertainty | doubt about the aircraft's safety |\n| Alert | concern for its safety |\n| Distress | it needs immediate help |",
+   "notes": [
+    "stdifwx",
+    "st3iu7y",
+    "stxhnav"
+   ],
+   "check": "l04ub6t"
+  },
+  {
+   "h": "Getting a SAR watch",
+   "md": "File a flight plan for a SAR watch. It's advisable:\n\n- more than `10 nm` from the coast\n- over remote or hazardous areas\n- in an aircraft without a suitable radio\n\nIf you divert, tell your original destination before **ETA plus 30 minutes**, or SAR action will begin.",
+   "notes": [
+    "suhguot"
+   ],
+   "check": "lhcekzg"
+  },
+  {
+   "h": "If you see someone in distress",
+   "md": "- Keep them in sight.\n- Fix your own position precisely.\n- Report to the RCC or ATSU: what you see, its position, the time (UTC), how many people and their condition.\n- Do as you are told.\n\nIf you are the first aircraft on scene and not a SAR aircraft, you take charge on scene until SAR arrives.",
+   "notes": [
+    "stni1lw",
+    "sr5lmd5"
+   ],
+   "check": "lepn86u"
+  },
+  {
+   "h": "Ground-to-air signals",
+   "md": "| Symbol | Means |\n| --- | --- |\n| V | require assistance |\n| X | require medical assistance |\n| Arrow | proceeding this way |\n| Y | yes |\n| N | no |\n\nTo show you understood: by day, **rock your wings**; at night, flash your landing lights **twice**.\n\n!tip V for \"very much need help\"; X marks a doctor's cross.",
+   "notes": [
+    "sqvm0o6"
+   ],
+   "check": "ly2o4eg"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l04ub6t",
+   "q": "Which phase is it when the RCC is reasonably sure an aircraft needs immediate help?",
+   "o": [
+    "Uncertainty",
+    "Alert",
+    "Distress",
+    "Rescue"
+   ],
+   "a": 2,
+   "why": "Distress is when the aircraft is reasonably certain to need immediate help. Alert is concern for its safety.",
+   "ref": {
+    "sec": "Emergency phases"
+   }
+  },
+  {
+   "id": "lhcekzg",
+   "q": "You divert en route. By when must your original destination know?",
+   "o": [
+    "ETA plus 15 minutes",
+    "ETA plus 30 minutes",
+    "ETA plus 60 minutes",
+    "Before you land there"
+   ],
+   "a": 1,
+   "why": "Tell them as soon as possible; search and rescue action starts if they haven't heard by ETA plus 30 minutes.",
+   "ref": {
+    "sec": "SAR watch"
+   }
+  },
+  {
+   "id": "lslsk22",
+   "q": "Survivors lay out an X on the ground. What do they need?",
+   "o": [
+    "General assistance",
+    "Medical assistance",
+    "A direction",
+    "Yes answer"
+   ],
+   "a": 1,
+   "why": "X means medical assistance; V is general assistance.",
+   "ref": {
+    "sec": "Signals from survivors"
+   }
+  },
+  {
+   "id": "ly2o4eg",
+   "q": "By day, how do you show survivors that you understood their signal?",
+   "o": [
+    "Rock your wings",
+    "Flash your lights",
+    "Circle them twice",
+    "Fly low overhead"
+   ],
+   "a": 0,
+   "why": "By day, rock your wings. At night, flash your landing lights twice.",
+   "ref": {
+    "sec": "Signals from survivors"
+   }
+  },
+  {
+   "id": "lepn86u",
+   "q": "You see a boat in distress. What should you do first?",
+   "o": [
+    "Keep it in sight",
+    "Fly home and report",
+    "Land nearby to help",
+    "Drop your life jacket"
+   ],
+   "a": 0,
+   "why": "Keep it in sight, fix your position and report to the RCC or ATSU.",
+   "ref": {
+    "sec": "If you see an aircraft or vessel in distress"
+   }
+  },
+  {
+   "id": "l0rawns",
+   "q": "When is a flight plan advisable for a SAR watch?",
+   "o": [
+    "Over 10 nm from coast",
+    "Within any ATZ at all",
+    "Below 2,000 ft over land",
+    "Whenever you fly at night"
+   ],
+   "a": 0,
+   "why": "More than 10 nm from the coast, over remote areas, or without a suitable radio.",
+   "ref": {
+    "sec": "SAR watch"
+   }
+  },
+  {
+   "id": "l0511a5",
+   "q": "Who normally starts alerting action for an aircraft?",
+   "o": [
+    "ATSU last in contact",
+    "The CAA duty officer",
+    "The aircraft's registered owner",
+    "The original departure aerodrome"
+   ],
+   "a": 0,
+   "why": "The ATSU last in contact with the aircraft normally starts alerting action.",
+   "ref": {
+    "sec": "Alerting service"
+   }
+  }
+ ],
+ "primary": {
+  "title": "UK AIP GEN 3.6 Search and rescue",
+  "note": "Read it for the current UK SAR arrangements."
+ }
+}

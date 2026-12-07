@@ -1,0 +1,183 @@
+{
+ "id": "air-traffic-services",
+ "topic": "air-traffic-services",
+ "title": "Which air traffic service you are getting",
+ "win": "Pick the right UK flight information service for your flight, and know what it will and won't do for you.",
+ "why": "Outside controlled airspace the service you ask for decides what help you get. Misunderstanding it is how pilots end up assuming someone else is watching for traffic.",
+ "minutes": 8,
+ "sections": [
+  {
+   "h": "What ATS is for",
+   "md": "Air traffic services (ICAO Annex 11) prevent collisions in the air and on the manoeuvring area, keep traffic flowing, give information, and alert search and rescue.\n\nATS are **not solely** responsible for preventing collisions: you keep your own responsibility.\n\n| Class | Who is separated |\n| --- | --- |\n| C | IFR from everyone; VFR from IFR |\n| D | IFR from IFR only; VFR get traffic information |\n| E | IFR from IFR; only IFR need a clearance |\n\n!trap In Class D, VFR flights are not separated from anyone. They get traffic information.",
+   "notes": [
+    "s5liqya",
+    "s5vicn9"
+   ],
+   "check": "lsrpc5u"
+  },
+  {
+   "h": "Who you are talking to",
+   "md": "| Callsign ends | Unit | Can it instruct you in the air? |\n| --- | --- | --- |\n| Ground, Tower, Approach | ATC | yes |\n| Information | AFIS | no, information only |\n| Radio | Air/Ground | no |\n\nOn the ground, follow AFIS instructions. **Safetycom** (`135.480 MHz`) is for airfields without their own frequency: use it below `2,000 ft` aal and within `10 nm`.\n\n**LARS** gives radar services outside controlled airspace up to `FL100`, within about `30 nm` of the unit. No answer after three calls: assume it is closed.",
+   "notes": [
+    "s51jjkc",
+    "s5bj59b",
+    "s4hkc6e"
+   ],
+   "check": "lvgaym3"
+  },
+  {
+   "h": "The four UK services",
+   "md": "In Class G, avoiding traffic and terrain is **your** job, whatever the service. You choose the service; agreeing one is a contract.\n\n| Service | You get |\n| --- | --- |\n| Basic | information; no traffic information expected |\n| Traffic | radar traffic information; you decide the avoiding action |\n| Deconfliction | traffic information **and** headings or levels to avoid it |\n| Procedural | no radar: deconfliction from others in the service |\n\nA FISO can only give a **Basic Service**.\n\n!tip Under a Traffic Service you avoid traffic yourself. If you want the controller to give avoiding action, ask for Deconfliction.",
+   "notes": [
+    "s4rjxvd",
+    "s3xl4sg",
+    "s47kqhf",
+    "s7tfki2",
+    "s83f671"
+   ],
+   "check": "l2efcu8"
+  },
+  {
+   "h": "Deconfliction minima",
+   "md": "Against unknown traffic the controller aims for `5 nm` laterally or `3,000 ft` vertically. These are aimed at, not guaranteed.\n\nIf you ignore a deconfliction instruction, avoiding that aircraft is up to you.",
+   "notes": [
+    "s7tfki2"
+   ],
+   "check": "lprf8gr"
+  },
+  {
+   "h": "Flight plans and overdue action",
+   "md": "You **must** file a flight plan for: all flights in Class A to D (for VFR in a CTR, usually the abbreviated plan you give by radio when asking for the clearance), IFR or IMC or night flights in controlled airspace, and flights crossing the UK FIR boundary.\n\nIt is **advisable** more than `10 nm` from the coast, or over sparsely populated or mountainous areas.\n\n- Not arrived `30 minutes` after ETA: overdue action and search and rescue begin. **Close your plan on arrival.**\n- Delayed more than `60 minutes` (`30` if any of it is in controlled airspace): cancel and re-file.\n- A flight plan is not PPR, and you still book out.",
+   "notes": [
+    "s2wkmb3"
+   ],
+   "check": "l6av88t"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lsrpc5u",
+   "q": "In Class D, who are VFR flights separated from?",
+   "o": [
+    "Nobody: they get information",
+    "Only IFR flights, always",
+    "All IFR and VFR",
+    "Other VFR flights only"
+   ],
+   "a": 0,
+   "why": "In Class D, VFR flights get traffic information but are not separated from anyone.",
+   "ref": {
+    "sec": "Services in each airspace class"
+   }
+  },
+  {
+   "id": "lvgaym3",
+   "q": "A station's callsign ends in \"Information\". What is it?",
+   "o": [
+    "An ATC unit",
+    "An AFIS unit",
+    "An A/G station",
+    "A LARS unit"
+   ],
+   "a": 1,
+   "why": "\"Information\" is AFIS. It gives information, but no instructions to aircraft in the air.",
+   "ref": {
+    "sec": "AFIS, A/G radio and Safetycom"
+   }
+  },
+  {
+   "id": "l2efcu8",
+   "q": "Under a Traffic Service, who decides how to avoid conflicting traffic?",
+   "o": [
+    "The controller",
+    "The pilot",
+    "The FISO",
+    "The intruder"
+   ],
+   "a": 1,
+   "why": "A Traffic Service gives traffic information, but avoiding it is your decision. For avoiding action, ask for a Deconfliction Service.",
+   "ref": {
+    "sec": "Traffic Service"
+   }
+  },
+  {
+   "id": "lprf8gr",
+   "q": "What lateral deconfliction minimum does a controller aim for against unknown traffic?",
+   "o": [
+    "1 nm",
+    "3 nm",
+    "5 nm",
+    "10 nm"
+   ],
+   "a": 2,
+   "why": "5 nm laterally or 3,000 ft vertically against unknown traffic. 3 nm is between aircraft talking to the same controller.",
+   "ref": {
+    "sec": "Deconfliction Service"
+   }
+  },
+  {
+   "id": "l6av88t",
+   "q": "How long after your ETA do overdue action and search and rescue begin?",
+   "o": [
+    "15 minutes",
+    "30 minutes",
+    "45 minutes",
+    "60 minutes"
+   ],
+   "a": 1,
+   "why": "Overdue action starts 30 minutes after ETA, which is why you must close your flight plan on arrival.",
+   "ref": {
+    "sec": "Flight plans"
+   }
+  },
+  {
+   "id": "l1kw142",
+   "q": "Which service can a FISO give?",
+   "o": [
+    "Basic Service",
+    "Traffic Service",
+    "Deconfliction Service",
+    "Procedural Service"
+   ],
+   "a": 0,
+   "why": "A FISO can only give a Basic Service. The others need a controller.",
+   "ref": {
+    "sec": "UK Flight Information Services"
+   }
+  },
+  {
+   "id": "lhn73jr",
+   "q": "A LARS unit doesn't answer. After how many calls should you assume it's closed?",
+   "o": [
+    "One",
+    "Two",
+    "Three",
+    "Five"
+   ],
+   "a": 2,
+   "why": "After three unanswered calls, assume the LARS unit is closed.",
+   "ref": {
+    "sec": "Lower Airspace Radar Service"
+   }
+  },
+  {
+   "id": "lji0h44",
+   "q": "Under a Basic Service, who avoids other traffic?",
+   "o": [
+    "You do, unaided",
+    "The controller does",
+    "The FISO does",
+    "Radar does it"
+   ],
+   "a": 0,
+   "why": "Under a Basic Service you avoid other traffic unaided; traffic information shouldn't be expected.",
+   "ref": {
+    "sec": "Basic Service"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 774 UK Flight Information Services",
+  "note": "Read the one-page summary of each of the four services."
+ }
+}

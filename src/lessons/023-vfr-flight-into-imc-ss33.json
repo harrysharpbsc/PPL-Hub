@@ -1,0 +1,156 @@
+{
+ "id": "vfr-flight-into-imc-ss33",
+ "topic": "vfr-flight-into-imc-ss33",
+ "title": "Don't fly into cloud, and what to do if you do",
+ "win": "Recognise the build-up to VFR into IMC, turn back in time, and fly a safe 180° turn if you end up in cloud.",
+ "why": "VFR flight into cloud is one of the deadliest mistakes in GA. Most of these accidents follow a poor weather decision.",
+ "minutes": 7,
+ "sections": [
+  {
+   "h": "How it happens",
+   "md": "- uncertain forecasts, or only checking the departure and destination weather\n- weather getting worse on the day, and pressure to press on (**get-there-itis**)\n- distraction from navigating or the radio\n- no instrument skills, which fade quickly\n\nIn cloud, your senses mislead you: the **leans** make you feel banked the wrong way, and acceleration can feel like a pitch-up.",
+   "notes": [
+    "sb49a5t",
+    "sau9ogu"
+   ],
+   "check": "ls1i2aa"
+  },
+  {
+   "h": "Planning to avoid it",
+   "md": "- Set a **minimum safe altitude**: add `500 ft` or `1,000 ft` to the MEF.\n- Don't fly en route below `1,500 ft` agl.\n- Have a Plan B and diversion aerodromes. Don't take off just to have a look.\n- Warning signs in flight: scraps of cloud passing close, the horizon coming and going, haze or rain fading it.\n\n!trap Start the recovery when you **recognise the risk**, not after you enter cloud. Never descend below your MSA in IMC.",
+   "notes": [
+    "saka2rv",
+    "sc87oxp"
+   ],
+   "check": "ljoatwn"
+  },
+  {
+   "h": "If you enter cloud",
+   "md": "**Aviate, navigate, communicate.** Trust the instruments and focus on the attitude indicator.\n\n**The 180° turn:**\n\n1. Note the heading you want to end on.\n2. Make a **rate 1** turn, with no more than `20°` of bank.\n3. Use a little back pressure to stop a descent.\n4. Roll out near the target heading and hold it.\n\nWithout a heading indicator: rate 1 is `2 minutes` for 360°, so `1 minute` for 180°.",
+   "notes": [
+    "sby838q",
+    "sbo8hjr"
+   ],
+   "check": "likkyga"
+  },
+  {
+   "h": "Calling for help",
+   "md": "Fly the aircraft first, then call ATC as soon as you can. A **MAYDAY** is appropriate.\n\nTell them honestly that you are not IMC qualified. The best help comes from units with radar, or the D&D cell on `121.5 MHz`.",
+   "notes": [
+    "sbe8vus"
+   ],
+   "check": "ljqy9tk"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ls1i2aa",
+   "q": "What is get-there-itis?",
+   "o": [
+    "Pressure to press on",
+    "Fear of turning back",
+    "A fuel planning error",
+    "A type of disorientation"
+   ],
+   "a": 0,
+   "why": "Get-there-itis is the pressure to continue to the destination despite the weather.",
+   "ref": {
+    "sec": "Causes of VFR into IMC"
+   }
+  },
+  {
+   "id": "ljoatwn",
+   "q": "How do you set a minimum safe altitude?",
+   "o": [
+    "Add 500–1,000 ft to MEF",
+    "Add 300 ft to MEF",
+    "Use 1,500 ft above ground",
+    "Use the transition altitude instead"
+   ],
+   "a": 0,
+   "why": "Add 500 ft or 1,000 ft to the Maximum Elevation Figure for each box on the chart.",
+   "ref": {
+    "sec": "Planning to avoid IMC"
+   }
+  },
+  {
+   "id": "likkyga",
+   "q": "What is the maximum bank for the 180° turn in cloud?",
+   "o": [
+    "10°",
+    "20°",
+    "30°",
+    "45°"
+   ],
+   "a": 1,
+   "why": "A rate 1 turn with no more than 20° of bank.",
+   "ref": {
+    "sec": "The 180° turn"
+   }
+  },
+  {
+   "id": "lsk7mf6",
+   "q": "Without a heading indicator, how long does a rate 1 turn through 180° take?",
+   "o": [
+    "30 seconds",
+    "1 minute",
+    "2 minutes",
+    "3 minutes"
+   ],
+   "a": 1,
+   "why": "Rate 1 is 360° in 2 minutes, so 180° takes 1 minute.",
+   "ref": {
+    "sec": "The 180° turn"
+   }
+  },
+  {
+   "id": "ljqy9tk",
+   "q": "You enter cloud without an instrument rating. Which call is appropriate?",
+   "o": [
+    "MAYDAY call",
+    "Radio check",
+    "Blind call",
+    "No call"
+   ],
+   "a": 0,
+   "why": "A MAYDAY is appropriate for VFR into IMC.",
+   "ref": {
+    "sec": "Calling for help"
+   }
+  },
+  {
+   "id": "l5v30e0",
+   "q": "When should you start recovering from deteriorating weather?",
+   "o": [
+    "When you recognise the risk",
+    "Once you are in cloud",
+    "When ATC tells you to",
+    "After descending below the MSA"
+   ],
+   "a": 0,
+   "why": "Start the recovery when you recognise the risk, not after you enter cloud.",
+   "ref": {
+    "sec": "In-flight decisions and warning signs"
+   }
+  },
+  {
+   "id": "lxhfuk3",
+   "q": "What are the priorities in cloud, in order?",
+   "o": [
+    "Aviate, navigate, communicate",
+    "Communicate, aviate, navigate",
+    "Navigate, aviate, communicate",
+    "Aviate, communicate, navigate"
+   ],
+   "a": 0,
+   "why": "Aviate, navigate, communicate: fly the aircraft first.",
+   "ref": {
+    "sec": "If you enter IMC"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAA Safety Sense Leaflet 33: VFR flight into IMC",
+  "note": "Practise the 180° turn with an instructor, using the leaflet's steps."
+ }
+}
