@@ -36,7 +36,7 @@
    "notes": [
     "sukykj9"
    ],
-   "check": "ljzlptc"
+   "check": "lv04it9"
   }
  ],
  "quiz": [
@@ -143,6 +143,21 @@
    "why": "Legal minima are limits, not targets: the cloud height often forces dangerously low flight at the minimum.",
    "ref": {
     "sec": "Making the weather decision"
+   }
+  },
+  {
+   "id": "lv04it9",
+   "q": "When is carburettor ice more likely?",
+   "o": [
+    "At full power",
+    "At low power",
+    "In dry air",
+    "Above 10,000 ft"
+   ],
+   "a": 1,
+   "why": "Carb ice is more likely at low power, and often forms outside visible moisture in humid air.",
+   "ref": {
+    "sec": "Icing in the Skyway Code"
    }
   }
  ],

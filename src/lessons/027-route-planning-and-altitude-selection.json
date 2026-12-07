@@ -12,7 +12,7 @@
    "notes": [
     "sfp9ou2"
    ],
-   "check": "lbiupf6"
+   "check": "l2bksll"
   },
   {
    "h": "Safety altitude",
@@ -37,7 +37,7 @@
     "sffa353",
     "selba26"
    ],
-   "check": "l0mdj0r"
+   "check": "lw1dlib"
   }
  ],
  "quiz": [
@@ -144,6 +144,21 @@
    "why": "Keep 2 NM or 200 ft from controlled airspace and other notified areas.",
    "ref": {
     "sec": "Avoiding infringements"
+   }
+  },
+  {
+   "id": "l2bksll",
+   "q": "Why plot your route on a paper chart as well as a moving map?",
+   "o": [
+    "It is a legal requirement",
+    "Backup if the map fails",
+    "ATC ask to see it",
+    "It saves some fuel too"
+   ],
+   "a": 1,
+   "why": "The plotted chart is your backup if the moving map device fails.",
+   "ref": {
+    "sec": "The PLOG"
    }
   }
  ],

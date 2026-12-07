@@ -28,16 +28,16 @@
    "notes": [
     "shystaa"
    ],
-   "check": "l42ugnm"
+   "check": "l5ac1pi"
   },
   {
    "h": "Using carb heat",
-   "md": "Select full heat for at least `15 seconds`. Rough running at first is normal as the ice melts: **keep the heat on**.\n\n| Phase | Carb heat |\n| --- | --- |\n| Taxi | cold (the hot air is unfiltered) |\n| Power checks | on for 15 s; if RPM then rises above the earlier value, there was ice |\n| Descent | apply **before** reducing power |\n| Go-around | check it's cold |\n\n!tip Always follow your aircraft's flight manual.",
+   "md": "Select full heat for at least `15 seconds`. Rough running at first is normal as the ice melts: **keep the heat on**.\n\n| Phase | Carb heat |\n| --- | --- |\n| Taxi | cold (the hot air is unfiltered) |\n| Power checks | on for 15 s, then off; if RPM ends up higher than before, there was ice, so repeat |\n| Descent | apply **before** reducing power |\n| Go-around | check it's cold |\n\n!tip Always follow your aircraft's flight manual.",
    "notes": [
     "si8sez9",
     "sgav74g"
    ],
-   "check": "l5ac1pi"
+   "check": "lc0ljmi"
   }
  ],
  "quiz": [

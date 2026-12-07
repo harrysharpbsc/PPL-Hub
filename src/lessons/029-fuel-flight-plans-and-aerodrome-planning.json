@@ -21,7 +21,7 @@
    "notes": [
     "sikc8rv"
    ],
-   "check": "l16utlh"
+   "check": "l5qurtd"
   },
   {
    "h": "Flight plans",
@@ -29,7 +29,7 @@
    "notes": [
     "siacn2w"
    ],
-   "check": "l5qurtd"
+   "check": "ln7k9em"
   },
   {
    "h": "Unfamiliar aerodromes",
@@ -37,7 +37,7 @@
    "notes": [
     "sk89uxp"
    ],
-   "check": "ln7k9em"
+   "check": "lml6niu"
   }
  ],
  "quiz": [
@@ -144,6 +144,21 @@
    "why": "Gauges aren't reliable for planning, but never ignore a low gauge in flight: treat it as real until proven otherwise.",
    "ref": {
     "sec": "Fuel management"
+   }
+  },
+  {
+   "id": "lml6niu",
+   "q": "Which aerodromes does the AIP cover?",
+   "o": [
+    "Every single UK aerodrome",
+    "Licensed or certificated aerodromes",
+    "Only the military aerodromes",
+    "Only private farm strips"
+   ],
+   "a": 1,
+   "why": "The AIP covers licensed or certificated aerodromes only; information on unlicensed ones may be unverified.",
+   "ref": {
+    "sec": "Unfamiliar aerodromes"
    }
   }
  ],

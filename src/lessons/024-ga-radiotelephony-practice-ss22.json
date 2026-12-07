@@ -13,11 +13,11 @@
     "sjv9dar",
     "sjl9rls"
    ],
-   "check": "l0jjras"
+   "check": "l4e1ndy"
   },
   {
    "h": "Circuit and aerodrome calls",
-   "md": "| Call | Where |\n| --- | --- |\n| Final | between `4 NM` and the threshold |\n| Long final | `4` to `8 NM` |\n| First call to an ATC aerodrome | `15 NM` or `5` minutes from the ATZ, whichever is greater |\n\nThere's no \"short final\": give the distance instead.\n\nAt an unattended aerodrome use **SAFETYCOM** `135.480 MHz`, within `10 NM` and up to `1,000 ft` above circuit height.",
+   "md": "| Call | Where |\n| --- | --- |\n| Final | between `4 NM` and the threshold |\n| Long final | `4` to `8 NM` |\n| First call to an ATC aerodrome | `15 NM` or `5` minutes from the ATZ, whichever is greater |\n\nThere's no \"short final\": give the distance instead.\n\nAt an unattended aerodrome use **SAFETYCOM** `135.480 MHz`, within `10 NM`, and below `2,000 ft` aal (or `1,000 ft` above a published circuit height).",
    "notes": [
     "skf8kop"
    ],
@@ -29,7 +29,7 @@
    "notes": [
     "skp86do"
    ],
-   "check": "l641fyx"
+   "check": "lsu4niy"
   },
   {
    "h": "When the radio fails",
@@ -37,7 +37,7 @@
    "notes": [
     "sl97drm"
    ],
-   "check": "lcqlpjb"
+   "check": "l641fyx"
   }
  ],
  "quiz": [
@@ -144,6 +144,21 @@
    "why": "Callsign, type, departure, destination, position, altitude and setting, VFR or IFR, intentions.",
    "ref": {
     "sec": "Flight information services and transits"
+   }
+  },
+  {
+   "id": "l4e1ndy",
+   "q": "Which squawk means lost, under the UK procedure?",
+   "o": [
+    "7600",
+    "2000",
+    "0030",
+    "7500"
+   ],
+   "a": 2,
+   "why": "0030 is the UK lost code. 7600 is radio failure and 7500 unlawful interference.",
+   "ref": {
+    "sec": "Squawk codes"
    }
   }
  ],

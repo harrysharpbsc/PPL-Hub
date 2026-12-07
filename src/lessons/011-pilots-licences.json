@@ -14,7 +14,7 @@
     "s9lz03u",
     "s91zspw"
    ],
-   "check": "lc297ci"
+   "check": "ly1e9uw"
   },
   {
    "h": "Class 2 medical validity",
@@ -172,6 +172,21 @@
    "why": "18 months from the end of the month of your first pass. The credit then lasts 24 months for licence issue.",
    "ref": {
     "sec": "The PPL(A)"
+   }
+  },
+  {
+   "id": "ly1e9uw",
+   "q": "Which word means restoring a rating that has expired?",
+   "o": [
+    "Revalidation",
+    "Renewal",
+    "Extension",
+    "Re-issue"
+   ],
+   "a": 1,
+   "why": "Renewal restores an expired rating. Revalidation extends one that is still valid.",
+   "ref": {
+    "sec": "Part-FCL terms"
    }
   }
  ],

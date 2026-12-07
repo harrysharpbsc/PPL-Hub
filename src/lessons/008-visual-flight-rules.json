@@ -12,7 +12,7 @@
    "notes": [
     "s1ygvom"
    ],
-   "check": "lyh3vky"
+   "check": "lujyd4f"
   },
   {
    "h": "The minima table",
@@ -144,6 +144,21 @@
    "why": "UK Class D at or below 3,000 ft by day at 140 kt or less: clear of cloud with the surface in sight and 5 km visibility.",
    "ref": {
     "sec": "VMC minima by airspace class"
+   }
+  },
+  {
+   "id": "lujyd4f",
+   "q": "Under VFR, who alone is responsible for separation from other aircraft?",
+   "o": [
+    "The controller",
+    "The pilot",
+    "The FISO",
+    "The operator"
+   ],
+   "a": 1,
+   "why": "Under VFR the pilot alone is responsible for separation from other aircraft and terrain, and for staying clear of cloud.",
+   "ref": {
+    "sec": "Visual Flight Rules"
    }
   }
  ],
