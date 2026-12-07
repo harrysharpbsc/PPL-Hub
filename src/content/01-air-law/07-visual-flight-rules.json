@@ -10,8 +10,8 @@
  "summary": "VFR keeps you in sight of the ground and clear of cloud. Above FL100 you need 8 km visibility, below it 5 km, and 1,500 m horizontally and 1,000 ft vertically from cloud, except in Class F and G at or below 3,000 ft, where clear of cloud with the surface in sight will do (and 1,500 m visibility at 140 kt or less). The UK lets you fly clear of cloud in Class D below 3,000 ft by day at 140 kt or less. A CTR aerodrome needs 5 km and a 1,500 ft ceiling unless you are Special VFR. At night: ceiling 1,500 ft, the normal visibility and cloud minima (no 1,500 m reduction), and the surface in sight at or below 3,000 ft. SERA's 1,000 ft above obstacles within 8 km is relaxed in the UK to the 500 ft and congested-area rules.",
  "note": {
   "file": "08 Visual Flight Rules.md",
-  "modified": "2026-11-27T23:39:54.322Z",
-  "sha": "8295db317dd64774"
+  "modified": "2026-12-07T21:27:18.653Z",
+  "sha": "765b7c6e8d2c9f7a"
  },
  "sections": [
   [
