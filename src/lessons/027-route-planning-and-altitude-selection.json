@@ -16,7 +16,7 @@
   },
   {
    "h": "Safety altitude",
-   "md": "The **Maximum Elevation Figure** (MEF) is the large figure in each lat/long box on the VFR chart. It is the higher of the highest obstacle, or the highest terrain plus `300 ft`.\n\n- Study at least `5 NM` either side of track.\n- There's no legal VFR safety altitude, but add `500 ft` or `1,000 ft` over the highest obstacle or terrain.\n- Below your safety altitude, don't descend further without turning back or diverting.",
+   "md": "The **Maximum Elevation Figure** (MEF) is the large figure in each lat/long box on the VFR chart. It is the higher of the highest obstacle, or the highest terrain plus `300 ft`.\n\n- Study at least `5 NM` either side of track.\n- There's no legal VFR safety altitude, but add `500 ft` or `1,000 ft` over the highest obstacle or terrain.\n- Don't descend below your safety altitude unless you turn back or divert.",
    "notes": [
     "sfz9aj1"
    ],

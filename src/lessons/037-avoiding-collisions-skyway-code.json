@@ -25,7 +25,7 @@
   },
   {
    "h": "Being seen",
-   "md": "**Electronic conspicuity** lets ATC and other aircraft detect you. The transponder is the commonest device. The CAA's preferred system is **ADS-B** on `1090 MHz`.\n\nDevices don't always talk to each other, and they never replace a good lookout.\n\nStrobes and beacon on at all times once you enter the runway. Landing lights on near aerodromes and in busy airspace.",
+   "md": "**Electronic conspicuity** lets ATC and other aircraft detect you. The transponder is the commonest device. The CAA's preferred system is **ADS-B** on `1090 MHz`.\n\nDevices don't always talk to each other, and they never replace a good lookout.\n\nAnti-collision beacon on whenever the engine is running; strobes on once you enter the runway. Landing lights on near aerodromes and in busy airspace.",
    "notes": [
     "skfccq2"
    ],

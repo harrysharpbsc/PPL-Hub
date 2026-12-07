@@ -6,7 +6,7 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - The `ppl-ship` skill updates this file at the end of a session; the SessionStart hook prints "Now".
 
 ## Now
-- **Lessons for every topic** (Harry, 6 Dec 2026). The lesson page and lesson 1 (Operations of Aircraft) are on `claude/stoic-dijkstra-cq9wlk`, waiting for his review of the format. Then write the rest with the `teach` skill (`docs-dev/teach/README.md`), in course order: Aviation Law and organisations next. Today goes back to Today's reading once every lesson is done, so topics without a lesson are still read.
+- **Harry reviews the 40 lessons** (7 Dec 2026, PR #22). Every topic has a lesson now; Today's reading returns once all are done.
 
 ## Next
 - **Note facts flagged by the reading check (4 Dec):** 21 provisionally wrong and ~53 possibly wrong bullets in Air Law notes 01–16 and Skyway Code 29–30 (`docs-dev/READING_CHECK.md`). Harry rules on each; fix via `ppl-content-review` plus `errata.json`. Needs legislation.gov.uk / CAA regulatory library reachable for a definitive check. (Reading check)
@@ -21,6 +21,7 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - **Thin explanations:** 52 `why`s are under 40 characters and don't say why the trap is wrong (e.g. "7600 is radio failure."). Run `ppl-content-review` over them. Rewording `why` doesn't reset progress. (Audit)
 
 ## Later
+- **Second lesson parts for the biggest topics** (Rules of the Air, Air Traffic Services, Operation of Aircraft, ICAO terminology): one lesson covers the core; the rest is in the note.
 - **Rename the app to Fledgeway (Harry, 4 Dec 2026), after his name checks.** App title, install name, manifest and icon text; branding only, so stable ids and progress are unaffected. On its own branch and PR.
 - **Redesign (Harry, 30 Nov 2026), waiting for his go-ahead.**
   - **Leg-based learning:** one leg per note section: read, then questions (75% to pass), then the section's new cards; the next section unlocks when every new card has had a "Good". Daily review stays first; a new leg waits only if more than 40 cards are due; a mixed checkpoint quiz ends each topic. Extra activity types (cloze, diagrams, labs) are out for now (Harry). Sections with no questions (e.g. "Radio in the ATZ") need merging with the next section or new questions.

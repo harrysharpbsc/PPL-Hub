@@ -8,7 +8,7 @@
  "sections": [
   {
    "h": "Fuel",
-   "md": "- Know your fuel burn at each power setting, and compare actual with planned in flight.\n- For VFR, plan to land with **at least `30` minutes** of fuel.\n- **Dip the tanks:** gauges aren't reliable for planning. Never ignore a low gauge in flight.\n- A fuel totaliser only measures fuel used. It depends on the starting figure and won't show a leak.\n\n!tip In most light aircraft you can't fill the tanks and every seat at once.",
+   "md": "- Know your fuel burn at each power setting, and compare actual with planned in flight.\n- For VFR in a non-Part-21 aircraft, the Skyway Code recommends landing with **at least `30` minutes** of fuel. (Part-21 legal reserves are in the VFR planning lesson.)\n- **Dip the tanks:** gauges aren't reliable for planning. Never ignore a low gauge in flight.\n- A fuel totaliser only measures fuel used. It depends on the starting figure and won't show a leak.\n\n!tip In most light aircraft you can't fill the tanks and every seat at once.",
    "notes": [
     "sj4bg5t",
     "siubugu"
@@ -45,13 +45,13 @@
    "id": "lvmywey",
    "q": "What minimum fuel should you plan to land with on a VFR flight?",
    "o": [
-    "10 minutes",
+    "5 minutes",
     "20 minutes",
     "30 minutes",
     "60 minutes"
    ],
    "a": 2,
-   "why": "Not less than 30 minutes for VFR is recommended.",
+   "why": "The Skyway Code recommends not less than 30 minutes for VFR in a non-Part-21 aircraft. Plan for more.",
    "ref": {
     "sec": "Fuel management"
    }

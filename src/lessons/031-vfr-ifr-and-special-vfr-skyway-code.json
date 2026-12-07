@@ -8,7 +8,7 @@
  "sections": [
   {
    "h": "Day VFR minima",
-   "md": "| Where | Visibility | From cloud |\n| --- | --- | --- |\n| At or above FL100 | `8 km` | `1,500 m`, `1,000 ft` |\n| Below FL100 | `5 km` | `1,500 m`, `1,000 ft` |\n| Class F and G, at or below 3,000 ft | `5 km` | clear of cloud, surface in sight |\n\n**UK Class D:** by day, at or below 3,000 ft and 140 kt or less, clear of cloud with 5 km. **UK Class G:** 5 km can drop to `1,500 m` by day at 140 kt or less.\n\nYou can't take off or land VFR in a CTR if the ceiling is under `1,500 ft` or ground visibility under `5 km`. Ask for Special VFR instead.",
+   "md": "| Where | Visibility | From cloud |\n| --- | --- | --- |\n| At or above FL100 | `8 km` | `1,500 m`, `1,000 ft` |\n| Below FL100 | `5 km` | `1,500 m`, `1,000 ft` |\n| Class F and G, at or below 3,000 ft | `5 km` | clear of cloud, surface in sight |\n\n**UK Class D:** by day, at or below 3,000 ft and 140 kt or less, clear of cloud, in sight of the surface, with 5 km. **UK Class G:** 5 km can drop to `1,500 m` by day at 140 kt or less.\n\nYou can't take off or land VFR in a CTR if the ceiling is under `1,500 ft` or ground visibility under `5 km`. Ask for Special VFR instead.",
    "notes": [
     "sfjnc58",
     "sftmxu7"

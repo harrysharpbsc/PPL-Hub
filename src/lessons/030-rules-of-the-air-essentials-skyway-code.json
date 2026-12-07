@@ -25,7 +25,7 @@
   },
   {
    "h": "Right of way, in the air and on the ground",
-   "md": "| Situation | In the air | On the ground |\n| --- | --- | --- |\n| Head-on | both turn right | both stop and turn right |\n| Converging | give way to the one on your right | give way to the one on your right |\n| Overtaking | pass to the right | pass left or right |\n\nPowered aircraft give way to all other categories. On the ground, taxiing aircraft give way to those taking off, and emergency vehicles have priority over all surface traffic.\n\n!tip \"On the right, in the right.\"",
+   "md": "| Situation | In the air | On the ground |\n| --- | --- | --- |\n| Head-on | both turn right | each stops, or turns right |\n| Converging | give way to the one on your right | give way to the one on your right |\n| Overtaking | pass to the right | pass left or right |\n\nPowered aircraft give way to all other categories. On the ground, taxiing aircraft give way to those taking off, and emergency vehicles have priority over all surface traffic.\n\n!tip \"On the right, in the right.\"",
    "notes": [
     "s9iu7yy",
     "s84w7i3"
@@ -68,13 +68,13 @@
    "id": "ldzkjcg",
    "q": "Taxiing, you meet another aircraft head-on. What do you both do?",
    "o": [
-    "Both stop, then turn right",
+    "Each stops or turns right",
     "Both stop, then turn left",
     "The larger aircraft just continues",
     "The left one stops first"
    ],
    "a": 0,
-   "why": "On the ground head-on, both stop and turn right.",
+   "why": "On the ground head-on, each aircraft stops or, where it can, turns right.",
    "ref": {
     "sec": "Right of way on the ground"
    }

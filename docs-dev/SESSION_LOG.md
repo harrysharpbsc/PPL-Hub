@@ -29,10 +29,17 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Also live:** lessons on Today (lesson page, lesson 1 Operations of Aircraft, `teach` skill installed) (PR #19).
 - **Also live:** lesson page centred (PR #20).
 - **Also live:** Ask Claude section removed from lessons (PR #21).
-- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk` (restarted from `main`): half-done lessons reopen where left off.
+- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk` (PR #22): half-done lessons reopen where left off; two Air Law facts corrected; lessons for every topic (40).
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-07 (later) · `claude/stoic-dijkstra-cq9wlk` → PR #22
+- **Done:** Harry: "Do the rest of the topics". Wrote a lesson for every remaining topic: 40 lessons now cover all 39 topics (Aerodromes in two parts: using an aerodrome; signals). Each is built from its topic's note sections and diagrams only, 3–6 sections with a quick check each and at least 3 lesson-check questions (four same-length options). Files `src/lessons/NNN-<topicId>.json`, numbered by topic `seq` + 1.
+- **Fact check:** three aviation-reviewer passes. Fixed: quick checks that tested a later section (21 lessons; every check now comes from its own section's notes, 7 new questions written); carb heat power-check wording; SAFETYCOM limits (below 2,000 ft aal or 1,000 ft above circuit height, within 10 NM); fuel reserve question (Skyway Code 30 min is the non-Part-21 recommendation); taxiing head-on ("each stops or turns right", SERA.3210); beacon on whenever the engine runs; Class D exception "in sight of the surface"; tailwind ×1.2 limited to take-off; unfair options (PAN PAN, stubble).
+- **Tests:** `t_content` (lesson lint), `t_lesson`, `t_today_read`, `t_back`, `t_ids`, `t_ref`, `t_smoke`, `t_codemap` pass. Every lesson's markup rendered and checked; tables fit at 430 px.
+- **Left:** Harry reviews the lessons on the tablet. Big topics (Rules of the Air, Air Traffic Services, Operation of Aircraft, ICAO terminology) could take a second part.
+- **Questions:** items in BACKLOG "Waiting for Harry" (note facts the reviewers flagged).
 
 ### 2026-12-07 · `claude/stoic-dijkstra-cq9wlk` → PR (see Current state)
 - **Done:** PR #21 merged; branch restarted from `main`. Harry: half-done lessons should reopen where left off. `hub.html`: `S.lpos[lessonId]` saves the section reached or the lesson-check question, score and answered cards on every answer and Continue; `lesState` restores it (`lesPos` ignores a place out of range or older than the last completion) and jumps to it; finishing clears it; sync keeps the newest. Today's lesson leg says "Carry on from part N of M"; the topic step says "Continue".
@@ -101,9 +108,3 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** new `t_rseq.py` (order, exact text of 1,662 bullets, diagram placement, chunking) and `t_today_read.py` (430/800/1280, light/dark, layout, mark read, read more, reload, Subjects reader, sync merge), both in `ci` and new `reading` group; `t_secdg`/`t_dgsize` moved to the reader. `run.py ci diagrams layout`: 18 PASS, 5 print-only (layout logs read: no overflow; only the blocked voice-model downloads). `t_dgsize` first failed (a diagram label at 10.1 px on the tablet, because text width also squeezed diagrams); fixed by limiting only the text to 68 characters.
 - **Left:** Harry rules on the READING_CHECK flags; a definitive re-check once legislation.gov.uk / the CAA library are reachable; fact-check the rest of the notes (days 15+).
 - **Questions:** the 21 provisionally wrong bullets (marshalling signals, Part-NCO fuel reserve, LAPL/NPPL changes, Deconfliction Service IFR-only and more): fix them?
-
-### 2026-12-04 (night) · `claude/trusting-johnson-jh04d1` → PR (see Current state)
-- **Done:** Harry asked to install the logo-design skill (`kaankiziltug/logo-design-skill`, MIT). Added it as a plugin in `.claude/settings.json` (marketplace + `logo-design@logo-design-skill`), like ponytail and ui-ux-pro-max, rather than copying it into `.claude/skills/`: it ships 1,432 trademarked third-party logos (12 MB) that shouldn't go in this public repo. Read its SKILL.md and scripts first: local Python only, no network calls. Decision recorded (Process). No app code changed.
-- **Tests:** `run.py quick` 6 PASS (content, codemap, ids, sec3, err, smoke).
-- **Left:** check `logo-design` appears in the skill list of the next session after merging.
-- **Questions:** none.

@@ -57,6 +57,7 @@ Dates come from the commit log. A decision without a date was made before the hi
 - **Harry.** Randomised scenarios stay inside their original lab, not in separate "random" entries.
 - **Harry.** Quiz questions are written in the style of his textbooks' practice questions, but never copied word for word, because the repo is public.
 
+- **2026-12-07 · Harry.** Lessons for every topic ("Do the rest of the topics"). One lesson per topic, from its note sections only; a big topic may have more parts (Aerodromes has two). Each quick check comes from its own section's notes, so it never tests what hasn't been taught. Lessons go through the aviation-reviewer before shipping.
 - **2026-12-07 · Harry.** Two facts from note 01 corrected ("fix them"): the **ANO 2016 is an Order in Council made under the Civil Aviation Act 1982**, not an Act of Parliament; **UK SERA and the UK Rules of the Air Regulations 2015 are separate** and both apply. Notes 01 and 02 and lesson 1 now say so, and `errata.json` blocks the old wording. Harry updates his Obsidian notes to match.
 - **2026-12-07 · Harry.** A half-done lesson **reopens where he left off** (the section reached, or the lesson-check question, with earlier answers shown). Saved in progress (`S.lpos`), so it syncs; cleared when the lesson is finished.
 - **2026-12-06 · Harry.** The lesson wrap-up has **no "Ask Claude" prompt** (removed at his request, after trying it on the tablet).

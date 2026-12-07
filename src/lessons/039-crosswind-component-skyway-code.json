@@ -16,7 +16,7 @@
   },
   {
    "h": "Using it",
-   "md": "Know your aircraft's crosswind limit, and your own. If you expect a strong crosswind, be confident in the technique or practise with an instructor.\n\nA tailwind of `10%` of lift-off speed increases take-off and landing distances by about `×1.2`.",
+   "md": "Know your aircraft's crosswind limit, and your own. If you expect a strong crosswind, be confident in the technique or practise with an instructor.\n\nA tailwind of `10%` of lift-off speed increases the take-off distance by about `×1.2`.",
    "notes": [
     "skoraul"
    ],
@@ -64,7 +64,7 @@
     "×1.5"
    ],
    "a": 1,
-   "why": "About ×1.2 for both take-off and landing.",
+   "why": "About ×1.2 on the take-off distance. Even a light tailwind makes a big difference.",
    "ref": {
     "sec": "Using it"
    }

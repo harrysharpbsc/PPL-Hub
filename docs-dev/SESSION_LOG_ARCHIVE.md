@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-04 (night) · `claude/trusting-johnson-jh04d1` → PR #12
+- Installed the logo-design skill as a plugin in `.claude/settings.json` (not copied in: it ships trademarked logos that shouldn't be in this public repo).
+
 ### 2026-12-04 (night) · `claude/brave-curie-s89t5h` → PR #11
 - The back swipe closed the app: added an in-app back stack (`navStack`, `navPush`, `hsSync`), so back goes to the previous screen and leaves the app only from Today.
 
