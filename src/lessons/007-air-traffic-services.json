@@ -27,7 +27,7 @@
   },
   {
    "h": "The four UK services",
-   "md": "In Class G, avoiding traffic and terrain is **your** job, whatever the service. You choose the service; agreeing one is a contract.\n\n| Service | You get |\n| --- | --- |\n| Basic | information; no traffic information expected |\n| Traffic | radar traffic information; you decide the avoiding action |\n| Deconfliction | traffic information **and** headings or levels to avoid it |\n| Procedural | no radar: separation from others in the service |\n\nA FISO can only give a **Basic Service**.\n\n!tip Under a Traffic Service you avoid traffic yourself. If you want the controller to give avoiding action, ask for Deconfliction.",
+   "md": "In Class G, avoiding traffic and terrain is **your** job, whatever the service. You choose the service; agreeing one is a contract.\n\n| Service | You get |\n| --- | --- |\n| Basic | information; no traffic information expected |\n| Traffic | radar traffic information; you decide the avoiding action |\n| Deconfliction | traffic information **and** headings or levels to avoid it |\n| Procedural | no radar: deconfliction from others in the service |\n\nA FISO can only give a **Basic Service**.\n\n!tip Under a Traffic Service you avoid traffic yourself. If you want the controller to give avoiding action, ask for Deconfliction.",
    "notes": [
     "s4rjxvd",
     "s3xl4sg",
@@ -47,7 +47,7 @@
   },
   {
    "h": "Flight plans and overdue action",
-   "md": "You **must** file a flight plan for: all flights in Class A to D, IFR or IMC or night flights in controlled airspace, and flights crossing the UK FIR boundary.\n\nIt is **advisable** more than `10 nm` from the coast, or over sparsely populated or mountainous areas.\n\n- Not arrived `30 minutes` after ETA: overdue action and search and rescue begin. **Close your plan on arrival.**\n- Delayed more than `60 minutes` (`30` if any of it is in controlled airspace): cancel and re-file.\n- A flight plan is not PPR, and you still book out.",
+   "md": "You **must** file a flight plan for: all flights in Class A to D (for VFR in a CTR, usually the abbreviated plan you give by radio when asking for the clearance), IFR or IMC or night flights in controlled airspace, and flights crossing the UK FIR boundary.\n\nIt is **advisable** more than `10 nm` from the coast, or over sparsely populated or mountainous areas.\n\n- Not arrived `30 minutes` after ETA: overdue action and search and rescue begin. **Close your plan on arrival.**\n- Delayed more than `60 minutes` (`30` if any of it is in controlled airspace): cancel and re-file.\n- A flight plan is not PPR, and you still book out.",
    "notes": [
     "s2wkmb3"
    ],

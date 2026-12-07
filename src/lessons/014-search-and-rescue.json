@@ -62,13 +62,13 @@
    "id": "lhcekzg",
    "q": "You divert en route. By when must your original destination know?",
    "o": [
-    "Before ETA at destination",
+    "ETA plus 15 minutes",
     "ETA plus 30 minutes",
     "ETA plus 60 minutes",
     "Before you land there"
    ],
    "a": 1,
-   "why": "Tell them before ETA plus 30 minutes, or SAR action will begin.",
+   "why": "Tell them as soon as possible; search and rescue action starts if they haven't heard by ETA plus 30 minutes.",
    "ref": {
     "sec": "SAR watch"
    }

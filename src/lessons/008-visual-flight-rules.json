@@ -8,7 +8,7 @@
  "sections": [
   {
    "h": "VFR and VMC",
-   "md": "A basic PPL holder needs to see outside for both attitude and navigation. The **Visual Flight Rules** set minimum visibility and distance from cloud; weather that meets them is **VMC**.\n\nThere are only two categories of flight: **VFR** or **IFR**.\n\nUnder VFR you alone are responsible for separation from other aircraft and terrain.",
+   "md": "A basic PPL holder needs to see outside for both attitude and navigation. The **Visual Flight Rules** set minimum visibility and distance from cloud; weather that meets them is **VMC**.\n\nThere are only two categories of flight: **VFR** or **IFR**.\n\nUnder VFR you are responsible for seeing and avoiding other aircraft, and for terrain clearance. Only in Class C does ATC separate VFR flights from IFR traffic.",
    "notes": [
     "s1ygvom"
    ],
@@ -135,10 +135,10 @@
    "id": "lw4en7q",
    "q": "Inside UK Class D at 2,000 ft by day, at 120 kt, what do you need?",
    "o": [
-    "Clear of cloud, surface in sight",
-    "1,500 m and 1,000 ft clear",
-    "Only 1,500 m flight visibility here",
-    "Nothing beyond your own ATC clearance"
+    "Clear of cloud, surface in sight, 5 km",
+    "Only 1,500 m flight visibility and nothing else",
+    "Nothing beyond your own ATC clearance is needed",
+    "800 m visibility and stay clear of cloud"
    ],
    "a": 0,
    "why": "UK Class D at or below 3,000 ft by day at 140 kt or less: clear of cloud with the surface in sight and 5 km visibility.",
@@ -148,7 +148,7 @@
   },
   {
    "id": "lujyd4f",
-   "q": "Under VFR, who alone is responsible for separation from other aircraft?",
+   "q": "Under VFR in Class G, who is responsible for avoiding other aircraft?",
    "o": [
     "The controller",
     "The pilot",
@@ -156,7 +156,7 @@
     "The operator"
    ],
    "a": 1,
-   "why": "Under VFR the pilot alone is responsible for separation from other aircraft and terrain, and for staying clear of cloud.",
+   "why": "Under VFR you see and avoid other aircraft yourself. In Class G nobody separates you; in Class D you get traffic information only.",
    "ref": {
     "sec": "Visual Flight Rules"
    }

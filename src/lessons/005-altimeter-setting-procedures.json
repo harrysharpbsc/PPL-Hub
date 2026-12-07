@@ -25,7 +25,7 @@
   },
   {
    "h": "Transition altitude",
-   "md": "The **transition altitude** is `3,000 ft` amsl over most of the UK. At or below it you fly altitudes on QNH; above it, flight levels on 1013.\n\nThe **transition level** is the lowest flight level above it. The gap between them is the **transition layer**.\n\n- Climbing through the TA: report a flight level.\n- Descending through the TL: report an altitude.\n\n| Stage of a typical cross-country | Setting |\n| --- | --- |\n| Circuit at either end | aerodrome QFE or QNH |\n| En route, below 3,000 ft | RPS |\n| Under a TMA | QNH of an aerodrome beneath it |\n| MATZ penetration | the aerodrome QFE, usually |",
+   "md": "The **transition altitude** is `3,000 ft` amsl over most of the UK. At or below it you fly altitudes on QNH. Above it, IFR flights and all flights in controlled airspace use flight levels on 1013; VFR outside controlled airspace may stay on the RPS.\n\nThe **transition level** is the lowest flight level above it. The gap between them is the **transition layer**.\n\n- Climbing through the TA: report a flight level.\n- Descending through the TL: report an altitude.\n\n| Stage of a typical cross-country | Setting |\n| --- | --- |\n| Circuit at either end | aerodrome QFE or QNH |\n| En route, below 3,000 ft | RPS |\n| Under a TMA | QNH of an aerodrome beneath it |\n| MATZ penetration | the aerodrome QFE, usually |",
    "notes": [
     "s6pg5uz",
     "s83e6bu",

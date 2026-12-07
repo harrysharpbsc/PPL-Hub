@@ -27,7 +27,7 @@
   },
   {
    "h": "Becoming a PPL(A)",
-   "md": "- Solo from `16`; licence from `17`.\n- **9 theory exams**, all within `18` months from the end of the month of the first pass.\n- At least `45 h` flying: `25 h` dual and `10 h` supervised solo, with `5 h` solo cross-country including one flight of `150 nm` (`270 km`) with two full-stop landings at other aerodromes.\n- A skill test, and a radiotelephony practical.\n\nThe licence isn't valid until you sign it in ink.",
+   "md": "- Solo from `16`; licence from `17`.\n- **9 theory exams**, all within `18` months from the end of the month of your **first attempt**.\n- At least `45 h` flying: `25 h` dual and `10 h` supervised solo, with `5 h` solo cross-country including one flight of `150 nm` (`270 km`) with two full-stop landings at other aerodromes.\n- A skill test, and a radiotelephony practical.\n\nThe licence isn't valid until you sign it in ink.",
    "notes": [
     "s9bzeev",
     "s880zmz"
@@ -169,7 +169,7 @@
     "36 months"
    ],
    "a": 1,
-   "why": "18 months from the end of the month of your first pass. The credit then lasts 24 months for licence issue.",
+   "why": "18 months from the end of the month of your first attempt at any exam, pass or fail. The credit then lasts 24 months for licence issue.",
    "ref": {
     "sec": "The PPL(A)"
    }

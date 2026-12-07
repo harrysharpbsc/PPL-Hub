@@ -18,7 +18,7 @@
   },
   {
    "h": "CTRs, CTAs, TMAs and airways",
-   "md": "- **Control Zone (CTR):** from the **surface** up, around an aerodrome. Most UK CTRs are Class D.\n- **Control Area (CTA):** from a **base** up to an upper limit.\n- **TMA:** a CTA where routes meet near major aerodromes.\n- **Airway:** a CTA corridor, `5 nm` each side of the centreline.\n\nWithout an instrument rating, you may cross **beneath** an airway whose base is a flight level, at right angles, but not enter it.\n\n!trap Surface upwards is a Control Zone. From a base upwards is a Control Area.",
+   "md": "- **Control Zone (CTR):** from the **surface** up, around an aerodrome. Most UK CTRs are Class D.\n- **Control Area (CTA):** from a **base** up to an upper limit.\n- **TMA:** a CTA where routes meet near major aerodromes.\n- **Airway:** a CTA corridor, `5 nm` each side of the centreline.\n\nWithout an instrument rating, you may fly **beneath** an airway whose base is a flight level, but not enter it.\n\n!trap Surface upwards is a Control Zone. From a base upwards is a Control Area.",
    "notes": [
     "s8ye7st",
     "s8oem3u",

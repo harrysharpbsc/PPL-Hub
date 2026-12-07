@@ -16,7 +16,7 @@
   },
   {
    "h": "Right of way",
-   "md": "| Situation | Rule |\n| --- | --- |\n| Head-on | Both turn **right** |\n| Overtaking | The overtaker keeps clear, turning **right** |\n| Converging, same category | The one with the other on its **right** gives way |\n\nOvertaking means approaching within `70°` of the other aircraft's centreline.\n\nConverging, different categories: power-driven aircraft give way to airships, sailplanes and balloons; airships give way to sailplanes and balloons; sailplanes give way to balloons. Power-driven aircraft also give way to aircraft towing.\n\n!tip The least manoeuvrable has right of way. A balloon gives way to nothing.",
+   "md": "| Situation | Rule |\n| --- | --- |\n| Head-on | Both turn **right** |\n| Overtaking | The overtaker keeps clear, turning **right** |\n| Converging, same category | The one with the other on its **right** gives way |\n\nOvertaking means approaching within `70°` of the other aircraft's centreline.\n\nConverging, different categories: power-driven aircraft give way to airships, sailplanes and balloons; airships give way to sailplanes and balloons; sailplanes give way to balloons. Power-driven aircraft also give way to aircraft towing.\n\n!tip The least manoeuvrable has right of way. A balloon has right of way over every other converging category.",
    "notes": [
     "sksxf8n"
    ],
@@ -81,13 +81,13 @@
    "id": "lkmcc2l",
    "q": "Two aeroplanes converge at the same level. Which one gives way?",
    "o": [
-    "The one on the right",
-    "The faster of the two",
-    "The one on the left",
-    "The higher of the two"
+    "The one with it on its left",
+    "The faster of the two converging aircraft",
+    "The one with it on its right",
+    "The higher of the two converging aircraft"
    ],
    "a": 2,
-   "why": "The aircraft with the other on its right gives way, so the one on the left gives way. Speed and height don't decide it.",
+   "why": "The aircraft that has the other on its right gives way. Speed and height don't decide it.",
    "ref": {
     "sec": "Right of way"
    }
