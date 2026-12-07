@@ -7,7 +7,7 @@
  "order": 40,
  "conf": "weak",
  "status": "draft",
- "summary": "Aerodromes are listed in AIP AD. Get prior permission (PPR) before you go; tell your destination if you divert or will be 45 minutes or more late. Green Morse beacons mark civil aerodromes, red military. On the ground give way to landing traffic, turn right head-on, give way to traffic on your right. Declared distances: TORA, TODA (plus clearway), ASDA (plus stopway), LDA. Runway markings are white, taxiway yellow; threshold lights green, end lights red. Learn the signals-area symbols, holding point lines (broken side towards the runway), displaced thresholds, ATC light signals in flight and on the ground, and the main marshalling signals.",
+ "summary": "Aerodromes are listed in AIP AD. Get prior permission (PPR) before you go; tell your destination if you land somewhere else, or it will start overdue action. Green Morse beacons mark civil aerodromes, red military. On the ground give way to landing traffic, turn right head-on, give way to traffic on your right. Declared distances: TORA, TODA (plus clearway), ASDA (plus stopway), LDA. Runway markings are white, taxiway yellow; threshold lights green, end lights red. Learn the signals-area symbols, holding point lines (broken side towards the runway), displaced thresholds, ATC light signals in flight and on the ground, and the main marshalling signals.",
  "note": {
   "file": "04 Aerodromes.md",
   "modified": "2026-11-24T18:01:27.741Z"
@@ -42,7 +42,7 @@
     "<b>Flying instruction</b> (Article 209): at an unlicensed (or non-certified) aerodrome, instruction towards a pilot's licence or a flight test for one needs the operator to be satisfied the facilities are adequate, and the commander must not take off unless they are also satisfied",
     "<b>Fuel</b> (Article 220): never use fuel you know or suspect is unfit; aerodrome fuel must be stored and sampled as the rules require",
     "Avgas equipment at aerodromes is usually marked in <b>red</b>",
-    "<b>Arrival</b>: if you are expected somewhere, tell that aerodrome as soon as possible if you change destination or will be <code>45 minutes</code> or more late, to avoid needless overdue action",
+    "<b>Arrival</b>: if you are expected somewhere and land elsewhere, tell your original destination as soon as possible, or it will start overdue action. With a flight plan, overdue action starts <code>30 minutes</code> after your ETA (Skyway Code). The old 45-minute rule (Rules of the Air 2007, rule 17) was not carried into the 2015 Regulations",
     "Where possible, report to the aerodrome authority on arrival and before departure",
     "<b>Customs</b> airports for international flights, with hours and special requirements, are listed in the <b>GEN</b> section of the AIP"
    ],
@@ -317,7 +317,7 @@
  "sum": {
   "What an aerodrome is": "Any land or water used for take-off and landing; details are in the AIP AD directory.",
   "Prior permission (PPR) and limits on use": "Get permission before departure: from the aerodrome authority, or the owner at unlicensed sites. Military aerodromes have extra limits, lifted in an emergency.",
-  "ANO rules at aerodromes: instruction, fuel, arrival and customs": "Adequate facilities for training, fit fuel only, report delays of 45 minutes or more, and customs airports are in AIP GEN.",
+  "ANO rules at aerodromes: instruction, fuel, arrival and customs": "Adequate facilities for training, fit fuel only, tell your destination if you land elsewhere, and customs airports are in AIP GEN.",
   "Security (ICAO Annex 17)": "Annex 17 aims to prevent unlawful interference; security is everyone's job.",
   "Aeronautical light beacons": "Green Morse every 12 seconds is civil, red is military; aerodrome beacons flash white/white or white/green.",
   "Moving on the aerodrome (Rules 12 and 13)": "You need permission to taxi or to walk onto aircraft areas; the manoeuvring area excludes aprons.",
@@ -425,10 +425,11 @@
   },
   {
    "id": "cyy30ka",
-   "q": "When must you tell your destination you are late?",
-   "a": "As soon as possible if you will be 45 minutes or more late, or change destination.",
+   "q": "You land somewhere other than your planned destination. What must you do?",
+   "a": "Tell your original destination as soon as possible, or it will start overdue action.",
    "ref": {
-    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs"
+    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs",
+    "rule": "Skyway Code (CAP 1535)"
    }
   },
   {
@@ -989,17 +990,18 @@
   },
   {
    "id": "q97ti69",
-   "q": "You are expected at another aerodrome. When must you tell them you are running late?",
+   "q": "You filed a flight plan and have not arrived. When does the destination start overdue action?",
    "o": [
-    "If you will be 15 minutes or more late",
-    "If you will be 30 minutes or more late",
-    "If you will be 45 minutes or more late",
-    "Only if you change destination"
+    "15 minutes after your ETA",
+    "30 minutes after your ETA",
+    "45 minutes after your ETA",
+    "60 minutes after your ETA"
    ],
-   "a": 2,
-   "why": "Forty-five minutes or more, or any change of destination, as soon as possible, so nobody starts overdue action.",
+   "a": 1,
+   "why": "30 minutes after your ETA (Skyway Code). The 45-minute figure comes from a 2007 rule that no longer applies.",
    "ref": {
-    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs"
+    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs",
+    "rule": "Skyway Code (CAP 1535)"
    }
   },
   {
@@ -1265,17 +1267,18 @@
   },
   {
    "id": "q186ys6",
-   "q": "You told your destination you were coming. You are now running 50 minutes late. What must you do?",
+   "q": "You told your destination you were coming, then land at another aerodrome. What must you do?",
    "o": [
-    "Tell that aerodrome as soon as possible",
-    "Nothing, unless the delay reaches 60 minutes",
-    "Nothing, unless you change destination",
-    "Tell them on arrival"
+    "Tell your original destination at once",
+    "Nothing, as the flight plan closes itself",
+    "Nothing, unless you are 60 minutes late",
+    "Tell them when you next fly there"
    ],
    "a": 0,
-   "why": "Tell them as soon as possible if you change destination or will be 45 minutes or more late, so they do not start overdue action. 60 and 30 minutes are the usual distractors.",
+   "why": "Tell your original destination as soon as possible, or it will start overdue action for an aircraft that is safely on the ground.",
    "ref": {
-    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs"
+    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs",
+    "rule": "Skyway Code (CAP 1535)"
    }
   },
   {

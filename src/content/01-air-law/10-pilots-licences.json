@@ -96,7 +96,7 @@
    "The PPL(A)",
    [
     "Minimum age <code>17</code> (solo from 16). Train at an <b class=\"k\">ATO or DTO</b>. The CAA must be satisfied you are fit, knowledgeable and skilled.",
-    "<code>Theory</code>: <b class=\"k\">9 exams</b> (Air Law, Operational Procedures, Navigation, Meteorology, Aircraft General Knowledge, Principles of Flight, Human Performance, Flight Performance and Planning, Communications), all within <code>18 months</code> from the end of the month of the first pass. Credit then lasts <code>24 months</code> for licence issue.",
+    "<code>Theory</code>: <b class=\"k\">9 exams</b> (Air Law, Operational Procedures, Navigation, Meteorology, Aircraft General Knowledge, Principles of Flight, Human Performance, Flight Performance and Planning, Communications), all within <code>18 months</code> from the end of the month of your first attempt at any exam. Credit then lasts <code>24 months</code> for licence issue.",
     "Also a <b class=\"k\">radiotelephony practical</b>, and a <b class=\"k\">skill test</b> with an oral.",
     "<code>Flying</code>: at least <code>45 h</code>, including <code>25 h</code> dual and <code>10 h</code> supervised solo, of which <code>5 h</code> solo cross-country with one flight of at least <code>270 km</code> (<code>150 nm</code>) and <b class=\"k\">two full-stop landings</b> at other aerodromes.",
     "Pilots of another category (not balloons) may credit <b class=\"k\">10%</b> of their PIC time, up to <code>10 h</code> (not against the solo cross-country).",
@@ -282,9 +282,10 @@
   {
    "id": "cs7tbbf",
    "q": "How long do you have to pass the nine exams?",
-   "a": "18 months from the end of the month of the first pass.",
+   "a": "18 months from the end of the month of your first attempt at any exam.",
    "ref": {
-    "sec": "The PPL(A)"
+    "sec": "The PPL(A)",
+    "rule": "FCL.025"
    }
   },
   {

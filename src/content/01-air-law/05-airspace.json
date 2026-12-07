@@ -72,9 +72,9 @@
   [
    "Crossing an airway",
    [
-    "A pilot without an IMC or instrument rating may fly <b>at right angles</b> across the <b>base</b> of an en-route airway whose lower limit is a <b>flight level</b>, in VMC, but <b>must not enter</b> it",
-    "E.g. Airway B1, base <b>FL75</b>: cross beneath it, north or south, not above FL75",
-    "With a valid <b>Instrument Rating</b> you may <b>cross through</b> an airway in VMC by day if you file a flight plan and request a crossing clearance at least <code>10 minutes</code> before the crossing point, and receive it before crossing",
+    "Without an instrument rating you <b>must not enter</b> an airway (Class A). Flying <b>beneath its base</b> keeps you outside it, so no clearance is needed",
+    "E.g. an airway with base <b>FL75</b>: stay below FL75, with a margin, when you pass under it. A flight-level base moves with pressure",
+    "With a valid <b>Instrument Rating</b> you may <b>cross through</b> an airway in VMC by day if you file a flight plan and request a crossing clearance at least <code>10 minutes</code> before the crossing point, and receive it before crossing (UK AIP ENR 1.1)",
     "Cross by the shortest route (normally at right angles), in level flight at the cleared level"
    ],
    "s70gzy0"
@@ -193,7 +193,7 @@
   "Control Zones, TMAs, CTAs and Airways": "CTR from the surface; CTA, TMA and airways from a base. Airways 5 nm each side.",
   "Controlled airspace on charts": "Half-million to FL195; quarter-million for bases at or below 3,000 ft.",
   "Special VFR": "In a CTR below VMC: clear of cloud, sight of surface, 1,500 m, 140 kt; ATC approval, no flight plan.",
-  "Crossing an airway": "Without an IR, only beneath a FL base at right angles; with an IR, clearance 10 minutes ahead.",
+  "Crossing an airway": "Without an IR, stay beneath the base; with an IR, a VMC crossing by day needs a clearance requested 10 minutes ahead.",
   "Uncontrolled airspace: the Open-FIR": "Class G, about half the UK; FIS from London or Scottish Information.",
   "Aerodrome Traffic Zones (ATZ)": "Surface to 2,000 ft aal; 2 nm (runway up to 1,850 m) or 2.5 nm.",
   "Rule 11: flying in an ATZ": "Permission from ATC or information from AFIS or A/G; listen out; report position and height.",
@@ -360,9 +360,10 @@
   {
    "id": "c9mxnd1",
    "q": "Crossing an airway without an instrument rating?",
-   "a": "Only beneath its base (where the base is a FL), at right angles, in VMC.",
+   "a": "You must not enter it; pass beneath its base instead.",
    "ref": {
-    "sec": "Crossing an airway"
+    "sec": "Crossing an airway",
+    "rule": "UK AIP ENR 1.1"
    }
   },
   {
@@ -744,17 +745,18 @@
   },
   {
    "id": "qqix1lm",
-   "q": "Without an instrument rating, how may you cross an airway whose base is FL75?",
+   "q": "Without an instrument rating, how may you get past an airway whose base is FL75?",
    "o": [
-    "Beneath it, at right angles, not above FL75, in VMC",
+    "Beneath it, staying below FL75",
     "Through it at FL80 in VMC, without a clearance",
     "Through it in VMC, with a crossing clearance",
-    "Not at all without an instrument rating, even below it"
+    "Over the top, climbing in VMC without clearance"
    ],
    "a": 0,
-   "why": "You may pass under the base at right angles but must not enter. Entering needs an IR and a crossing clearance.",
+   "why": "Below the base you are outside the airway. A VMC crossing needs an instrument rating and a clearance from the area control centre (UK AIP ENR 1.1).",
    "ref": {
-    "sec": "Crossing an airway"
+    "sec": "Crossing an airway",
+    "rule": "UK AIP ENR 1.1"
    }
   },
   {

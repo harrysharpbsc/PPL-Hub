@@ -24,7 +24,7 @@
   },
   {
    "h": "Part-21 or non-Part-21",
-   "md": "Next, ask what kind of aircraft it is.\n\n- **Part-21**: most modern factory-built aircraft.\n- **Non-Part-21**: vintage, ex-military and amateur-built aircraft, microlights and gyroplanes.\n\n!note Microlights and gyroplanes are non-Part-21 even when they come from a factory.",
+   "md": "Next, ask what kind of aircraft it is.\n\n- **Part-21**: most modern factory-built aircraft.\n- **Non-Part-21**: vintage, ex-military and amateur-built aircraft, microlights and one- or two-seat gyroplanes up to `600 kg`.\n\n!note Microlights and light gyroplanes are non-Part-21 even when they come from a factory.",
    "notes": [
     "s2965s6"
    ],
@@ -75,13 +75,13 @@
    "id": "legcg4k",
    "q": "Which of these is a non-Part-21 aircraft?",
    "o": [
-    "A factory-built gyroplane",
-    "A factory-built airliner",
-    "A factory-built twin",
-    "A factory-built helicopter"
+    "A 550 kg gyroplane",
+    "A 5,700 kg twin",
+    "A large factory airliner",
+    "A modern factory helicopter"
    ],
    "a": 0,
-   "why": "Gyroplanes and microlights are non-Part-21 even when factory-built. Most other modern factory-built aircraft, airliners and twins included, are Part-21.",
+   "why": "Single- and two-seat gyroplanes up to 600 kg are non-Part-21, like microlights, even when factory-built. Most other modern factory-built aircraft are Part-21.",
    "ref": {
     "sec": "Part-21 or non-Part-21?"
    }

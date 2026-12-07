@@ -19,7 +19,7 @@
    [
     "<b>QNH</b>: altitude above mean sea level. On the ground it reads aerodrome elevation",
     "<b>QFE</b>: height above aerodrome level. On the ground it reads zero",
-    "<b>Regional pressure setting (RPS)</b>: the lowest forecast pressure in an altimeter setting region. The UK has <code>21</code> regions with geographic names such as Portland or Cotswold. It normally gives a lower reading than actual altitude",
+    "<b>Regional pressure setting (RPS)</b>: the lowest forecast pressure in an altimeter setting region. The UK AIP (ENR 6) lists <code>20</code> regions (the Skyway Code says 21; the codes run to 21 but 06 is unused) with geographic names such as Portland or Cotswold. It normally gives a lower reading than actual altitude",
     "<b>Standard 1013 hPa</b>: used above the transition altitude, giving flight levels and pressure altitude",
     "<code>1 hPa</code> is about <code>30 ft</code> (27 ft more precisely)"
    ],
@@ -96,9 +96,10 @@
   {
    "id": "ck0wca1",
    "q": "How many altimeter setting regions does the UK have?",
-   "a": "21.",
+   "a": "20 (UK AIP ENR 6).",
    "ref": {
-    "sec": "Four pressure settings"
+    "sec": "Four pressure settings",
+    "rule": "UK AIP ENR 6"
    }
   },
   {

@@ -45,7 +45,7 @@
     "The <b>Regional Pressure Setting</b> (RPS, often called the regional QNH) is the <b>lowest forecast QNH</b> in the region for each hour, so you are at, or slightly above, the altitude shown",
     "No aerodrome QNH in the region should be lower than the RPS",
     "ATS update the RPS every hour. Change it when you cross into another region",
-    "The ASR chart is in the UK AIP (ENR 6). Names: Portree, Skerry, Belfast, Holyhead, Scillies, Shetland, Orkney, Marlin, Petrel, Rattray, Tyne, Skua, Puffin, Barnsley, Humber, Wessex, Cotswold, Chatham, Portland, Yarmouth",
+    "The ASR chart is in the UK AIP (ENR 6). Names (codes 01 to 21, no 06): Portree, Skerry, Belfast, Holyhead, Scillies, Shetland, Orkney, Marlin, Petrel, Rattray, Tyne, Skua, Puffin, Barnsley, Humber, Wessex, Cotswold, Chatham, Portland, Yarmouth",
     "Ask for it by name: \"Chatham regional pressure setting\""
    ],
    "s6fgk60"
@@ -235,7 +235,8 @@
    "q": "How many UK Altimeter Setting Regions?",
    "a": "20.",
    "ref": {
-    "sec": "Altimeter Setting Regions and the RPS"
+    "sec": "Altimeter Setting Regions and the RPS",
+    "rule": "UK AIP ENR 6"
    }
   },
   {

@@ -100,8 +100,9 @@ def expect(P):
 def py_tstats(P, today, custom_topic=None):
     """Same counts as tStats() in hub.html, on old-format progress (key = topic|question)."""
     out = {}
+    old_of = {v: k[2:] for k, v in L['migrated'].items() if k.startswith('c|')}   # id -> old key (cards reworded since keep it)
     for t in ts:
-        keys = [t['topic'] + '|' + c['q'] for c in t['cards']]
+        keys = [old_of.get(t['id'] + '/' + c['id'], t['topic'] + '|' + c['q']) for c in t['cards']]
         keys += [c['t'] + '|' + c['q'] for c in P['custom'] if c['t'] == t['topic']]
         a = {'new': 0, 'learning': 0, 'secure': 0, 'total': len(keys), 'due': 0}
         for k in keys:

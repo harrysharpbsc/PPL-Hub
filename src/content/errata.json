@@ -24,5 +24,27 @@
  {
   "re": "\\bRules of the Air Regulations 2015\\b\\W{0,4}\\(?\\s*(UK )?SERA\\b|\\bSERA UK\\b|\\bUK SERA (is|=) the (UK )?Rules of the Air Regulations",
   "msg": "UK SERA (retained Reg. 923/2012) and the UK Rules of the Air Regulations 2015 are separate: the 2015 Regulations add UK-only rules on top of SERA."
+ },
+ {
+  "re": "18 ?months?[^.]{0,80}\\bfirst pass",
+  "msg": "The 18-month exam window runs from the end of the month of the first attempt at any exam, not the first pass (FCL.025; CAA theory exams page). Checked 7 Dec 2026."
+ },
+ {
+  "re": "Schedule 5[^.;]{0,40}\\boperat|\\boperat\\w*[^.;]{0,20}\\bSchedule 5\\b",
+  "msg": "ANO 2016 Schedule 5 is equipment for non-Part-21 aircraft; Part 5 is operations (ANO 2016 contents). Checked 7 Dec 2026."
+ },
+ {
+  "re": "\\b45 ?minutes or more late|\\bdelay[^.]{0,30}\\b45 minutes or more",
+  "unless": "2007|no longer|not carried",
+  "msg": "The 45-minute late-arrival rule was Rule 17 of the Rules of the Air Regulations 2007 and was not carried into the 2015 Regulations (CAA SERA flight planning guidance). Overdue action starts 30 minutes after ETA (Skyway Code)."
+ },
+ {
+  "re": "\\b21 (altimeter setting )?regions|\\b21 ASRs|has <code>21</code> regions",
+  "unless": "Skyway Code says 21",
+  "msg": "The UK AIP (ENR 6, 3.8) lists 20 Altimeter Setting Regions; codes run to 21 but 06 is unused. The Skyway Code's 21 is wrong. Checked 7 Dec 2026."
+ },
+ {
+  "re": "\\bat right angles\\b[^.]{0,40}\\bbase\\b[^.]{0,40}\\bairway|\\bbeneath its base[^.]{0,40}\\bat right angles",
+  "msg": "No current UK source has a 'cross the base of an airway at right angles' rule; below the base you are simply outside the airway, and a VMC crossing needs an IR and a clearance (UK AIP ENR 1.1)."
  }
 ]
