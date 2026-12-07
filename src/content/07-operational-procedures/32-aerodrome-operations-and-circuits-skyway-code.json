@@ -20,8 +20,8 @@
     "Observe other traffic to avoid collision, conform with or avoid the circuit pattern",
     "All turns to the <b>left</b> when approaching to land or take off unless otherwise indicated",
     "Land and take off <b>into wind</b> unless safety dictates otherwise",
-    "On landing, leave clear to your left any other aircraft landing or about to take off, and move clear of the landing area as soon as possible",
-    "When taking up position for take-off leave clear on your left any aircraft that has taken off or is about to"
+    "Where take-offs and landings are not confined to a runway (Rules of the Air 2015, Rule 10): on landing, leave clear on your left any aircraft that has landed, is landing or is about to take off",
+    "Where take-offs and landings are not confined to a runway: when taking up position for take-off, leave clear on your left any aircraft that has taken off or is about to. After landing, always move clear of the landing area as soon as possible (Rule 10)"
    ],
    "sjjkcb8"
   ],
@@ -91,7 +91,7 @@
    "a": "Do not land on an occupied runway unless authorised by ATC.",
    "ref": {
     "sec": "ATZ rules (Rule 11 and 12)",
-    "rule": "Rule 11"
+    "rule": "Rule 10"
    }
   },
   {
@@ -109,7 +109,7 @@
    "a": "Taxiing on the manoeuvring area of an uncontrolled aerodrome.",
    "ref": {
     "sec": "ATZ rules (Rule 11 and 12)",
-    "rule": "Rule 11"
+    "rule": "Rule 12"
    }
   },
   {
