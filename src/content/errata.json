@@ -46,5 +46,9 @@
  {
   "re": "\\bat right angles\\b[^.]{0,40}\\bbase\\b[^.]{0,40}\\bairway|\\bbeneath its base[^.]{0,40}\\bat right angles",
   "msg": "No current UK source has a 'cross the base of an airway at right angles' rule; below the base you are simply outside the airway, and a VMC crossing needs an IR and a clearance (UK AIP ENR 1.1)."
+ },
+ {
+  "re": "\\bAICs?\\b[^.]{0,40}\\bmonthly|\\bmonthly\\b[^.]{0,20}\\bcirculars",
+  "msg": "UK AICs are normally issued every 28 days (UK AIP GEN 3.1, 3.5.2), not monthly. Checked 7 Dec 2026."
  }
 ]

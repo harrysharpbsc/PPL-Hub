@@ -132,7 +132,7 @@
   [
    "Aeronautical Information Circulars (AICs)",
    [
-    "Published monthly: administrative matters, advance warning of operational changes, operational and safety advice",
+    "Normally issued every 28 days (UK AIP GEN 3.1): administrative matters, advance warning of operational changes, operational and safety advice",
     "Colours: Air Safety <b>pink</b>; Administrative <b>white</b>; Operational and Air Traffic Services <b>yellow</b>; UK Restrictions Chart <b>mauve</b>; Maps/Charts <b>green</b>",
     "The exam may refer to a specific AIC; read the relevant ones, especially pink: Take-off, Climb and Landing Performance (AIC 127/2006, Pink 110), Wake Turbulence (AIC P083/2020), Helicopter Flight in Degraded Visual Conditions (AIC P137/2019)"
    ],
@@ -181,7 +181,7 @@
   "EASA": "EASA regulated licensing and operations across the EU; the UK now regulates itself, but the Parts, AMCs and GM structure remains familiar.",
   "Aviation law in the UK": "UK aviation law rests on the Civil Aviation Act; the main sources are the ANO, Part-NCO, Part-FCL and the General Regulations, with the CAA responsible for information through the AIS.",
   "Aeronautical Information Publication (AIP)": "The AIP has three parts (GEN, ENR, AD) and is revised every 28 days on the AIRAC cycle.",
-  "Aeronautical Information Circulars (AICs)": "Monthly circulars on administration, operations and safety, colour-coded by subject; pink safety AICs matter most for the exam.",
+  "Aeronautical Information Circulars (AICs)": "Circulars, normally every 28 days, on administration, operations and safety, colour-coded by subject; pink safety AICs matter most for the exam.",
   "NOTAMs and Air Supplements": "NOTAMs give daily short-notice information (new, replacing or cancelling); Air Supplements carry longer temporary information.",
   "AIS delivery and publications": "NATS delivers the AIS for the CAA, AIM is replacing it, and the CAPs and safety leaflets explain the rules in simpler form.",
   "The Air Navigation Order 2016": "The ANO is the UK's main aviation statute: Parts and Articles for the rules, Schedules for detail, penalties in Schedule 13 and definitions in Schedule 1."
@@ -433,9 +433,10 @@
   {
    "id": "c3vxoso",
    "q": "How often are AICs published, and what is the colour code?",
-   "a": "Monthly. Pink air safety, white administrative, yellow operational/ATS, mauve UK restrictions chart, green maps/charts.",
+   "a": "Normally every 28 days. Pink air safety, white administrative, yellow operational/ATS, mauve UK restrictions chart, green maps/charts.",
    "ref": {
-    "sec": "Aeronautical Information Circulars (AICs)"
+    "sec": "Aeronautical Information Circulars (AICs)",
+    "rule": "UK AIP GEN 3.1"
    }
   },
   {
@@ -821,10 +822,11 @@
     "Monthly",
     "Every 28 days"
    ],
-   "a": 2,
-   "why": "AICs are monthly.",
+   "a": 3,
+   "why": "AICs are normally issued every 28 days (UK AIP GEN 3.1, 3.5.2). Monthly is close but not the cycle.",
    "ref": {
-    "sec": "Aeronautical Information Circulars (AICs)"
+    "sec": "Aeronautical Information Circulars (AICs)",
+    "rule": "UK AIP GEN 3.1"
    }
   },
   {

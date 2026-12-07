@@ -38,7 +38,7 @@
   },
   {
    "h": "The AIP and how it changes",
-   "md": "The **AIP** holds information of lasting character, in three parts:\n\n| Part | Covers |\n| --- | --- |\n| GEN | national rules, services, charges |\n| ENR | en route rules, ATS, navigation warnings |\n| AD | licensed UK aerodromes |\n\nIt is updated on a fixed `28`-day **AIRAC** cycle. UK differences from ICAO are listed in **AIP GEN 1-7**.\n\n**AICs** come out monthly, colour-coded:\n\n| Colour | Subject |\n| --- | --- |\n| Pink | Air safety |\n| White | Administrative |\n| Yellow | Operational and ATS |\n| Mauve | UK Restrictions Chart |\n| Green | Maps and charts |\n\n!tip Pink is safety. The exam may name a pink AIC, such as wake turbulence, so read the main ones.",
+   "md": "The **AIP** holds information of lasting character, in three parts:\n\n| Part | Covers |\n| --- | --- |\n| GEN | national rules, services, charges |\n| ENR | en route rules, ATS, navigation warnings |\n| AD | licensed UK aerodromes |\n\nIt is updated on a fixed `28`-day **AIRAC** cycle. UK differences from ICAO are listed in **AIP GEN 1-7**.\n\n**AICs** normally come out every 28 days, colour-coded:\n\n| Colour | Subject |\n| --- | --- |\n| Pink | Air safety |\n| White | Administrative |\n| Yellow | Operational and ATS |\n| Mauve | UK Restrictions Chart |\n| Green | Maps and charts |\n\n!tip Pink is safety. The exam may name a pink AIC, such as wake turbulence, so read the main ones.",
    "notes": [
     "slanzsb",
     "spnxn15",
@@ -142,7 +142,7 @@
     "Every 90 days"
    ],
    "a": 2,
-   "why": "The AIRAC cycle is a fixed 28 days. AICs, by contrast, come out monthly.",
+   "why": "The AIRAC cycle is a fixed 28 days. AICs normally come out on a 28-day rhythm too, but they carry advice, not AIP changes.",
    "ref": {
     "sec": "Aeronautical Information Publication"
    }
