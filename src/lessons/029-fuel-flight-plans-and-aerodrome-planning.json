@@ -1,0 +1,154 @@
+{
+ "id": "fuel-flight-plans-and-aerodrome-planning",
+ "topic": "fuel-flight-plans-and-aerodrome-planning",
+ "title": "Planning fuel, flight plans and a new aerodrome",
+ "win": "Plan enough fuel, decide whether you need a flight plan, and prepare for an aerodrome you haven't visited.",
+ "why": "Running out of fuel and landing at an unsuitable strip are classic, avoidable accidents. Good planning on the ground prevents both.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "Fuel",
+   "md": "- Know your fuel burn at each power setting, and compare actual with planned in flight.\n- For VFR, plan to land with **at least `30` minutes** of fuel.\n- **Dip the tanks:** gauges aren't reliable for planning. Never ignore a low gauge in flight.\n- A fuel totaliser only measures fuel used. It depends on the starting figure and won't show a leak.\n\n!tip In most light aircraft you can't fill the tanks and every seat at once.",
+   "notes": [
+    "sj4bg5t",
+    "siubugu"
+   ],
+   "check": "lvmywey"
+  },
+  {
+   "h": "Performance",
+   "md": "Declared distances are in the AIP; unlicensed strips may only give a total length.\n\nRedo the calculation whenever mass, temperature, elevation or surface changes. Apply the surface factors, then the general factor: `×1.33` take-off, `×1.43` landing.\n\nDon't fly if the climb would be under `500 ft/min` in a typical single.",
+   "notes": [
+    "sikc8rv"
+   ],
+   "check": "l16utlh"
+  },
+  {
+   "h": "Flight plans",
+   "md": "The Skyway Code says a flight plan is **required** for:\n\n- flights across international borders\n- flights under an ATC service (entering controlled airspace or leaving a controlled aerodrome)\n- leaving the vicinity of an aerodrome **at night**\n\nIt's **recommended** over water more than `10 NM` from the UK coast, to the Scottish Highlands and Islands, and over sparse areas.",
+   "notes": [
+    "siacn2w"
+   ],
+   "check": "l5qurtd"
+  },
+  {
+   "h": "Unfamiliar aerodromes",
+   "md": "The AIP only covers licensed or certificated aerodromes. For anywhere else, ask about:\n\n- PPR and local procedures\n- the surface and usable length\n- obstacles, wind effects and noise abatement\n\nDo the same for your **alternates**: they are often overlooked.",
+   "notes": [
+    "sk89uxp"
+   ],
+   "check": "ln7k9em"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lvmywey",
+   "q": "What minimum fuel should you plan to land with on a VFR flight?",
+   "o": [
+    "10 minutes",
+    "20 minutes",
+    "30 minutes",
+    "60 minutes"
+   ],
+   "a": 2,
+   "why": "Not less than 30 minutes for VFR is recommended.",
+   "ref": {
+    "sec": "Fuel management"
+   }
+  },
+  {
+   "id": "l16utlh",
+   "q": "Why can't a fuel totaliser alone show you have enough fuel?",
+   "o": [
+    "It won't detect a leak",
+    "It always reads too high",
+    "It needs GPS to work",
+    "It only shows fuel flow"
+   ],
+   "a": 0,
+   "why": "A totaliser measures fuel used from a starting figure, so it won't show a leak and is only as good as that figure.",
+   "ref": {
+    "sec": "Fuel management"
+   }
+  },
+  {
+   "id": "l5qurtd",
+   "q": "What general safety factor applies to landing distance?",
+   "o": [
+    "×1.15",
+    "×1.25",
+    "×1.33",
+    "×1.43"
+   ],
+   "a": 3,
+   "why": "×1.43 for landing and ×1.33 for take-off, applied after the surface factors.",
+   "ref": {
+    "sec": "Performance reminders"
+   }
+  },
+  {
+   "id": "ln7k9em",
+   "q": "When does the Skyway Code say a flight plan is required?",
+   "o": [
+    "Leaving an aerodrome at night",
+    "Any flight over 50 NM",
+    "Every flight in Class G",
+    "Any flight that carries passengers"
+   ],
+   "a": 0,
+   "why": "Across borders, under an ATC service, and leaving the vicinity of an aerodrome at night.",
+   "ref": {
+    "sec": "Flight plans"
+   }
+  },
+  {
+   "id": "lf6pyhy",
+   "q": "How should you check the fuel quantity before flight?",
+   "o": [
+    "With a dipstick",
+    "With the gauges",
+    "With the totaliser",
+    "With the logbook"
+   ],
+   "a": 0,
+   "why": "Gauges aren't reliable for planning, so dip the tanks.",
+   "ref": {
+    "sec": "Fuel management"
+   }
+  },
+  {
+   "id": "lsa3f0b",
+   "q": "Where can you find declared distances for a licensed aerodrome?",
+   "o": [
+    "In the AIP",
+    "In the AFM",
+    "On the chart",
+    "In NOTAMs only"
+   ],
+   "a": 0,
+   "why": "TORA, TODA, ASDA and LDA are in the AIP. Unlicensed strips often give only a total length.",
+   "ref": {
+    "sec": "Performance reminders"
+   }
+  },
+  {
+   "id": "lnseav4",
+   "q": "In flight, the fuel gauge reads low but your plan says you have plenty. What should you do?",
+   "o": [
+    "Never ignore the gauge",
+    "Trust the plan entirely",
+    "Tap gauge and continue",
+    "Ignore it until landing"
+   ],
+   "a": 0,
+   "why": "Gauges aren't reliable for planning, but never ignore a low gauge in flight: treat it as real until proven otherwise.",
+   "ref": {
+    "sec": "Fuel management"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Pages 46 to 55 cover fuel, performance and flight plans."
+ }
+}

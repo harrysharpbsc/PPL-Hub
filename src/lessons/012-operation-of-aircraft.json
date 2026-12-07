@@ -1,0 +1,181 @@
+{
+ "id": "operation-of-aircraft",
+ "topic": "operation-of-aircraft",
+ "title": "Your duties as pilot in command",
+ "win": "Run through the pilot in command's legal checks before a flight, and know the squawks, documents and equipment the rules require.",
+ "why": "As PIC you are legally responsible for the flight. These are the checks the law expects of you, and the codes you'd need in a bad moment.",
+ "minutes": 9,
+ "sections": [
+  {
+   "h": "Before every flight",
+   "md": "Before each flight the PIC must be satisfied that:\n\n- the flight can be made safely, with the latest route, aerodrome and weather information\n- required equipment is carried and working, with suitable charts\n- the aircraft is fit to fly, with a valid ARC where needed\n- the load is safe for weight, distribution and security\n- there is enough fuel and oil, **with a margin**\n- performance allows a safe take-off, climb, cruise and landing\n\nThen brief your passengers on **exits, seat belts**, and oxygen and life jackets if carried.\n\n!tip Rough take-off factors: `10%` more weight → about `20%` more distance; `10°C` warmer or `1,000 ft` higher → about `10%` more.",
+   "notes": [
+    "sixe6uo",
+    "sjrczxl"
+   ],
+   "check": "lgbi9hf"
+  },
+  {
+   "h": "In flight",
+   "md": "- Everyone on board must obey the **commander's** lawful commands.\n- One pilot at the controls at all times, belt or harness on.\n- **Alcohol:** the limit is `20 mg` per `100 ml` of blood, a quarter of the England and Wales driving limit. Allow at least `8 hours` bottle to throttle, more after heavy drinking.\n- Endangering an aircraft or people recklessly or negligently is an offence, for example flying with too little fuel.",
+   "notes": [
+    "sjhde8m"
+   ],
+   "check": "lyqbeat"
+  },
+  {
+   "h": "Documents to carry",
+   "md": "Part-NCO lists what to carry, including the flight manual, the **original** certificate of registration and CofA, the radio licence, insurance certificate, journey log, current charts and the interception procedures.\n\nTaking off and landing at the same aerodrome, staying in UK airspace, items 2 to 8 (registration to journey log) may stay on the ground.\n\nCarry your licence, photo ID and medical. Produce documents to an authorised person within a reasonable time of being asked.",
+   "notes": [
+    "skvbeph",
+    "sklbt0i"
+   ],
+   "check": "lc3ymbu"
+  },
+  {
+   "h": "Transponder codes",
+   "md": "| Code | Means |\n| --- | --- |\n| `7700` | emergency |\n| `7600` | radio failure |\n| `7500` | unlawful interference |\n| `7000` | VFR conspicuity |\n| `2000` | IFR conspicuity, no code assigned |\n| `7004` | aerobatics and display |\n\nSelect Mode C (ALT) with every code. Don't pass through 7500, 7600 or 7700 when changing codes.\n\n!note If you're already talking to a unit on an assigned code, keep it in an emergency.\n\n**Airprox:** report it by radio at once, then confirm within `7 days`.",
+   "notes": [
+    "sl5b0eg",
+    "s97t81s"
+   ],
+   "check": "ldwdipb"
+  },
+  {
+   "h": "Equipment, water and oxygen",
+   "md": "A Part-NCO aeroplane carries a first-aid kit, a hand fire extinguisher, a seat and belt for each person, and an ELT (or a PLB in small aircraft), which transmits on `121.5` and `406 MHz`.\n\n**Over water**, in a single-engine aeroplane, carry a life jacket for each person beyond gliding distance from land, and wear it uninflated.\n\n**Oxygen** (unpressurised): crew above `10,000 ft` for more than `30` minutes, and always above `13,000 ft`; passengers above `13,000 ft`.",
+   "notes": [
+    "s9rsffq",
+    "sabrmto",
+    "salr8in"
+   ],
+   "check": "lctygj0"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lgbi9hf",
+   "q": "What is the legal blood alcohol limit for a pilot?",
+   "o": [
+    "80 mg per 100 ml",
+    "50 mg per 100 ml",
+    "20 mg per 100 ml",
+    "0 mg per 100 ml"
+   ],
+   "a": 2,
+   "why": "20 mg per 100 ml, a quarter of the England and Wales driving limit (80 mg).",
+   "ref": {
+    "sec": "In flight"
+   }
+  },
+  {
+   "id": "lyqbeat",
+   "q": "Your take-off weight rises by 10%. Roughly how much more take-off distance do you need?",
+   "o": [
+    "About 5% more",
+    "About 10% more",
+    "About 20% more",
+    "About 40% more"
+   ],
+   "a": 2,
+   "why": "10% more weight means about 20% more distance. 10% more is for 10°C warmer or 1,000 ft higher.",
+   "ref": {
+    "sec": "Pre-flight actions of the PIC"
+   }
+  },
+  {
+   "id": "lc3ymbu",
+   "q": "Which code do you squawk for radio failure?",
+   "o": [
+    "7500",
+    "7600",
+    "7700",
+    "7000"
+   ],
+   "a": 1,
+   "why": "7600 is radio failure. 7700 is emergency, 7500 unlawful interference and 7000 VFR conspicuity.",
+   "ref": {
+    "sec": "SSR transponders"
+   }
+  },
+  {
+   "id": "ldwdipb",
+   "q": "Within how many days must you confirm an Airprox report?",
+   "o": [
+    "3 days",
+    "7 days",
+    "10 days",
+    "28 days"
+   ],
+   "a": 1,
+   "why": "Report it by radio first, then confirm within 7 days on CA Form 1094.",
+   "ref": {
+    "sec": "Airprox"
+   }
+  },
+  {
+   "id": "lctygj0",
+   "q": "You fly a local flight from and back to your home aerodrome. Which can stay on the ground?",
+   "o": [
+    "The flight manual",
+    "Your pilot licence",
+    "The journey log",
+    "The current charts"
+   ],
+   "a": 2,
+   "why": "On an A-to-A flight in UK airspace, items 2 to 8 (registration to journey log) may stay behind. The manual, charts and your licence still go.",
+   "ref": {
+    "sec": "Documents to be carried"
+   }
+  },
+  {
+   "id": "la7k1z0",
+   "q": "When must passengers in an unpressurised aeroplane use oxygen?",
+   "o": [
+    "Above 8,000 ft",
+    "Above 10,000 ft",
+    "Above 13,000 ft",
+    "Above 15,000 ft"
+   ],
+   "a": 2,
+   "why": "Passengers need oxygen above 13,000 ft. Crew need it above 10,000 ft for more than 30 minutes, and always above 13,000 ft.",
+   "ref": {
+    "sec": "Oxygen"
+   }
+  },
+  {
+   "id": "lnrco9y",
+   "q": "What must you brief passengers on before take-off?",
+   "o": [
+    "Exits and seat belts",
+    "The route and weather",
+    "Radio calls and frequencies",
+    "Fuel and endurance figures"
+   ],
+   "a": 0,
+   "why": "The ANO requires a briefing on emergency exits, seat belts, and oxygen and life jackets when carried.",
+   "ref": {
+    "sec": "Passenger briefing"
+   }
+  },
+  {
+   "id": "l6hhwt3",
+   "q": "Which squawk means VFR conspicuity?",
+   "o": [
+    "2000",
+    "7000",
+    "7004",
+    "0033"
+   ],
+   "a": 1,
+   "why": "7000 is VFR conspicuity. 2000 is IFR conspicuity, 7004 aerobatics and 0033 parachute dropping.",
+   "ref": {
+    "sec": "SSR transponders"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "The pre-flight planning chapter turns these duties into a checklist."
+ }
+}

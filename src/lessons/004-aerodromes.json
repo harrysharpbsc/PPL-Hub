@@ -1,0 +1,206 @@
+{
+ "id": "aerodromes",
+ "topic": "aerodromes",
+ "part": 1,
+ "title": "Using an aerodrome: permission, runways and markings",
+ "win": "Plan a visit to an aerodrome, work out its declared distances, and read its runway markings and lights.",
+ "why": "Before every flight you check where you can land and how much runway you have. The markings tell you where you may taxi and where you must stop.",
+ "minutes": 8,
+ "sections": [
+  {
+   "h": "Before you go",
+   "md": "Aerodromes are listed in **AIP AD**.\n\n- **PPR** (prior permission required): contact the operator before departure. Military aerodromes always need PPR.\n- Landing without PPR is trespass, and you may miss safety information such as a one-way strip or waterlogging.\n- If you are expected and change destination, or will be `45` minutes or more late, tell the aerodrome, so nobody starts overdue action.\n- Customs airports are listed in **AIP GEN**.\n\n!note None of the PPR rules apply in an in-flight emergency.",
+   "notes": [
+    "sm7psue",
+    "smhpejd",
+    "slnqlgg"
+   ],
+   "check": "lymupn2"
+  },
+  {
+   "h": "Moving on the ground",
+   "md": "You need the aerodrome authority's permission to taxi on the apron or manoeuvring area. Whatever ATC has cleared, avoiding a collision is your job.\n\n- Give way to aircraft taking off or landing.\n- Head-on: both turn **right**.\n- Converging: give way to the aircraft on your **right**.\n- Overtaking: the aircraft ahead has right of way.",
+   "notes": [
+    "snlntb9",
+    "smrp08c"
+   ],
+   "check": "lfvlgfu"
+  },
+  {
+   "h": "Declared distances",
+   "md": "| Distance | Means |\n| --- | --- |\n| TORA | runway available for the take-off run |\n| TODA | TORA plus clearway |\n| ASDA | TORA plus stopway |\n| LDA | runway available for the landing run |\n\nWith no stopway, ASDA equals TORA. A displaced threshold shortens the LDA.\n\n!trap Clearway goes with **TODA**: it's airspace you climb over. Stopway goes with **ASDA**: it's ground you can stop on.",
+   "notes": [
+    "sofmme6"
+   ],
+   "check": "luawx5l"
+  },
+  {
+   "h": "Markings and lights",
+   "md": "- Runway markings are **white**. Taxiway markings are **yellow**.\n- Mandatory instruction signs are white on red.\n- Threshold lights are **green**, facing the approach. Runway end lights are **red**, facing along the runway.\n- An obstacle `45 m` or less in size has one steady red light on top.\n\n**Holding point:** yellow lines across the taxiway, usually two continuous and two broken. Don't cross towards the runway without ATC permission. The **broken** lines are on the runway side, so you can cross them when vacating.",
+   "notes": [
+    "sibdge0",
+    "sj5c9gx",
+    "sivcnry",
+    "sk9ao8t"
+   ],
+   "check": "l4yy14n"
+  },
+  {
+   "h": "Displaced thresholds",
+   "md": "The threshold is where the usable runway for landing starts. It can be moved up the runway.\n\n| Before the threshold | Means |\n| --- | --- |\n| Arrows | taxi and take off on it, but don't land on it |\n| Crosses | unfit for any movement |\n\nTemporary displacements add chevrons.\n\n!tip Arrows: you may roll on it. Crosses: keep off it. Never land short of the threshold bar.",
+   "notes": [
+    "sgdg8j7"
+   ],
+   "check": "l46o2zc"
+  },
+  {
+   "h": "Runway surface reports",
+   "md": "Runway condition is reported for each **third** of the runway, with a code from `0` (worst) to `6` (best), the coverage, depth and a description.\n\n- **Wet:** visible dampness or water up to `3 mm`.\n- **Contaminated:** more than a quarter of at least one third is covered by snow, slush, ice, frost or standing water.\n\nA **SNOWTAM** is a special NOTAM reporting snow, ice, slush or standing water. It is used all year round.",
+   "notes": [
+    "sild22z"
+   ],
+   "check": "ly5xtwy"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lymupn2",
+   "q": "You will arrive 50 minutes late at an aerodrome expecting you. What should you do?",
+   "o": [
+    "Let them know straight away",
+    "Nothing until after you land",
+    "Call the CAA before departure",
+    "File a new flight plan"
+   ],
+   "a": 0,
+   "why": "At 45 minutes or more late, tell the destination so it doesn't start overdue action. Waiting until you land is the tempting wrong answer.",
+   "ref": {
+    "sec": "ANO rules at aerodromes"
+   }
+  },
+  {
+   "id": "lfvlgfu",
+   "q": "Two aircraft taxi towards each other head-on. What do they do?",
+   "o": [
+    "Both turn left",
+    "Both turn right",
+    "Both stop now",
+    "Larger one continues"
+   ],
+   "a": 1,
+   "why": "On the ground, as in the air, head-on aircraft both turn right.",
+   "ref": {
+    "sec": "Right of way on the ground"
+   }
+  },
+  {
+   "id": "luawx5l",
+   "q": "What does ASDA include beyond the TORA?",
+   "o": [
+    "The clearway",
+    "The stopway",
+    "The threshold",
+    "The approach"
+   ],
+   "a": 1,
+   "why": "ASDA is TORA plus stopway, ground you can stop on. The clearway is added to TORA to make TODA.",
+   "ref": {
+    "sec": "Declared distances"
+   }
+  },
+  {
+   "id": "l4yy14n",
+   "q": "What colour are runway threshold lights?",
+   "o": [
+    "Red",
+    "White",
+    "Green",
+    "Yellow"
+   ],
+   "a": 2,
+   "why": "Threshold lights are green, facing the approach. Runway end lights are red, facing along the runway.",
+   "ref": {
+    "sec": "Runway lights"
+   }
+  },
+  {
+   "id": "l46o2zc",
+   "q": "Arrows lead up to a displaced threshold. What may you do on that area?",
+   "o": [
+    "Land, but not taxi",
+    "Taxi and take off",
+    "Nothing at all there",
+    "Only park aircraft there"
+   ],
+   "a": 1,
+   "why": "Arrows mean you may taxi and take off on it, but not land. Crosses would mean it is unfit for any movement.",
+   "ref": {
+    "sec": "Displaced thresholds"
+   }
+  },
+  {
+   "id": "ly5xtwy",
+   "q": "How many runway sections does a runway condition report cover?",
+   "o": [
+    "Halves",
+    "Quarters",
+    "Thirds",
+    "Fifths"
+   ],
+   "a": 2,
+   "why": "Runway condition is reported for each third of the runway, with a code from 0 to 6.",
+   "ref": {
+    "sec": "Runway surface condition"
+   }
+  },
+  {
+   "id": "lnh9129",
+   "q": "You are vacating the runway and reach a holding point. Which lines do you meet first?",
+   "o": [
+    "The continuous lines",
+    "The broken lines",
+    "The white lines",
+    "The red lines"
+   ],
+   "a": 1,
+   "why": "The broken lines are on the runway side, so you meet them first when vacating and need no clearance to cross.",
+   "ref": {
+    "sec": "Signals on paved runways"
+   }
+  },
+  {
+   "id": "la57f6o",
+   "q": "What colour are taxiway markings?",
+   "o": [
+    "White",
+    "Red",
+    "Green",
+    "Yellow"
+   ],
+   "a": 3,
+   "why": "Taxiway and stand markings are yellow. Runway markings are white.",
+   "ref": {
+    "sec": "Indicators, markings and signs"
+   }
+  },
+  {
+   "id": "l81mgzt",
+   "q": "You need to divert to an aerodrome that requires PPR, because of an emergency. Do you still need PPR?",
+   "o": [
+    "Yes, always needed",
+    "No, not then",
+    "Only if military",
+    "Only if licensed"
+   ],
+   "a": 1,
+   "why": "PPR and the other limits on use don't apply in an in-flight emergency.",
+   "ref": {
+    "sec": "Prior permission (PPR)"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 637 Visual Aids Handbook",
+  "note": "Look at the pictures of runway markings, holding points and displaced thresholds."
+ }
+}

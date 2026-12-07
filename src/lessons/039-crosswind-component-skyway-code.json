@@ -1,0 +1,107 @@
+{
+ "id": "crosswind-component-skyway-code",
+ "topic": "crosswind-component-skyway-code",
+ "title": "Working out the crosswind",
+ "win": "Find the crosswind and headwind components for a runway in your head.",
+ "why": "Before every landing you need to know if the crosswind is within your aircraft's limit and your own.",
+ "minutes": 4,
+ "sections": [
+  {
+   "h": "The components",
+   "md": "Find the **angle** between the runway direction and the wind direction. Then:\n\n- crosswind = wind speed × sin(angle)\n- headwind = wind speed × cos(angle)\n\n| Angle | Crosswind is about |\n| --- | --- |\n| `30°` | half the wind speed |\n| `45°` | 70% |\n| `60°` | 85% |\n| `90°` | all of it |\n\n*Example:* `20 kt` at `60°` gives about `17 kt` crosswind and `10 kt` headwind.\n\n!trap If the wind is more than 90° off the runway, the headwind becomes a **tailwind**.",
+   "notes": [
+    "skerp5m"
+   ],
+   "check": "li64ieq"
+  },
+  {
+   "h": "Using it",
+   "md": "Know your aircraft's crosswind limit, and your own. If you expect a strong crosswind, be confident in the technique or practise with an instructor.\n\nA tailwind of `10%` of lift-off speed increases take-off and landing distances by about `×1.2`.",
+   "notes": [
+    "skoraul"
+   ],
+   "check": "lems8om"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "li64ieq",
+   "q": "The wind is 20 kt at 30° to the runway. What is the crosswind, roughly?",
+   "o": [
+    "5 kt",
+    "10 kt",
+    "14 kt",
+    "17 kt"
+   ],
+   "a": 1,
+   "why": "At 30° the crosswind is about half the wind speed: 10 kt.",
+   "ref": {
+    "sec": "Finding the components"
+   }
+  },
+  {
+   "id": "lems8om",
+   "q": "The wind is 10 kt at 90° to the runway. What is the headwind component?",
+   "o": [
+    "0 kt",
+    "5 kt",
+    "7 kt",
+    "10 kt"
+   ],
+   "a": 0,
+   "why": "At 90° the whole wind is crosswind and the headwind is zero.",
+   "ref": {
+    "sec": "Finding the components"
+   }
+  },
+  {
+   "id": "l07b8eg",
+   "q": "A tailwind of 10% of lift-off speed changes take-off distance by about how much?",
+   "o": [
+    "×1.1",
+    "×1.2",
+    "×1.33",
+    "×1.5"
+   ],
+   "a": 1,
+   "why": "About ×1.2 for both take-off and landing.",
+   "ref": {
+    "sec": "Using it"
+   }
+  },
+  {
+   "id": "lpalbwh",
+   "q": "The wind is 20 kt at 60° to the runway. What is the headwind?",
+   "o": [
+    "5 kt",
+    "10 kt",
+    "17 kt",
+    "20 kt"
+   ],
+   "a": 1,
+   "why": "Headwind = 20 × cos 60° = 10 kt. The 17 kt figure is the crosswind.",
+   "ref": {
+    "sec": "Finding the components"
+   }
+  },
+  {
+   "id": "lql6emf",
+   "q": "The wind is 16 kt at 45° to the runway. What is the crosswind, roughly?",
+   "o": [
+    "8 kt",
+    "11 kt",
+    "14 kt",
+    "16 kt"
+   ],
+   "a": 1,
+   "why": "At 45° the crosswind is about 70%: 16 × 0.7 ≈ 11 kt.",
+   "ref": {
+    "sec": "Finding the components"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "The crosswind chart on page 153 lets you check your mental sums."
+ }
+}

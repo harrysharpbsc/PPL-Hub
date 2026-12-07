@@ -1,0 +1,156 @@
+{
+ "id": "distress-urgency-safety-and-warning",
+ "topic": "distress-urgency-safety-and-warning",
+ "title": "Calling for help: Mayday and Pan",
+ "win": "Tell distress from urgency, make a Mayday call in the right order, and recognise the visual distress and urgency signals.",
+ "why": "In a real emergency you won't have time to think about the format. Knowing it cold means ATC can help you fast.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "Distress or urgency?",
+   "md": "| State | Means | Prefix |\n| --- | --- | --- |\n| Distress | grave or imminent danger, needs **immediate** help | MAYDAY ×3 |\n| Urgency | a safety concern, no immediate help needed | PAN PAN ×3 |\n\nCall first on the frequency **in use**. If you're not in contact with anyone, or get no reply, use `121.5 MHz`. Squawk `7700`, unless you already have a code from the unit you're talking to.",
+   "notes": [
+    "sw5p7bv",
+    "swfot0u"
+   ],
+   "check": "l0a7dc5"
+  },
+  {
+   "h": "The Mayday message",
+   "md": "After MAYDAY ×3:\n\n1. station addressed\n2. your callsign and type\n3. nature of the emergency\n4. your intentions\n5. position, level and heading\n6. pilot qualification, such as \"student pilot\"\n\n!tip A solo student adds STUDENT to the callsign, so ATC keeps the instructions simple.",
+   "notes": [
+    "svvplmw"
+   ],
+   "check": "l829586"
+  },
+  {
+   "h": "Visual signals",
+   "md": "| Signal | Means |\n| --- | --- |\n| SOS by light, red flares, red parachute flare | **distress** |\n| Flashing landing or navigation lights, white flares | I must land, but don't need help |\n| XXX in Morse | an urgent safety message |\n\n!trap Red means distress. White flares and flashing lights only mean you are compelled to land.",
+   "notes": [
+    "svvplmw",
+    "swpoept"
+   ],
+   "check": "lhlmvxa"
+  },
+  {
+   "h": "Danger areas and low fuel",
+   "md": "If you stray into a danger or prohibited area, **leave it as quickly as possible, without descending**, even with no radio instruction.\n\nA **DACS** can give you a crossing clearance. A **DAAIS** only tells you if an area is active.\n\n**Low fuel:** if you believe the aircraft is in danger and you need priority, declare a MAYDAY.",
+   "notes": [
+    "sx9nm3r",
+    "swzo0es"
+   ],
+   "check": "l8dgk94"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l0a7dc5",
+   "q": "Your engine is running rough but you can still reach an airfield safely. Which call fits?",
+   "o": [
+    "MAYDAY call",
+    "PAN PAN",
+    "Blind call",
+    "No call"
+   ],
+   "a": 1,
+   "why": "A safety concern without immediate danger is urgency: PAN PAN. MAYDAY is for grave and imminent danger.",
+   "ref": {
+    "sec": "The two states of emergency"
+   }
+  },
+  {
+   "id": "l829586",
+   "q": "What comes straight after the station addressed in a Mayday message?",
+   "o": [
+    "Your position",
+    "Your callsign",
+    "Your intentions",
+    "The emergency"
+   ],
+   "a": 1,
+   "why": "Station, callsign and type, nature of the emergency, intentions, then position, level and heading.",
+   "ref": {
+    "sec": "Distress signals"
+   }
+  },
+  {
+   "id": "lhlmvxa",
+   "q": "You see a succession of red flares. What do they mean?",
+   "o": [
+    "Distress signal",
+    "Urgency signal",
+    "Must land",
+    "Go around"
+   ],
+   "a": 0,
+   "why": "Red pyrotechnics mean distress. White flares mean an aircraft must land but doesn't need help.",
+   "ref": {
+    "sec": "Distress signals"
+   }
+  },
+  {
+   "id": "l8dgk94",
+   "q": "You find yourself inside an active danger area. What should you do?",
+   "o": [
+    "Descend and leave",
+    "Leave without descending",
+    "Orbit, calling ATC",
+    "Climb and continue"
+   ],
+   "a": 1,
+   "why": "Leave as quickly as possible without descending, even without a radio instruction.",
+   "ref": {
+    "sec": "Danger areas"
+   }
+  },
+  {
+   "id": "lmfvznf",
+   "q": "Which frequency do you use for a Mayday if nobody answers on the one in use?",
+   "o": [
+    "118.0 MHz",
+    "121.5 MHz",
+    "123.45 MHz",
+    "135.48 MHz"
+   ],
+   "a": 1,
+   "why": "121.5 MHz is the emergency frequency, watched continuously.",
+   "ref": {
+    "sec": "The two states of emergency"
+   }
+  },
+  {
+   "id": "ld82k75",
+   "q": "What does a DAAIS tell you about a danger area?",
+   "o": [
+    "Whether it's active",
+    "A crossing clearance",
+    "Its upper limit",
+    "Its lower limit"
+   ],
+   "a": 0,
+   "why": "A DAAIS tells you if the area is active but is not a clearance to cross. A DACS can give a crossing clearance.",
+   "ref": {
+    "sec": "Danger areas"
+   }
+  },
+  {
+   "id": "l8aj86i",
+   "q": "What does XXX in Morse mean?",
+   "o": [
+    "A distress call",
+    "Urgent safety message",
+    "A radio failure",
+    "A lost aircraft"
+   ],
+   "a": 1,
+   "why": "XXX is an urgency signal: an urgent message about the safety of a ship, aircraft, vehicle or person.",
+   "ref": {
+    "sec": "Urgency signals"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 413 Radiotelephony Manual, emergency chapter",
+  "note": "See the worked Mayday and Pan examples."
+ }
+}

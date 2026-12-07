@@ -1,0 +1,131 @@
+{
+ "id": "instrument-flight-rules",
+ "topic": "instrument-flight-rules",
+ "title": "What IFR asks of a pilot",
+ "win": "State the IFR minimum height rule, pick an IFR cruising level, and give a position report in the right order.",
+ "why": "You'll share airspace with IFR traffic, and the exam tests the IFR rules alongside VFR.",
+ "minutes": 5,
+ "sections": [
+  {
+   "h": "The minimum height rule",
+   "md": "Except for take-off and landing, an IFR flight stays above the minimum altitude set by the state. Where none is set:\n\n- at least `1,000 ft` above the highest obstacle within `8 km`\n- at least `2,000 ft` over high or mountainous terrain\n\n!trap It's 8 km of your position. The 600 m figure belongs to the congested-area low-flying rule.",
+   "notes": [
+    "s56psu6"
+   ],
+   "check": "lsg15f9"
+  },
+  {
+   "h": "Cruising levels",
+   "md": "In level flight above `3,000 ft` amsl (or the transition altitude if higher), use the semicircular rule on 1013:\n\n| Magnetic track | IFR | VFR |\n| --- | --- | --- |\n| `000°–179°` | odd thousands | odd + 500 |\n| `180°–359°` | even thousands | even + 500 |",
+   "notes": [
+    "s4wq757"
+   ],
+   "check": "l0rvdis"
+  },
+  {
+   "h": "Flight plans, clearances and reports",
+   "md": "Before any IFR flight in controlled airspace, file a **flight plan** and get an **ATC clearance**, in IMC or VMC.\n\nYou may cancel IFR and continue VFR if you can stay in VMC. Tell ATC.\n\nPosition reports go in this order: **callsign, position, time, level, next position and estimate**.",
+   "notes": [
+    "s4mqlg8",
+    "s6kntb1"
+   ],
+   "check": "lh9vk3l"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lsg15f9",
+   "q": "Over flat land with no state minimum, how high must an IFR flight be above obstacles?",
+   "o": [
+    "500 ft within 600 m",
+    "1,000 ft within 8 km",
+    "2,000 ft within 8 km",
+    "1,000 ft within 600 m"
+   ],
+   "a": 1,
+   "why": "1,000 ft above the highest obstacle within 8 km; 2,000 ft over high terrain. 600 m is the congested-area rule.",
+   "ref": {
+    "sec": "The minimum height rule"
+   }
+  },
+  {
+   "id": "l0rvdis",
+   "q": "An IFR flight on magnetic track 090°. Which level fits?",
+   "o": [
+    "FL40",
+    "FL45",
+    "FL50",
+    "FL55"
+   ],
+   "a": 2,
+   "why": "090° is eastbound, so IFR uses odd thousands: FL50. FL55 is the VFR level.",
+   "ref": {
+    "sec": "Cruising levels"
+   }
+  },
+  {
+   "id": "lh9vk3l",
+   "q": "What comes straight after the callsign in an IFR position report?",
+   "o": [
+    "Position",
+    "Time",
+    "Level",
+    "Estimate"
+   ],
+   "a": 0,
+   "why": "The order is callsign, position, time, level, next position and estimate.",
+   "ref": {
+    "sec": "Position reports"
+   }
+  },
+  {
+   "id": "ll89sxg",
+   "q": "When does an IFR flight in controlled airspace need a flight plan?",
+   "o": [
+    "Only in IMC",
+    "Only at night",
+    "Only Class A",
+    "On every flight"
+   ],
+   "a": 3,
+   "why": "Every IFR flight in controlled airspace needs a flight plan and clearance, in IMC or VMC.",
+   "ref": {
+    "sec": "Flight plan and ATC clearance"
+   }
+  },
+  {
+   "id": "lfgy0o7",
+   "q": "Over mountainous terrain, how high must an IFR flight be above obstacles within 8 km?",
+   "o": [
+    "500 ft",
+    "1,000 ft",
+    "1,500 ft",
+    "2,000 ft"
+   ],
+   "a": 3,
+   "why": "2,000 ft over high or mountainous terrain; 1,000 ft elsewhere.",
+   "ref": {
+    "sec": "The minimum height rule"
+   }
+  },
+  {
+   "id": "lvvq1pb",
+   "q": "An IFR flight on magnetic track 270°, above the transition altitude. Which level fits?",
+   "o": [
+    "FL50",
+    "FL55",
+    "FL60",
+    "FL65"
+   ],
+   "a": 2,
+   "why": "270° is westbound, so even thousands: FL60. FL65 is the westbound VFR level.",
+   "ref": {
+    "sec": "Cruising levels: the semicircular rule"
+   }
+  }
+ ],
+ "primary": {
+  "title": "UK SERA, section 5 (VMC and VFR/IFR rules)",
+  "note": "SERA.5015 to SERA.5025 are short: read them for the exact wording."
+ }
+}

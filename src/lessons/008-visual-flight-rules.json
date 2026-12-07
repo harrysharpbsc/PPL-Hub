@@ -1,0 +1,154 @@
+{
+ "id": "visual-flight-rules",
+ "topic": "visual-flight-rules",
+ "title": "The VFR minima",
+ "win": "Say whether the weather lets you fly VFR at a given height, in a given airspace class, by day or at night.",
+ "why": "As a PPL holder without an instrument rating you must stay in VMC. The minima are among the most examined numbers in Air Law.",
+ "minutes": 7,
+ "sections": [
+  {
+   "h": "VFR and VMC",
+   "md": "A basic PPL holder needs to see outside for both attitude and navigation. The **Visual Flight Rules** set minimum visibility and distance from cloud; weather that meets them is **VMC**.\n\nThere are only two categories of flight: **VFR** or **IFR**.\n\nUnder VFR you alone are responsible for separation from other aircraft and terrain.",
+   "notes": [
+    "s1ygvom"
+   ],
+   "check": "lyh3vky"
+  },
+  {
+   "h": "The minima table",
+   "md": "| Where | Visibility | From cloud |\n| --- | --- | --- |\n| At or above `FL100` | `8 km` | `1,500 m` horizontally, `1,000 ft` vertically |\n| Below FL100 | `5 km` | `1,500 m`, `1,000 ft` |\n| Class F and G, at or below `3,000 ft` amsl | `5 km` | clear of cloud, surface in sight |\n\nIn F and G at or below 3,000 ft, the visibility can drop to `1,500 m` if you fly at `140 kt` or less.\n\n**UK Class D** at or below 3,000 ft: by day, at 140 kt or less, clear of cloud with the surface in sight and `5 km` visibility.\n\n!trap The 3,000 ft limit is 3,000 ft amsl or 1,000 ft above terrain, **whichever is higher**.",
+   "notes": [
+    "s28ghdl"
+   ],
+   "check": "l4t55nq"
+  },
+  {
+   "h": "Into a control zone",
+   "md": "Unless you are cleared Special VFR, you may not take off, land or enter the ATZ of an aerodrome in a CTR when the reported **ground visibility** is below `5 km` or the **cloud ceiling** below `1,500 ft`.\n\nIn Class C and D you give ATC your flight details and need a **clearance**. Keep a listening watch and follow ATC instructions.",
+   "notes": [
+    "s1ehoao",
+    "s1oh9zn"
+   ],
+   "check": "lufdmjr"
+  },
+  {
+   "h": "Night VFR",
+   "md": "Night runs from half an hour after sunset to half an hour before sunrise.\n\n- cloud ceiling at least `1,500 ft`\n- ground visibility at least `5 km`\n- at or below 3,000 ft, keep the surface in sight\n- except taking off and landing, at least `1,000 ft` above the highest obstacle within `8 km` (`2,000 ft` over high ground)\n\nLeaving the aerodrome's vicinity at night, file a flight plan (booking out counts) and set up two-way radio contact.",
+   "notes": [
+    "s32fagi"
+   ],
+   "check": "l25kuah"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lyh3vky",
+   "q": "What is the VFR flight visibility minimum at FL120?",
+   "o": [
+    "1,500 m",
+    "5 km",
+    "8 km",
+    "10 km"
+   ],
+   "a": 2,
+   "why": "At or above FL100 you need 8 km. Below FL100 it's 5 km.",
+   "ref": {
+    "sec": "VMC minima by airspace class"
+   }
+  },
+  {
+   "id": "l4t55nq",
+   "q": "In Class G at 2,000 ft amsl, flying at 120 kt, what is the lowest flight visibility allowed?",
+   "o": [
+    "800 m",
+    "1,500 m",
+    "5 km",
+    "8 km"
+   ],
+   "a": 1,
+   "why": "In F and G at or below 3,000 ft you can go down to 1,500 m at 140 kt or less. 800 m is for helicopters.",
+   "ref": {
+    "sec": "VMC minima by airspace class"
+   }
+  },
+  {
+   "id": "lufdmjr",
+   "q": "Without Special VFR, what cloud ceiling do you need to land at an aerodrome in a CTR?",
+   "o": [
+    "600 ft",
+    "1,000 ft",
+    "1,500 ft",
+    "3,000 ft"
+   ],
+   "a": 2,
+   "why": "1,500 ft ceiling and 5 km ground visibility. 600 ft is the Special VFR limit.",
+   "ref": {
+    "sec": "VFR into a control zone"
+   }
+  },
+  {
+   "id": "l25kuah",
+   "q": "What is the night VFR ground visibility minimum?",
+   "o": [
+    "1,500 m",
+    "3 km",
+    "5 km",
+    "8 km"
+   ],
+   "a": 2,
+   "why": "Night VFR needs a 5 km ground visibility and a 1,500 ft ceiling.",
+   "ref": {
+    "sec": "Night VFR"
+   }
+  },
+  {
+   "id": "l3o3hjp",
+   "q": "Below FL100 in Class C, how far must you stay vertically from cloud?",
+   "o": [
+    "500 ft",
+    "1,000 ft",
+    "1,500 ft",
+    "Just clear"
+   ],
+   "a": 1,
+   "why": "Outside the F/G low-level exception you stay 1,000 ft vertically and 1,500 m horizontally from cloud.",
+   "ref": {
+    "sec": "VMC minima by airspace class"
+   }
+  },
+  {
+   "id": "lkhyhj7",
+   "q": "At night, over flat land, how high must you stay above obstacles within 8 km?",
+   "o": [
+    "500 ft",
+    "1,000 ft",
+    "1,500 ft",
+    "2,000 ft"
+   ],
+   "a": 1,
+   "why": "1,000 ft above the highest obstacle within 8 km; 2,000 ft over high or mountainous terrain.",
+   "ref": {
+    "sec": "Night VFR"
+   }
+  },
+  {
+   "id": "lw4en7q",
+   "q": "Inside UK Class D at 2,000 ft by day, at 120 kt, what do you need?",
+   "o": [
+    "Clear of cloud, surface in sight",
+    "1,500 m and 1,000 ft clear",
+    "Only 1,500 m flight visibility here",
+    "Nothing beyond your own ATC clearance"
+   ],
+   "a": 0,
+   "why": "UK Class D at or below 3,000 ft by day at 140 kt or less: clear of cloud with the surface in sight and 5 km visibility.",
+   "ref": {
+    "sec": "VMC minima by airspace class"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "The VMC minima table is worth printing and keeping in your flight bag."
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "id": "rules-of-the-air-essentials-skyway-code",
+ "topic": "rules-of-the-air-essentials-skyway-code",
+ "title": "Rules of the air, the Skyway Code way",
+ "win": "Apply the Skyway Code's summary of the rules of the air: the PIC's duties, low flying and right of way in the air and on the ground.",
+ "why": "This is the CAA's own plain-English version of the rules. It's a quick way to check you have the main points straight.",
+ "minutes": 5,
+ "sections": [
+  {
+   "h": "Which rules, and who is responsible",
+   "md": "In the UK you follow **UK SERA**, the **UK Rules of the Air Regulations 2015** and the general permissions in ORS4.\n\nIn another state, follow both your state of registry's rules and that state's, whichever is more limiting. If they conflict, **the state you are in** wins.\n\nThe **pilot in command** has final authority and is always responsible for compliance, even when not touching the controls. Depart from the rules only if absolutely necessary for safety.",
+   "notes": [
+    "s98um9z",
+    "s8yv0l0"
+   ],
+   "check": "luotam2"
+  },
+  {
+   "h": "Low flying",
+   "md": "- Except taking off or landing, stay at least `500 ft` from any person, vessel, vehicle or structure.\n- Over congested areas or open-air assemblies: `1,000 ft` above the highest obstacle within `600 m`, and high enough to land clear.\n- No aerobatics over congested areas.\n\n!tip In a single-engine aircraft, keep high enough to glide clear of congested areas.",
+   "notes": [
+    "s9sttnx"
+   ],
+   "check": "leqfl7c"
+  },
+  {
+   "h": "Right of way, in the air and on the ground",
+   "md": "| Situation | In the air | On the ground |\n| --- | --- | --- |\n| Head-on | both turn right | both stop and turn right |\n| Converging | give way to the one on your right | give way to the one on your right |\n| Overtaking | pass to the right | pass left or right |\n\nPowered aircraft give way to all other categories. On the ground, taxiing aircraft give way to those taking off, and emergency vehicles have priority over all surface traffic.\n\n!tip \"On the right, in the right.\"",
+   "notes": [
+    "s9iu7yy",
+    "s84w7i3"
+   ],
+   "check": "ldzkjcg"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "luotam2",
+   "q": "In another state, the rules of your state of registry conflict with theirs. Which wins?",
+   "o": [
+    "The state you're in",
+    "Your state of registry",
+    "Whichever is less limiting",
+    "ICAO's rules always win"
+   ],
+   "a": 0,
+   "why": "Where the rules conflict, those of the state you are in take precedence.",
+   "ref": {
+    "sec": "Which rules apply"
+   }
+  },
+  {
+   "id": "leqfl7c",
+   "q": "How close may you fly to a person, vessel or vehicle, except taking off or landing?",
+   "o": [
+    "No closer than 150 ft",
+    "No closer than 500 ft",
+    "No closer than 1,000 ft",
+    "No closer than 600 m"
+   ],
+   "a": 1,
+   "why": "Stay at least 500 ft away. 1,000 ft above obstacles within 600 m is the congested-area rule.",
+   "ref": {
+    "sec": "Low flying and congested areas"
+   }
+  },
+  {
+   "id": "ldzkjcg",
+   "q": "Taxiing, you meet another aircraft head-on. What do you both do?",
+   "o": [
+    "Both stop, then turn right",
+    "Both stop, then turn left",
+    "The larger aircraft just continues",
+    "The left one stops first"
+   ],
+   "a": 0,
+   "why": "On the ground head-on, both stop and turn right.",
+   "ref": {
+    "sec": "Right of way on the ground"
+   }
+  },
+  {
+   "id": "lm7bghb",
+   "q": "Who has final authority over the aircraft?",
+   "o": [
+    "The pilot in command",
+    "The aircraft's registered owner",
+    "The air traffic controller",
+    "The supervising flight instructor"
+   ],
+   "a": 0,
+   "why": "The PIC has final authority and is always responsible for compliance, even when not at the controls.",
+   "ref": {
+    "sec": "Pilot in command"
+   }
+  },
+  {
+   "id": "lcw05bl",
+   "q": "When overtaking on the ground, which side may you pass?",
+   "o": [
+    "Left or right",
+    "Right side only",
+    "Left side only",
+    "Neither side, ever"
+   ],
+   "a": 0,
+   "why": "On the ground the overtaker may pass on either side. In the air you pass to the right.",
+   "ref": {
+    "sec": "Right of way on the ground"
+   }
+  },
+  {
+   "id": "l3tbjml",
+   "q": "Which gives way when converging with any other category?",
+   "o": [
+    "Powered aircraft",
+    "Glider pilots",
+    "Balloon pilots",
+    "Airship pilots"
+   ],
+   "a": 0,
+   "why": "Powered aircraft give way to all other categories.",
+   "ref": {
+    "sec": "Right of way in the air"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Pages 57 to 63 are the source of this topic."
+ }
+}

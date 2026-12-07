@@ -1,0 +1,132 @@
+{
+ "id": "vfr-ifr-and-special-vfr-skyway-code",
+ "topic": "vfr-ifr-and-special-vfr-skyway-code",
+ "title": "VFR, Special VFR and IFR at a glance",
+ "win": "Check the weather against VFR, night VFR and Special VFR minima before you go.",
+ "why": "These are the go or no-go numbers. Knowing them saves you from flying into weather you can't legally, or safely, fly in.",
+ "minutes": 5,
+ "sections": [
+  {
+   "h": "Day VFR minima",
+   "md": "| Where | Visibility | From cloud |\n| --- | --- | --- |\n| At or above FL100 | `8 km` | `1,500 m`, `1,000 ft` |\n| Below FL100 | `5 km` | `1,500 m`, `1,000 ft` |\n| Class F and G, at or below 3,000 ft | `5 km` | clear of cloud, surface in sight |\n\n**UK Class D:** by day, at or below 3,000 ft and 140 kt or less, clear of cloud with 5 km. **UK Class G:** 5 km can drop to `1,500 m` by day at 140 kt or less.\n\nYou can't take off or land VFR in a CTR if the ceiling is under `1,500 ft` or ground visibility under `5 km`. Ask for Special VFR instead.",
+   "notes": [
+    "sfjnc58",
+    "sftmxu7"
+   ],
+   "check": "l3da7j0"
+  },
+  {
+   "h": "Night VFR",
+   "md": "- Same rules as by day, but **no** 1,500 m reduction in Class G.\n- Cloud ceiling at least `1,500 ft`.\n- In sight of the surface at or below 3,000 ft.\n- File a flight plan if leaving the aerodrome's vicinity.",
+   "notes": [
+    "sg3mjj6"
+   ],
+   "check": "ljxwvrv"
+  },
+  {
+   "h": "Special VFR and IFR",
+   "md": "**Special VFR** lets you fly in a CTR below VMC without flying IFR. ATC separates you from IFR and other SVFR traffic. You need to be clear of cloud, in sight of the surface, with `1,500 m` flight visibility at `140 kt` or less.\n\n**IFR** needs an instrument qualification. Stay `1,000 ft` above the highest obstacle within `8 km` (`2,000 ft` in mountainous areas).",
+   "notes": [
+    "sgdm585",
+    "sefoxdc"
+   ],
+   "check": "l4xfac3"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l3da7j0",
+   "q": "By day in UK Class G at 2,000 ft and 100 kt, what is the minimum flight visibility?",
+   "o": [
+    "800 m",
+    "1,500 m",
+    "5 km",
+    "8 km"
+   ],
+   "a": 1,
+   "why": "In UK Class G, 5 km may reduce to 1,500 m by day, in sight of the surface, at 140 kt or less.",
+   "ref": {
+    "sec": "VMC minima"
+   }
+  },
+  {
+   "id": "ljxwvrv",
+   "q": "Can you use the 1,500 m Class G visibility reduction at night?",
+   "o": [
+    "No, never at night",
+    "Yes, below 140 kt",
+    "Yes, below 3,000 ft",
+    "With a flight plan"
+   ],
+   "a": 0,
+   "why": "At night the Class G 1,500 m reduction is not permitted.",
+   "ref": {
+    "sec": "VFR at night"
+   }
+  },
+  {
+   "id": "l4xfac3",
+   "q": "What flight visibility does Special VFR need for an aeroplane?",
+   "o": [
+    "800 m",
+    "1,500 m",
+    "3 km",
+    "5 km"
+   ],
+   "a": 1,
+   "why": "1,500 m for aeroplanes; 800 m is for helicopters.",
+   "ref": {
+    "sec": "Special VFR"
+   }
+  },
+  {
+   "id": "lw0dzo7",
+   "q": "What is the minimum cloud ceiling for VFR at night?",
+   "o": [
+    "600 ft",
+    "1,000 ft",
+    "1,500 ft",
+    "3,000 ft"
+   ],
+   "a": 2,
+   "why": "Night VFR needs a ceiling of at least 1,500 ft.",
+   "ref": {
+    "sec": "VFR at night"
+   }
+  },
+  {
+   "id": "lp5uw5r",
+   "q": "The CTR aerodrome reports a 1,200 ft ceiling. Can you depart VFR?",
+   "o": [
+    "No, ask for Special VFR",
+    "Yes, if visibility is good",
+    "Yes, at 140 kt maximum",
+    "Only with a radar service"
+   ],
+   "a": 0,
+   "why": "VFR take-off in a CTR needs a 1,500 ft ceiling and 5 km. Below that, request Special VFR.",
+   "ref": {
+    "sec": "Other VFR requirements"
+   }
+  },
+  {
+   "id": "l02ccz4",
+   "q": "How high must an IFR flight be over mountainous areas?",
+   "o": [
+    "500 ft above obstacles",
+    "1,000 ft above obstacles",
+    "1,500 ft above obstacles",
+    "2,000 ft above obstacles"
+   ],
+   "a": 3,
+   "why": "2,000 ft above the highest obstacle within 8 km in mountainous areas; 1,000 ft elsewhere.",
+   "ref": {
+    "sec": "IFR"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Pages 64 to 67 hold the VMC table and the Special VFR rules."
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "id": "avoiding-collisions-skyway-code",
+ "topic": "avoiding-collisions-skyway-code",
+ "title": "Seeing and being seen",
+ "win": "Run an effective lookout scan and use the habits that cut your mid-air collision risk.",
+ "why": "Almost all mid-air collisions happen in good weather, at low level, and about half near aerodromes. Your lookout is your main defence.",
+ "minutes": 5,
+ "sections": [
+  {
+   "h": "Where the risk is",
+   "md": "- Almost all mid-air collisions happen in **good VMC** at relatively low level.\n- About **half** happen near aerodromes, many in the circuit.\n- No pilot sees `100%` of traffic.\n\nReduce the risk:\n\n- avoid choke points at beacons and VRPs\n- randomise your cruising level: `2,200 ft`, not 2,000 ft\n- avoid gliding sites and the final approach tracks of aerodromes",
+   "notes": [
+    "sk5cr13",
+    "sjvd5c4"
+   ],
+   "check": "l17zxrl"
+  },
+  {
+   "h": "The scan",
+   "md": "- Keep your eyes inside the cockpit no more than `25%` of the time.\n- Move your eyes in steps of about `10°`, pausing at least `1 second` on each. Eyes struggle to spot movement while the head is moving.\n- Keep the windscreen clean, and brief a passenger to help.",
+   "notes": [
+    "skpbyf1"
+   ],
+   "check": "lwoltdv"
+  },
+  {
+   "h": "Being seen",
+   "md": "**Electronic conspicuity** lets ATC and other aircraft detect you. The transponder is the commonest device. The CAA's preferred system is **ADS-B** on `1090 MHz`.\n\nDevices don't always talk to each other, and they never replace a good lookout.\n\nStrobes and beacon on at all times once you enter the runway. Landing lights on near aerodromes and in busy airspace.",
+   "notes": [
+    "skfccq2"
+   ],
+   "check": "l8nnyjd"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l17zxrl",
+   "q": "In what weather do most mid-air collisions happen?",
+   "o": [
+    "Good VMC",
+    "Marginal VMC",
+    "At night",
+    "In cloud"
+   ],
+   "a": 0,
+   "why": "Almost all happen in good VMC at relatively low level.",
+   "ref": {
+    "sec": "The risk"
+   }
+  },
+  {
+   "id": "lwoltdv",
+   "q": "What share of your time should your eyes be inside the cockpit, at most?",
+   "o": [
+    "10%",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "a": 1,
+   "why": "No more than 25% of the time.",
+   "ref": {
+    "sec": "The visual scan"
+   }
+  },
+  {
+   "id": "l8nnyjd",
+   "q": "How far should each step of your scan be?",
+   "o": [
+    "About 10°",
+    "About 30°",
+    "About 45°",
+    "About 90°"
+   ],
+   "a": 0,
+   "why": "About 10°, pausing at least a second on each.",
+   "ref": {
+    "sec": "The visual scan"
+   }
+  },
+  {
+   "id": "lal7gx7",
+   "q": "Which electronic conspicuity system does the CAA prefer?",
+   "o": [
+    "ADS-B on 1090 MHz",
+    "FLARM collision warning units",
+    "PilotAware traffic display units",
+    "Mode A transponders only"
+   ],
+   "a": 0,
+   "why": "The CAA's preferred national system is ADS-B on 1090 MHz.",
+   "ref": {
+    "sec": "Electronic and visual conspicuity"
+   }
+  },
+  {
+   "id": "lcq9ti5",
+   "q": "Why cruise at 2,200 ft rather than 2,000 ft?",
+   "o": [
+    "To avoid bunched traffic",
+    "It's a legal requirement",
+    "It saves more fuel",
+    "ATC prefer odd levels"
+   ],
+   "a": 0,
+   "why": "Randomising levels avoids traffic bunched at round numbers.",
+   "ref": {
+    "sec": "Mitigations"
+   }
+  },
+  {
+   "id": "ljwfzcj",
+   "q": "Roughly what share of mid-air collisions happen near aerodromes?",
+   "o": [
+    "About a tenth",
+    "About a quarter",
+    "About one half",
+    "Almost every one"
+   ],
+   "a": 2,
+   "why": "Around half happen near aerodromes, many in the circuit.",
+   "ref": {
+    "sec": "The risk"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Pages 129 to 132: collision avoidance."
+ }
+}

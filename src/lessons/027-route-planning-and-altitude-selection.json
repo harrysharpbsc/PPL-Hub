@@ -1,0 +1,154 @@
+{
+ "id": "route-planning-and-altitude-selection",
+ "topic": "route-planning-and-altitude-selection",
+ "title": "Planning a route and choosing your altitude",
+ "win": "Fill in a PLOG, set a safety altitude from the chart, and pick a cruising altitude and descent point.",
+ "why": "A good plan on paper is what keeps you clear of terrain and controlled airspace when your workload is high in the air.",
+ "minutes": 7,
+ "sections": [
+  {
+   "h": "The PLOG",
+   "md": "A **pilot's log** holds the headings, distances and times for each leg, the frequencies, the planned and safety altitudes, and the fuel plan.\n\n- Gross-error check every figure: 030° and 300° look alike.\n- Plot the route on a paper chart as a backup to your moving map.\n- Note hazards along the way: aerodromes, danger areas, parachuting and glider sites.",
+   "notes": [
+    "sfp9ou2"
+   ],
+   "check": "lbiupf6"
+  },
+  {
+   "h": "Safety altitude",
+   "md": "The **Maximum Elevation Figure** (MEF) is the large figure in each lat/long box on the VFR chart. It is the higher of the highest obstacle, or the highest terrain plus `300 ft`.\n\n- Study at least `5 NM` either side of track.\n- There's no legal VFR safety altitude, but add `500 ft` or `1,000 ft` over the highest obstacle or terrain.\n- Below your safety altitude, don't descend further without turning back or diverting.",
+   "notes": [
+    "sfz9aj1"
+   ],
+   "check": "lmdt7su"
+  },
+  {
+   "h": "Cruising altitude and descent",
+   "md": "Avoid **whole-number** altitudes like 3,000 ft, where traffic bunches. Pick something like `4,200 ft`.\n\nFlying higher gives a better view, a longer glide and better radio reception.\n\n**Descent planning:** `3 NM` for every `1,000 ft`. Ground speed × 5 gives the descent rate: at `100 kt`, about `500 ft/min`.",
+   "notes": [
+    "sf5ahg4"
+   ],
+   "check": "lhgclu2"
+  },
+  {
+   "h": "Avoiding infringements",
+   "md": "- Plan a route that clearly avoids controlled airspace, rather than skirting its edges.\n- **Take 2:** keep `2 NM` or `200 ft` clear of controlled airspace, danger areas and ATZs.\n- Use the relevant aerodrome QNH, not the RPS, near airspace defined by altitude.\n- For a transit, call about `10 minutes` before the boundary, and have a plan B.",
+   "notes": [
+    "sffa353",
+    "selba26"
+   ],
+   "check": "l0mdj0r"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lbiupf6",
+   "q": "The MEF is the higher of the highest obstacle and what?",
+   "o": [
+    "Highest terrain plus 300 ft",
+    "Highest terrain plus 500 ft",
+    "Highest terrain plus 1,000 ft",
+    "Highest terrain plus 100 ft"
+   ],
+   "a": 0,
+   "why": "The MEF is the higher of the highest obstacle, or the highest terrain plus 300 ft.",
+   "ref": {
+    "sec": "Maximum Elevation Figure and safety altitude"
+   }
+  },
+  {
+   "id": "lmdt7su",
+   "q": "How far either side of track should you study the chart?",
+   "o": [
+    "At least 2 NM",
+    "At least 5 NM",
+    "At least 10 NM",
+    "At least 1 NM"
+   ],
+   "a": 1,
+   "why": "At least 5 NM either side of track.",
+   "ref": {
+    "sec": "Maximum Elevation Figure and safety altitude"
+   }
+  },
+  {
+   "id": "lhgclu2",
+   "q": "You cruise at 6,000 ft. Using 3 NM per 1,000 ft, how far out should you start down to 2,000 ft?",
+   "o": [
+    "6 NM",
+    "12 NM",
+    "18 NM",
+    "24 NM"
+   ],
+   "a": 1,
+   "why": "You lose 4,000 ft, so 4 × 3 = 12 NM.",
+   "ref": {
+    "sec": "Choosing a cruising altitude"
+   }
+  },
+  {
+   "id": "l0mdj0r",
+   "q": "At 90 kt ground speed, what descent rate gives a 3° path?",
+   "o": [
+    "About 300 ft/min",
+    "About 450 ft/min",
+    "About 600 ft/min",
+    "About 900 ft/min"
+   ],
+   "a": 1,
+   "why": "Ground speed × 5: 90 × 5 = 450 ft/min.",
+   "ref": {
+    "sec": "Choosing a cruising altitude"
+   }
+  },
+  {
+   "id": "lyj5zkd",
+   "q": "Why avoid cruising at whole-number altitudes like 3,000 ft?",
+   "o": [
+    "Traffic bunches there",
+    "They are illegal",
+    "ATC can't see",
+    "Altimeters read wrong"
+   ],
+   "a": 0,
+   "why": "Many pilots pick round numbers, so traffic bunches there. Pick a random altitude instead.",
+   "ref": {
+    "sec": "Choosing a cruising altitude"
+   }
+  },
+  {
+   "id": "lw1dlib",
+   "q": "How far ahead should you request a transit of controlled airspace?",
+   "o": [
+    "About 2 minutes",
+    "About 10 minutes",
+    "About 30 minutes",
+    "About 1 hour"
+   ],
+   "a": 1,
+   "why": "Request about 10 minutes before the boundary.",
+   "ref": {
+    "sec": "Planning a transit of CAS"
+   }
+  },
+  {
+   "id": "l4fi5e8",
+   "q": "What does Take 2 ask of you?",
+   "o": [
+    "2 NM or 200 ft clear",
+    "2 minutes of extra fuel carried",
+    "Two radios tuned at all times",
+    "Two charts carried on board always"
+   ],
+   "a": 0,
+   "why": "Keep 2 NM or 200 ft from controlled airspace and other notified areas.",
+   "ref": {
+    "sec": "Avoiding infringements"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Pages 41 to 45 walk through planning a route."
+ }
+}

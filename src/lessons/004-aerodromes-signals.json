@@ -1,0 +1,180 @@
+{
+ "id": "aerodromes-signals",
+ "topic": "aerodromes",
+ "part": 2,
+ "title": "Aerodrome signals without a radio",
+ "win": "Read the signals area, ATC light signals and the main marshalling signals.",
+ "why": "If your radio fails, ATC talks to you with lights, and the signals area tells you which way to land. The exam asks the meanings directly.",
+ "minutes": 8,
+ "sections": [
+  {
+   "h": "Beacons",
+   "md": "- **Identification beacon:** a two-letter Morse group every `12` seconds. **Green** at civil aerodromes, **red** at military ones.\n- **Aerodrome beacon:** alternating flashes, usually white/white.\n\nExpect them at night, and by day in poor visibility.",
+   "notes": [
+    "snbo7ma"
+   ],
+   "check": "lhaxjrk"
+  },
+  {
+   "h": "The signals area",
+   "md": "Signals laid on the ground are read from the air. Signals on the mast are read on the ground.\n\n| Signal | Means |\n| --- | --- |\n| White T | land along the shaft, towards the cross-arm |\n| White dumb-bell | keep to hard surfaces on the ground |\n| Red square, one yellow diagonal | manoeuvring area in poor state |\n| Red square, yellow diagonal cross | landing prohibited |\n| Red and yellow arrow, clockwise | right-hand circuit |\n| Double white cross | gliding in progress |\n| White H | helicopters land only in the marked area |\n\n!tip Circuit flags match navigation lights: red flag left-hand, green flag right-hand.",
+   "notes": [
+    "sjpbguv",
+    "sjfbv5w",
+    "sg3gmu8"
+   ],
+   "check": "l8344dh"
+  },
+  {
+   "h": "ATC light signals",
+   "md": "| Light | In flight | On the ground |\n| --- | --- | --- |\n| Steady green | cleared to land | cleared to take off |\n| Flashing green | return and wait to land | cleared to taxi |\n| Steady red | give way and keep circling | stop |\n| Flashing red | don't land, aerodrome closed | move clear of the landing area |\n| Flashing white | land here after a steady green | return to your starting point |\n\nA **red flare** means don't land for now, whatever earlier instructions said.\n\n!trap On the ground, steady green is take-off, not taxi. Flashing green is taxi.",
+   "notes": [
+    "se2pmb4"
+   ],
+   "check": "lfwfp4k"
+  },
+  {
+   "h": "Signals from your aircraft",
+   "md": "- Flashing landing or navigation lights: **I am compelled to land**.\n- Red flare: **immediate assistance required**.\n- Green flare at night: **may I land?**",
+   "notes": [
+    "secp803"
+   ],
+   "check": "lkx3xwi"
+  },
+  {
+   "h": "Marshalling",
+   "md": "| Marshaller | Means |\n| --- | --- |\n| Arms beckoning up and back | move ahead |\n| Arms crossed above the head | stop |\n| Arms down, palms down, up and down | slow down |\n| Hand level with chest, moved sideways | cut engines |\n| Right arm raised, palm forward | all clear |\n\nTo turn, the marshaller holds one arm down and beckons with the other. **Right arm down, left beckoning:** turn to port. **Left arm down, right beckoning:** turn to starboard.",
+   "notes": [
+    "semotp2",
+    "sf6o130"
+   ],
+   "check": "lscapjn"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lhaxjrk",
+   "q": "What colour does a civil aerodrome identification beacon flash?",
+   "o": [
+    "Red",
+    "Green",
+    "White",
+    "Yellow"
+   ],
+   "a": 1,
+   "why": "Civil identification beacons are green; military ones are red.",
+   "ref": {
+    "sec": "Aeronautical light beacons"
+   }
+  },
+  {
+   "id": "l8344dh",
+   "q": "You see a red square with a yellow diagonal cross in the signals area. What does it mean?",
+   "o": [
+    "Landing is prohibited here",
+    "Take special care landing",
+    "Gliding is in progress",
+    "Right-hand circuit in use"
+   ],
+   "a": 0,
+   "why": "A yellow diagonal cross means landing is prohibited. A single diagonal means the area is in poor state, so take special care.",
+   "ref": {
+    "sec": "Signals area: circuit direction and warnings"
+   }
+  },
+  {
+   "id": "lfwfp4k",
+   "q": "On the ground, you get a steady green light from the tower. What does it mean?",
+   "o": [
+    "Cleared to taxi now",
+    "Cleared to take off",
+    "Return to the start",
+    "Move clear of runway"
+   ],
+   "a": 1,
+   "why": "On the ground a steady green is take-off. Flashing green is the one that clears you to taxi.",
+   "ref": {
+    "sec": "Light signals from ATC"
+   }
+  },
+  {
+   "id": "lkx3xwi",
+   "q": "In flight, you get a flashing red light from the tower. What does it mean?",
+   "o": [
+    "Give way and circle",
+    "Do not land here",
+    "Land after the green",
+    "Return and wait here"
+   ],
+   "a": 1,
+   "why": "Flashing red in flight means the aerodrome is not available: don't land. Steady red means give way and keep circling.",
+   "ref": {
+    "sec": "Light signals from ATC"
+   }
+  },
+  {
+   "id": "lscapjn",
+   "q": "What does a red flag on the signals mast mean?",
+   "o": [
+    "Left-hand circuit",
+    "Right-hand circuit",
+    "Glider flying",
+    "Landing prohibited"
+   ],
+   "a": 0,
+   "why": "A red flag is a left-hand circuit, green is right-hand, like red port and green starboard lights.",
+   "ref": {
+    "sec": "Signals area: circuit direction and warnings"
+   }
+  },
+  {
+   "id": "lc18otu",
+   "q": "A marshaller crosses their arms above their head. What do you do?",
+   "o": [
+    "Stop",
+    "Slow",
+    "Turn",
+    "Start"
+   ],
+   "a": 0,
+   "why": "Arms crossed above the head means stop; the speed shows how urgent it is.",
+   "ref": {
+    "sec": "Marshalling signals: marshaller to pilot"
+   }
+  },
+  {
+   "id": "loyaz4l",
+   "q": "You flash your landing lights on and off at an aerodrome. What does that tell them?",
+   "o": [
+    "I am compelled to land",
+    "I need assistance right now",
+    "May I land here please",
+    "I am unable to comply"
+   ],
+   "a": 0,
+   "why": "Flashing landing or navigation lights means you are compelled to land. A red flare asks for immediate assistance.",
+   "ref": {
+    "sec": "Light signals from aircraft"
+   }
+  },
+  {
+   "id": "l3zfw2t",
+   "q": "What does a white dumb-bell in the signals area mean?",
+   "o": [
+    "Use hard surfaces only",
+    "Gliding is taking place",
+    "Helicopters only land here",
+    "Landing is prohibited here"
+   ],
+   "a": 0,
+   "why": "A white dumb-bell means keep to hard surfaces on the ground. A double white cross is gliding.",
+   "ref": {
+    "sec": "Signals area: direction and surfaces"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 637 Visual Aids Handbook",
+  "note": "The signals area and light signals pages show every symbol in colour."
+ }
+}

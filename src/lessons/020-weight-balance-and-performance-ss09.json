@@ -1,0 +1,158 @@
+{
+ "id": "weight-balance-and-performance-ss09",
+ "topic": "weight-balance-and-performance-ss09",
+ "title": "Weight, balance and take-off distance",
+ "win": "Work out a centre of gravity and a factored take-off distance for your aircraft and runway.",
+ "why": "The pilot is legally responsible for weight, balance and performance. Overloading and short runways cause accidents every year.",
+ "minutes": 8,
+ "sections": [
+  {
+   "h": "Your responsibility",
+   "md": "The PIC must keep the aircraft within weight and balance limits for the whole flight, and confirm it can take off, climb and land in the space available.\n\n- Use your own airframe's schedule.\n- Check fuel with a dipstick: gauges can be wrong.\n- AVGAS weighs about `0.72 kg` per litre.\n\nOverloading lengthens take-off and landing, cuts the climb, and raises the stall speed.",
+   "notes": [
+    "svjl1xg",
+    "svtknmf",
+    "sw3k9be"
+   ],
+   "check": "l32volq"
+  },
+  {
+   "h": "Centre of gravity",
+   "md": "**Moment = weight × arm.** CG = total moment ÷ total weight.\n\n- **Forward CG:** higher stall speed, heavy nose, less nose-up authority.\n- **Aft CG:** hard to trim, less pitch stability, pitch-up at low speed and high power.\n\nThe CG moves as fuel burns, so check it for take-off **and** landing.",
+   "notes": [
+    "swdjv0d",
+    "sufmn5k"
+   ],
+   "check": "l2wo81t"
+  },
+  {
+   "h": "Performance factors",
+   "md": "Flight manual figures are **unfactored**: a new aircraft and a skilled pilot. Take-off distance includes the climb to `50 ft`.\n\n| Change | Take-off | Landing |\n| --- | --- | --- |\n| +10% weight | ×1.2 | ×1.1 |\n| +1,000 ft elevation | ×1.1 | ×1.05 |\n| +10°C | ×1.1 | ×1.05 |\n| Dry grass | ×1.2 | ×1.15 |\n| Wet grass | ×1.3 | ×1.35 |\n\nMultiply the factors together, then apply the **safety factor last**: take-off `×1.33`, landing `×1.43`.",
+   "notes": [
+    "supm8uj",
+    "suzluji",
+    "sv9lg8h"
+   ],
+   "check": "luv2brj"
+  },
+  {
+   "h": "Rejecting a take-off",
+   "md": "Pick a **decision point** where you'll stop if you don't have enough speed. Reject before it for an abnormal engine, poor acceleration, an open door or losing the centreline.\n\nAfter it, deal with minor problems in the air. Never force a lift-off below rotation speed.",
+   "notes": [
+    "stbo8do"
+   ],
+   "check": "lu713or"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l32volq",
+   "q": "How do you work out the CG?",
+   "o": [
+    "Total moment ÷ total weight",
+    "Total weight ÷ total moment",
+    "Total weight × total arm",
+    "Total arm ÷ total weight"
+   ],
+   "a": 0,
+   "why": "CG = total moment ÷ total weight, where each moment is weight × arm.",
+   "ref": {
+    "sec": "Balance and the centre of gravity"
+   }
+  },
+  {
+   "id": "l2wo81t",
+   "q": "What does a forward CG do to the stall speed?",
+   "o": [
+    "Raises it",
+    "Lowers it",
+    "No change",
+    "Halves it"
+   ],
+   "a": 0,
+   "why": "A forward CG raises the stall speed. An aft CG reduces pitch stability.",
+   "ref": {
+    "sec": "Balance and the centre of gravity"
+   }
+  },
+  {
+   "id": "luv2brj",
+   "q": "What safety factor does the leaflet recommend for take-off distance?",
+   "o": [
+    "×1.10",
+    "×1.20",
+    "×1.33",
+    "×1.43"
+   ],
+   "a": 2,
+   "why": "×1.33 for take-off and ×1.43 for landing, applied last.",
+   "ref": {
+    "sec": "Safety factors"
+   }
+  },
+  {
+   "id": "lu713or",
+   "q": "The flight manual take-off distance is 400 m on paved runway. You'll use dry grass. Before the safety factor, what is it?",
+   "o": [
+    "440 m",
+    "480 m",
+    "520 m",
+    "600 m"
+   ],
+   "a": 1,
+   "why": "Dry grass is ×1.2 for take-off: 400 × 1.2 = 480 m. Then apply the ×1.33 safety factor.",
+   "ref": {
+    "sec": "Safety factors"
+   }
+  },
+  {
+   "id": "ljlj70p",
+   "q": "Where is the decision point on a take-off?",
+   "o": [
+    "Where you'll abort if slow",
+    "Where you rotate every time",
+    "At the runway's halfway mark",
+    "Where you raise the flaps"
+   ],
+   "a": 0,
+   "why": "A visual point where you'll abort if you haven't reached enough speed. Move it earlier if the full ASDA isn't available.",
+   "ref": {
+    "sec": "Rejected take-off and climb"
+   }
+  },
+  {
+   "id": "lrnkpbr",
+   "q": "Roughly what does a litre of AVGAS weigh?",
+   "o": [
+    "0.52 kg",
+    "0.72 kg",
+    "0.82 kg",
+    "1.00 kg"
+   ],
+   "a": 1,
+   "why": "AVGAS is about 0.72 kg per litre; Jet A-1 about 0.8.",
+   "ref": {
+    "sec": "Fuel weight"
+   }
+  },
+  {
+   "id": "lwtbjb0",
+   "q": "Why check the CG for landing as well as take-off?",
+   "o": [
+    "Fuel burn moves it",
+    "The datum moves aft",
+    "Passengers weigh less later",
+    "The arms grow longer"
+   ],
+   "a": 0,
+   "why": "The CG can move as fuel burns, so calculate it for take-off and landing.",
+   "ref": {
+    "sec": "Balance and the centre of gravity"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAA Safety Sense Leaflet 9: Weight and balance / performance",
+  "note": "Work through its worked example with your own aircraft's figures."
+ }
+}

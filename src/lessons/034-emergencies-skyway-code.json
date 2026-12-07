@@ -1,0 +1,177 @@
+{
+ "id": "emergencies-skyway-code",
+ "topic": "emergencies-skyway-code",
+ "title": "Handling an emergency",
+ "win": "Fly the aircraft through an emergency, call for help in good time, and choose a field for a forced landing.",
+ "why": "In an emergency, the pilots who do well are the ones who keep flying the aircraft and ask for help early.",
+ "minutes": 7,
+ "sections": [
+  {
+   "h": "Key principles",
+   "md": "- Know the time-critical checklists by heart.\n- **Fly the aircraft.** Accidents often happen when a minor problem distracts the pilot.\n- Assess before acting.\n- **Declare early.** It's easier to cancel than to start too late. Not talking to anyone? Use `121.5 MHz` and squawk `7700`.\n\nThe call: MAYDAY or PAN PAN three times, then station, callsign, type, nature, intentions, position, altitude, heading and other information.",
+   "notes": [
+    "stugw8q",
+    "su4ghxp"
+   ],
+   "check": "lrzwo2i"
+  },
+  {
+   "h": "The D&D cell",
+   "md": "The **Distress and Diversion** cell at the London Area Control Centre is available `24 hours` to pilots in distress or unsure of their position. It can fix your position by direction finding.\n\nIt also takes practice calls (\"Practice PAN\" three times) when there's no real emergency in progress.",
+   "notes": [
+    "stahous"
+   ],
+   "check": "l68tf48"
+  },
+  {
+   "h": "Lost, radio and electrical failure",
+   "md": "- **Lost:** squawk `0030`, call a radar unit or D&D on 121.5, and orbit a landmark.\n- **Radio failure:** check volume, squelch and frequency first. Then squawk `7600`, stay in VMC, and consider a quiet aerodrome outside controlled airspace.\n- **Alternator failure:** the battery may give about `20` minutes. Reduce the load and expect to lose the radio.",
+   "notes": [
+    "stkhajr"
+   ],
+   "check": "l69owtj"
+  },
+  {
+   "h": "Engine failure",
+   "md": "Shortly after take-off, **land ahead**: don't turn back.\n\nWith height, check fuel selection and carb heat. Choosing a field:\n\n| Factor | Look for |\n| --- | --- |\n| Wind | land into wind |\n| Size and shape | big and square |\n| Surroundings | no power lines |\n| Surface | grass, rather than plough or crops |\n| Slope | avoid it |\n\nUse a **constant-aspect approach**: keep the field at the same angle by tightening or widening the turn.",
+   "notes": [
+    "ssqihgu"
+   ],
+   "check": "le5rx9o"
+  },
+  {
+   "h": "Fire and ditching",
+   "md": "- **Fire on start-up:** cut the mixture and fuel, and keep cranking with the throttle open to draw the fire back in.\n- **Fire in the air:** shut down and force land. Don't reset a circuit breaker more than once.\n- **Ditching:** wear a life jacket, with the belt over it. In winter, survival in the water is unlikely beyond an hour without a survival suit.",
+   "notes": [
+    "st0i35t"
+   ],
+   "check": "lithykq"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lrzwo2i",
+   "q": "Your engine fails just after take-off. What should you do?",
+   "o": [
+    "Land ahead",
+    "Turn back",
+    "Climb away",
+    "Orbit overhead"
+   ],
+   "a": 0,
+   "why": "Shortly after take-off, land ahead rather than turning back.",
+   "ref": {
+    "sec": "Engine failure and field selection"
+   }
+  },
+  {
+   "id": "l68tf48",
+   "q": "Which squawk tells ATC you are lost?",
+   "o": [
+    "0030",
+    "7600",
+    "7700",
+    "7000"
+   ],
+   "a": 0,
+   "why": "0030 is lost; 7600 is radio failure and 7700 emergency.",
+   "ref": {
+    "sec": "Lost, comms and electrical failure"
+   }
+  },
+  {
+   "id": "l69owtj",
+   "q": "Your alternator fails. Roughly how long might the battery last?",
+   "o": [
+    "About 5 minutes",
+    "About 20 minutes",
+    "About 1 hour",
+    "About 2 hours"
+   ],
+   "a": 1,
+   "why": "About 20 minutes, so reduce the electrical load and expect to lose the radio.",
+   "ref": {
+    "sec": "Lost, comms and electrical failure"
+   }
+  },
+  {
+   "id": "le5rx9o",
+   "q": "When should you declare an emergency?",
+   "o": [
+    "In good time",
+    "Only once landed",
+    "When ATC asks",
+    "After trying everything"
+   ],
+   "a": 0,
+   "why": "Declare in good time: it's easier to cancel than to start too late.",
+   "ref": {
+    "sec": "Key principles"
+   }
+  },
+  {
+   "id": "lithykq",
+   "q": "Which field surface is best for a forced landing?",
+   "o": [
+    "Grass",
+    "Ploughed",
+    "Crops",
+    "Stubble"
+   ],
+   "a": 0,
+   "why": "Grass is better than ploughed fields or crops.",
+   "ref": {
+    "sec": "Engine failure and field selection"
+   }
+  },
+  {
+   "id": "lnnl6l2",
+   "q": "How many times may you reset a tripped circuit breaker?",
+   "o": [
+    "Once at most",
+    "Twice at most",
+    "Three times maximum",
+    "Whenever it trips"
+   ],
+   "a": 0,
+   "why": "Don't reset a circuit breaker more than once.",
+   "ref": {
+    "sec": "Fire and ditching"
+   }
+  },
+  {
+   "id": "lp32psy",
+   "q": "Where is the D&D cell?",
+   "o": [
+    "London Area Control Centre",
+    "Every large airport tower",
+    "The CAA headquarters building",
+    "Each military air base"
+   ],
+   "a": 0,
+   "why": "The D&D cell is at the London Area Control Centre, available 24 hours.",
+   "ref": {
+    "sec": "Distress and Diversion Cell"
+   }
+  },
+  {
+   "id": "ljk5tou",
+   "q": "What should you do first when the radio seems to have failed?",
+   "o": [
+    "Check volume and frequency",
+    "Squawk 7700 straight away",
+    "Land at nearest field",
+    "Turn off all electrics"
+   ],
+   "a": 0,
+   "why": "Check volume, squelch, frequency and the audio panel first, then set 7600.",
+   "ref": {
+    "sec": "Lost, comms and electrical failure"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAP 1535 The Skyway Code",
+  "note": "Pages 136 to 141: emergencies."
+ }
+}

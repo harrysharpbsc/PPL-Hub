@@ -1,0 +1,154 @@
+{
+ "id": "piston-engine-icing-ss14",
+ "topic": "piston-engine-icing-ss14",
+ "title": "Carburettor icing: spot it and clear it",
+ "win": "Recognise carburettor icing and use carb heat correctly in each phase of flight.",
+ "why": "Carb ice can stop an engine on a mild, damp day. It's one of the commonest causes of power loss in light aircraft.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "Three kinds of engine icing",
+   "md": "| Type | Cause | Engines affected |\n| --- | --- | --- |\n| Carburettor ice | fuel evaporating cools the carb by up to `35°C` | carburettor only |\n| Impact (intake) ice | visible moisture below `0°C` | all |\n| Fuel system ice | water in the fuel freezing | all |\n\nFuel-injected engines don't get carburettor ice.",
+   "notes": [
+    "shetlwc"
+   ],
+   "check": "lauz3qt"
+  },
+  {
+   "h": "When it happens",
+   "md": "Carb ice is possible on **warm** days too. The worst band is about `0°C` to `10°C` with high humidity.\n\nSigns of high humidity: temperature and dew point close together, wet ground, rain, fog or low cloud.\n\n!trap **Descent power** carries the greatest risk of serious carb ice.",
+   "notes": [
+    "shot7lb"
+   ],
+   "check": "lm1wzc1"
+  },
+  {
+   "h": "Recognising it",
+   "md": "- The first sign is usually a **loss of power**.\n- Fixed-pitch propeller: a small **RPM drop**, with falling airspeed or height.\n- Constant-speed propeller: **manifold pressure** drops while RPM stays steady.\n\nOpening the throttle slightly can hide the drop, so don't be fooled.",
+   "notes": [
+    "shystaa"
+   ],
+   "check": "l42ugnm"
+  },
+  {
+   "h": "Using carb heat",
+   "md": "Select full heat for at least `15 seconds`. Rough running at first is normal as the ice melts: **keep the heat on**.\n\n| Phase | Carb heat |\n| --- | --- |\n| Taxi | cold (the hot air is unfiltered) |\n| Power checks | on for 15 s; if RPM then rises above the earlier value, there was ice |\n| Descent | apply **before** reducing power |\n| Go-around | check it's cold |\n\n!tip Always follow your aircraft's flight manual.",
+   "notes": [
+    "si8sez9",
+    "sgav74g"
+   ],
+   "check": "l5ac1pi"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lauz3qt",
+   "q": "Which engines can get carburettor ice?",
+   "o": [
+    "Only carburettor engines",
+    "Only fuel-injected engines",
+    "Both types equally",
+    "Neither type ever"
+   ],
+   "a": 0,
+   "why": "Only carburettor engines. Impact ice and fuel system ice affect injected engines too.",
+   "ref": {
+    "sec": "Three types of engine icing"
+   }
+  },
+  {
+   "id": "lm1wzc1",
+   "q": "In which temperature band is carb icing worst?",
+   "o": [
+    "From −10°C to 0°C",
+    "From 0°C to 10°C",
+    "From 15°C to 25°C",
+    "From 30°C to 40°C"
+   ],
+   "a": 1,
+   "why": "Roughly 0°C to 10°C with high humidity, though it can happen on warm days too.",
+   "ref": {
+    "sec": "When it happens"
+   }
+  },
+  {
+   "id": "l42ugnm",
+   "q": "Which phase of flight carries the greatest carb icing risk?",
+   "o": [
+    "Take-off",
+    "Climb",
+    "Cruise",
+    "Descent"
+   ],
+   "a": 3,
+   "why": "Descent power carries the greatest risk, so apply heat before reducing power.",
+   "ref": {
+    "sec": "When it happens"
+   }
+  },
+  {
+   "id": "l5ac1pi",
+   "q": "With a fixed-pitch propeller, what is the first sign of carb ice?",
+   "o": [
+    "A small RPM drop",
+    "Oil pressure rises sharply",
+    "A sudden RPM rise",
+    "The airspeed rises quickly"
+   ],
+   "a": 0,
+   "why": "A small RPM drop with falling airspeed or height. With a constant-speed prop, manifold pressure drops first.",
+   "ref": {
+    "sec": "Recognising it"
+   }
+  },
+  {
+   "id": "lc0ljmi",
+   "q": "You apply carb heat and the engine runs rough. What do you do?",
+   "o": [
+    "Keep the heat on",
+    "Turn the heat off",
+    "Reduce the engine power",
+    "Lean the fuel mixture"
+   ],
+   "a": 0,
+   "why": "Rough running at first is normal as ice melts: keep the heat on.",
+   "ref": {
+    "sec": "Using carb heat and alternate air"
+   }
+  },
+  {
+   "id": "l6xf49h",
+   "q": "Why avoid carb heat while taxiing?",
+   "o": [
+    "The air is unfiltered",
+    "It overheats the engine",
+    "It drains the battery",
+    "It reduces brake power"
+   ],
+   "a": 0,
+   "why": "Carb heat air bypasses the filter, so on the ground it lets in dust and grit.",
+   "ref": {
+    "sec": "Procedures by phase of flight"
+   }
+  },
+  {
+   "id": "lnnq558",
+   "q": "How long should carb heat be applied for a check?",
+   "o": [
+    "For about 2 seconds",
+    "For about 5 seconds",
+    "At least 15 seconds",
+    "At least 2 minutes"
+   ],
+   "a": 2,
+   "why": "Select heat for at least 15 seconds.",
+   "ref": {
+    "sec": "Using carb heat and alternate air"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAA Safety Sense Leaflet 14: Piston engine icing",
+  "note": "The leaflet's icing probability chart shows how often warm, damp days are risky."
+ }
+}

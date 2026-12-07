@@ -1,0 +1,154 @@
+{
+ "id": "ga-radiotelephony-practice-ss22",
+ "topic": "ga-radiotelephony-practice-ss22",
+ "title": "Radio in practice for GA pilots",
+ "win": "Make the circuit calls, ask for a transit and handle a radio failure the way the CAA recommends.",
+ "why": "This is how the radio works on a real GA flight: from the first call to the circuit, and what to do when it goes quiet.",
+ "minutes": 6,
+ "sections": [
+  {
+   "h": "Technique and squawks",
+   "md": "- First call: **station name, then your callsign**. After that, your callsign only.\n- Keep the volume no higher than about `70%`, with the squelch set properly.\n- Squawk `7000` VFR, with **ALT** selected. Press IDENT only when asked.\n- `0030` means lost (a UK procedure).",
+   "notes": [
+    "sjv9dar",
+    "sjl9rls"
+   ],
+   "check": "l0jjras"
+  },
+  {
+   "h": "Circuit and aerodrome calls",
+   "md": "| Call | Where |\n| --- | --- |\n| Final | between `4 NM` and the threshold |\n| Long final | `4` to `8 NM` |\n| First call to an ATC aerodrome | `15 NM` or `5` minutes from the ATZ, whichever is greater |\n\nThere's no \"short final\": give the distance instead.\n\nAt an unattended aerodrome use **SAFETYCOM** `135.480 MHz`, within `10 NM` and up to `1,000 ft` above circuit height.",
+   "notes": [
+    "skf8kop"
+   ],
+   "check": "lq04tq8"
+  },
+  {
+   "h": "Asking for a transit",
+   "md": "Request it about `10 minutes` before the boundary, and stay clear until cleared. Read back the altitude limits.\n\nOn \"pass your message\": **callsign, type, departure, destination, position, altitude and setting, VFR or IFR, intentions**.",
+   "notes": [
+    "skp86do"
+   ],
+   "check": "l641fyx"
+  },
+  {
+   "h": "When the radio fails",
+   "md": "1. Fly the aircraft. Stay in VMC and clear of controlled airspace.\n2. Check frequency, volume, squelch, PTT, headset and circuit breakers (reset once).\n3. Squawk `7600`.\n4. Receiver failed? Transmit blind. Transmitter failed? Keep listening.\n\nOver an aerodrome, look at the signal square, join the circuit and watch for light signals.",
+   "notes": [
+    "sl97drm"
+   ],
+   "check": "lcqlpjb"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l0jjras",
+   "q": "When should you make your first call to an ATC aerodrome?",
+   "o": [
+    "15 NM or 5 minutes out",
+    "5 NM or 2 minutes out",
+    "As soon as you see it",
+    "Right at the ATZ boundary itself"
+   ],
+   "a": 0,
+   "why": "At 15 NM or 5 minutes from the ATZ, whichever is greater.",
+   "ref": {
+    "sec": "Circuit and aerodrome calls"
+   }
+  },
+  {
+   "id": "lq04tq8",
+   "q": "How far out is long final?",
+   "o": [
+    "2 to 4 NM",
+    "4 to 8 NM",
+    "8 to 12 NM",
+    "More than 12 NM"
+   ],
+   "a": 1,
+   "why": "Long final is 4 to 8 NM; final is within 4 NM.",
+   "ref": {
+    "sec": "Circuit and aerodrome calls"
+   }
+  },
+  {
+   "id": "l641fyx",
+   "q": "Your radio fails. Which squawk do you set?",
+   "o": [
+    "7600",
+    "7700",
+    "7500",
+    "0030"
+   ],
+   "a": 0,
+   "why": "7600 is radio failure.",
+   "ref": {
+    "sec": "Radio failure and lost procedures"
+   }
+  },
+  {
+   "id": "lcqlpjb",
+   "q": "What is the SAFETYCOM frequency?",
+   "o": [
+    "135.480 MHz",
+    "121.500 MHz",
+    "123.450 MHz",
+    "118.000 MHz"
+   ],
+   "a": 0,
+   "why": "SAFETYCOM is 135.480 MHz.",
+   "ref": {
+    "sec": "Circuit and aerodrome calls"
+   }
+  },
+  {
+   "id": "l8hktot",
+   "q": "Only your transmitter has failed. What should you do?",
+   "o": [
+    "Keep listening out",
+    "Transmit blind twice",
+    "Switch radio off",
+    "Squawk 7700 instead"
+   ],
+   "a": 0,
+   "why": "If only transmit failed, keep listening. Blind transmissions are for a failed receiver.",
+   "ref": {
+    "sec": "Radio failure and lost procedures"
+   }
+  },
+  {
+   "id": "lbshrgs",
+   "q": "How do you report being close in on final?",
+   "o": [
+    "Give the distance",
+    "Say short final",
+    "Say finals now",
+    "Say on glidepath"
+   ],
+   "a": 0,
+   "why": "There's no \"short final\": state your distance instead.",
+   "ref": {
+    "sec": "Circuit and aerodrome calls"
+   }
+  },
+  {
+   "id": "lsu4niy",
+   "q": "What comes first in \"pass your message\" details?",
+   "o": [
+    "Your callsign",
+    "Your position",
+    "Your altitude",
+    "Your intentions"
+   ],
+   "a": 0,
+   "why": "Callsign, type, departure, destination, position, altitude and setting, VFR or IFR, intentions.",
+   "ref": {
+    "sec": "Flight information services and transits"
+   }
+  }
+ ],
+ "primary": {
+  "title": "CAA Safety Sense Leaflet 22: Radiotelephony",
+  "note": "Keep its call examples handy before a cross-country."
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "id": "aviation-law-and-organisations",
+ "topic": "aviation-law-and-organisations",
+ "title": "Where aviation law comes from",
+ "win": "Trace a rule from the Chicago Convention down to the UK documents you check before a flight.",
+ "why": "The exam asks which body or document a rule comes from, and before every flight you need the AIP, AICs and NOTAMs to know what has changed.",
+ "minutes": 7,
+ "sections": [
+  {
+   "h": "ICAO and the Chicago Convention",
+   "md": "International air law grew from two meetings.\n\n| Year | What happened |\n| --- | --- |\n| `1919` | Paris Convention: the first major meeting, mostly European nations |\n| `1944` | Chicago Convention: states agree to provide safe, efficient flight organisations |\n| `1947` | ICAO formed, based in Montreal |\n\nThe Convention's principles are called **Articles**. Behind them sit `19` **Annexes**, which set the standards and recommended practices (**SARPs**).\n\n!tip In ICAO wording, *shall* means you must. *Should* means it is recommended, not required.",
+   "notes": [
+    "sisrkjk",
+    "sjcqrxi",
+    "skgp6pe"
+   ],
+   "check": "l9vh9ra"
+  },
+  {
+   "h": "The Articles you will be asked about",
+   "md": "- **Article 1, sovereignty:** each state has complete and exclusive sovereignty over its airspace.\n- **Article 11:** any aircraft obeys the regulations of the state it is in.\n- **Article 17:** an aircraft's nationality is that of its state of registration. **Article 18:** no dual registration.\n- **Article 29, documents:** certificate of registration, certificate of airworthiness, a licence for each crew member, journey logbook and radio licences. Add a passenger list if carrying passengers, and a cargo manifest if carrying cargo.\n- **Articles 31 and 32:** the C of A and the crew licences are issued by the **state of registry**.\n- **Article 26:** the state where an accident happens investigates; the state of registry may observe.\n\n!trap Registration can be *changed* from one state to another. What is not allowed is being registered in two at once.",
+   "notes": [
+    "sjmqdmh",
+    "sjwpzbg",
+    "sk6pl0f"
+   ],
+   "check": "ln1fezf"
+  },
+  {
+   "h": "EASA, the CAA and UK law",
+   "md": "**EASA** regulates pilot and aircraft licensing across the EU. Since leaving the EU, the UK is again responsible for its own regulation. The key rules for a private pilot are the **Basic Regulation** and the **Aircrew Regulation**, split into Parts and applied through **AMC** (Acceptable Means of Compliance) and **GM** (Guidance Material).\n\nUK aviation law rests on the **Civil Aviation Act 1982**. Your main sources are the ANO, Part-NCO, Part-FCL and the Air Navigation (General) Regulations. The **CAA** is responsible for UK civil aviation.\n\n**ANO 2016** is a statutory instrument: an Order in Council made under the Act. It is arranged in **Parts** with numbered **Articles**, and more detail sits in **Schedules**.\n\n- **Schedule 1:** the legal definitions, a glossary.\n- **Schedule 13:** liability and maximum penalties.",
+   "notes": [
+    "skqosed",
+    "sl0oe3c",
+    "sotyty8"
+   ],
+   "check": "lvzf5tm"
+  },
+  {
+   "h": "The AIP and how it changes",
+   "md": "The **AIP** holds information of lasting character, in three parts:\n\n| Part | Covers |\n| --- | --- |\n| GEN | national rules, services, charges |\n| ENR | en route rules, ATS, navigation warnings |\n| AD | licensed UK aerodromes |\n\nIt is updated on a fixed `28`-day **AIRAC** cycle. UK differences from ICAO are listed in **AIP GEN 1-7**.\n\n**AICs** come out monthly, colour-coded:\n\n| Colour | Subject |\n| --- | --- |\n| Pink | Air safety |\n| White | Administrative |\n| Yellow | Operational and ATS |\n| Mauve | UK Restrictions Chart |\n| Green | Maps and charts |\n\n!tip Pink is safety. The exam may name a pink AIC, such as wake turbulence, so read the main ones.",
+   "notes": [
+    "slanzsb",
+    "spnxn15",
+    "skgp6pe"
+   ],
+   "check": "lkzbjzh"
+  },
+  {
+   "h": "NOTAMs and supplements",
+   "md": "Check **NOTAMs** before every flight. They cover temporary restrictions, displays, runway closures, temporary obstacles and other vital news.\n\n| Code | Meaning |\n| --- | --- |\n| NOTAMN | new |\n| NOTAMR | replaces an earlier one |\n| NOTAMC | cancels an earlier one |\n\n**Air Supplements** carry temporary information too long or too graphic for a NOTAM, such as a major air show. **NATS** provides the AIS for the CAA.\n\n!note Useful CAA guides: CAP 1535 Skyway Code, CAP 413 radiotelephony, CAP 637 visual aids.",
+   "notes": [
+    "spdy1c6",
+    "sp3yfn7"
+   ],
+   "check": "lt44wbl"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "l9vh9ra",
+   "q": "In ICAO wording, what does \"should\" mean?",
+   "o": [
+    "It is always strictly required",
+    "It is recommended, not required",
+    "It applies only in Europe",
+    "It applies only to airlines"
+   ],
+   "a": 1,
+   "why": "\"Should\" is a recommendation for good airmanship. \"Shall\" is the word that means you must.",
+   "ref": {
+    "sec": "Chicago Convention principles"
+   }
+  },
+  {
+   "id": "ln1fezf",
+   "q": "Which state issues an aircraft's certificate of airworthiness?",
+   "o": [
+    "The state of registry",
+    "The state being overflown",
+    "The pilot's home state",
+    "The state of manufacture"
+   ],
+   "a": 0,
+   "why": "Article 31: the C of A is issued or validated by the state of registry. The state being overflown only sets the rules while you are there.",
+   "ref": {
+    "sec": "Articles 28 to 40"
+   }
+  },
+  {
+   "id": "lvzf5tm",
+   "q": "What is the ANO 2016?",
+   "o": [
+    "An Act of Parliament",
+    "An EASA Basic Regulation",
+    "A UK statutory instrument",
+    "An ICAO Annex standard"
+   ],
+   "a": 2,
+   "why": "The ANO is a statutory instrument, an Order in Council made under the Civil Aviation Act 1982. It is not itself an Act of Parliament.",
+   "ref": {
+    "sec": "The Air Navigation Order 2016"
+   }
+  },
+  {
+   "id": "lkzbjzh",
+   "q": "What colour is an AIC about air safety?",
+   "o": [
+    "White",
+    "Yellow",
+    "Mauve",
+    "Pink"
+   ],
+   "a": 3,
+   "why": "Pink AICs cover air safety. Yellow is operational and ATS, white is administrative and mauve is the UK Restrictions Chart.",
+   "ref": {
+    "sec": "Aeronautical Information Circulars"
+   }
+  },
+  {
+   "id": "lt44wbl",
+   "q": "What does a NOTAMC do?",
+   "o": [
+    "Cancels an earlier NOTAM",
+    "Replaces an earlier NOTAM",
+    "Gives a new NOTAM",
+    "Confirms an earlier NOTAM"
+   ],
+   "a": 0,
+   "why": "C is for cancel. A NOTAMR replaces an earlier one and a NOTAMN is new.",
+   "ref": {
+    "sec": "NOTAMs and Air Supplements"
+   }
+  },
+  {
+   "id": "lnjgpba",
+   "q": "How often is the AIP updated under AIRAC?",
+   "o": [
+    "Every 7 days",
+    "Every 14 days",
+    "Every 28 days",
+    "Every 90 days"
+   ],
+   "a": 2,
+   "why": "The AIRAC cycle is a fixed 28 days. AICs, by contrast, come out monthly.",
+   "ref": {
+    "sec": "Aeronautical Information Publication"
+   }
+  },
+  {
+   "id": "lj0si4u",
+   "q": "Under Article 1, who controls the airspace over a state?",
+   "o": [
+    "ICAO, on behalf of members",
+    "That state, completely and exclusively",
+    "The state of aircraft registry",
+    "EASA, across all European states"
+   ],
+   "a": 1,
+   "why": "Article 1 gives each state complete and exclusive sovereignty over its airspace. The state of registry sets nationality, not who controls the airspace.",
+   "ref": {
+    "sec": "Articles 1 to 13"
+   }
+  },
+  {
+   "id": "lx5s6xk",
+   "q": "Which ANO Schedule gives the legal definitions?",
+   "o": [
+    "Schedule 13",
+    "Schedule 5",
+    "Schedule 1",
+    "Schedule 8"
+   ],
+   "a": 2,
+   "why": "Schedule 1 is the interpretation schedule and works as a glossary. Schedule 13 sets penalties.",
+   "ref": {
+    "sec": "The Air Navigation Order 2016"
+   }
+  },
+  {
+   "id": "l3bf0wj",
+   "q": "Where does the AIP list UK differences from ICAO?",
+   "o": [
+    "AIP GEN 1-7",
+    "AIP ENR 1-7",
+    "AIP AD 1-7",
+    "AIC Pink 110"
+   ],
+   "a": 0,
+   "why": "UK differences from the ICAO system are in AIP GEN 1-7. ENR is en route rules and AD is aerodromes.",
+   "ref": {
+    "sec": "Articles 43 to 47, Annexes"
+   }
+  }
+ ],
+ "primary": {
+  "title": "UK AIP (NATS AIS)",
+  "note": "Open GEN 1.7 to see the UK's differences from ICAO, and the AIC list to find the pink ones."
+ }
+}
