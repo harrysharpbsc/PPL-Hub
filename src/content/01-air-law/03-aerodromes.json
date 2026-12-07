@@ -171,10 +171,10 @@
    [
     "Some aerodromes have a <b>signals area</b> near the tower, for messages without radio: signals laid on the ground are read <b>in flight</b>; signals hoisted on a mast are read <b>on the ground</b>",
     "<b>White T</b>: take off and land parallel with the shaft, <b>towards the cross-arm</b> (into wind), unless ATC authorise otherwise",
-    "<b>White disc</b> at the head of the T: the directions of landing and take-off <b>do not necessarily coincide</b>. A <b>black ball</b> on the mast means the same",
-    "<b>White dumb-bell</b>: on the ground, keep to paved, metalled or similar hard surfaces",
+    "<b>White disc</b> at the head of the T: the directions of landing and take-off <b>do not necessarily coincide</b>. A <b>black ball</b> on the mast means the same <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "<b>White dumb-bell</b>: land, take off and taxi on runways and taxiways only (SERA App 1)",
     "Dumb-bell with a <b>black strip</b> across each disc: take off and land <b>on a runway</b>, but other ground movement is not confined to hard surfaces",
-    "Dumb-bell with a <b>red L</b>: light aircraft may take off and land on a runway or on the area marked by a <b>white L</b>"
+    "Dumb-bell with a <b>red L</b>: light aircraft may take off and land on a runway or on the area marked by a <b>white L</b> <i>(older textbook signal: not in current SERA or UK rules)</i>"
    ],
    "sjpbguv"
   ],
@@ -182,11 +182,11 @@
    "Signals area: circuit direction and warnings",
    [
     "<b>Red and yellow striped arrow</b>, bent through 90° round the edge of the signals area and pointing clockwise: turns before landing and after take-off are to the <b>right</b>",
-    "Variable circuit: a rectangular <b>red flag</b> on the mast = <b>left-hand</b> circuit, <b>green flag</b> = <b>right-hand</b> (the same as navigation lights: red port, green starboard)",
+    "Variable circuit: a rectangular <b>red flag</b> on the mast = <b>left-hand</b> circuit, <b>green flag</b> = <b>right-hand</b> (the same as navigation lights: red port, green starboard) <i>(older textbook signal: not in current SERA or UK rules)</i>",
     "<b>Red square with one yellow diagonal</b>: the manoeuvring area is in poor state; take special care approaching and landing",
     "<b>Red square with a yellow diagonal cross</b>: landing is <b>prohibited</b>, and likely to stay so",
     "<b>White H</b>: helicopters take off and land only in the designated area (marked by a much larger white H)",
-    "<b>Double white cross</b> and/or <b>two red balls</b> on the mast, one above the other: <b>glider flying</b> is taking place. A much larger double cross marks an area for gliders only",
+    "<b>Double white cross</b> in the signals area: <b>glider (sailplane) flying</b> is taking place (SERA App 1). Two red balls on the mast, and a much larger double cross for a gliders-only area, are <i>older textbook signals: not in current SERA or UK rules</i>",
     "<b>Yellow cross</b>: the tow-rope dropping area. Tow-ropes, banners and the like are picked up or dropped only at an aerodrome, as the aerodrome authority directs, or in that area flying in the landing direction"
    ],
    "sjfbv5w"
@@ -194,7 +194,7 @@
   [
    "Signals on paved runways and taxiways",
    [
-    "Two or more <b>crosses</b>, arms at <code>45°</code> to the centreline, no more than <code>300 m</code> apart: that section is <b>unfit</b> for aircraft. <b>White</b> on a runway, <b>yellow</b> on a taxiway",
+    "<b>Crosses</b> on a runway or taxiway mark a section <b>unfit</b> for aircraft: <b>white</b> on a runway, <b>yellow</b> on a taxiway (SERA App 1). The detail 'arms at 45°, no more than 300 m apart' is from older textbooks",
     "<b>Orange and white markers</b> no more than <code>15 m</code> apart mark the boundary of an unfit part of a paved runway, taxiway or apron (a base board with a slatted upright board, striped orange-white-orange)",
     "<b>Holding point</b>: parallel yellow lines across the taxiway, usually two continuous and two broken. No part of an aircraft or vehicle goes beyond them towards the runway without <b>ATC permission</b>",
     "The <b>broken</b> lines are on the <b>runway side</b>. Coming off the runway you meet the broken lines first, and need no clearance to cross",
@@ -209,10 +209,11 @@
     "<b>Unserviceable unpaved area</b>: the same wedges, no more than <code>90 m</code> apart, alternating with square <b>flags</b> of orange and white triangles; the bad ground inside is marked with white crosses",
     "<b>Unpaved runway or stopway boundary</b>: flat white rectangles, flush with the surface, no more than <code>90 m</code> apart",
     "A <b>stopway</b> is a prepared rectangle beyond the runway end, in the take-off direction, where an aircraft can stop after an abandoned take-off",
-    "<b>White L</b>: part of the manoeuvring area for light aircraft only",
+    "<b>White L</b>: part of the manoeuvring area for light aircraft only <i>(older textbook signal: not in current SERA or UK rules)</i>",
     "<b>White T</b> on the <b>left</b> of a runway (seen from the landing direction): the runway to be used. With no runway, it gives the take-off and landing direction",
-    "<b>White cross at each end</b> of a runway: landing is dangerous and the aerodrome is for <b>storage only</b>",
-    "<b>White cross and a single white bar</b> at each end, at a <b>disused</b> aerodrome: fit for <b>emergency use only</b>. Such runways are not safeguarded and may be obstructed"
+    "<b>White cross at each end</b> of a runway: landing is dangerous and the aerodrome is for <b>storage only</b> <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "<b>White cross and a single white bar</b> at each end, at a <b>disused</b> aerodrome: fit for <b>emergency use only</b>. Such runways are not safeguarded and may be obstructed <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "<b>White H</b>: an area for helicopters only to take off and land (Rules of the Air 2015, rule 20)"
    ],
    "sjzb2ju"
   ],
@@ -231,11 +232,12 @@
   [
    "Signals seen only on the ground",
    [
-    "<b>Black ball</b> on the mast: take-off and landing directions are not necessarily the same",
-    "<b>Two red balls</b> on the mast: gliding in progress",
-    "Rectangular <b>red and yellow chequered</b> flag or board: aircraft may move on the manoeuvring area and apron <b>only with ATC permission</b>",
-    "Variable circuit: <b>red flag</b> = left-hand, <b>green flag</b> = right-hand",
-    "Away from the signals area: a <b>black C on a yellow board</b> marks where to <b>report to ATC</b> or the aerodrome authority"
+    "<b>Black ball</b> on the mast: take-off and landing directions are not necessarily the same <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "<b>Two red balls</b> on the mast: gliding in progress <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "Rectangular <b>red and yellow chequered</b> flag or board: aircraft may move on the manoeuvring area and apron <b>only with ATC permission</b> <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "Variable circuit: <b>red flag</b> = left-hand, <b>green flag</b> = right-hand <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "Away from the signals area: a <b>black C on a yellow board</b> marks where to <b>report to ATC</b> or the aerodrome authority",
+    "Black two-figure numbers on a <b>yellow board</b> (with L, C or R for parallel runways): the take-off direction or runway in use (Rules of the Air 2015, rule 21)"
    ],
    "sg3gmu8"
   ],
@@ -689,7 +691,7 @@
   {
    "id": "cgb08n6",
    "q": "White disc at the head of the T (or black ball on the mast)?",
-   "a": "Landing and take-off directions do not necessarily coincide.",
+   "a": "Landing and take-off directions do not necessarily coincide. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: direction and surfaces"
    }
@@ -721,7 +723,7 @@
   {
    "id": "cs3nwzg",
    "q": "Red flag / green flag on the signals mast?",
-   "a": "Left-hand circuit / right-hand circuit.",
+   "a": "Left-hand circuit / right-hand circuit. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: circuit direction and warnings"
    }
@@ -744,8 +746,8 @@
   },
   {
    "id": "csqmjn9",
-   "q": "Double white cross or two red balls?",
-   "a": "Glider flying in progress.",
+   "q": "Double white cross in the signals area?",
+   "a": "Glider flying in progress (SERA App 1).",
    "ref": {
     "sec": "Signals area: circuit direction and warnings"
    }
@@ -761,9 +763,10 @@
   {
    "id": "cf57jfi",
    "q": "Crosses on a runway (white) or taxiway (yellow)?",
-   "a": "That section is unfit for aircraft; crosses no more than 300 m apart.",
+   "a": "That section is unfit for aircraft.",
    "ref": {
-    "sec": "Signals on paved runways and taxiways"
+    "sec": "Signals on paved runways and taxiways",
+    "rule": "SERA App 1"
    }
   },
   {
@@ -793,7 +796,7 @@
   {
    "id": "c5acnvf",
    "q": "White cross at each end of a runway?",
-   "a": "Landing dangerous; storage only.",
+   "a": "Landing dangerous; storage only. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Markers on unpaved manoeuvring areas"
    }
@@ -801,7 +804,7 @@
   {
    "id": "ck8apte",
    "q": "White cross plus a white bar at each end?",
-   "a": "Disused aerodrome: emergency use only.",
+   "a": "Disused aerodrome: emergency use only. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Markers on unpaved manoeuvring areas"
    }
@@ -825,7 +828,7 @@
   {
    "id": "ct7hbka",
    "q": "Red and yellow chequered flag or board?",
-   "a": "Move on the manoeuvring area and apron only with ATC permission.",
+   "a": "Move on the manoeuvring area and apron only with ATC permission. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals seen only on the ground"
    }
@@ -1501,7 +1504,7 @@
     "The manoeuvring area is in a poor state: take special care when landing"
    ],
    "a": 0,
-   "why": "The disc (or a black ball on the mast) warns that the two directions may differ.",
+   "why": "The disc (or a black ball on the mast) warns that the two directions may differ. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: direction and surfaces"
    }
@@ -1561,7 +1564,7 @@
     "At the pilot's discretion"
    ],
    "a": 0,
-   "why": "Green = right-hand, red = left-hand, as with nav lights (green starboard, red port).",
+   "why": "Green = right-hand, red = left-hand, as with nav lights (green starboard, red port). (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: circuit direction and warnings"
    }
@@ -1606,14 +1609,14 @@
     "ATC permission needed to move"
    ],
    "a": 0,
-   "why": "Two red balls (or a double white cross) = gliding. One black ball = directions may differ.",
+   "why": "Two red balls (or a double white cross) = gliding. One black ball = directions may differ. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: circuit direction and warnings"
    }
   },
   {
    "id": "qjrfvik",
-   "q": "Crosses with arms at 45° to the centreline appear on a taxiway. What colour are they and what do they mean?",
+   "q": "Crosses appear on a taxiway. What colour are they and what do they mean?",
    "o": [
     "Yellow; that section is unfit for aircraft",
     "White; that section is unfit for aircraft",
@@ -1621,7 +1624,7 @@
     "White; that section is for emergency use only"
    ],
    "a": 0,
-   "why": "Yellow on a taxiway, white on a runway, no more than 300 m apart.",
+   "why": "Crosses mark a section unfit for aircraft: yellow on a taxiway, white on a runway (SERA App 1).",
    "ref": {
     "sec": "Signals on paved runways and taxiways"
    }
@@ -1696,7 +1699,7 @@
     "Light aircraft only"
    ],
    "a": 0,
-   "why": "Cross plus bar = emergency only (and the runway is not safeguarded). A cross alone = dangerous, storage only.",
+   "why": "Cross plus bar = emergency only (and the runway is not safeguarded). A cross alone = dangerous, storage only. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Markers on unpaved manoeuvring areas"
    }
@@ -1726,7 +1729,7 @@
     "Taxi only on paved surfaces: the grass is unfit for aircraft movement"
    ],
    "a": 0,
-   "why": "Chequered = ATC permission needed to move. A black C on yellow shows where to report.",
+   "why": "Chequered = ATC permission needed to move. A black C on yellow shows where to report. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals seen only on the ground"
    }

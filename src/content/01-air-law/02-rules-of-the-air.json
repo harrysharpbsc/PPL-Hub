@@ -156,8 +156,8 @@
     "The CAA <b>prosecutes</b> alleged low flying",
     "Report hazardous flight conditions to ATC <b>as soon as possible</b>, with details that matter to other aircraft: severe windshear or turbulence, rapidly worsening visibility, an unserviceable runway",
     "<b>Aerobatics</b> (Rule 4): not over a congested area (any city, town or settlement used for residential, industrial, commercial or recreational purposes); in controlled airspace only with the controlling authority's approval",
-    "<b>Simulated instrument flight</b> (SERA.3220): fully working dual controls and a qualified <b>safety pilot</b> in the other control seat. A student pilot cannot be the safety pilot. Carry a third person as observer if needed for an adequate lookout",
-    "<b>Practice instrument approaches</b> in VMC: inform ATC and carry a <b>competent observer</b>",
+    "<b>Simulated instrument flight</b> (SERA.3220): fully working dual controls and a qualified <b>safety pilot</b> in the other control seat. A student pilot cannot be the safety pilot. If the safety pilot's view forward and to each side is not adequate, a <b>competent observer</b> in contact with the safety pilot must sit where they can supplement it",
+    "<b>Practice instrument approaches</b>: current SERA and UK Rules of the Air have no general rule. Each aerodrome sets its own arrangements in the UK AIP (often PPR). Under screens, SERA.3220 applies. <i>(Older textbooks: 'inform ATC and carry a competent observer'.)</i>",
     "<b>Misuse of signals</b> (Rule 18): use specified signals and markings only for their meaning; never make signals that could be confused with them, and use military signals only with lawful authority"
    ],
    "sbkfhf8"
@@ -212,7 +212,7 @@
   "Low flying prohibitions (SERA.3105 and .5005(f))": "1,000 ft over congested areas and 500 ft elsewhere, with different UK and EASA wording; being able to land clear is the pilot's job.",
   "Open-air assemblies": "Stay above the 1,000 ft or land-clear height over assemblies, and keep take-off and landing 1,000 m away unless an approved procedure applies.",
   "Exceptions to the low flying prohibitions": "Take-off, landing, special VFR, displays, hill-soaring and similar activities have defined exemptions from the 500 ft and 1,000 ft rules.",
-  "Other rules: hazards, aerobatics and instrument practice": "Report hazards to ATC at once, no aerobatics over congested areas, a qualified safety pilot for simulated IF and a competent observer for practice approaches.",
+  "Other rules: hazards, aerobatics and instrument practice": "Report hazards to ATC at once, no aerobatics over congested areas, a qualified safety pilot (and an observer if their view is limited) for simulated IF; practice approaches by the aerodrome's arrangements.",
   "Interception: what to do (AIP ENR 1.12)": "Follow the interceptor, call on 121.50 MHz, squawk 7700, and obey its visual signals over any conflicting instruction.",
   "Interception signals": "Rock your wings to say understood; regular light flashing means cannot comply, irregular means distress.",
   "Interception radio phrases and ground signals": "Short standard phrases (WILCO, CAN NOT, AM LOST) when there is no common language; red and green stars every 10 seconds warn you off a restricted area."
@@ -546,15 +546,15 @@
   {
    "id": "c98jplz",
    "q": "What do you need for simulated instrument flight?",
-   "a": "Working dual controls and a qualified safety pilot in the other control seat (not a student pilot), plus an observer if needed for lookout.",
+   "a": "Working dual controls and a qualified safety pilot in the other control seat, plus a competent observer if the safety pilot's view is limited.",
    "ref": {
     "sec": "Other rules: hazards, aerobatics and instrument practice"
    }
   },
   {
    "id": "cwnjorb",
-   "q": "Practising instrument approaches in VMC: what two things are required?",
-   "a": "Inform ATC and carry a competent observer.",
+   "q": "Practising instrument approaches: what decides how you do it?",
+   "a": "The aerodrome's own arrangements in the UK AIP (often PPR); no general rule. Under screens, SERA.3220 applies.",
    "ref": {
     "sec": "Other rules: hazards, aerobatics and instrument practice"
    }
@@ -1202,17 +1202,18 @@
   },
   {
    "id": "q40auyj",
-   "q": "You want to practise an instrument approach in VMC, without screens. What is required?",
+   "q": "In simulated instrument flight, when must a competent observer be carried as well as the safety pilot?",
    "o": [
-    "Inform ATC and carry a competent observer",
-    "Nothing extra, as you are in VMC without screens",
-    "File an IFR flight plan and get a clearance",
-    "Carry a qualified instructor in the other seat"
+    "When the safety pilot's view is not adequate",
+    "On every flight under screens, whatever the view",
+    "Only when practising approaches at night",
+    "Only if the aircraft lacks dual controls"
    ],
    "a": 0,
-   "why": "Inform ATC and carry a competent observer.",
+   "why": "SERA.3220: the observer, in contact with the safety pilot, supplements the safety pilot's view only when that view forward and to each side is not adequate. Dual controls are always required.",
    "ref": {
-    "sec": "Other rules: hazards, aerobatics and instrument practice"
+    "sec": "Other rules: hazards, aerobatics and instrument practice",
+    "rule": "SERA.3220"
    }
   },
   {

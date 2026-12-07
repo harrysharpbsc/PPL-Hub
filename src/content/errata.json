@@ -62,5 +62,14 @@
  {
   "re": "(?i)level the wings[^.]{0,40}(before|then)[^.]{0,20}full power",
   "msg": "Safety Sense 30: stall recovery is column forward, full power, balance with rudder, and only then level the wings once unstalled."
+ },
+ {
+  "re": "(?i)practi[cs]e (instrument )?approach[^.]{0,60}competent observer",
+  "unless": "(?i)older textbook",
+  "msg": "No current SERA or UK Rules of the Air rule requires a competent observer for practice approaches (an old UK rule). SERA.3220's observer is for simulated IF when the safety pilot's view is limited. Checked 7 Dec 2026."
+ },
+ {
+  "re": "(?i)dumb-bell[^.|]{0,30}(keep to|on the ground)[^.|]{0,20}hard surfaces",
+  "msg": "SERA App 1: a white dumb-bell means land, take off and taxi on runways and taxiways only."
  }
 ]

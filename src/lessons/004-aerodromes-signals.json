@@ -17,7 +17,7 @@
   },
   {
    "h": "The signals area",
-   "md": "Signals laid on the ground are read from the air. Signals on the mast are read on the ground.\n\n| Signal | Means |\n| --- | --- |\n| White T | land along the shaft, towards the cross-arm |\n| White dumb-bell | keep to hard surfaces on the ground |\n| Red square, one yellow diagonal | manoeuvring area in poor state |\n| Red square, yellow diagonal cross | landing prohibited |\n| Red and yellow arrow, clockwise | right-hand circuit |\n| Double white cross | gliding in progress |\n| White H | helicopters land only in the marked area |\n\n!tip Circuit flags match navigation lights: red flag left-hand, green flag right-hand.",
+   "md": "Signals laid on the ground are read from the air. Signals on the mast are read on the ground.\n\n| Signal | Means |\n| --- | --- |\n| White T | land along the shaft, towards the cross-arm |\n| White dumb-bell | land, take off and taxi on runways and taxiways only |\n| Red square, one yellow diagonal | manoeuvring area in poor state |\n| Red square, yellow diagonal cross | landing prohibited |\n| Red and yellow arrow, clockwise | right-hand circuit |\n| Double white cross | gliding in progress |\n| White H | helicopters land only in the marked area |\n\n!note Older textbooks also show circuit flags on the mast (red flag left-hand, green right-hand). They are not in current SERA or UK rules.",
    "notes": [
     "sjpbguv",
     "sjfbv5w",
@@ -122,7 +122,7 @@
     "Landing prohibited"
    ],
    "a": 0,
-   "why": "A red flag is a left-hand circuit, green is right-hand, like red port and green starboard lights.",
+   "why": "A red flag is a left-hand circuit, green is right-hand, like red port and green starboard lights. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: circuit direction and warnings"
    }
