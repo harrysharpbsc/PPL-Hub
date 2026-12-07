@@ -25,7 +25,7 @@
   },
   {
    "h": "Visual signals",
-   "md": "| Signal | Means |\n| --- | --- |\n| SOS by light, red flares, red parachute flare | **distress** |\n| Flashing landing or navigation lights, white flares | I must land, but don't need help |\n| XXX in Morse | an urgent safety message |\n\n!trap Red means distress. White flares and flashing lights only mean you are compelled to land.",
+   "md": "| Signal | Means |\n| --- | --- |\n| SOS by light, red flares, red parachute flare | **distress** |\n| Landing or navigation lights switched on and off repeatedly | I must land, but don't need help |\n| XXX in Morse | an urgent safety message |\n\n!trap Red means distress. Flashing landing or navigation lights only mean you are compelled to land.",
    "notes": [
     "svvplmw",
     "swpoept"
@@ -34,7 +34,7 @@
   },
   {
    "h": "Danger areas and low fuel",
-   "md": "If you stray into a danger or prohibited area, **leave it as quickly as possible, without descending**, even with no radio instruction.\n\nA **DACS** can give you a crossing clearance. A **DAAIS** only tells you if an area is active.\n\n**Low fuel:** if you believe the aircraft is in danger and you need priority, declare a MAYDAY.",
+   "md": "If you stray into a danger or prohibited area, **leave it as quickly as possible, without descending**, even with no radio instruction.\n\nA **DACS** can give you a crossing clearance. A **DAAIS** only tells you if an area is active.\n\n**Low fuel:** if you will land with less than your planned final reserve, declare \"MAYDAY MAYDAY MAYDAY FUEL\". Say \"MINIMUM FUEL\" earlier, when any delay could take you below it.",
    "notes": [
     "sx9nm3r",
     "swzo0es"
@@ -83,7 +83,7 @@
     "Go around"
    ],
    "a": 0,
-   "why": "Red pyrotechnics mean distress. White flares mean an aircraft must land but doesn't need help.",
+   "why": "Red pyrotechnics mean distress. Flashing landing or navigation lights mean an aircraft must land but doesn't need help.",
    "ref": {
     "sec": "Distress signals"
    }

@@ -62,7 +62,7 @@
     "Squawk <code>7000</code> VFR or <code>2000</code> IFR. Select Mode C (ALT) at all times",
     "Emergency codes: <code>7700</code> emergency, <code>7600</code> radio failure, <code>7500</code> unlawful interference, <code>0030</code> lost",
     "Frequency Monitoring Codes show you are listening on a frequency. Reset to conspicuity afterwards",
-    "If you carry a serviceable transponder SERA requires it selected on with altitude. It can be turned off only on ATC direction, in airspace not needing carriage, or to save power",
+    "If you carry a serviceable transponder SERA requires it selected on with altitude. The only exceptions: ATC direction or local procedure, or, in airspace not needing carriage, switching off to save electrical power",
     "<b>Mode S Elementary Surveillance</b> is needed in class A or C airspace, above FL100 and in TMZs"
    ],
    "smo098s"
@@ -166,7 +166,7 @@
   },
   {
    "id": "cuquei5",
-   "q": "Where is Mode S ES required?",
+   "q": "Where is Mode S Elementary Surveillance normally required?",
    "a": "Class A and C, above FL100, and TMZs.",
    "ref": {
     "sec": "Transponder"

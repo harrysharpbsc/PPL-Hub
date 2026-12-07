@@ -43,7 +43,7 @@
   },
   {
    "h": "Equipment, water and oxygen",
-   "md": "A Part-NCO aeroplane carries a first-aid kit, a hand fire extinguisher, a seat and belt for each person, and an ELT (or a PLB in small aircraft), which transmits on `121.5` and `406 MHz`.\n\n**Over water**, in a single-engine aeroplane, carry a life jacket for each person beyond gliding distance from land, and wear it uninflated.\n\n**Oxygen** (unpressurised): crew above `10,000 ft` for more than `30` minutes, and always above `13,000 ft`; passengers above `13,000 ft`.",
+   "md": "A Part-NCO aeroplane carries a first-aid kit, a hand fire extinguisher (not needed in ELA1 aeroplanes, which includes most club singles), a seat and belt for each person, and an ELT (or a PLB in small aircraft), which transmits on `121.5` and `406 MHz`.\n\n**Over water**, in a single-engine aeroplane, carry a life jacket for each person beyond gliding distance from land, worn or stowed within reach of each seat; wearing it uninflated is good practice.\n\n**Oxygen** (unpressurised): crew above `10,000 ft` for more than `30` minutes, and always above `13,000 ft`; passengers above `13,000 ft`.",
    "notes": [
     "s9rsffq",
     "sabrmto",
@@ -108,7 +108,7 @@
     "28 days"
    ],
    "a": 1,
-   "why": "Report it by radio first, then confirm within 7 days on CA Form 1094.",
+   "why": "Report it by radio first (or on the UKAB app straight after landing), then send the formal report within 7 days.",
    "ref": {
     "sec": "Airprox"
    }

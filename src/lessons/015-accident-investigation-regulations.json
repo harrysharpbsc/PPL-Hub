@@ -17,7 +17,7 @@
   },
   {
    "h": "Who to tell",
-   "md": "The commander (or the operator, if the commander can't) tells, by the **quickest means**:\n\n- the **AAIB** (Chief Inspector of Air Accidents)\n- the **local police**, if it happened in or over the UK\n\nThe state where the accident happens investigates.",
+   "md": "**Any person involved** (commander, crew, owner, operator) must tell, **without delay**:\n\n- the **AAIB** (Chief Inspector of Air Accidents)\n- the **police**, for an accident in or over the UK (serious incidents go to the AAIB too)\n\nThe state where the accident happens investigates.",
    "notes": [
     "sznfjel"
    ],
@@ -52,7 +52,7 @@
   },
   {
    "id": "lq68l3f",
-   "q": "Who must the commander tell after an accident in the UK?",
+   "q": "Who must be told after an accident in the UK?",
    "o": [
     "The AAIB and police",
     "The CAA and insurer",
@@ -60,7 +60,7 @@
     "The RCC and coastguard"
    ],
    "a": 0,
-   "why": "The Chief Inspector of Air Accidents (AAIB) and the local police, by the quickest means.",
+   "why": "The Chief Inspector of Air Accidents (AAIB) and the police, without delay. Every person involved has the duty.",
    "ref": {
     "sec": "Notifying an accident"
    }

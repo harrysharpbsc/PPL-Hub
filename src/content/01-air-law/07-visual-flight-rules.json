@@ -7,7 +7,7 @@
  "order": 80,
  "conf": "weak",
  "status": "draft",
- "summary": "VFR keeps you in sight of the ground and clear of cloud. Above FL100 you need 8 km visibility, below it 5 km, and 1,500 m horizontally and 1,000 ft vertically from cloud, except in Class F and G at or below 3,000 ft, where clear of cloud with the surface in sight will do (and 1,500 m visibility at 140 kt or less). The UK lets you fly clear of cloud in Class D below 3,000 ft by day at 140 kt or less. A CTR aerodrome needs 5 km and a 1,500 ft ceiling unless you are Special VFR. At night: ceiling 1,500 ft, ground visibility 5 km, 1,000 ft (2,000 ft over high ground) above obstacles within 8 km.",
+ "summary": "VFR keeps you in sight of the ground and clear of cloud. Above FL100 you need 8 km visibility, below it 5 km, and 1,500 m horizontally and 1,000 ft vertically from cloud, except in Class F and G at or below 3,000 ft, where clear of cloud with the surface in sight will do (and 1,500 m visibility at 140 kt or less). The UK lets you fly clear of cloud in Class D below 3,000 ft by day at 140 kt or less. A CTR aerodrome needs 5 km and a 1,500 ft ceiling unless you are Special VFR. At night: ceiling 1,500 ft, the normal visibility and cloud minima (no 1,500 m reduction), and the surface in sight at or below 3,000 ft. SERA's 1,000 ft above obstacles within 8 km is relaxed in the UK to the 500 ft and congested-area rules.",
  "note": {
   "file": "08 Visual Flight Rules.md",
   "modified": "2026-11-27T23:39:54.322Z",
@@ -33,7 +33,7 @@
     "<b>At and below <code>3,000 ft</code> amsl or <code>1,000 ft</code> above terrain (whichever is higher)</b>: Class F G; Flight visibility <code>5 km</code> (can be less, see below); Distance from cloud <b class=\"k\">Clear of cloud</b> with the <b class=\"k\">surface in sight</b>",
     "Class A minima are guidance only: <b class=\"k\">VFR is not allowed in Class A</b>.",
     "If the transition altitude is lower than <code>10,000 ft</code>, use <b class=\"k\">FL100</b> instead of <code>10,000 ft</code>.",
-    "In <b class=\"k\">F and G</b> the visibility may be reduced to <code>1,500 m</code> when flying at <code>140 kt</code> IAS or less (time to see and avoid traffic and obstacles), or where meeting other traffic is unlikely. <b class=\"k\">Helicopters</b> may go down to <code>800 m</code> if flown slowly enough to see and avoid.",
+    "In <b class=\"k\">F and G</b> the visibility may be reduced to <code>1,500 m</code> when flying at <code>140 kt</code> IAS or less (time to see and avoid traffic and obstacles), only <b class=\"k\">by day</b> (UK SERA.5001). The ICAO/EU options of 'where traffic is unlikely' and <code>800 m</code> for helicopters are not in the UK text.",
     "<code>UK Class D</code> (at or below <code>3,000 ft</code> amsl or <code>1,000 ft</code> above terrain, whichever is higher): you meet SERA.5001 if you fly <b class=\"k\">by day</b>, at <code>140 kt</code> IAS or less, <b class=\"k\">clear of cloud with the surface in sight</b>, with flight visibility at least <code>5 km</code> (helicopters <code>1,500 m</code>).",
     "<b>Note</b> Under VFR the pilot alone is responsible for the safety of the flight, separation from other aircraft, terrain clearance and staying far enough from cloud in adequate visibility."
    ],
@@ -63,11 +63,11 @@
     "<code>Night</code> (ANO): from <b class=\"k\">half an hour after sunset</b> to <b class=\"k\">half an hour before sunrise</b>, measured at the surface.",
     "Minima for VFR at night:",
     "– <b class=\"k\">cloud ceiling</b> at least <code>1,500 ft</code> (<code>450 m</code>). The book says \"AMSL\" in the licences chapter, but a ceiling is measured <b class=\"k\">above ground or water</b>.",
-    "– <b class=\"k\">ground visibility</b> at least <code>5 km</code>",
+    "– the normal VMC <b class=\"k\">flight visibility</b> and cloud distances (<code>5 km</code> below FL100); the <code>1,500 m</code> Class F/G reduction does <b class=\"k\">not</b> apply at night",
     "– at or below <code>3,000 ft</code> amsl (or <code>1,000 ft</code> above terrain), keep <b class=\"k\">sight of the surface</b>",
-    "– except taking off or landing, at least <code>1,000 ft</code> above the highest obstacle within <code>8 km</code> (<code>2,000 ft</code> over high or mountainous terrain)",
+    "– SERA default: except taking off or landing, at least <code>1,000 ft</code> above the highest obstacle within <code>8 km</code> (<code>2,000 ft</code> over high or mountainous terrain)",
     "If leaving the <b class=\"k\">vicinity of the aerodrome</b>, file a <b class=\"k\">flight plan</b> (a full plan or an abbreviated one, i.e. booking out). Establish <b class=\"k\">two-way radio</b> contact.",
-    "UK difference (book, licences chapter): you may fly below <code>1,000 ft</code> above obstacles within <code>8 km</code> if you stay at or below <code>3,000 ft</code> amsl, clear of cloud with the surface in sight, and still meet the low-flying rules (<code>1,000 ft</code> over congested areas within <code>600 m</code> or glide clear; <code>500 ft</code> from the ground elsewhere)."
+    "UK difference (UK AIP ENR 1.2, 1.7): you may fly below that level, provided you keep <code>1,000 ft</code> above the highest obstacle within <code>600 m</code> over congested areas or assemblies, and elsewhere more than <code>500 ft</code> above the ground or water (or the highest obstacle within <code>150 m</code>)."
    ],
    "s32fagi"
   ],
@@ -75,7 +75,7 @@
    "Notes on VFR",
    [
     "Always fly within the <b class=\"k\">privileges of your licence</b> (a basic PPL, for example, has no IMC privileges).",
-    "Using <b class=\"k\">semicircular cruising levels</b> is advised even under VFR, though flying on the <b class=\"k\">Regional Pressure Setting</b> above <code>3,000 ft</code> is fine, especially when manoeuvring."
+    "<b class=\"k\">Semicircular cruising levels</b> are not required for VFR in the UK (UK AIP ENR 1.7); the CAA advises varying your cruising altitude instead, and flying on the <b class=\"k\">Regional Pressure Setting</b> above <code>3,000 ft</code> is fine, especially when manoeuvring."
    ],
    "s3cew5h"
   ]
@@ -85,8 +85,8 @@
   "VMC minima by airspace class (SERA.5001)": "5 km below FL100 (8 km above); 1,500 m and 1,000 ft from cloud, except F and G low down: clear of cloud, surface in sight.",
   "VFR into a control zone": "No VFR take-off, landing or circuit at a CTR aerodrome below 5 km ground visibility or a 1,500 ft ceiling, unless Special VFR.",
   "VFR flight plan and ATC clearance": "In Class C and D, give flight details, get a clearance, listen out and obey ATC.",
-  "Night VFR": "Night is 30 minutes after sunset to 30 minutes before sunrise; ceiling 1,500 ft, 5 km, and 1,000 ft above obstacles within 8 km.",
-  "Notes on VFR": "Stay within your licence privileges; semicircular levels are advised, but QNH/RPS is fine above 3,000 ft."
+  "Night VFR": "Night is 30 minutes after sunset to 30 minutes before sunrise; ceiling 1,500 ft, normal visibility (no 1,500 m reduction); the UK relaxes SERA's 1,000 ft / 8 km rule.",
+  "Notes on VFR": "Stay within your licence privileges; semicircular levels are not required for UK VFR; QNH/RPS is fine above 3,000 ft."
  },
  "cards": [
   {
@@ -128,7 +128,7 @@
   {
    "id": "cah2vsr",
    "q": "When can Class G visibility drop to 1,500 m?",
-   "a": "At or below 3,000 ft at 140 kt IAS or less (or where traffic is unlikely).",
+   "a": "By day, at or below 3,000 ft (or 1,000 ft above terrain), at 140 kt IAS or less.",
    "ref": {
     "sec": "VMC minima by airspace class (SERA.5001)",
     "rule": "SERA.5001"
@@ -178,10 +178,11 @@
   },
   {
    "id": "cgemwpu",
-   "q": "Night VFR minimum height en route?",
-   "a": "1,000 ft above the highest obstacle within 8 km (2,000 ft over high terrain).",
+   "q": "Night VFR minimum height en route in the UK?",
+   "a": "More than 500 ft above ground or water (1,000 ft within 600 m over congested areas). SERA's 1,000 ft / 8 km is relaxed (UK AIP ENR 1.2).",
    "ref": {
-    "sec": "Night VFR"
+    "sec": "Night VFR",
+    "rule": "UK AIP ENR 1.2"
    }
   },
   {
@@ -229,7 +230,7 @@
     "800 m, clear of cloud with the surface in sight"
    ],
    "a": 0,
-   "why": "In F and G at or below 3,000 ft the minimum is 5 km, but it may be 1,500 m at 140 kt IAS or less. Cloud distance is clear of cloud with the surface in sight; 800 m is for helicopters.",
+   "why": "By day in F and G at or below 3,000 ft the minimum is 5 km, but it may be 1,500 m at 140 kt IAS or less. Cloud distance is clear of cloud with the surface in sight. 800 m is not in the UK rule.",
    "ref": {
     "sec": "VMC minima by airspace class (SERA.5001)",
     "rule": "SERA.5001"
@@ -283,7 +284,7 @@
   },
   {
    "id": "quohybo",
-   "q": "Except taking off or landing, a night VFR flight over ordinary terrain must stay at least:",
+   "q": "Under the SERA default rule (which the UK relaxes), a night VFR flight over ordinary terrain must stay at least:",
    "o": [
     "1,000 ft above the highest obstacle within 8 km",
     "1,000 ft above the highest obstacle within 8 nm",
@@ -291,7 +292,7 @@
     "500 ft above the highest obstacle within 150 m"
    ],
    "a": 0,
-   "why": "1,000 ft within 8 km (2,000 ft over high or mountainous terrain). 8 nm is the wrong unit; 500 ft within 150 m is the day low-flying rule.",
+   "why": "SERA.5005(c)(5): 1,000 ft within 8 km (2,000 ft over high or mountainous terrain). The UK allows lower, keeping to the 500 ft and congested-area rules (UK AIP ENR 1.2).",
    "ref": {
     "sec": "Night VFR"
    }

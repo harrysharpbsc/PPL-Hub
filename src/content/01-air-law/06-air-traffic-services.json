@@ -65,7 +65,7 @@
    "Lower Airspace Radar Service (LARS)",
    [
     "Outside controlled airspace <b>up to FL100</b>, within about <b><code>30 nm</code></b> of a participating civil or military unit",
-    "Provides a Basic, <b>Traffic</b> or <b>Deconfliction</b> Service on request",
+    "Provides a <b>Traffic</b> or <b>Deconfliction</b> Service on request; a Basic Service can be asked for, but it is not part of LARS (UK AIP ENR 1.6)",
     "Three unanswered calls: assume the unit is closed",
     "LARS frequencies are on the 1:500,000 and 1:250,000 charts"
    ],
@@ -136,14 +136,14 @@
    "Flight plans",
    [
     "A flight plan is an ICAO-format ATC message and the basis for a clearance. Form <b>CA48</b>, or online via <b>AFPEx</b>. Guidance: Safety Sense 20 and AIP ENR 1.10",
-    "<b>Booking out</b> with the departure aerodrome is still required, and a flight plan is <b>not PPR</b>",
-    "Must file: all flights in <b>Class A</b>; all IFR in controlled airspace; all flights in controlled airspace in IMC or at night; all flights in <b>Class B to D</b>; destination over <code>40 km</code> with MTOW over <code>5,700 kg</code>; flights <b>crossing the UK FIR boundary</b>",
+    "There is no general <b>booking-out</b> rule any more (an abbreviated flight plan replaces it; UK AIP ENR 1.10), but many aerodromes ask for it locally. A flight plan is <b>not PPR</b>",
+    "Must file (UK AIP ENR 1.10): any flight given an <b>air traffic control service</b> (so all flights in Classes A to D, and IFR in E); IFR in advisory airspace; flights <b>crossing the UK FIR boundary</b>; any flight at <b>night</b> leaving the vicinity of an aerodrome",
     "VFR and Special VFR into a CTR usually use an <b>abbreviated flight plan</b>: the details given by radio when asking for the clearance",
     "<b>Advisable</b> more than <code>10 nm</code> from the coast or over sparsely populated or mountainous areas",
     "IFR in the Open-FIR does not need one on its own",
     "No ATSU at the destination: leave a <b>responsible person</b> who knows your ETA",
     "Not arrived <b><code>30 minutes</code> after ETA</b>: overdue action and search and rescue begin. <b>Close</b> the plan on arrival",
-    "Delayed more than <code>60 minutes</code> (<code>30</code> if any of it is in controlled airspace): cancel and re-file"
+    "Delayed <code>30 minutes</code> or more past your off-block time: tell the departure ATSU so a delay message is sent. Change of destination, departure aerodrome or callsign: cancel and re-file (UK AIP ENR 1.10)"
    ],
    "s2wkmb3"
   ],
@@ -172,7 +172,7 @@
   "Traffic Service": "Radar traffic information; headings only for sequencing.",
   "Deconfliction Service": "IFR; headings and levels aiming for 5 nm or 3,000 ft.",
   "Procedural Service": "No radar; separates only participating aircraft.",
-  "Flight plans": "Required cases, booking out, 30 minutes overdue, re-file after 60 (30) minutes' delay.",
+  "Flight plans": "Required cases, no general booking out, 30 minutes overdue, delay message at 30 minutes.",
   "Briefing, weather and facilitation": "AIS, Met Office, ATIS and VOLMET; GAR and designated airports."
  },
  "cards": [
@@ -433,18 +433,20 @@
   },
   {
    "id": "c5aiemz",
-   "q": "Departure delayed: when must you re-file?",
-   "a": "Over 60 minutes (30 if in controlled airspace).",
+   "q": "Departure delayed: when must a delay message be sent?",
+   "a": "When you are 30 minutes or more past your off-block time: tell the departure ATSU.",
    "ref": {
-    "sec": "Flight plans"
+    "sec": "Flight plans",
+    "rule": "UK AIP ENR 1.10"
    }
   },
   {
    "id": "c80wfqx",
-   "q": "Flight plan required for MTOW over?",
-   "a": "5,700 kg with a destination over 40 km away.",
+   "q": "When is a flight plan required at night?",
+   "a": "For any flight at night leaving the vicinity of an aerodrome.",
    "ref": {
-    "sec": "Flight plans"
+    "sec": "Flight plans",
+    "rule": "UK AIP ENR 1.10"
    }
   },
   {
@@ -499,7 +501,7 @@
     "Up to FL80, within about 25 nm, giving Deconfliction and Traffic Services"
    ],
    "a": 0,
-   "why": "FL100 and 30 nm. LARS is radar-based, so not Procedural. (Units also give a Basic Service.)",
+   "why": "FL100 and about 30 nm. LARS is a Traffic or Deconfliction Service; you can ask for a Basic Service, but it is not part of LARS (UK AIP ENR 1.6).",
    "ref": {
     "sec": "Lower Airspace Radar Service (LARS)"
    }
@@ -559,7 +561,7 @@
     "2 hours"
    ],
    "a": 0,
-   "why": "30 minutes where the flight enters controlled airspace; the chapter gives 60 minutes for other flights.",
+   "why": "30 minutes or more past the off-block time: tell the departure ATSU so a delay message is sent (UK AIP ENR 1.10).",
    "ref": {
     "sec": "Flight plans"
    }
@@ -568,13 +570,13 @@
    "id": "qch23hu",
    "q": "Apart from when it is required, a flight plan is advisable when flying:",
    "o": [
-    "More than 10 nm from the coast, or over sparsely populated or mountainous areas",
-    "More than 10 km from the coast, or over sparsely populated or mountainous areas",
+    "More than 10 nm from the coast, or over sparsely populated areas",
+    "More than 10 km from the coast, or over sparsely populated areas",
     "Through more than one ATZ",
     "To a destination more than 40 km away"
    ],
    "a": 0,
-   "why": "10 nautical miles, not km. 40 km is part of a mandatory case (with MTOW over 5,700 kg).",
+   "why": "10 nautical miles, not km, or over sparsely populated areas where search and rescue would be difficult (UK AIP ENR 1.10).",
    "ref": {
     "sec": "Flight plans"
    }
@@ -832,7 +834,7 @@
     "An IFR flight in the Open-FIR, outside CAS"
    ],
    "a": 0,
-   "why": "Crossing the FIR boundary always needs one. IFR in the Open-FIR does not on its own; distance alone (without MTOW over 5,700 kg) does not.",
+   "why": "Crossing the FIR boundary always needs one. IFR outside controlled airspace does not on its own, and neither does distance.",
    "ref": {
     "sec": "Flight plans"
    }

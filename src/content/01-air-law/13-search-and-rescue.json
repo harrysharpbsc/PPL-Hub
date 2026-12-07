@@ -47,7 +47,7 @@
    [
     "For a constant SAR watch, <b class=\"k\">file a flight plan</b>. Advisable when:",
     "– flying more than <code>10 nm</code> from the coast",
-    "– over <b class=\"k\">remote or hazardous areas</b> (northern Scotland, much of the west coast down to Cornwall)",
+    "– over <b class=\"k\">remote or hazardous areas</b> (the UK AIP lists the Scottish Highlands and islands, the Pennines, the Lake District, the Yorkshire Moors, the Welsh mountains, the Peak District, Exmoor and Dartmoor)",
     "– in an aircraft <b class=\"k\">without a suitable radio</b>",
     "If you are expected at an aerodrome, tell its ATC unit (or the authority there) <b class=\"k\">as soon as possible</b> of:",
     "– any <b class=\"k\">change of destination</b>",
@@ -105,7 +105,7 @@
    "Signals from survivors",
    [
     "Radio if it works, or: <b class=\"k\">flares</b>, a <b class=\"k\">heliograph</b> (mirror) flash, a flashing <b class=\"k\">light</b>, a <b class=\"k\">flag</b> (with a ball above or below it: the international distress signal), <b class=\"k\">whistles</b>, <b class=\"k\">sea dye markers</b>.",
-    "<b class=\"k\">Ground-to-air signals</b>, at least <code>2-3 m</code> long, contrasting with the ground:",
+    "<b class=\"k\">Ground-to-air signals</b>, at least <code>2.5 m</code> (<code>8 ft</code>) long (UK AIP GEN 3.6), contrasting with the ground:",
     "<b>V</b>: <b class=\"k\">Require assistance</b>",
     "<b>X</b>: <b class=\"k\">Require medical assistance</b>",
     "<b>↑ (arrow)</b>: <b class=\"k\">Proceeding in this direction</b>",

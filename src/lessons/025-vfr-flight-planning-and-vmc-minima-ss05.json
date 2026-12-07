@@ -16,7 +16,7 @@
   },
   {
    "h": "Fuel reserves",
-   "md": "Legal reserves for Part-21 aeroplanes:\n\n| When | Reserve |\n| --- | --- |\n| By day, in sight of the aerodrome | `10` minutes |\n| By day, otherwise | `30` minutes |\n| By night | `45` minutes |\n\nThese are minima: plan to land with more.",
+   "md": "Final reserves for Part-21 aeroplanes, from the CAA's guidance (AMC to NCO.OP.125):\n\n| When | Reserve |\n| --- | --- |\n| By day, local flight in sight of the aerodrome | `10` minutes |\n| By day, otherwise | `30` minutes |\n| By night | `45` minutes |\n\nThese are minima: plan to land with more.",
    "notes": [
     "su99w5x"
    ],
@@ -35,7 +35,7 @@
  "quiz": [
   {
    "id": "lrkd3c5",
-   "q": "What is the legal day fuel reserve for a Part-21 aeroplane not in sight of the aerodrome?",
+   "q": "What is the day fuel reserve for a Part-21 aeroplane not on a local flight?",
    "o": [
     "10 minutes",
     "20 minutes",
@@ -43,7 +43,7 @@
     "45 minutes"
    ],
    "a": 2,
-   "why": "30 minutes by day; 10 minutes in sight of the aerodrome; 45 minutes at night.",
+   "why": "30 minutes by day (CAA AMC); 10 minutes only for a local flight in sight of the aerodrome; 45 minutes at night.",
    "ref": {
     "sec": "Fuel reserves"
    }

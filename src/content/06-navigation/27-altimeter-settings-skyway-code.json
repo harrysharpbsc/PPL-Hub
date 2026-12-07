@@ -31,7 +31,7 @@
     "TA is the altitude above which position is given as a flight level",
     "Outside CAS the UK transition altitude is normally <code>3,000 ft</code> AMSL. Within and below CAS it is normally <code>5,000 or 6,000 ft</code> (see ENR 1.7)",
     "It is not mandatory for VFR flights in the UK to change to FLs, but it is for IFR",
-    "The lowest VFR flight level is normally FL35. The transition level is always at least <code>1,000 ft</code> above the TA",
+    "The lowest VFR flight level is normally FL35, but it can be higher depending on QNH and the TA. The transition level is always at least <code>1,000 ft</code> above the TA",
     "Example: QNH 1000 and 3,000 ft altitude: set 1013 and the altimeter reads about <code>3,390 ft</code> (13 hPa x 30 ft; 3,351 ft using 27 ft)"
    ],
    "sd02k76"
@@ -137,7 +137,7 @@
   {
    "id": "carewel",
    "q": "What is the lowest VFR flight level?",
-   "a": "Normally FL35.",
+   "a": "Normally FL35, higher depending on QNH and transition altitude.",
    "ref": {
     "sec": "Transition altitude and level"
    }

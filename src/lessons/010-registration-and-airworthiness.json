@@ -28,7 +28,7 @@
   },
   {
    "h": "Maintenance and paperwork",
-   "md": "- **Technical log:** flight times, defects and maintenance. Enter a defect before the next pilot flies or at the end of the day, whichever is earlier.\n- **Certificate of Release to Service (CRS):** needed after any maintenance, repair or modification of a part needed for airworthiness. Only authorised people sign it.\n- **Logbooks** for the aircraft, engine and variable-pitch propeller are kept `2 years` after it is destroyed or withdrawn.\n- When a new weight schedule is made, keep the old one for `6 months`.",
+   "md": "- **Technical log:** flight times, defects and maintenance. Enter a defect at the end of the flight on which it was found.\n- **Certificate of Release to Service (CRS):** needed after any maintenance, repair or modification of a part needed for airworthiness. Only authorised people sign it.\n- **Logbooks** for the aircraft, engine and variable-pitch propeller are kept `2 years` after it is destroyed or withdrawn.\n- When a new weight schedule is made, keep the old one for `6 months`.",
    "notes": [
     "sjqmbr1",
     "svzepja"
@@ -82,11 +82,11 @@
    "o": [
     "Within ten days of flight",
     "Within 24 hours of landing",
-    "Next flight or day's end",
+    "At the end of flight",
     "At the next annual check"
    ],
    "a": 2,
-   "why": "Enter it before the next pilot flies or at the end of the day, whichever is earlier.",
+   "why": "Enter it at the end of the flight on which you found it (ANO art. 227).",
    "ref": {
     "sec": "Maintenance"
    }

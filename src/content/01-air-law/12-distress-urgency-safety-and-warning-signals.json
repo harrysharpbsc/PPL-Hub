@@ -7,7 +7,7 @@
  "order": 130,
  "conf": "weak",
  "status": "draft",
- "summary": "There are two states of emergency. Distress (MAYDAY) is grave and imminent danger needing immediate help; urgency (PAN PAN) is a safety concern without immediate danger. Call first on the frequency in use, otherwise 121.5 MHz, and squawk 7700. Visual distress signals are SOS, red flares or a red parachute flare; flashing landing or navigation lights and white flares mean 'I must land but don't need help'; XXX is an urgent safety message. Student pilots say STUDENT. If you stray into a danger area, leave it as fast as possible without descending. Low on fuel and in danger: declare a MAYDAY.",
+ "summary": "There are two states of emergency. Distress (MAYDAY) is grave and imminent danger needing immediate help; urgency (PAN PAN) is a safety concern without immediate danger. Call first on the frequency in use, otherwise 121.5 MHz, and squawk 7700. Visual distress signals are SOS, red flares or a red parachute flare; repeatedly flashing the landing or navigation lights means 'I must land but don't need help'; XXX is an urgent safety message. Student pilots say STUDENT. If you stray into a danger area, leave it as fast as possible without descending. Low on fuel and in danger: declare a MAYDAY.",
  "note": {
   "file": "13 Distress Urgency Safety and Warning Signals.md",
   "modified": "2026-11-27T20:26:19.710Z"
@@ -34,7 +34,7 @@
     "– <b class=\"k\">pilot qualification</b> (\"student pilot\"), not an ICAO requirement but it helps the controller plan",
     "<b class=\"k\">Student pilots</b> add <b class=\"k\">\"STUDENT\"</b> to their callsign when solo and in an emergency message on any frequency, so instructions are kept simple.",
     "<code>Visual</code>: <b class=\"k\">SOS</b> in Morse (· · · − − − · · ·) by light; a <b class=\"k\">succession of red pyrotechnics</b> at short intervals; a <b class=\"k\">red parachute flare</b>.",
-    "<code>Sound</code>: SOS in Morse; a <b class=\"k\">continuous sound</b> from any apparatus."
+    "<code>SOS</code> by any signalling method, and squawk <code>7700</code> (SERA App 1). (A 'continuous sound' is a maritime signal, not in the UK air rules.)"
    ],
    "svvplmw"
   ],
@@ -44,11 +44,11 @@
     "An aircraft in difficulties that <b class=\"k\">compel it to land</b>, but not needing immediate help:",
     "– <b class=\"k\">repeated switching on and off of the landing lights</b>",
     "– <b class=\"k\">repeated switching on and off of the navigation lights</b> (distinguishable from normal flashing)",
-    "– a <b class=\"k\">succession of white pyrotechnic lights</b>",
+    "– (white pyrotechnics are <b class=\"k\">not</b> in the UK list: only flashing landing or navigation lights; SERA App 1, 1.3.1)",
     "An aircraft with an <b class=\"k\">urgent message</b> about the safety of a ship, aircraft, vehicle, property or person (on board or <b class=\"k\">in sight</b>):",
     "– <code>Radio</code>: \"PAN PAN\" ×3, e.g. reporting another aircraft that has force-landed and its occupants",
     "– <code>Visual or sound</code>: <b class=\"k\">XXX</b> in Morse (− · · − ×3)",
-    "<b>Exam trap</b> Flashing landing lights or white flares mean <b class=\"k\">\"I must land, but don't need help now\"</b>; red flares mean distress."
+    "<b>Exam trap</b> Repeatedly switching the landing or navigation lights on and off means <b class=\"k\">\"I must land, but don't need help now\"</b>; red flares mean distress."
    ],
    "swpoept"
   ],
@@ -73,19 +73,19 @@
   [
    "Low fuel",
    [
-    "If the fuel state means you need <b class=\"k\">priority</b>, declare a <b class=\"k\">MAYDAY</b> (ICAO phraseology: \"MAYDAY MAYDAY MAYDAY FUEL\"), but only if you believe the aircraft is <b class=\"k\">in danger</b>, and make it match the real fuel state.",
-    "The book recommends arriving over the destination with enough to <b class=\"k\">approach</b>, <b class=\"k\">go around</b>, fly to an <b class=\"k\">alternate</b>, land there and hold for <code>45 minutes</code>. For Part-NCO VFR flights the legal final reserve is <code>30 minutes</code> by day and <code>45 minutes</code> at night; plan for more."
+    "On a controlled flight, if you expect to land with less than your planned <b class=\"k\">final reserve</b>, you must declare <b class=\"k\">\"MAYDAY MAYDAY MAYDAY FUEL\"</b>; declare <b class=\"k\">\"MINIMUM FUEL\"</b> earlier, once any delay could take you below it (NCO.OP.185).",
+    "The book recommends arriving over the destination with enough to <b class=\"k\">approach</b>, <b class=\"k\">go around</b>, fly to an <b class=\"k\">alternate</b>, land there and hold for <code>45 minutes</code>. Since 30 Oct 2025 Part-NCO requires a planned, protected <b class=\"k\">final reserve</b> (NCO.OP.125); the CAA's AMC sets it at no less than <code>30 minutes</code> by day and <code>45 minutes</code> at night for VFR aeroplanes. Plan for more."
    ],
    "swzo0es"
   ]
  ],
  "sum": {
   "The two states of emergency": "Distress (MAYDAY): grave and imminent danger. Urgency (PAN PAN): a concern, no immediate danger.",
-  "Distress signals": "MAYDAY ×3 then the message; SOS, red flares or a red parachute flare; a continuous sound.",
-  "Urgency signals": "Flashing landing or nav lights and white flares: must land, no help needed. XXX or PAN PAN: urgent safety message.",
+  "Distress signals": "MAYDAY ×3 then the message; SOS, red flares, a red parachute flare, or squawk 7700.",
+  "Urgency signals": "Flashing landing or nav lights: must land, no help needed. XXX or PAN PAN: urgent safety message.",
   "Using the transponder": "7700 emergency, 7600 radio failure, 7500 unlawful interference, with Mode C.",
   "Danger areas": "DACS can clear you across; DAAIS only says if an area is active. Strayed in? Leave without descending.",
-  "Low fuel": "Declare a MAYDAY if the fuel state puts you in danger; Part-NCO reserves are 30 min day, 45 min night."
+  "Low fuel": "MAYDAY FUEL if you will land below final reserve, MINIMUM FUEL earlier; AMC reserves 30 min day, 45 min night."
  },
  "cards": [
   {
@@ -130,10 +130,11 @@
   },
   {
    "id": "cxvpawm",
-   "q": "Flashing landing lights or white flares mean?",
+   "q": "An aircraft repeatedly switches its landing (or navigation) lights on and off. What does it mean?",
    "a": "Difficulties compel me to land, but I don't need immediate help.",
    "ref": {
-    "sec": "Urgency signals"
+    "sec": "Urgency signals",
+    "rule": "SERA App 1, 1.3.1"
    }
   },
   {
@@ -233,7 +234,7 @@
     "It has an urgent message about another aircraft"
    ],
    "a": 0,
-   "why": "Flashing landing or navigation lights (or white flares) are the 'must land, no immediate help' signal. Red flares are distress; XXX is the urgent-message signal.",
+   "why": "Repeatedly switching the landing or navigation lights on and off is the 'must land, no immediate help' signal (SERA App 1). Red flares are distress; XXX is the urgent-message signal.",
    "ref": {
     "sec": "Urgency signals"
    }
@@ -263,7 +264,7 @@
     "XXX in Morse"
    ],
    "a": 0,
-   "why": "Red flares and SOS are distress. White flares and flashing lights are urgency (must land).",
+   "why": "Red flares, SOS and squawk 7700 are distress. Flashing lights mean must land; XXX is an urgent message; white pyrotechnics are not a UK signal.",
    "ref": {
     "sec": "Distress signals"
    }

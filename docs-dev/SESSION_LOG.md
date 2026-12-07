@@ -8,7 +8,7 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-06)
+## Current state (updated 2026-12-07)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
@@ -29,10 +29,19 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Also live:** lessons on Today (lesson page, lesson 1 Operations of Aircraft, `teach` skill installed) (PR #19).
 - **Also live:** lesson page centred (PR #20).
 - **Also live:** Ask Claude section removed from lessons (PR #21).
-- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk` (PR #22): half-done lessons reopen where left off; two Air Law facts corrected; lessons for every topic (40).
+- **Also live:** lessons for every topic (40), half-done lessons resume (PR #22).
+- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk`: facts in notes, cards, quizzes and lessons checked against downloaded UK sources and corrected (7 Dec).
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-07 (source check) · `claude/stoic-dijkstra-cq9wlk` → new PR
+- **Done:** Harry: "Fix any errors. Then review all notes and lessons against these CAA sources." The environment now allows caa.co.uk, legislation.gov.uk and the UK AIP, so the sources were downloaded (UK AIP AIRAC 26 Nov 2026, ANO 2016, Rules of the Air 2015, UK SERA, Part-FCL/MED/NCO, CAP 413 ed. 24, Skyway Code v4, Safety Sense 3/5/9/14/22/24/30/33, CAA AMC to NCO.OP.125). Aviation-reviewer agents checked every topic and lesson; each finding was checked against the source text before changing it.
+- **Fixed (cards, quizzes, notes and lessons):** exam window from first attempt; ANO Sch 5 = equipment; gyroplanes ≤600 kg; late-arrival rule; airway crossing; SAFETYCOM per CAP 413; AICs every 28 days; Rule 10/12 refs; "land after" (permission, own separation); light failure at night; marshalling and aerodrome signals per SERA App 1; head-on taxiing; airspace class services, CTA classes, CAS-T, RLLC; must-file flight plan list (ENR 1.10), LARS services; night VFR minima (ENR 1.2); 40 h PPL, SEP revalidation, medicals "revalidated", NPPL/LAPL; national CofA and tech log; towing, balloons, extinguisher (not ELA1), life jackets; distress signals, MAYDAY FUEL; SAR ground signals 2.5 m; accident reporting (reg. 20) and 90-day replies; fuel reserves now AMC guidance (10 min = local flight in sight); oxygen (NCO.OP.190 is the law, 10,000 ft is advice); stall recovery order per SS30; 5 km VMC only below FL100; SVFR needs 1,500 m **and** 600 ft; class G 1,500 m only at or below 3,000 ft; transponder switch-off; FL35 can be higher; IFR refs (SERA.4001/8015/5015(c)/8025) and levels above FL410. Ten new `errata.json` entries.
+- **ASR count:** note 05's 20 is right (AIP ENR 6: codes to 21, 06 unused); the Skyway Code topic now says 20.
+- **Tests:** build + lint clean; `run.py ci`.
+- **Left:** Harry updates his Obsidian notes to match (else a notes sync reverts them); the open points in BACKLOG "Waiting for Harry".
+- **Questions:** BACKLOG "Waiting for Harry" (tailwind factor, squawk 2000, old ground signals, logbook retention, competent observer, 45 h in exam bank).
 
 ### 2026-12-07 (later) · `claude/stoic-dijkstra-cq9wlk` → PR #22
 - **Done:** Harry: "Do the rest of the topics". Wrote a lesson for every remaining topic: 40 lessons now cover all 39 topics (Aerodromes in two parts: using an aerodrome; signals). Each is built from its topic's note sections and diagrams only, 3–6 sections with a quick check each and at least 3 lesson-check questions (four same-length options). Files `src/lessons/NNN-<topicId>.json`, numbered by topic `seq` + 1.
@@ -97,14 +106,3 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Tests:** `t_back` updated (5 tabs, no Radio tab; reference, drill and scenario from Labs return to Labs) and tab lists in `_smoke`, `t_scan`, `t_scan2`, `t_sp`. `run.py ci layout`: 15 PASS, 5 print-only (logs read: no overflow, only the blocked model downloads). Screenshots at 430/800 (light, dark)/1280: no overflow, tab labels fit.
 - **Left:** look at it on the tablet and phone after merging.
 - **Questions:** none.
-
-### 2026-12-04 (late night) · `claude/epic-dirac-bzjmxw` → PR (see Current state)
-- **Done:** Harry deleted all outstanding branches (the session proxy refused my deletes, so he did it on GitHub). Then: notes moved onto Today (Harry chose course order, ~10 min a day, same reader under Subjects, fact check of the first fortnight).
-  - `content.py` `reading_seq()` writes `RSEQ` (section positions + word counts in course order; no text).
-  - `hub.html`: "Today's reading" leg and block after the route (`vReading`, `rdChunk`, `rdMark`, `noteHTML`, `rdFill`); "Read more", "Start again"; `S.rd`/`S.rdr` (sync: max per key); Subjects → Read uses the same reader, accordion and its handlers removed; finishing a topic ticks "Read the note".
-  - Diagrams: every existing style B figure shows under its section; no new diagrams drawn.
-  - Five `aviation-reviewer` checks of Air Law notes 01–16 + Skyway Code 29–30 → `docs-dev/READING_CHECK.md`. No source page could be fetched (DNS-blocked), so all verdicts are provisional; notes not changed.
-  - Preview artifact (private): https://claude.ai/artifact/FZZTCxqH1WnNvrKcgfhUda
-- **Tests:** new `t_rseq.py` (order, exact text of 1,662 bullets, diagram placement, chunking) and `t_today_read.py` (430/800/1280, light/dark, layout, mark read, read more, reload, Subjects reader, sync merge), both in `ci` and new `reading` group; `t_secdg`/`t_dgsize` moved to the reader. `run.py ci diagrams layout`: 18 PASS, 5 print-only (layout logs read: no overflow; only the blocked voice-model downloads). `t_dgsize` first failed (a diagram label at 10.1 px on the tablet, because text width also squeezed diagrams); fixed by limiting only the text to 68 characters.
-- **Left:** Harry rules on the READING_CHECK flags; a definitive re-check once legislation.gov.uk / the CAA library are reachable; fact-check the rest of the notes (days 15+).
-- **Questions:** the 21 provisionally wrong bullets (marshalling signals, Part-NCO fuel reserve, LAPL/NPPL changes, Deconfliction Service IFR-only and more): fix them?

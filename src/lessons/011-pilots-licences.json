@@ -18,7 +18,7 @@
   },
   {
    "h": "Class 2 medical validity",
-   "md": "| Age when issued | Lasts |\n| --- | --- |\n| under 40 | `60` months |\n| 40 to 49 | `24` months |\n| 50 and over | `12` months |\n\nBut one issued before 40 is not valid after age `42`, and one issued before 50 is not valid after `51`. You can renew up to `45` days early without losing time.\n\nDon't fly if you think you are unfit. Rules of thumb: local anaesthetic `12 h`, general anaesthetic `48 h`, blood donation `24 h`.",
+   "md": "| Age when issued | Lasts |\n| --- | --- |\n| under 40 | `60` months |\n| 40 to 49 | `24` months |\n| 50 and over | `12` months |\n\nBut one issued before 40 is not valid after age `42`, and one issued before 50 is not valid after `51`. You can revalidate up to `45` days early without losing time.\n\nDon't fly if you think you are unfit. Rules of thumb: local anaesthetic `12 h`, general anaesthetic `48 h`, blood donation `24 h`.",
    "notes": [
     "s8s070x",
     "s8i0lby"
@@ -27,7 +27,7 @@
   },
   {
    "h": "Becoming a PPL(A)",
-   "md": "- Solo from `16`; licence from `17`.\n- **9 theory exams**, all within `18` months from the end of the month of your **first attempt**.\n- At least `45 h` flying: `25 h` dual and `10 h` supervised solo, with `5 h` solo cross-country including one flight of `150 nm` (`270 km`) with two full-stop landings at other aerodromes.\n- A skill test, and a radiotelephony practical.\n\nThe licence isn't valid until you sign it in ink.",
+   "md": "- Solo from `16`; licence from `17`.\n- **9 theory exams**, all within `18` months from the end of the month of your **first attempt**.\n- At least `40 h` flying (`35 h` on an approved ATO course): dual as needed for the skill test and `10 h` supervised solo, with `5 h` solo cross-country including one flight of `150 nm` (`270 km`) with two full-stop landings at other aerodromes.\n- A skill test, and a radiotelephony practical.\n\nThe licence isn't valid until you sign it in ink.",
    "notes": [
     "s9bzeev",
     "s880zmz"
@@ -45,7 +45,7 @@
   },
   {
    "h": "Keeping the SEP rating",
-   "md": "The SEP class rating lasts `24` months. Revalidate it by **either**:\n\n- a proficiency check with an examiner in the `3` months before expiry, **or**\n- in the `12` months before expiry: `12 h` in the class, including `6 h` PIC, `12` take-offs and `12` landings, and `1 h` with an instructor.\n\nIf it lapses: refresher training, then a proficiency check.",
+   "md": "The SEP class rating lasts `24` months. Revalidate it by **either**:\n\n- a proficiency check with an examiner in the `3` months before expiry, **or**\n- within the `24` months: `12 h` in the class, including `6 h` in the last `12` months, `6 h` PIC, `12` take-offs and `12` landings, and `1 h` with an instructor.\n\nIf it lapses: refresher training, then a proficiency check.",
    "notes": [
     "s0e9nkx",
     "s04a1vy"

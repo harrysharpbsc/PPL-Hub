@@ -31,16 +31,13 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - **Radiotelephony (CAP 413) topic has no diagrams.** (Audit)
 
 ## Waiting for Harry
-- **Note facts the lesson fact check flagged (7 Dec)** (lessons already avoid or correct them; the notes, cards and quizzes still say them):
-  - Note 11 (Pilots' licences): the 18-month exam window runs from the end of the month of the **first attempt**, not the first pass (FCL.025; CAA theory exams page). Fix the note and add an `errata.json` entry.
-  - Note 06 (Airspace): "cross the base of an airway at right angles" may be an old rule; check UK AIP ENR 1.1/1.4.
-  - Note 04 says tell an expected destination if 45 min or more late; note 14 says 30 min. Check the UK Rules of the Air Regulations 2015.
-  - SS22 topic (and its card and question): SAFETYCOM up to 1,000 ft above circuit height; CAP 413 also gives "below 2,000 ft aal" (as note 07 says). Check CAP 413.
+- **Source check of all notes and lessons (7 Dec, against UK AIP, ANO 2016, SERA, Part-FCL/NCO, CAP 413, Skyway Code, Safety Sense).** About 25 topics corrected in the app (see SESSION_LOG). Harry: update the matching bullets in your Obsidian notes, or the next notes sync will bring the old wording back. Still to confirm:
   - SS09 and crosswind topics: tailwind ×1.2 "for both"; the reviewer recalls ×1.4 for landing (SS07/SS09 factor table).
   - Skyway Code topics: squawk 2000 described as "IFR conspicuity"; UK AIP ENR 1.6 to confirm.
-  - Note 05 lists 20 Altimeter Setting Regions; the Skyway Code topic (28) says 21. Check UK AIP ENR 6.
-- **Two more points from the aviation-reviewer on note 01 (6 Dec)** (from memory: legislation.gov.uk is blocked here). The ANO 2016 and SERA facts were fixed on 7 Dec.
-  - ANO Schedule 5 is equipment (Part 5 is operations); gyroplanes are non-Part-21 only up to a mass limit (Basic Regulation Annex I, to confirm). Fix the note and add `errata.json` entries once Harry confirms.
+  - Old UK ground signals in the aerodromes note that are not in SERA or the Rules of the Air 2015: keep as "historic", or remove?
+  - Logbook retention: note says 2 years; the ANO wording found gives 12/36 months depending on the record. Needs Harry's textbook check.
+  - Practice instrument approaches with a "competent observer": no current UK source found.
+  - Whether the CAA exam bank still uses 45 h for the PPL (law is 40 h, 35 h at an ATO).
 - **Name checks for "Fledgeway"** (chosen 2026-12-04, see DECISIONS "Name and brand").
   - Domains: .com, .co.uk and .app. Domain lookups are blocked from cloud sessions.
   - Social handles.

@@ -6,7 +6,7 @@
  "order": 20,
  "conf": "weak",
  "status": "draft",
- "summary": "A stall depends on angle of attack, not speed or attitude, so it can happen at any speed or attitude. Stall speed rises with the square root of load factor: a 60° banked level turn is 2 g, so a 50 kt stall speed becomes about 70 kt. Recovery is: lower the nose, level the wings, full power, accelerate, balance with rudder. A spin needs much more height to recover. Built from CAA Safety Sense Leaflet 30.",
+ "summary": "A stall depends on angle of attack, not speed or attitude, so it can happen at any speed or attitude. Stall speed rises with the square root of load factor: a 60° banked level turn is 2 g, so a 50 kt stall speed becomes about 70 kt. Recovery (Safety Sense 30): column forward, full power, balance with rudder, then level the wings once unstalled, and accelerate. A spin needs much more height to recover. Built from CAA Safety Sense Leaflet 30.",
  "src": [
   [
    "Safety Sense Leaflet 30: Loss of Control",
@@ -55,10 +55,10 @@
    "Recovery",
    [
     "1. Move the control column centrally <b>forward</b> to reduce AoA",
-    "2. Level the wings with aileron only after AoA is reduced",
-    "3. Apply full power if available and counter any pitch-up",
-    "4. Accelerate and retract flap and gear as needed",
-    "5. Balance with rudder",
+    "2. Apply full power if available and counter any pitch-up",
+    "3. Keep in balance with rudder; no aileron until AoA is reduced",
+    "4. Once no longer stalled, level the wings with aileron",
+    "5. Accelerate and retract flap and gear as needed",
     "Always follow the AFM stall and spin technique. Height loss is small if you act at the first stall warning"
    ],
    "sgxaowd"
@@ -79,7 +79,7 @@
   "Load factor and stall speed": "Stall speed goes up with the square root of g.",
   "Common causes": "Distraction, engine failure, go-around and VFR into IMC.",
   "Symptoms": "Buffet, nose attitude and falling speed warn you.",
-  "Recovery": "Forward stick, wings level, power, accelerate, rudder.",
+  "Recovery": "Forward stick, power, rudder; wings level once unstalled; accelerate.",
   "Staying out of trouble": "Trim, check attitude and airspeed, and practise."
  },
  "cards": [
@@ -190,7 +190,7 @@
     "Pull back to stop the nose dropping further"
    ],
    "a": 0,
-   "why": "Reduce AoA first, then level wings, add power and accelerate.",
+   "why": "Reduce AoA first; then full power, balance with rudder, level the wings once unstalled, and accelerate. Aileron on a stalled wing can make the roll worse.",
    "ref": {
     "sec": "Recovery"
    }

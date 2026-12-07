@@ -50,5 +50,17 @@
  {
   "re": "\\bAICs?\\b[^.]{0,40}\\bmonthly|\\bmonthly\\b[^.]{0,20}\\bcirculars",
   "msg": "UK AICs are normally issued every 28 days (UK AIP GEN 3.1, 3.5.2), not monthly. Checked 7 Dec 2026."
+ },
+ {
+  "re": "(?i)ground visibility[^.]{0,60}\\bor\\b[^.]{0,20}(cloud )?ceiling of (<code>)?600",
+  "msg": "SERA.5010: SVFR take-off or landing in a CTR needs ground visibility 1,500 m (800 m helicopters) AND a ceiling of 600 ft, not either."
+ },
+ {
+  "re": "(?i)legal (fuel )?reserves?",
+  "msg": "Since 30 Oct 2025 the 10/30/45 minute final reserves come from the CAA's AMC to NCO.OP.125, not from the rule itself."
+ },
+ {
+  "re": "(?i)level the wings[^.]{0,40}(before|then)[^.]{0,20}full power",
+  "msg": "Safety Sense 30: stall recovery is column forward, full power, balance with rudder, and only then level the wings once unstalled."
  }
 ]

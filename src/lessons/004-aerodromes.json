@@ -19,7 +19,7 @@
   },
   {
    "h": "Moving on the ground",
-   "md": "You need the aerodrome authority's permission to taxi on the apron or manoeuvring area. Whatever ATC has cleared, avoiding a collision is your job.\n\n- Give way to aircraft taking off or landing.\n- Head-on: both turn **right**.\n- Converging: give way to the aircraft on your **right**.\n- Overtaking: the aircraft ahead has right of way.",
+   "md": "You need the aerodrome authority's permission to taxi on the apron or manoeuvring area. Whatever ATC has cleared, avoiding a collision is your job.\n\n- Give way to aircraft taking off or landing.\n- Head-on: each **stops** or, where practicable, turns **right**.\n- Converging: give way to the aircraft on your **right**.\n- Overtaking: the aircraft ahead has right of way.",
    "notes": [
     "snlntb9",
     "smrp08c"
@@ -84,11 +84,11 @@
    "o": [
     "Both turn left",
     "Both turn right",
-    "Both stop now",
+    "Larger one stops",
     "Larger one continues"
    ],
    "a": 1,
-   "why": "On the ground, as in the air, head-on aircraft both turn right.",
+   "why": "Head-on on the ground, each stops or, where practicable, turns right (SERA.3210). Size gives no priority.",
    "ref": {
     "sec": "Right of way on the ground"
    }

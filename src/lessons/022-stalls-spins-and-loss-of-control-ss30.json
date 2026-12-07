@@ -33,7 +33,7 @@
   },
   {
    "h": "The recovery",
-   "md": "1. Move the control column **forward** to reduce the angle of attack.\n2. **Level the wings** with aileron, only once the angle of attack is reduced.\n3. Apply **full power**, if available, and hold off any pitch-up.\n4. Accelerate, and retract flap and gear as needed.\n5. Balance with **rudder**.\n\n!tip Act at the first stall warning and you'll lose very little height. Always follow your flight manual's technique.",
+   "md": "1. Move the control column **forward** to reduce the angle of attack.\n2. Apply **full power**, if available, and hold off any pitch-up.\n3. Keep in balance with **rudder**. No aileron yet.\n4. Once the wing is no longer stalled, **level the wings** with aileron.\n5. Accelerate, and retract flap and gear as needed.\n\n!tip Act at the first stall warning and you'll lose very little height. Always follow your flight manual's technique.",
    "notes": [
     "sgxaowd",
     "sgnb37e"

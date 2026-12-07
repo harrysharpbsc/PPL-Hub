@@ -76,7 +76,7 @@
    [
     "Two useful readings: <b>height aal</b> on QFE (for the circuit) and <b>altitude</b> on QNH (for terrain, obstacles and airspace)",
     "<b>Inside controlled airspace</b>: take off on aerodrome QNH or QFE. With two altimeters, set one to <b>aerodrome QNH</b> (the other to QNH or QFE)",
-    "Climb on aerodrome QNH up to the TA, reporting altitude. Once cleared above the TA and climbing, report a <b>flight level</b>, provided you are no more than <code>2,000 ft</code> below the TA (unless ATC ask otherwise)",
+    "Climb on aerodrome QNH up to the TA, reporting altitude. Once cleared to climb to a <b>flight level</b>, report your vertical position as a flight level, unless ATC ask for altitude reports (UK AIP ENR 1.7)",
     "<b>Outside controlled airspace</b>: QNH or QFE for take-off and climb; report <b>altitude</b>. Under IFR, report a flight level once through the TA",
     "Departing from under a <b>TMA or CTA</b>: use <b>aerodrome QNH</b> below the TA beneath it. QFE may still be used in the circuit"
    ],
