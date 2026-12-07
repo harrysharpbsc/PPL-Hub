@@ -37,8 +37,9 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 ### 2026-12-07 · `claude/stoic-dijkstra-cq9wlk` → PR (see Current state)
 - **Done:** PR #21 merged; branch restarted from `main`. Harry: half-done lessons should reopen where left off. `hub.html`: `S.lpos[lessonId]` saves the section reached or the lesson-check question, score and answered cards on every answer and Continue; `lesState` restores it (`lesPos` ignores a place out of range or older than the last completion) and jumps to it; finishing clears it; sync keeps the newest. Today's lesson leg says "Carry on from part N of M"; the topic step says "Continue".
 - **Tests:** `t_lesson` covers resume after a reload, at a section and in the lesson check, clearing on finish, a stale place ignored, and the sync rule. `t_lesson`, `t_sync`, `t_idsync`, `t_back`, `t_smoke`, `t_today_read`, `t_content`, `t_codemap` pass.
-- **Left:** Harry decides on the two note 01 facts; more lessons.
-- **Questions:** the two note 01 facts (BACKLOG "Waiting for Harry").
+- **Also:** Harry said "fix them": the two note 01 facts. Note 01: ANO 2016 is an Order in Council made under the Civil Aviation Act 1982 (not enacted by Parliament); UK SERA plus the UK Rules of the Air Regulations 2015, both apply. Note 02: the same ANO fix in two bullets and the section summary. Lesson 1 section 4 now teaches both, with a new question "How was the ANO 2016 made?". Two `errata.json` entries block the old wording. `t_content`, `t_ref`, `t_lesson`, `t_ids`, `t_smoke` pass.
+- **Left:** Harry updates the two bullets in his Obsidian notes 01 and 02; the other two reviewer points (ANO Schedule 5, gyroplane mass limit) wait for him; more lessons.
+- **Questions:** ANO Schedule 5 and the gyroplane limit (BACKLOG "Waiting for Harry").
 
 ### 2026-12-06 (late) · `claude/stoic-dijkstra-cq9wlk` → PR #21
 - **Done:** PR #20 merged; branch restarted from `main`. Harry tried a lesson on the tablet and asked to remove the "Still unsure? Ask Claude" section: removed from `lesWrap` with `lesPrompt`, `lesCopy`, its action and CSS. Decision recorded.

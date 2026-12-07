@@ -32,7 +32,7 @@
   },
   {
    "h": "Which rule book covers what",
-   "md": "The Basic Regulation branches into parts. Three matter to you: **Part-FCL** (flight crew licensing), **Part-NCO** (operations) and **SERA** (the rules of the air). Which book applies depends on the aircraft.\n\n| You need | Part-21 aeroplane | Non-Part-21 aircraft |\n| --- | --- | --- |\n| Rules of the air | UK SERA | UK SERA |\n| Licensing | Part-FCL | ANO 2016 Part 6 and Schedule 8 |\n| Operations | Part-NCO | ANO 2016 Part 5 and Schedule 5 |\n\n**Part-NCO** covers Part-21 aircraft that are other-than-complex, like a typical training single.\n\n**UK SERA** sets the rules of the air. Every aircraft in UK airspace must follow it, whichever column it is in.\n\n**ANO 2016** sets safety rules for all aircraft in UK airspace and the people involved, in both columns.",
+   "md": "The Basic Regulation branches into parts. Three matter to you: **Part-FCL** (flight crew licensing), **Part-NCO** (operations) and **SERA** (the rules of the air). Which book applies depends on the aircraft.\n\n| You need | Part-21 aeroplane | Non-Part-21 aircraft |\n| --- | --- | --- |\n| Rules of the air | UK SERA | UK SERA |\n| Licensing | Part-FCL | ANO 2016 Part 6 and Schedule 8 |\n| Operations | Part-NCO | ANO 2016 Part 5 and Schedule 5 |\n\n**Part-NCO** covers Part-21 aircraft that are other-than-complex, like a typical training single.\n\n**UK SERA** sets the rules of the air, and the **UK Rules of the Air Regulations 2015** add a few UK-only rules on top. Every aircraft in UK airspace must follow both, whichever column it is in.\n\n**ANO 2016** sets safety rules for all aircraft in UK airspace and the people involved, in both columns. It is UK law made under the Civil Aviation Act 1982: an Order in Council, not an Act of Parliament.\n\n!trap The ANO is *made under* an Act of Parliament but is not one itself.",
    "notes": [
     "s2t5d64",
     "s334yv3"
@@ -172,6 +172,21 @@
    ],
    "a": 1,
    "why": "UK SERA applies to all aircraft in UK airspace. It is the licensing and operating rules, not the rules of the air, that split by Part-21 or not.",
+   "ref": {
+    "sec": "Documents for a UK pilot in a G-registered aeroplane"
+   }
+  },
+  {
+   "id": "luua7cx",
+   "q": "How was the Air Navigation Order 2016 made?",
+   "o": [
+    "As an Act of Parliament",
+    "As an Order in Council",
+    "As an EASA implementing rule",
+    "As an ICAO Annex standard"
+   ],
+   "a": 1,
+   "why": "The ANO is a statutory instrument: an Order in Council made under the Civil Aviation Act 1982. Parliament passed that Act, not the ANO itself.",
    "ref": {
     "sec": "Documents for a UK pilot in a G-registered aeroplane"
    }

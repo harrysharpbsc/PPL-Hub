@@ -30,10 +30,8 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - **Radiotelephony (CAP 413) topic has no diagrams.** (Audit)
 
 ## Waiting for Harry
-- **Two facts in note 01 (Operations of Aircraft), flagged by the aviation-reviewer on 6 Dec** (from memory: legislation.gov.uk is blocked here). The lesson leaves both out; the note, cards and quiz still say them.
-  - "ANO 2016: enacted by parliament" (also in note 02). Reviewer: the ANO 2016 is an Order in Council made under the Civil Aviation Act 1982, laid before Parliament but not enacted by it.
-  - "UK rules of the air regulations 2015 (SERA UK)". Reviewer: UK SERA is retained Reg. 923/2012; the Rules of the Air Regulations 2015 are a separate UK instrument that adds UK rules. The Skyway Code topic (29) also says "UK SERA plus the Rules of the Air Regulations 2015".
-  - Also from the reviewer: ANO Schedule 5 is equipment (Part 5 is operations); gyroplanes are non-Part-21 only up to a mass limit (Basic Regulation Annex I, to confirm). Fix the note and add `errata.json` entries once Harry confirms.
+- **Two more points from the aviation-reviewer on note 01 (6 Dec)** (from memory: legislation.gov.uk is blocked here). The ANO 2016 and SERA facts were fixed on 7 Dec.
+  - ANO Schedule 5 is equipment (Part 5 is operations); gyroplanes are non-Part-21 only up to a mass limit (Basic Regulation Annex I, to confirm). Fix the note and add `errata.json` entries once Harry confirms.
 - **Name checks for "Fledgeway"** (chosen 2026-12-04, see DECISIONS "Name and brand").
   - Domains: .com, .co.uk and .app. Domain lookups are blocked from cloud sessions.
   - Social handles.
