@@ -30,12 +30,12 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Also live:** lesson page centred (PR #20).
 - **Also live:** Ask Claude section removed from lessons (PR #21).
 - **Also live:** lessons for every topic (40), half-done lessons resume (PR #22).
-- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk`: facts in notes, cards, quizzes and lessons checked against downloaded UK sources and corrected (7 Dec).
+- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk`: facts in notes, cards, quizzes and lessons checked against downloaded UK sources and corrected (7 Dec, PR #23).
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
 
-### 2026-12-07 (source check) · `claude/stoic-dijkstra-cq9wlk` → new PR
+### 2026-12-07 (source check) · `claude/stoic-dijkstra-cq9wlk` → PR #23
 - **Done:** Harry: "Fix any errors. Then review all notes and lessons against these CAA sources." The environment now allows caa.co.uk, legislation.gov.uk and the UK AIP, so the sources were downloaded (UK AIP AIRAC 26 Nov 2026, ANO 2016, Rules of the Air 2015, UK SERA, Part-FCL/MED/NCO, CAP 413 ed. 24, Skyway Code v4, Safety Sense 3/5/9/14/22/24/30/33, CAA AMC to NCO.OP.125). Aviation-reviewer agents checked every topic and lesson; each finding was checked against the source text before changing it.
 - **Fixed (cards, quizzes, notes and lessons):** exam window from first attempt; ANO Sch 5 = equipment; gyroplanes ≤600 kg; late-arrival rule; airway crossing; SAFETYCOM per CAP 413; AICs every 28 days; Rule 10/12 refs; "land after" (permission, own separation); light failure at night; marshalling and aerodrome signals per SERA App 1; head-on taxiing; airspace class services, CTA classes, CAS-T, RLLC; must-file flight plan list (ENR 1.10), LARS services; night VFR minima (ENR 1.2); 40 h PPL, SEP revalidation, medicals "revalidated", NPPL/LAPL; national CofA and tech log; towing, balloons, extinguisher (not ELA1), life jackets; distress signals, MAYDAY FUEL; SAR ground signals 2.5 m; accident reporting (reg. 20) and 90-day replies; fuel reserves now AMC guidance (10 min = local flight in sight); oxygen (NCO.OP.190 is the law, 10,000 ft is advice); stall recovery order per SS30; 5 km VMC only below FL100; SVFR needs 1,500 m **and** 600 ft; class G 1,500 m only at or below 3,000 ft; transponder switch-off; FL35 can be higher; IFR refs (SERA.4001/8015/5015(c)/8025) and levels above FL410. Ten new `errata.json` entries.
 - **ASR count:** note 05's 20 is right (AIP ENR 6: codes to 21, 06 unused); the Skyway Code topic now says 20.
