@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-05 · `claude/tender-goldberg-adjt3e` → PR (see Current state)
+- **Done:** Radio tab merged into Labs (laid out by skill); "Your week" moved above Today's route. `t_back` and tab lists updated; layout checked at 430/800/1280.
+
 ### 2026-12-04 (late night) · `claude/epic-dirac-bzjmxw` → PR (see Current state)
 - **Done:** Harry deleted all outstanding branches (the session proxy refused my deletes, so he did it on GitHub). Then: notes moved onto Today (Harry chose course order, ~10 min a day, same reader under Subjects, fact check of the first fortnight).
 

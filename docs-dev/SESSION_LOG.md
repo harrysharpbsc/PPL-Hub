@@ -35,6 +35,12 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 
 ## Entries
 
+### 2026-12-08 · `claude/confident-thompson-ny7639`
+- **Done:** Harry: "Install the graphify plug". Installed the CLI (`uv tool install graphifyy`, v0.9.128) and ran `graphify install --project`: skill, CLAUDE.md rules, hooks. Guarded the hooks so they no-op without the CLI; gitignored `graphify-out/`. Built the code graph (1,120 nodes, 84 communities).
+- **Also:** Harry: "install rtk plugin". rtk 1.3.0 installed (install script read first, release pinned because the GitHub API is blocked); project-scoped hook and `.claude/RTK.md` added by hand, guarded like graphify's.
+- **Also:** the PPL-Hub cloud environment now has a setup script that installs graphify and rtk (v1.3.0, install script pinned to its tag), builds the graph, and installs the build/test tools (`npm install`, Python Playwright 1.63.0). Tested here; unproven until a fresh session starts.
+- **Left:** Harry decides whether to open a PR for `claude/confident-thompson-ny7639`.
+
 ### 2026-12-07 (source check) · `claude/stoic-dijkstra-cq9wlk` → PR #23
 - **Done:** Harry: "Fix any errors. Then review all notes and lessons against these CAA sources." The environment now allows caa.co.uk, legislation.gov.uk and the UK AIP, so the sources were downloaded (UK AIP AIRAC 26 Nov 2026, ANO 2016, Rules of the Air 2015, UK SERA, Part-FCL/MED/NCO, CAP 413 ed. 24, Skyway Code v4, Safety Sense 3/5/9/14/22/24/30/33, CAA AMC to NCO.OP.125). Aviation-reviewer agents checked every topic and lesson; each finding was checked against the source text before changing it.
 - **Fixed (cards, quizzes, notes and lessons):** exam window from first attempt; ANO Sch 5 = equipment; gyroplanes ≤600 kg; late-arrival rule; airway crossing; SAFETYCOM per CAP 413; AICs every 28 days; Rule 10/12 refs; "land after" (permission, own separation); light failure at night; marshalling and aerodrome signals per SERA App 1; head-on taxiing; airspace class services, CTA classes, CAS-T, RLLC; must-file flight plan list (ENR 1.10), LARS services; night VFR minima (ENR 1.2); 40 h PPL, SEP revalidation, medicals "revalidated", NPPL/LAPL; national CofA and tech log; towing, balloons, extinguisher (not ELA1), life jackets; distress signals, MAYDAY FUEL; SAR ground signals 2.5 m; accident reporting (reg. 20) and 90-day replies; fuel reserves now AMC guidance (10 min = local flight in sight); oxygen (NCO.OP.190 is the law, 10,000 ft is advice); stall recovery order per SS30; 5 km VMC only below FL100; SVFR needs 1,500 m **and** 600 ft; class G 1,500 m only at or below 3,000 ft; transponder switch-off; FL35 can be higher; IFR refs (SERA.4001/8015/5015(c)/8025) and levels above FL410. Ten new `errata.json` entries.
@@ -42,7 +48,8 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Obsidian notes (Harry: "update my notes to match"):** 91 bullet changes applied to notes 01–15. Notes 04–15 (made by an earlier session) replaced in Drive, old ones binned; 01–03 are Harry's own and read-only to the connector, so Harry swapped in corrected copies himself (8 Dec). Practice-question answers that relied on old rules annotated. Note dates recorded in the topic files (`drift.py --record`).
 - **ASR count:** note 05's 20 is right (AIP ENR 6: codes to 21, 06 unused); the Skyway Code topic now says 20.
 - **Tests:** build + lint clean; `run.py ci`.
-- **Left:** Harry updates his Obsidian notes to match (else a notes sync reverts them); the open points in BACKLOG "Waiting for Harry".
+- **Also (8 Dec):** Harry tidied the vault root: stray drafts, templates and broken files deleted; pictures moved to a new `Attachments` folder. Main (graphify/rtk, PR #24) merged into this branch; only the log and decisions conflicted (both sides kept).
+- **Left:** the open points in BACKLOG "Waiting for Harry".
 - **Questions:** BACKLOG "Waiting for Harry" (tailwind factor, squawk 2000, old ground signals, logbook retention, competent observer, 45 h in exam bank).
 
 ### 2026-12-07 (later) · `claude/stoic-dijkstra-cq9wlk` → PR #22
@@ -99,12 +106,4 @@ An entry has: date · branch · what was done (commits) · left to do · questio
   - `labs1.js` `vLabs`: five `details.how.lgrp` areas (title + count line), content unchanged inside. `hub.html`: `.lgrp` CSS, focus ring on `details.how summary`, `ui.labOpen` + a `toggle` listener so re-renders keep open areas; `radioBlocks` drills no longer carry their own heading.
 - **Tests:** new `t_labacc.py` (in `ci`). 47 test lines that click the Labs tab now open every area first (they click lab buttons inside); `t_back` opens the area it needs (its first run failed: the radio scenario sat in the closed Fly and talk area; test fixed). `run.py ci layout flights`: all asserting tests PASS, print-only logs read (no overflow, only blocked model downloads).
 - **Left:** try it on the tablet and phone after merging.
-- **Questions:** none.
-
-### 2026-12-05 · `claude/tender-goldberg-adjt3e` → PR (see Current state)
-- **Done:** Harry asked to merge Radio and Labs and to put weekly progress at the top of Today. He chose: keep the name **Labs**, lay it out **by skill**, "Your week" **above the route**.
-  - `hub.html`: Radio tab removed (`TABS`, `navHtml`, view map, `exitSession`, tab bar 6→5 columns, unused `IC.radio` removed); `vRadio` → `radioBlocks()` returns the drills block and the scenario buttons; reference sheet's Back goes to Labs; new `.sub-t` sub-heading style; `vToday` puts `weekCard()` first.
-  - `labs1.js` `vLabs`: Radio drills, then Fly and talk (flight labs + radio scenarios), Look and decide, Plan and calculate, Games.
-- **Tests:** `t_back` updated (5 tabs, no Radio tab; reference, drill and scenario from Labs return to Labs) and tab lists in `_smoke`, `t_scan`, `t_scan2`, `t_sp`. `run.py ci layout`: 15 PASS, 5 print-only (logs read: no overflow, only the blocked model downloads). Screenshots at 430/800 (light, dark)/1280: no overflow, tab labels fit.
-- **Left:** look at it on the tablet and phone after merging.
 - **Questions:** none.
