@@ -31,7 +31,7 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - **Radiotelephony (CAP 413) topic has no diagrams.** (Audit)
 
 ## Waiting for Harry
-- **Source check of all notes and lessons (7 Dec, against UK AIP, ANO 2016, SERA, Part-FCL/NCO, CAP 413, Skyway Code, Safety Sense).** About 25 topics corrected in the app (see SESSION_LOG). Obsidian notes updated 7 Dec: notes 04–15 replaced in Drive (old copies in the Drive bin for 30 days). **Harry: notes 01–03 are locked to Claude; copy the corrected versions from the Drive folder "Corrected notes 01-03 (7 Dec 2026)" into the vault.** Checked points:
+- **Source check of all notes and lessons (7 Dec, against UK AIP, ANO 2016, SERA, Part-FCL/NCO, CAP 413, Skyway Code, Safety Sense).** About 25 topics corrected in the app (see SESSION_LOG). Obsidian notes updated 7 Dec: notes 04–15 replaced in Drive (old copies in the Drive bin for 30 days). Notes 01–03: Harry swapped in the corrected copies himself (8 Dec). An old copy of note 02 is still at the vault's top level (outside "01 Air Law"): Harry to delete it. Checked points:
   Checked against sources on 7 Dec:
   - Tailwind ×1.2: **app right.** Safety Sense 9 (Aug 2024) table gives ×1.2 for both take-off and landing. The ×1.4 was from an older leaflet.
   - Squawk 2000 "IFR conspicuity": **app right** (UK AIP ENR 1.6 2.2.2.3.3). ENR 1.6 also uses 2000 when entering UK airspace from a region without transponder rules, and for Mode S aircraft on the ground under tow or parked.
