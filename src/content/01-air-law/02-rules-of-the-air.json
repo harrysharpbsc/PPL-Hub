@@ -10,7 +10,8 @@
  "summary": "The rules that keep aircraft apart. SERA and the UK rules apply ICAO Annex 2, and the commander always has to avoid collisions. Head-on aircraft turn right, the overtaker keeps clear, and converging aircraft give way to less manoeuvrable types or to traffic on their right. Near aerodromes you follow the pattern and turn left, the lower or final aircraft has priority, and navigation lights show which way another aircraft is heading. Low flying rules set 1,000 ft over congested areas and 500 ft elsewhere, with defined exemptions. On international flights you must know the interception signals: rock your wings and follow, squawk 7700 and call on 121.50 MHz.",
  "note": {
   "file": "03 Rules of the Air.md",
-  "modified": "2026-11-06T22:40:43.256Z"
+  "modified": "2026-12-07T23:36:27.956Z",
+  "sha": "306d426018f4380e"
  },
  "sections": [
   [
@@ -80,7 +81,7 @@
     "If ATC sets a landing order, follow it. If another aircraft is making an emergency landing, give way, and at night do not land until given further instruction",
     "Power-driven heavier-than-air aircraft give way to sailplanes in all cases",
     "Take off and land in the direction shown by ground signals or, without them, into wind, unless good aviation practice demands otherwise",
-    "Do not land on a runway that is not clear unless ATC authorises it. <b>Land after</b> is not a landing clearance: the decision is yours, based on whether separation is sufficient (never given at night)",
+    "Do not land on a runway that is not clear unless ATC authorises it. <b>Land after</b> is permission to land behind an aircraft not yet clear of the runway, given in place of a landing clearance; keeping separation from it is your responsibility (daylight only; UK AIP AD 1.1)",
     "Where take-offs and landings are not confined to a runway, leave clear on your left any aircraft which has landed, is landing or is about to take off (keep right of other aircraft)",
     "When taxiing on a landing area, turn left once you are satisfied it will not interfere with other traffic",
     "A flying machine about to take off leaves clear on its left any aircraft which has taken off or is about to",
@@ -101,10 +102,10 @@
    "Lights on aircraft (Rule 14, SERA.3215)",
    [
     "Aircraft must show the lights specified for their category so others can judge position and heading at night; the requirements generally apply when moving on the ground, and no other lights may be shown that impair them",
-    "If any required light fails in flight and cannot be repaired or replaced at once, the aircraft <b>must land</b> as soon as it is safe, unless ATC authorises continuing (Rule 15)",
+    "If any required light fails in flight <b>at night</b> and cannot be repaired or replaced at once, the aircraft <b>must land</b> as soon as it is safe, unless ATC authorises continuing (Rule 15). By day you may continue after an anti-collision light failure, and have it repaired at the earliest chance",
     "Flying machines and airships: <b>green</b> navigation light on the <b>right (starboard)</b> wing, <b>red</b> on the <b>left (port)</b> wing, each showing <code>110°</code> from dead ahead",
     "The <b>white</b> tail light shows through <code>70°</code> either side of dead astern",
-    "The anti-collision light is a flashing red light visible in all directions",
+    "The anti-collision light is a flashing red or white light (red only on rotorcraft), visible in all directions (Rule 1)",
     "Red out to your left means your paths will not cross (<b>red to red = safe</b>); red out to your right may mean a collision risk (<b>red to green = unsafe</b>)",
     "Green is the reverse: <b>green to green = safe</b>, <b>green to red = unsafe</b>",
     "Red and green both visible: the other aircraft is heading straight at you. White visible: it is flying away from you",
@@ -120,7 +121,7 @@
     "<b>UK and EASA, congested areas:</b> not below <code>1,000 ft</code> above the highest fixed object within <code>600 m</code>, and able to land clear without undue hazard to persons or property if an emergency arises. Being able to land clear is the pilot's responsibility, not ATC's",
     "<b>EASA:</b> not below <code>500 ft</code> above the ground or water, or 500 ft above the highest obstacle within <code>150 m</code> of the aircraft",
     "<b>UK, day only:</b> not closer than <code>500 ft</code> to any person, vehicle, vessel or structure",
-    "<b>UK, at night:</b> not below 500 ft above the ground or water, or 500 ft above the highest obstacle within 150 m",
+    "<b>UK, at night (VFR):</b> you may fly below SERA's 1,000 ft above obstacles within 8 km, provided you keep 1,000 ft above the highest obstacle within 600 m over congested areas and, elsewhere, more than 500 ft above the ground or water, or 500 ft above the highest obstacle within 150 m (UK AIP ENR 1.2, 1.7)",
     "Exempt from the 500 ft and congested area rules when landing or taking off by normal aviation practice; the UK also exempts practising approaches to land or checking navigation aids or procedures at an aerodrome (under EASA a state authority may grant that exemption)"
    ],
    "siv07du"
@@ -156,8 +157,8 @@
     "The CAA <b>prosecutes</b> alleged low flying",
     "Report hazardous flight conditions to ATC <b>as soon as possible</b>, with details that matter to other aircraft: severe windshear or turbulence, rapidly worsening visibility, an unserviceable runway",
     "<b>Aerobatics</b> (Rule 4): not over a congested area (any city, town or settlement used for residential, industrial, commercial or recreational purposes); in controlled airspace only with the controlling authority's approval",
-    "<b>Simulated instrument flight</b> (SERA.3220): fully working dual controls and a qualified <b>safety pilot</b> in the other control seat. A student pilot cannot be the safety pilot. Carry a third person as observer if needed for an adequate lookout",
-    "<b>Practice instrument approaches</b> in VMC: inform ATC and carry a <b>competent observer</b>",
+    "<b>Simulated instrument flight</b> (SERA.3220): fully working dual controls and a qualified <b>safety pilot</b> in the other control seat. A student pilot cannot be the safety pilot. If the safety pilot's view forward and to each side is not adequate, a <b>competent observer</b> in contact with the safety pilot must sit where they can supplement it",
+    "<b>Practice instrument approaches</b>: current SERA and UK Rules of the Air have no general rule. Each aerodrome sets its own arrangements in the UK AIP (often PPR). Under screens, SERA.3220 applies. <i>(Older textbooks: 'inform ATC and carry a competent observer'.)</i>",
     "<b>Misuse of signals</b> (Rule 18): use specified signals and markings only for their meaning; never make signals that could be confused with them, and use military signals only with lawful authority"
    ],
    "sbkfhf8"
@@ -206,13 +207,13 @@
   "Collision avoidance (SERA.3201)": "The commander is always responsible for avoiding collisions; the aircraft giving way keeps well clear and the one with right of way holds course and speed.",
   "Right of way (SERA.3210)": "Head-on, both turn right; the overtaker keeps clear by turning right; when converging, give way to the less manoeuvrable category, or to the aircraft on your right.",
   "Flights near an aerodrome (SERA.3225)": "Follow or stay clear of the traffic pattern and turn left, unless told otherwise.",
-  "Order of landing and take-off (Rules 9 and 10)": "The lower aircraft, or the one on final, has priority; land and take off into wind, and 'land after' is not a clearance.",
+  "Order of landing and take-off (Rules 9 and 10)": "The lower aircraft, or the one on final, has priority; land and take off into wind, and 'land after' leaves separation to you.",
   "Radio in the ATZ and the right-hand traffic rule": "Keep radio contact in an ATZ; keeping line features on your left is now only a recommendation.",
-  "Lights on aircraft (Rule 14, SERA.3215)": "Green on the right wing, red on the left, white at the tail, plus a red anti-collision light; a failed light means landing as soon as safe, and UK night starts 30 minutes after sunset.",
+  "Lights on aircraft (Rule 14, SERA.3215)": "Green on the right wing, red on the left, white at the tail, plus a red or white anti-collision light; a light failing at night means landing as soon as safe, and UK night starts 30 minutes after sunset.",
   "Low flying prohibitions (SERA.3105 and .5005(f))": "1,000 ft over congested areas and 500 ft elsewhere, with different UK and EASA wording; being able to land clear is the pilot's job.",
   "Open-air assemblies": "Stay above the 1,000 ft or land-clear height over assemblies, and keep take-off and landing 1,000 m away unless an approved procedure applies.",
   "Exceptions to the low flying prohibitions": "Take-off, landing, special VFR, displays, hill-soaring and similar activities have defined exemptions from the 500 ft and 1,000 ft rules.",
-  "Other rules: hazards, aerobatics and instrument practice": "Report hazards to ATC at once, no aerobatics over congested areas, a qualified safety pilot for simulated IF and a competent observer for practice approaches.",
+  "Other rules: hazards, aerobatics and instrument practice": "Report hazards to ATC at once, no aerobatics over congested areas, a qualified safety pilot (and an observer if their view is limited) for simulated IF; practice approaches by the aerodrome's arrangements.",
   "Interception: what to do (AIP ENR 1.12)": "Follow the interceptor, call on 121.50 MHz, squawk 7700, and obey its visual signals over any conflicting instruction.",
   "Interception signals": "Rock your wings to say understood; regular light flashing means cannot comply, irregular means distress.",
   "Interception radio phrases and ground signals": "Short standard phrases (WILCO, CAN NOT, AM LOST) when there is no common language; red and green stars every 10 seconds warn you off a restricted area."
@@ -396,10 +397,11 @@
   {
    "id": "cnz95ou",
    "q": "What does ATC's 'land after' mean?",
-   "a": "It is not a clearance to land. You decide whether separation is sufficient. It is never given at night.",
-   "m": "Land after is a heads-up, never a clearance.",
+   "a": "Permission to land behind an aircraft still on the runway, in place of a landing clearance. Separation is your responsibility. Daylight only.",
+   "m": "Land after: you may land, but spacing is yours.",
    "ref": {
-    "sec": "Order of landing and take-off (Rules 9 and 10)"
+    "sec": "Order of landing and take-off (Rules 9 and 10)",
+    "rule": "UK AIP AD 1.1"
    }
   },
   {
@@ -417,7 +419,7 @@
    "m": "Port wine is red: port is left, so red is on the left wing.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
@@ -426,7 +428,7 @@
    "a": "70° either side of dead astern.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
@@ -436,7 +438,7 @@
    "m": "Red to red, green to green: safe to go on. Mixed colours means take care.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
@@ -445,16 +447,16 @@
    "a": "It is heading straight at you. A white light means it is flying away.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
    "id": "c07r2s9",
-   "q": "What must you do if a required light fails in flight?",
+   "q": "What must you do if a required light fails in flight at night?",
    "a": "Land as soon as it is safe, unless ATC authorises continuing.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "Rule 15"
    }
   },
   {
@@ -464,7 +466,7 @@
    "m": "Sunset plus 30, sunrise minus 30.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "ANO 2016 Sch 1"
    }
   },
   {
@@ -545,15 +547,15 @@
   {
    "id": "c98jplz",
    "q": "What do you need for simulated instrument flight?",
-   "a": "Working dual controls and a qualified safety pilot in the other control seat (not a student pilot), plus an observer if needed for lookout.",
+   "a": "Working dual controls and a qualified safety pilot in the other control seat, plus a competent observer if the safety pilot's view is limited.",
    "ref": {
     "sec": "Other rules: hazards, aerobatics and instrument practice"
    }
   },
   {
    "id": "cwnjorb",
-   "q": "Practising instrument approaches in VMC: what two things are required?",
-   "a": "Inform ATC and carry a competent observer.",
+   "q": "Practising instrument approaches: what decides how you do it?",
+   "a": "The aerodrome's own arrangements in the UK AIP (often PPR); no general rule. Under screens, SERA.3220 applies.",
    "ref": {
     "sec": "Other rules: hazards, aerobatics and instrument practice"
    }
@@ -644,7 +646,7 @@
    "a": "Collision risk (green to red). It has you on its right so it must give way: you hold heading and speed.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   }
  ],
@@ -810,13 +812,13 @@
    "id": "ql8upqu",
    "q": "ATC says 'land after'. What does this mean?",
    "o": [
-    "You decide whether separation is sufficient",
-    "You are cleared to land after the aircraft ahead",
+    "You may land; keeping separation is your job",
     "You must go around and rejoin the circuit",
-    "You must hold at your position until cleared"
+    "You must hold at your position until cleared",
+    "You must orbit until the runway is clear"
    ],
    "a": 0,
-   "why": "It is not a landing clearance. The decision is yours, based on whether you judge separation sufficient.",
+   "why": "It is permission to land behind the preceding aircraft, in place of a landing clearance. Responsibility for separation rests with you (UK AIP AD 1.1; CAP 413 4.56).",
    "ref": {
     "sec": "Order of landing and take-off (Rules 9 and 10)"
    }
@@ -834,7 +836,7 @@
    "why": "Red on the left, green on the right.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
@@ -850,7 +852,7 @@
    "why": "70° either side of dead astern. The red and green lights show 110° from dead ahead.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
@@ -866,12 +868,12 @@
    "why": "Red to red is safe. Red to green is unsafe.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
    "id": "qe4sqql",
-   "q": "A required light fails in flight and cannot be repaired. What must you do?",
+   "q": "At night, a required light fails in flight and cannot be repaired. What must you do?",
    "o": [
     "Land as soon as it is safe, unless ATC authorises continuing",
     "Continue to your planned destination, then report the failure",
@@ -879,10 +881,10 @@
     "Switch on the landing light and continue to your destination"
    ],
    "a": 0,
-   "why": "Rule 15: land as soon as it is safe unless ATC authorises you to continue.",
+   "why": "Rule 15: at night, land as soon as it is safe unless ATC authorises you to continue. By day you may continue after an anti-collision light failure.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "Rule 15"
    }
   },
   {
@@ -898,7 +900,7 @@
    "why": "Night runs from 30 minutes after sunset to 30 minutes before sunrise.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "ANO 2016 Sch 1"
    }
   },
   {
@@ -1086,7 +1088,7 @@
    "why": "330° is at your 11 o'clock. Its green light faces your red wing (green to red = unsafe) and the bearing is steady, so there is a risk. It has you on its right, so it gives way: you hold heading and speed. 'You give way by turning right' would be right only if it were on your right.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
@@ -1102,7 +1104,7 @@
    "why": "It is at your 1 o'clock showing red (red to green = unsafe). It is on your right, so you give way, avoiding passing ahead of it. A right turn takes you behind it.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
@@ -1118,7 +1120,7 @@
    "why": "A white light alone is the tail light, so it is flying away from you. If it is getting closer you are the overtaker: keep clear and turn right.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
@@ -1134,7 +1136,7 @@
    "why": "Seeing both wing lights means it is heading straight at you. Head-on: both aircraft turn right.",
    "ref": {
     "sec": "Lights on aircraft (Rule 14, SERA.3215)",
-    "rule": "Rule 14"
+    "rule": "SERA.3215"
    }
   },
   {
@@ -1201,17 +1203,18 @@
   },
   {
    "id": "q40auyj",
-   "q": "You want to practise an instrument approach in VMC, without screens. What is required?",
+   "q": "In simulated instrument flight, when must a competent observer be carried as well as the safety pilot?",
    "o": [
-    "Inform ATC and carry a competent observer",
-    "Nothing extra, as you are in VMC without screens",
-    "File an IFR flight plan and get a clearance",
-    "Carry a qualified instructor in the other seat"
+    "When the safety pilot's view is not adequate",
+    "On every flight under screens, whatever the view",
+    "Only when practising approaches at night",
+    "Only if the aircraft lacks dual controls"
    ],
    "a": 0,
-   "why": "Inform ATC and carry a competent observer.",
+   "why": "SERA.3220: the observer, in contact with the safety pilot, supplements the safety pilot's view only when that view forward and to each side is not adequate. Dual controls are always required.",
    "ref": {
-    "sec": "Other rules: hazards, aerobatics and instrument practice"
+    "sec": "Other rules: hazards, aerobatics and instrument practice",
+    "rule": "SERA.3220"
    }
   },
   {

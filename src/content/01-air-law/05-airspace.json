@@ -10,7 +10,8 @@
  "summary": "UK airspace is the London and Scottish FIRs (surface to FL245). Classes A to E are controlled; F and G are not. Control Zones start at the surface; Control Areas, TMAs and airways start at a base. Class A is closed to VFR, B and F are unused, most CTRs are D, and everything above FL195 is C. ATZs run from the surface to 2,000 ft aal with a 2 or 2.5 nm radius; MATZs to 3,000 ft aal and 5 nm, with 4 nm by 5 nm stubs. Special VFR lets you fly in a CTR below VMC. Know how Danger Areas are drawn and labelled, and the hazards that live in Class G.",
  "note": {
   "file": "06 Airspace.md",
-  "modified": "2026-11-24T21:42:52.377Z"
+  "modified": "2026-12-07T21:27:16.041Z",
+  "sha": "c428610312f98a1a"
  },
  "sections": [
   [
@@ -29,7 +30,7 @@
     "Two categories: <b>controlled</b> and <b>uncontrolled</b>",
     "ICAO classes <b>A to G</b>: A is the busiest controlled airspace; B, C, D and E are other controlled airspace; <b>F and G are uncontrolled</b>",
     "Each class has its own VMC minima and level of air traffic service",
-    "In controlled airspace <b>ATC is provided to all flights</b>. UK controlled airspace is made of CTRs, TMAs, CTAs and Airways",
+    "In Classes A to D <b>ATC is provided to all flights</b>; in Class E only IFR flights get ATC, and VFR needs no clearance. UK controlled airspace is made of CTRs, TMAs, CTAs and Airways",
     "Class A is closed to VFR and Class B is not used in the UK, so UK VFR in controlled airspace is usually in <b>C, D or E</b>"
    ],
    "s84fepw"
@@ -38,7 +39,7 @@
    "Control Zones, TMAs, CTAs and Airways",
    [
     "<b>Control Zone (CTR)</b>: around certain aerodromes, <b>from the surface</b> to a specified altitude or FL; at least <code>5 nm</code> either side of the aerodrome centre along the approach path. Most UK CTRs are <b>Class D</b> (even Heathrow)",
-    "<b>Control Area (CTA)</b>: controlled airspace from a specified <b>base</b> up to an upper limit. UK CTAs are Class A, C or D",
+    "<b>Control Area (CTA)</b>: controlled airspace from a specified <b>base</b> up to an upper limit. UK CTAs are Class A, C, D or E",
     "<b>Terminal Control Area (TMA)</b>: a CTA at the <b>confluence of ATS routes</b> near one or more major aerodromes. Four in the UK: <b>London, Manchester, Scottish, Belfast</b> (Class A, C, D or E). TCA is another abbreviation; TMA comes from Terminal Manoeuvring Area",
     "<b>Airway</b>: a CTA shaped as a corridor, <code>5 nm</code> each side of the centreline, with set vertical limits, e.g. A25 (Alpha Two Five), R8 (Romeo Eight). Class A, E or C. The base steps down near aerodromes",
     "Trap: surface upwards = <b>Control Zone</b>; from a base upwards = <b>Control Area</b>"
@@ -63,7 +64,7 @@
     "Stay <b>clear of cloud</b> and <b>in sight of the surface</b>; you are responsible for obstacle clearance",
     "Flight visibility at least <code>1,500 m</code>; speed <code>140 kt</code> or less",
     "No take-off, landing, or entering the ATZ or circuit if the reported <b>ground visibility is below <code>1,500 m</code></b> or the <b>cloud ceiling below <code>600 ft</code></b>",
-    "Under ATC instruction the 1,000 ft congested-area rule may be relaxed, but you must be able to <b>glide clear</b>, stay <code>500 ft</code> from people, vessels, vehicles and structures, and land only at a licensed or Government aerodrome (unless the CAA agrees)",
+    "An SVFR clearance does <b>not</b> remove the low-flying rules (unless the CAA permits otherwise): over a congested area you must still be able to <b>glide clear</b> and land safely if the engine fails (UK AIP ENR 1.2)",
     "Only in Control Zones. May be requested to transit a Class A CTR (none in the UK), never other Class A",
     "<b>No flight plan</b> needed, but <b>ATC approval</b> is. ATC separate you from other SVFR and IFR traffic; their instructions must be followed"
    ],
@@ -72,9 +73,9 @@
   [
    "Crossing an airway",
    [
-    "A pilot without an IMC or instrument rating may fly <b>at right angles</b> across the <b>base</b> of an en-route airway whose lower limit is a <b>flight level</b>, in VMC, but <b>must not enter</b> it",
-    "E.g. Airway B1, base <b>FL75</b>: cross beneath it, north or south, not above FL75",
-    "With a valid <b>Instrument Rating</b> you may <b>cross through</b> an airway in VMC by day if you file a flight plan and request a crossing clearance at least <code>10 minutes</code> before the crossing point, and receive it before crossing",
+    "Without an instrument rating you <b>must not enter</b> an airway (Class A). Flying <b>beneath its base</b> keeps you outside it, so no clearance is needed",
+    "E.g. an airway with base <b>FL75</b>: stay below FL75, with a margin, when you pass under it. A flight-level base moves with pressure",
+    "With a valid <b>Instrument Rating</b> you may <b>cross through</b> an airway in VMC by day if you file a flight plan and request a crossing clearance at least <code>10 minutes</code> before the crossing point, and receive it before crossing (UK AIP ENR 1.1)",
     "Cross by the shortest route (normally at right angles), in level flight at the cleared level"
    ],
    "s70gzy0"
@@ -130,7 +131,7 @@
     "<b>Class B</b>: not allocated in the UK",
     "<b>Class C</b>: all airspace <b>above FL195</b>, plus some CTAs below it (e.g. Daventry 21 and 22, Severn 1 and 2, Clacton 10-12)",
     "<b>Class D</b>: less busy airspace: most CTRs and CTAs, the Scottish TMA, and ATZs inside Class D CTRs",
-    "<b>Class E</b>: below FL195, e.g. parts of the Scottish TMA below 6,000 ft, parts of the Farnborough CTA, Doncaster Sheffield CTA 13, Holyhead CTAs 15 and 16, Argyll and Moray CTAs, some airways",
+    "<b>Class E</b>: below FL195, e.g. parts of the Scottish TMA below 6,000 ft, parts of the Farnborough CTA, Holyhead CTAs 15 and 16, Argyll and Moray CTAs, some airways",
     "<b>Class F</b>: not allocated in the UK. <b>Class G</b>: everything else (the Open-FIR)",
     "VFR in <b>Class C and D</b> needs flight notification and an <b>ATC clearance</b>"
    ],
@@ -154,7 +155,7 @@
    "Obstructions",
    [
     "Structures <b><code>100 m</code> agl</b> or more are in AIP ENR 5.4 and on certain charts",
-    "Beyond <code>15 km</code> of an aerodrome, obstacles over <code>150 m</code> are en-route obstacles: <b>steady red</b> lights at night, some with high-intensity <b>flashing white</b> lights",
+    "Away from licensed aerodromes, structures <code>150 m</code> agl or more are en-route obstacles: medium-intensity <b>steady red</b> lights at night (ANO art. 222)",
     "Obstructions may or may not be lit; windfarms are often unlit. Charts show amsl with agl in brackets, e.g. 840 (380)",
     "Aerodrome obstructions: AIP AD and instrument approach charts"
    ],
@@ -179,10 +180,10 @@
    "Royal Flights",
    [
     "A Royal Flight carries members of the Royal Family (others such as heads of state may get the status)",
-    "Fixed-wing: where possible within the normal route structure; otherwise temporary <b>Class D</b> controlled airspace, <b>CAS-T</b>, notified by <b>NOTAM</b>",
+    "Fixed-wing: where possible within the normal route structure; otherwise temporary controlled airspace, <b>CAS-T</b>, normally <b>Class D</b> (Class C through an active TRA), notified by <b>NOTAM</b>",
     "Enter CAS-T only with an <b>ATC clearance</b>, whatever the weather",
     "Temporary Control Zones: radius <code>5</code> to <code>10 nm</code>, active from 15 minutes before to 30 minutes after ETD and ETA. Temporary airways: 5 nm each side of track",
-    "Helicopters: no CAS-T normally; a Royal Low-Level Corridor is notified by NOTAM"
+    "Helicopters: no CAS-T normally; a Royal Low-Level Corridor is set up by Notification Message, with protected sectors for military aircraft only (UK AIP ENR 1.1)"
    ],
    "six2yj4"
   ]
@@ -193,7 +194,7 @@
   "Control Zones, TMAs, CTAs and Airways": "CTR from the surface; CTA, TMA and airways from a base. Airways 5 nm each side.",
   "Controlled airspace on charts": "Half-million to FL195; quarter-million for bases at or below 3,000 ft.",
   "Special VFR": "In a CTR below VMC: clear of cloud, sight of surface, 1,500 m, 140 kt; ATC approval, no flight plan.",
-  "Crossing an airway": "Without an IR, only beneath a FL base at right angles; with an IR, clearance 10 minutes ahead.",
+  "Crossing an airway": "Without an IR, stay beneath the base; with an IR, a VMC crossing by day needs a clearance requested 10 minutes ahead.",
   "Uncontrolled airspace: the Open-FIR": "Class G, about half the UK; FIS from London or Scottish Information.",
   "Aerodrome Traffic Zones (ATZ)": "Surface to 2,000 ft aal; 2 nm (runway up to 1,850 m) or 2.5 nm.",
   "Rule 11: flying in an ATZ": "Permission from ATC or information from AFIS or A/G; listen out; report position and height.",
@@ -202,7 +203,7 @@
   "Prohibited, Restricted and Danger Areas": "Solid red active, pecked red only by NOTAM; D129/1.75 decoded.",
   "Obstructions": "100 m agl and over listed; en-route obstacles lit red.",
   "Other hazards": "Cables to 2,000 ft, parachuting to FL150, low flying 250-500 ft, birds below 1,500 ft.",
-  "Royal Flights": "Temporary Class D (CAS-T) by NOTAM; clearance needed."
+  "Royal Flights": "Temporary controlled airspace (CAS-T, normally Class D) by NOTAM; clearance needed."
  },
  "cards": [
   {
@@ -360,9 +361,10 @@
   {
    "id": "c9mxnd1",
    "q": "Crossing an airway without an instrument rating?",
-   "a": "Only beneath its base (where the base is a FL), at right angles, in VMC.",
+   "a": "You must not enter it; pass beneath its base instead.",
    "ref": {
-    "sec": "Crossing an airway"
+    "sec": "Crossing an airway",
+    "rule": "UK AIP ENR 1.1"
    }
   },
   {
@@ -554,7 +556,7 @@
   {
    "id": "chg6njq",
    "q": "Royal Flight temporary airspace?",
-   "a": "CAS-T, Class D, notified by NOTAM; enter only with a clearance.",
+   "a": "CAS-T, normally Class D, notified by NOTAM; enter only with a clearance.",
    "ref": {
     "sec": "Royal Flights"
    }
@@ -744,17 +746,18 @@
   },
   {
    "id": "qqix1lm",
-   "q": "Without an instrument rating, how may you cross an airway whose base is FL75?",
+   "q": "Without an instrument rating, how may you get past an airway whose base is FL75?",
    "o": [
-    "Beneath it, at right angles, not above FL75, in VMC",
+    "Beneath it, staying below FL75",
     "Through it at FL80 in VMC, without a clearance",
     "Through it in VMC, with a crossing clearance",
-    "Not at all without an instrument rating, even below it"
+    "Over the top, climbing in VMC without clearance"
    ],
    "a": 0,
-   "why": "You may pass under the base at right angles but must not enter. Entering needs an IR and a crossing clearance.",
+   "why": "Below the base you are outside the airway. A VMC crossing needs an instrument rating and a clearance from the area control centre (UK AIP ENR 1.1).",
    "ref": {
-    "sec": "Crossing an airway"
+    "sec": "Crossing an airway",
+    "rule": "UK AIP ENR 1.1"
    }
   },
   {
@@ -1018,13 +1021,13 @@
    "id": "qpruiqo",
    "q": "CAS-T for a Royal Flight is:",
    "o": [
-    "Temporary Class D airspace; enter only with an ATC clearance",
+    "Temporary controlled airspace; enter only with a clearance",
     "Temporary Class A airspace, closed to all VFR flights",
-    "Advisory airspace you may enter freely, keeping a good lookout",
+    "Advisory airspace you may enter freely with a good lookout",
     "A temporary Prohibited Area that no aircraft may enter"
    ],
    "a": 0,
-   "why": "CAS-T is Class D and notified by NOTAM; you need a clearance whatever the weather.",
+   "why": "CAS-T is normally Class D (Class C through an active TRA) and notified by NOTAM; you need a clearance whatever the weather.",
    "ref": {
     "sec": "Royal Flights"
    }

@@ -6,7 +6,7 @@
  "order": 20,
  "conf": "weak",
  "status": "draft",
- "summary": "Good VFR planning covers weather, NOTAMs, fuel, weight, route and airspace, then keeps checking in flight. Legal fuel reserves for Part-21 aeroplanes are 10 minutes in sight of an aerodrome by day, 30 minutes by day otherwise and 45 minutes at night. Know the VMC minima and the FREDA checks, and keep 'Take 2' (2 NM or 200 ft) from controlled airspace. Built from CAA Safety Sense Leaflet 5.",
+ "summary": "Good VFR planning covers weather, NOTAMs, fuel, weight, route and airspace, then keeps checking in flight. The CAA's guidance (AMC to NCO.OP.125) sets final fuel reserves for Part-21 aeroplanes: 10 minutes by day for a local flight that stays in sight of the aerodrome, 30 minutes by day otherwise and 45 minutes at night. Know the VMC minima and the FREDA checks, and keep 'Take 2' (2 NM or 200 ft) from controlled airspace. Built from CAA Safety Sense Leaflet 5.",
  "src": [
   [
    "Safety Sense Leaflet 5: Flight under VFR",
@@ -28,8 +28,8 @@
   [
    "Fuel reserves",
    [
-    "Part-21 aeroplanes: <code>10 minutes</code> by day in sight of the aerodrome, <code>30 minutes</code> by day otherwise, <code>45 minutes</code> by night",
-    "Helicopters: <code>20 minutes</code>",
+    "Part-21 aeroplanes: <code>10 minutes</code> by day for a local flight (take off and land at the same aerodrome, always in sight of it), <code>30 minutes</code> by day otherwise, <code>45 minutes</code> by night (CAA AMC to NCO.OP.125, not a figure in the rule itself)",
+    "Helicopters: <code>20 minutes</code> by day VFR (AMC)",
     "These are minima: plan to land with more"
    ],
    "su99w5x"
@@ -79,31 +79,35 @@
    "q": "Fuel reserve for a Part-21 aeroplane at night?",
    "a": "45 minutes.",
    "ref": {
-    "sec": "Fuel reserves"
+    "sec": "Fuel reserves",
+    "rule": "AMC1 NCO.OP.125"
    }
   },
   {
    "id": "cxsba79",
-   "q": "Fuel reserve by day not in sight of an aerodrome?",
+   "q": "Fuel reserve by day VFR, not a local flight in sight of the aerodrome?",
    "a": "30 minutes.",
    "ref": {
-    "sec": "Fuel reserves"
+    "sec": "Fuel reserves",
+    "rule": "AMC1 NCO.OP.125"
    }
   },
   {
    "id": "cbhkvio",
-   "q": "Fuel reserve by day in sight of the aerodrome?",
+   "q": "Fuel reserve by day for a local flight that stays in sight of the aerodrome?",
    "a": "10 minutes.",
    "ref": {
-    "sec": "Fuel reserves"
+    "sec": "Fuel reserves",
+    "rule": "AMC1 NCO.OP.125"
    }
   },
   {
    "id": "cas86yc",
-   "q": "Fuel reserve for helicopters?",
+   "q": "Fuel reserve for helicopters by day VFR?",
    "a": "20 minutes.",
    "ref": {
-    "sec": "Fuel reserves"
+    "sec": "Fuel reserves",
+    "rule": "AMC1 NCO.OP.125"
    }
   },
   {
@@ -182,9 +186,10 @@
     "60 minutes"
    ],
    "a": 2,
-   "why": "45 minutes at night for Part-21 aeroplanes.",
+   "why": "45 minutes by night, from the CAA's AMC to NCO.OP.125; 30 minutes is the day figure and 10 minutes only for a local day flight in sight of the aerodrome.",
    "ref": {
-    "sec": "Fuel reserves"
+    "sec": "Fuel reserves",
+    "rule": "AMC1 NCO.OP.125"
    }
   },
   {

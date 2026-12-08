@@ -24,7 +24,7 @@
   },
   {
    "h": "Near an aerodrome",
-   "md": "- Join the pattern other aircraft are flying, or keep clear of it. Turns are **left** unless ground signals say otherwise.\n- An aircraft landing or on final has right of way. When two approach, the **lower** one has priority, but it must not cut in front of one on final.\n- Give way to an aircraft making an emergency landing.\n- Without ground signals, take off and land into wind.\n- After landing, clear the landing area as soon as possible.\n\n!trap \"Land after\" is not a landing clearance. The decision to land is yours, and it is never given at night.",
+   "md": "- Join the pattern other aircraft are flying, or keep clear of it. Turns are **left** unless ground signals say otherwise.\n- An aircraft landing or on final has right of way. When two approach, the **lower** one has priority, but it must not cut in front of one on final.\n- Give way to an aircraft making an emergency landing.\n- Without ground signals, take off and land into wind.\n- After landing, clear the landing area as soon as possible.\n\n!trap \"Land after\" lets you land behind an aircraft still on the runway, in place of a landing clearance. Keeping separation is your job, and it is daylight only.",
    "notes": [
     "sjyym5q",
     "sk8y7up"
@@ -33,7 +33,7 @@
   },
   {
    "h": "Reading lights at night",
-   "md": "| Light | Where | Shows through |\n| --- | --- | --- |\n| Green | right wing | `110°` from dead ahead |\n| Red | left wing | `110°` from dead ahead |\n| White | tail | `70°` either side of dead astern |\n\n- Red **and** green both visible: it is heading straight at you.\n- White only: it is flying away.\n- Red to red, or green to green: your paths will not cross. Red to green is unsafe.\n\nIf a required light fails in flight and can't be fixed, land as soon as it is safe, unless ATC lets you continue.\n\n!note UK night runs from `30` minutes after sunset to `30` minutes before sunrise.",
+   "md": "| Light | Where | Shows through |\n| --- | --- | --- |\n| Green | right wing | `110°` from dead ahead |\n| Red | left wing | `110°` from dead ahead |\n| White | tail | `70°` either side of dead astern |\n\n- Red **and** green both visible: it is heading straight at you.\n- White only: it is flying away.\n- Red to red, or green to green: your paths will not cross. Red to green is unsafe.\n\nIf a required light fails in flight at night and can't be fixed, land as soon as it is safe, unless ATC lets you continue.\n\n!note UK night runs from `30` minutes after sunset to `30` minutes before sunrise.",
    "notes": [
     "sjoz0gr"
    ],
@@ -186,13 +186,13 @@
    "id": "lbw385x",
    "q": "What does \"land after\" from ATC mean?",
    "o": [
-    "You are cleared to land",
+    "You may land, own separation",
     "You may only land later",
-    "The landing decision is yours",
-    "You must go around now"
+    "You must go around now",
+    "You must orbit until clear"
    ],
-   "a": 2,
-   "why": "\"Land after\" is not a landing clearance: you decide whether the separation is enough. It is never given at night.",
+   "a": 0,
+   "why": "\"Land after\" is permission to land behind the aircraft ahead, in place of a landing clearance. Keeping separation is your responsibility, and it is daylight only.",
    "ref": {
     "sec": "Order of landing and take-off"
    }

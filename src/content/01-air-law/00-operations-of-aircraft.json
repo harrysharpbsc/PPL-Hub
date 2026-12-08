@@ -10,7 +10,8 @@
  "summary": "EASA sorts aviation activity three ways: commercial or non-commercial, air transport or specialised operation, and complex or other-than-complex aircraft. An aircraft is complex if it meets criteria on mass, seating, crew or engines. The Basic Regulation splits into Part-NCO, Part-FCL and SERA. Modern Part-21 aircraft use these, while non-Part-21 aircraft (microlights, gyroplanes, vintage, ex-military and amateur-built) come under ANO 2016.",
  "note": {
   "file": "01 Operation of aircraft.md",
-  "modified": "2026-10-05T19:21:12.170Z"
+  "modified": "2026-12-07T23:36:25.471Z",
+  "sha": "b55ecea6e6eaa565"
  },
  "sections": [
   [
@@ -50,15 +51,15 @@
     "<b>Part-FCL</b>: licensing requirements for Part-21 aeroplanes",
     "<b>Part-NCO</b>: operational regulations for Part-21 other-than-complex motor-powered aircraft",
     "<b>ANO 2016 Part 6 &amp; Schedule 8</b>: licensing for non-Part-21 aircraft",
-    "<b>ANO 2016 Part 5 &amp; Schedule 5</b>: operational regulations for non-Part-21 aircraft"
+    "<b>ANO 2016 Part 5</b>: operational regulations for non-Part-21 aircraft; <b>Schedule 5</b> lists the equipment they must carry"
    ],
    "s334yv3"
   ],
   [
    "Part-21 or non-Part-21?",
    [
-    "Most modern factory-built aircraft (not microlights or gyroplanes) are <b>Part-21</b>",
-    "Vintage, ex-military, amateur-built aircraft, microlights and gyroplanes are <b>non-Part-21</b>"
+    "Most modern factory-built aircraft (not microlights or light gyroplanes) are <b>Part-21</b>",
+    "Vintage, ex-military, amateur-built aircraft, microlights and single- or two-seat gyroplanes up to <code>600 kg</code> are <b>non-Part-21</b> (UK Basic Regulation Annex I)"
    ],
    "s2965s6"
   ]
@@ -68,7 +69,7 @@
   "Definition of complex (air operations)": "Four tests (mass, seats, crew, engines); meeting any one makes an aircraft complex.",
   "Structure of the assimilated EU law": "The Basic Regulation splits into Part-NCO (operations), Part-FCL (licensing) and SERA (rules of the air).",
   "Documents for a UK pilot in a G-registered aeroplane": "Which document applies depends on Part-21 status: Part-FCL and Part-NCO for Part-21 aircraft, ANO 2016 for the rest, with UK SERA for everyone.",
-  "Part-21 or non-Part-21?": "Modern factory-built aircraft are Part-21; microlights, gyroplanes, vintage, ex-military and amateur-built are not."
+  "Part-21 or non-Part-21?": "Modern factory-built aircraft are Part-21; microlights, light gyroplanes (600 kg or less), vintage, ex-military and amateur-built are not."
  },
  "cards": [
   {
@@ -162,23 +163,25 @@
   {
    "id": "c3ggl7p",
    "q": "Which ANO 2016 parts cover licensing and operations for non-Part-21 aircraft?",
-   "a": "Licensing: Part 6 and Schedule 8. Operations: Part 5 and Schedule 5.",
+   "a": "Licensing: Part 6 and Schedule 8. Operations: Part 5, with equipment in Schedule 5.",
    "ref": {
-    "sec": "Documents for a UK pilot in a G-registered aeroplane"
+    "sec": "Documents for a UK pilot in a G-registered aeroplane",
+    "rule": "ANO 2016 Part 5, Schedule 5"
    }
   },
   {
    "id": "c0wbirz",
    "q": "Which aircraft are non-Part-21?",
-   "a": "Vintage, ex-military, amateur-built aircraft, microlights and gyroplanes.",
+   "a": "Vintage, ex-military, amateur-built aircraft, microlights and gyroplanes up to 600 kg.",
    "ref": {
-    "sec": "Part-21 or non-Part-21?"
+    "sec": "Part-21 or non-Part-21?",
+    "rule": "UK Basic Regulation Annex I"
    }
   },
   {
    "id": "cr225pt",
    "q": "Which aircraft are Part-21?",
-   "a": "Most modern factory-built aircraft, excluding microlights and gyroplanes.",
+   "a": "Most modern factory-built aircraft, excluding microlights and light gyroplanes.",
    "ref": {
     "sec": "Part-21 or non-Part-21?"
    }
@@ -300,7 +303,7 @@
     "A factory-built single"
    ],
    "a": 1,
-   "why": "Microlights, gyroplanes, vintage, ex-military and amateur-built aircraft are non-Part-21.",
+   "why": "Microlights, gyroplanes up to 600 kg, vintage, ex-military and amateur-built aircraft are non-Part-21.",
    "ref": {
     "sec": "Part-21 or non-Part-21?"
    }

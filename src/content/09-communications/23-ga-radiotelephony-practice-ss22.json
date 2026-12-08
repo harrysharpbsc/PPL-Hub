@@ -58,7 +58,7 @@
     "At ATC aerodromes call at 15 NM or 5 minutes from the ATZ, whichever is greater",
     "<b>AFIS</b> uses the suffix 'Information' and may issue ground instructions up to a holding point. 'Land at your discretion' is not a clearance",
     "<b>AGCS</b> uses 'Radio' and cannot give clearances or instructions",
-    "Unattended aerodromes: use <b>SAFETYCOM 135.480 MHz</b> within 10 NM and up to 1,000 ft above circuit height"
+    "Unattended aerodromes: use <b>SAFETYCOM 135.480 MHz</b> within 10 NM and up to 1,000 ft above circuit height. CAP 413 also allows it below 2,000 ft above aerodrome level"
    ],
    "skf8kop"
   ],

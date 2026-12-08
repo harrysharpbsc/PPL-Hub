@@ -10,7 +10,8 @@
  "summary": "Annex 7 sets the registration marks: nationality mark first, a hyphen before a letter, once under the left wing (50 cm high) and on the fuselage or fin (30 cm), characters two-thirds as wide as high, plus a fireproof plate by the door. In the UK an aircraft must be registered, and changes go to the CAA in writing. Part-21 aircraft have a non-expiring CofA kept alive by an annual ARC; non-approved maintenance or modification makes the CofA invalid. Maintenance needs a Certificate of Release to Service, defects go in the tech log, logbooks are kept 2 years after the aircraft goes, and an old weight schedule 6 months.",
  "note": {
   "file": "10 Registration and Airworthiness.md",
-  "modified": "2026-11-27T20:26:16.076Z"
+  "modified": "2026-12-07T23:32:56.105Z",
+  "sha": "2f35de6e3256fe4f"
  },
  "sections": [
   [
@@ -86,7 +87,7 @@
     "Since <b class=\"k\">1 January 2021</b> EASA rules became UK law (retained, now <b class=\"k\">assimilated</b> law). The old \"EASA\" and \"Annex I / non-EASA\" aircraft are now <b class=\"k\">Part-21</b> and <b class=\"k\">non-Part-21</b> aircraft.",
     "– <code>Part-21</code>: airworthiness, operations and licensing under the <b class=\"k\">UK Basic Regulation</b>",
     "– <code>non-Part-21</code>: the <b class=\"k\">ANO</b> and <b class=\"k\">British Civil Airworthiness Requirements (BCAR)</b>",
-    "<code>Part-21 CofA</code>: <b class=\"k\">non-expiring</b>, kept in force by an annual <b class=\"k\">Airworthiness Review Certificate (ARC)</b>. A non-<b class=\"k\">Part-21 CofA</b> (book): issued for <b class=\"k\">3 years</b>.",
+    "<code>Part-21 CofA</code>: <b class=\"k\">non-expiring</b>, kept in force by an annual <b class=\"k\">Airworthiness Review Certificate (ARC)</b>. A <b class=\"k\">national (non-Part-21) CofA</b> is also <b class=\"k\">non-expiring</b>, kept valid by an annual <b class=\"k\">national ARC</b> (ANO arts. 37 and 49).",
     "The CofA is <b class=\"k\">invalid</b> if the aircraft is <b class=\"k\">modified, repaired or maintained</b> in a <b class=\"k\">non-approved</b> way, and that can also void the <b class=\"k\">insurance</b>.",
     "The <b class=\"k\">Flight Manual (POH)</b> is part of the aircraft's equipment and must be available to the pilot at all times. The CAA may add supplements for aircraft built abroad.",
     "Fly only within the conditions of a valid CofA, e.g. towing a glider needs that approval (ANO Article 87).",
@@ -98,9 +99,9 @@
    "Maintenance",
    [
     "<code>Part-21</code>: maintained to an approved <b class=\"k\">aircraft maintenance programme</b>.",
-    "<code>Non-Part-21</code> (not LAA): normally the <b class=\"k\">Light Aircraft Maintenance Schedule (LAMS)</b>, with a <b class=\"k\">Certificate of Maintenance Review</b> every <b class=\"k\">12 months</b> (aircraft under <code>2,730 kg</code>). The <b class=\"k\">Part-21</b> equivalent is the <b class=\"k\">ARC</b>.",
+    "<code>Non-Part-21</code> (not LAA): normally the <b class=\"k\">Light Aircraft Maintenance Schedule (LAMS)</b>, with a <b class=\"k\">national ARC</b> each year (the old Certificate of Maintenance Review is no longer in the ANO). Part-21 aircraft have the <b class=\"k\">ARC</b>.",
     "Owners of Part-21 aircraft need the <b class=\"k\">CAMO</b>'s agreement before doing their own maintenance.",
-    "<code>Technical Log</code>: flight times, defects and maintenance. Enter a defect <b class=\"k\">before the next pilot flies</b> or at the <b class=\"k\">end of the day</b>, whichever is earlier.",
+    "<code>Technical Log</code>: flight times, defects and maintenance. Enter a defect <b class=\"k\">at the end of the flight</b> on which it was found (ANO art. 227).",
     "<code>Certificate of Release to Service (CRS)</code>: needed, as well as the CofA, after the aircraft or any part needed for airworthiness is <b class=\"k\">overhauled, repaired, replaced, modified or otherwise maintained</b>. Only authorised people may sign it, though pilot-owners may do certain listed <b class=\"k\">minor maintenance</b> (Part-ML / ANGR).",
     "<code>Logbooks</code>: aircraft, engine and (if fitted) <b class=\"k\">variable-pitch propeller</b> logbooks, kept for <b class=\"k\">2 years</b> after the aircraft, engine or propeller is destroyed or permanently withdrawn."
    ],
@@ -244,9 +245,10 @@
   {
    "id": "ckls4ma",
    "q": "Where does a pilot record a defect?",
-   "a": "In the technical log, before the next flight or the end of the day, whichever is earlier.",
+   "a": "In the technical log, at the end of the flight on which it was found.",
    "ref": {
-    "sec": "Maintenance"
+    "sec": "Maintenance",
+    "rule": "ANO art. 227"
    }
   },
   {
@@ -340,7 +342,7 @@
     "The pilot's daily inspection, recorded in the technical log"
    ],
    "a": 0,
-   "why": "The ARC is the annual check. The 3-year CofA and the CMR belong to non-Part-21 aircraft.",
+   "why": "The ARC is the annual check. A CofA reissued every 3 years and a Certificate of Maintenance Review are old rules: today national CofAs are non-expiring too, with a national ARC.",
    "ref": {
     "sec": "Airworthiness (ICAO Annex 8; ANO Part 4; UK Basic Regulation)",
     "rule": "ICAO Annex 8"
@@ -365,13 +367,13 @@
    "id": "qst5yqf",
    "q": "A pilot finds a defect during a flight. It must be recorded:",
    "o": [
-    "In the technical log, before the next flight or by the end of the day if sooner",
+    "In the technical log, at the end of that flight",
     "In the pilot's personal logbook, before the next flight or at the end of the day",
     "On the Certificate of Release to Service, before the aircraft flies again",
     "In the technical log within 7 days, or before the next Airworthiness Review"
    ],
    "a": 0,
-   "why": "The tech log records defects; the deadline is before the next pilot flies or the end of the day.",
+   "why": "The tech log records defects, entered at the end of the flight on which the defect was found (ANO art. 227). The personal logbook and the CRS are for other things.",
    "ref": {
     "sec": "Maintenance"
    }

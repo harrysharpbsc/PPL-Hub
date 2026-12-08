@@ -10,7 +10,8 @@
  "summary": "The altimeter is a barometer: what it reads depends on the pressure you set. QNH gives altitude (amsl) for terrain, QFE gives height above the aerodrome for the circuit, and 1013 gives flight levels for separation. En route below 3,000 ft use the Regional Pressure Setting, the lowest forecast QNH for each hour in your Altimeter Setting Region. Above the transition altitude (3,000 ft over most of the UK) use flight levels; under a TMA use an aerodrome QNH from beneath it. Flying into low pressure or cold air puts you lower than indicated: high to low, beware below. Semicircular levels go by magnetic track: east odd, west even, VFR plus 500.",
  "note": {
   "file": "05 Altimeter Setting Procedures.md",
-  "modified": "2026-11-24T20:30:21.740Z"
+  "modified": "2026-12-07T21:27:14.791Z",
+  "sha": "839b0ec8305a9ca9"
  },
  "sections": [
   [
@@ -45,7 +46,7 @@
     "The <b>Regional Pressure Setting</b> (RPS, often called the regional QNH) is the <b>lowest forecast QNH</b> in the region for each hour, so you are at, or slightly above, the altitude shown",
     "No aerodrome QNH in the region should be lower than the RPS",
     "ATS update the RPS every hour. Change it when you cross into another region",
-    "The ASR chart is in the UK AIP (ENR 6). Names: Portree, Skerry, Belfast, Holyhead, Scillies, Shetland, Orkney, Marlin, Petrel, Rattray, Tyne, Skua, Puffin, Barnsley, Humber, Wessex, Cotswold, Chatham, Portland, Yarmouth",
+    "The ASR chart is in the UK AIP (ENR 6). Names (codes 01 to 21, no 06): Portree, Skerry, Belfast, Holyhead, Scillies, Shetland, Orkney, Marlin, Petrel, Rattray, Tyne, Skua, Puffin, Barnsley, Humber, Wessex, Cotswold, Chatham, Portland, Yarmouth",
     "Ask for it by name: \"Chatham regional pressure setting\""
    ],
    "s6fgk60"
@@ -76,7 +77,7 @@
    [
     "Two useful readings: <b>height aal</b> on QFE (for the circuit) and <b>altitude</b> on QNH (for terrain, obstacles and airspace)",
     "<b>Inside controlled airspace</b>: take off on aerodrome QNH or QFE. With two altimeters, set one to <b>aerodrome QNH</b> (the other to QNH or QFE)",
-    "Climb on aerodrome QNH up to the TA, reporting altitude. Once cleared above the TA and climbing, report a <b>flight level</b>, provided you are no more than <code>2,000 ft</code> below the TA (unless ATC ask otherwise)",
+    "Climb on aerodrome QNH up to the TA, reporting altitude. Once cleared to climb to a <b>flight level</b>, report your vertical position as a flight level, unless ATC ask for altitude reports (UK AIP ENR 1.7)",
     "<b>Outside controlled airspace</b>: QNH or QFE for take-off and climb; report <b>altitude</b>. Under IFR, report a flight level once through the TA",
     "Departing from under a <b>TMA or CTA</b>: use <b>aerodrome QNH</b> below the TA beneath it. QFE may still be used in the circuit"
    ],
@@ -235,7 +236,8 @@
    "q": "How many UK Altimeter Setting Regions?",
    "a": "20.",
    "ref": {
-    "sec": "Altimeter Setting Regions and the RPS"
+    "sec": "Altimeter Setting Regions and the RPS",
+    "rule": "UK AIP ENR 6"
    }
   },
   {

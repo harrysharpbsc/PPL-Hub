@@ -10,7 +10,8 @@
  "summary": "Before every flight the PIC checks weather, route, equipment, airworthiness, load, fuel with a margin, and performance, then briefs passengers on exits, belts, and oxygen or life jackets if carried. In flight, everyone obeys the commander, a pilot stays at the controls, and nobody flies impaired (20 mg alcohol per 100 ml of blood; at least 8 hours after drinking). Towing, dropping and parachuting need CofA or CAA approval. Carry the documents Part-NCO lists, or leave items 2 to 8 on the ground for an A-to-A flight. Know the squawks (7700, 7600, 7500, 7000), report an Airprox by radio and confirm within 7 days, and know the equipment rules for over-water flight and oxygen.",
  "note": {
   "file": "12 Operation of Aircraft.md",
-  "modified": "2026-11-27T20:26:18.520Z"
+  "modified": "2026-12-07T23:32:58.693Z",
+  "sha": "48b501f0756b066f"
  },
  "sections": [
   [
@@ -26,7 +27,7 @@
     "Before each flight, be satisfied that:",
     "– the flight can be made <b class=\"k\">safely</b>, with the latest route, aerodrome and <b class=\"k\">weather</b> information, and <b class=\"k\">options</b> if it can't be completed as planned",
     "– required <b class=\"k\">equipment</b> (including radio) is carried and working, with suitable <b class=\"k\">maps, charts</b> and navigation equipment",
-    "– the aircraft is <b class=\"k\">fit to fly</b>, with a valid <b class=\"k\">ARC</b> or Certificate of Maintenance Review where needed",
+    "– the aircraft is <b class=\"k\">fit to fly</b>, with a valid <b class=\"k\">ARC</b> (or national ARC) where needed",
     "– the <b class=\"k\">load</b> is safe for weight, distribution and security",
     "– there is enough <b class=\"k\">fuel, oil, coolant</b> (and ballast), <b class=\"k\">with a margin</b>",
     "– <b class=\"k\">performance</b> allows a safe take-off, climb, cruise and landing at the destination",
@@ -63,7 +64,7 @@
   [
    "Towing, dropping and parachuting",
    [
-    "<b class=\"k\">Towing gliders</b> (Article 87) and <b class=\"k\">towing or picking up</b> people or articles (Article 88): only if the <b class=\"k\">CofA expressly allows</b> it. Part-SPO covers the EASA rules.",
+    "<b class=\"k\">Towing gliders</b> (Article 87) and <b class=\"k\">towing or picking up</b> people or articles (Article 88): only if the <b class=\"k\">CofA or flight manual expressly allows</b> it, or the CAA (or a CAA-approved organisation) has authorised it. Part-SPO covers the EASA rules.",
     "<code>Dropping articles or animals</code> (Article 89): never so as to <b class=\"k\">endanger</b> anyone; otherwise only with <b class=\"k\">CAA written approval</b>, except e.g. life-saving equipment or <b class=\"k\">jettisoning</b> in an emergency.",
     "<code>Dropping persons</code> (Article 90): except escaping in an emergency, only with <b class=\"k\">CAA written permission</b>, a CofA that allows it, and the Parachuting Manual.",
     "<code>Weapons</code> (Article 98): operator's consent, <b class=\"k\">unloaded</b>, not accessible to passengers.",
@@ -75,8 +76,8 @@
   [
    "Balloons, kites, airships and winch launches (Articles 92-93)",
    [
-    "A <b class=\"k\">captive balloon or kite</b> must not fly higher than <code>60 m</code> agl, within <code>60 m</code> of a vessel, vehicle or structure, or <b class=\"k\">within an ATZ</b>.",
-    "A balloon over <code>2 m</code> in any dimension must not fly in notified controlled airspace.",
+    "A <b class=\"k\">captive balloon or kite</b> must not extend more than <code>60 m</code> agl without CAA permission, or fly in an <b class=\"k\">ATZ</b> during its hours except by day, in VMC, with permission. A captive balloon must not be within <code>60 m</code> of a vessel, vehicle or structure without its owner's permission (ANO art. 92).",
+    "Small balloons and kites are also restricted in airspace notified for article 92; check the current ANO.",
     "Gliders and parascending parachutes: no winch or ground-tow launch above <code>60 m</code> agl. The CAA can vary any of these in writing."
    ],
    "sk1clmk"
@@ -123,7 +124,7 @@
     "<code>Mode A</code>: 4,096 four-digit codes.",
     "<code>Mode C</code>: adds <b class=\"k\">pressure altitude</b> (from an encoding altimeter).",
     "<code>Mode S</code>: individual aircraft address and identity, better detection.",
-    "The book's carriage rules are the old Mode A/C ones. Today the UK AIP (<b class=\"k\">ENR 1.6</b>) requires <b class=\"k\">Mode S</b> at and above <b class=\"k\">FL100</b>, in <b class=\"k\">Transponder Mandatory Zones (TMZs)</b> and in much controlled airspace; check ENR 1.6.",
+    "The book's carriage rules are the old Mode A/C ones. Today the UK AIP (<b class=\"k\">GEN 1.5</b>) requires <b class=\"k\">Mode S</b> at and above <b class=\"k\">FL100</b>, in <b class=\"k\">Transponder Mandatory Zones (TMZs)</b> and in much controlled airspace; check ENR 1.6.",
     "Where not mandatory, squawk <code>7000</code> with <b class=\"k\">ALT</b> (Mode C) unless ATC gives you a code.",
     "Without a transponder, expect not to be let into a <b class=\"k\">TMZ</b>.",
     "<b><code>7700</code></b>: <b class=\"k\">Emergency</b> (keep an assigned code if already in contact with a unit)",
@@ -141,7 +142,7 @@
   [
    "Airprox",
    [
-    "If you think your aircraft was <b class=\"k\">endangered by another aircraft's proximity</b>, report an <b class=\"k\">Airprox</b>: first <b class=\"k\">by radio</b> to the ATSU you're talking to (or by phone after landing, preferably to an ACC), then confirm within <code>7 days</code> online on <b class=\"k\">CA Form 1094</b>. AIP ENR 1.14."
+    "If you think your aircraft was <b class=\"k\">endangered by another aircraft's proximity</b>, report an <b class=\"k\">Airprox</b>: first <b class=\"k\">by radio</b> to the ATSU you're talking to, or if you can't, straight after landing, preferably on the <b class=\"k\">UKAB app</b>; then send the formal report within <code>7 days</code> (UKAB app or <b class=\"k\">CA Form 1094</b>). AIP ENR 1.14."
    ],
    "s97t81s"
   ],
@@ -167,7 +168,7 @@
    "Part-NCO aeroplanes",
    [
     "<b class=\"k\">First-aid kit</b>, kept up to date",
-    "At least one <b class=\"k\">hand fire extinguisher</b>",
+    "At least one <b class=\"k\">hand fire extinguisher</b> (not required in ELA1 aeroplanes, which includes most club singles; NCO.IDE.A.160)",
     "<b class=\"k\">Spare fuses</b> (if fuses, not circuit breakers)",
     "A <b class=\"k\">seat</b> and <b class=\"k\">seat belt</b> for each person (above an age set by the State)",
     "<b class=\"k\">ELT</b>: any type if the first CofA was on or before <b class=\"k\">1 July 2008</b>; an <b class=\"k\">automatic ELT</b> if later; or, for aircraft with <b class=\"k\">six seats or fewer</b>, a <b class=\"k\">survival ELT or PLB</b> carried by someone on board. They transmit on <code>121.5 MHz</code> and <code>406 MHz</code>."
@@ -185,7 +186,7 @@
   [
    "Over water (Part-NCO)",
    [
-    "<b class=\"k\">Single-engine</b> aeroplanes: a <b class=\"k\">life jacket</b> for each person (or a flotation device for those under <b class=\"k\">24 months</b>) when <b class=\"k\">beyond gliding distance from land</b>, or taking off or landing where the path over water makes a <b class=\"k\">ditching</b> likely. In a single, wear it (uninflated).",
+    "<b class=\"k\">Single-engine</b> aeroplanes: a <b class=\"k\">life jacket</b> for each person (or a flotation device for those under <b class=\"k\">24 months</b>) when <b class=\"k\">beyond gliding distance from land</b>, or taking off or landing where the path over water makes a <b class=\"k\">ditching</b> likely. It must be worn or stowed within reach of each seat (NCO.IDE.A.175); wearing it uninflated in a single is good practice.",
     "More than <code>30 minutes</code> at cruise or <code>50 nm</code> from land suitable for an emergency landing, <b class=\"k\">whichever is less</b>: the PIC assesses the <b class=\"k\">survival risk</b> and decides on <b class=\"k\">life rafts</b>, <b class=\"k\">distress signals</b> and life-saving equipment.",
     "ICAO Annex 6 (book): life rafts beyond <code>100 nm</code> (single-engine) or <code>200 nm</code> (multi-engine).",
     "Areas where search and rescue would be <b class=\"k\">especially difficult</b>: signalling and survival equipment."
@@ -207,12 +208,12 @@
   "Passenger briefing (ANO Article 73)": "Exits, belts or harnesses, and oxygen and life jackets when carried.",
   "In flight": "Obey the commander, a pilot at the controls, belts on, no drink or drugs.",
   "Towing, dropping and parachuting": "Only if the CofA or the CAA allows it; never endanger people or property.",
-  "Balloons, kites, airships and winch launches (Articles 92-93)": "Captive balloons and kites: 60 m agl, 60 m from structures, not in an ATZ.",
+  "Balloons, kites, airships and winch launches (Articles 92-93)": "Captive balloons and kites: 60 m agl, ATZ only by day in VMC with permission; captive balloons 60 m from structures.",
   "Documents to be carried (NCO.GEN.135, ANO Article 229)": "Thirteen items under Part-NCO; for an A-to-A flight items 2 to 8 can stay on the ground.",
   "Production of documents (Article 235)": "Produce certificates, licences and logbooks to an authorised person within a reasonable time.",
   "Offences (Article 256)": "Forging, lending or falsifying documents and logbooks is an offence.",
   "SSR transponders": "7700 emergency, 7600 radio failure, 7500 unlawful interference, 7000 conspicuity; select ALT.",
-  "Airprox": "Report by radio straight away and confirm within 7 days on CA1094.",
+  "Airprox": "Report by radio straight away (or on the UKAB app after landing) and confirm within 7 days.",
   "International flights (ICAO Annex 6)": "Obey local law, check facilities and minima, VMC along the route, enough fuel, report hazards.",
   "Part-NCO aeroplanes": "First-aid kit, fire extinguisher, seats and belts, and an ELT or PLB.",
   "Instruments": "Day VFR: compass heading, time, pressure altitude, airspeed. Night adds attitude, turn and slip, VSI, heading.",
@@ -275,7 +276,7 @@
   {
    "id": "chnfu8h",
    "q": "Can an aircraft tow a glider?",
-   "a": "Only if its CofA expressly allows it.",
+   "a": "Only if its CofA or flight manual expressly allows it, or the CAA (or an approved organisation) has authorised it.",
    "ref": {
     "sec": "Towing, dropping and parachuting"
    }
@@ -283,7 +284,7 @@
   {
    "id": "c7kajfj",
    "q": "Captive balloon or kite height limit?",
-   "a": "60 m agl, and not within 60 m of a structure or inside an ATZ.",
+   "a": "60 m agl without permission; in an ATZ only by day, in VMC, with permission; captive balloons not within 60 m of a structure.",
    "ref": {
     "sec": "Balloons, kites, airships and winch launches (Articles 92-93)"
    }
@@ -340,7 +341,7 @@
   {
    "id": "cl01kni",
    "q": "How do you confirm an Airprox?",
-   "a": "Online on CA Form 1094 within 7 days.",
+   "a": "With a formal report within 7 days, on the UKAB app or CA Form 1094.",
    "ref": {
     "sec": "Airprox"
    }
@@ -489,7 +490,7 @@
   },
   {
    "id": "qscff0g",
-   "q": "A captive balloon or kite must not be flown:",
+   "q": "Without any permission, a captive balloon must not be flown:",
    "o": [
     "Higher than 60 m agl, within 60 m of a structure, or inside an ATZ",
     "Higher than 150 m agl, within 150 m of a structure, or inside an ATZ",

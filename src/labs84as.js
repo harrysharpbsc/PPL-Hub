@@ -40,11 +40,11 @@ var A=[
   'Special VFR is an ATC authorisation: no flight plan, but ATC approval is needed, and ATC separate SVFR flights from other SVFR and IFR traffic.'],
 /* 4 */['Crossing the base of an airway',320,212,
   T(8,16,'Plan view','t1')+'<path d="M8 40H312V100H8Z" fill="var(--surface-2)" stroke="var(--ink-3)"/>'+L('M8 70H312','s2',1,'8 5')+T(306,64,'B1: Class A, FL75+','t2','end')
-  +AR('M160 118V26',160,34,160,22,'g',1.6)+T(166,118,'at right angles','t2 tg')
+  +AR('M160 118V26',160,34,160,22,'g',1.6)+T(166,118,'passing beneath','t2 tg')
   +dimV(30,40,70,'k')+dimV(30,70,100,'k')+T(36,58,'5 nm','t2')+T(36,90,'5 nm','t2')
   +T(8,140,'Side view','t1')+'<path d="M8 148H312V172H8Z" fill="var(--surface-2)" stroke="var(--ink-3)"/>'+T(160,164,'airway: do not enter','t2','middle')
-  +L('M8 172H312','sr',1.4)+T(306,188,'base FL75','t2 tr','end')+side(140,196,.5,'a')+T(172,204,'below, in VMC','t2 ta'),
-  'Without an instrument rating you may pass under an airway whose base is a flight level, at right angles, in VMC, but never inside it. To cross through it you need an IR, a flight plan and a crossing clearance requested 10 minutes ahead.'],
+  +L('M8 172H312','sr',1.4)+T(306,188,'base FL75','t2 tr','end')+side(140,196,.5,'a')+T(172,204,'below the base','t2 ta'),
+  'Without an instrument rating you may pass under an airway whose base is a flight level, but never inside it: below the base you are outside the airway. To cross through it in VMC you need an IR, a flight plan and a crossing clearance requested 10 minutes ahead (UK AIP ENR 1.1).'],
 /* 5 */['ATZ dimensions (plan to scale)',320,214,
   (function(){var k=28,s='';[[84,98,2,'runway 1,850 m or less','2 nm'],[236,98,2.5,'runway over 1,850 m','2.5 nm']].forEach(function(z,i){var r=z[2]*k,cx=z[0],cy=z[1],len=(i?2400:1600)/1852*k;
    s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.2"/>'

@@ -31,16 +31,14 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - **Radiotelephony (CAP 413) topic has no diagrams.** (Audit)
 
 ## Waiting for Harry
-- **Note facts the lesson fact check flagged (7 Dec)** (lessons already avoid or correct them; the notes, cards and quizzes still say them):
-  - Note 11 (Pilots' licences): the 18-month exam window runs from the end of the month of the **first attempt**, not the first pass (FCL.025; CAA theory exams page). Fix the note and add an `errata.json` entry.
-  - Note 06 (Airspace): "cross the base of an airway at right angles" may be an old rule; check UK AIP ENR 1.1/1.4.
-  - Note 04 says tell an expected destination if 45 min or more late; note 14 says 30 min. Check the UK Rules of the Air Regulations 2015.
-  - SS22 topic (and its card and question): SAFETYCOM up to 1,000 ft above circuit height; CAP 413 also gives "below 2,000 ft aal" (as note 07 says). Check CAP 413.
-  - SS09 and crosswind topics: tailwind ×1.2 "for both"; the reviewer recalls ×1.4 for landing (SS07/SS09 factor table).
-  - Skyway Code topics: squawk 2000 described as "IFR conspicuity"; UK AIP ENR 1.6 to confirm.
-  - Note 05 lists 20 Altimeter Setting Regions; the Skyway Code topic (28) says 21. Check UK AIP ENR 6.
-- **Two more points from the aviation-reviewer on note 01 (6 Dec)** (from memory: legislation.gov.uk is blocked here). The ANO 2016 and SERA facts were fixed on 7 Dec.
-  - ANO Schedule 5 is equipment (Part 5 is operations); gyroplanes are non-Part-21 only up to a mass limit (Basic Regulation Annex I, to confirm). Fix the note and add `errata.json` entries once Harry confirms.
+- **Source check of all notes and lessons (7 Dec, against UK AIP, ANO 2016, SERA, Part-FCL/NCO, CAP 413, Skyway Code, Safety Sense).** About 25 topics corrected in the app (see SESSION_LOG). Obsidian notes updated 7 Dec: notes 04–15 replaced in Drive (old copies in the Drive bin for 30 days). Notes 01–03: Harry swapped in the corrected copies himself (8 Dec). An old copy of note 02 is still at the vault's top level (outside "01 Air Law"): Harry to delete it. Checked points:
+  Checked against sources on 7 Dec:
+  - Tailwind ×1.2: **app right.** Safety Sense 9 (Aug 2024) table gives ×1.2 for both take-off and landing. The ×1.4 was from an older leaflet.
+  - Squawk 2000 "IFR conspicuity": **app right** (UK AIP ENR 1.6 2.2.2.3.3). ENR 1.6 also uses 2000 when entering UK airspace from a region without transponder rules, and for Mode S aircraft on the ground under tow or parked.
+  - Old ground signals: **done** (Harry, 7 Dec: mark them). Tagged "older textbook signal" in the aerodromes topic, its cards, quizzes and signals lesson; dumb-bell and crosses corrected to SERA App 1; white H and runway numerals added.
+  - Logbook: **app right.** ANO art. 235(5): produce it for two years from the last entry. (No 12/36-month rule found.)
+  - Practice approaches with a "competent observer": **done** (Harry, 7 Dec: reword). Note 02 bullet, card and quiz now say there is no general rule (aerodrome arrangements, often PPR); the quiz tests SERA.3220's observer instead.
+  - 45 h in the exam bank: **can't check** (the bank isn't public). The CAA PPL(A) page says 40 h, 35 h at an ATO; the app says the same.
 - **Name checks for "Fledgeway"** (chosen 2026-12-04, see DECISIONS "Name and brand").
   - Domains: .com, .co.uk and .app. Domain lookups are blocked from cloud sessions.
   - Social handles.

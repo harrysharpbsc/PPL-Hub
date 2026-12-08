@@ -53,7 +53,7 @@
     "VMC above cloud without sight of the surface",
     "Risks: no hole at the destination to get down, and an emergency above cloud",
     "Class G at or below 3,000 ft AMSL (or 1,000 ft above terrain, whichever is higher): remain in sight of the surface",
-    "Above 3,000 ft AMSL: <code>5 km</code> visibility, <code>1,500 m</code> horizontal and <code>1,000 ft</code> vertical from cloud"
+    "Above 3,000 ft AMSL or 1,000 ft above terrain (whichever is higher) and below FL100: <code>5 km</code> visibility (<code>8 km</code> at FL100 and above), <code>1,500 m</code> horizontal and <code>1,000 ft</code> vertical from cloud"
    ],
    "saaah2w"
   ],
@@ -129,10 +129,11 @@
   },
   {
    "id": "c6r9sxo",
-   "q": "VMC minima above 3,000 ft AMSL in Class G?",
+   "q": "VMC minima in Class G above 3,000 ft AMSL but below FL100?",
    "a": "5 km visibility, 1,500 m horizontal and 1,000 ft vertical from cloud.",
    "ref": {
-    "sec": "VFR on top"
+    "sec": "VFR on top",
+    "rule": "SERA.5001"
    }
   },
   {

@@ -16,7 +16,7 @@
   },
   {
    "h": "The minima table",
-   "md": "| Where | Visibility | From cloud |\n| --- | --- | --- |\n| At or above `FL100` | `8 km` | `1,500 m` horizontally, `1,000 ft` vertically |\n| Below FL100 | `5 km` | `1,500 m`, `1,000 ft` |\n| Class F and G, at or below `3,000 ft` amsl | `5 km` | clear of cloud, surface in sight |\n\nIn F and G at or below 3,000 ft, the visibility can drop to `1,500 m` if you fly at `140 kt` or less.\n\n**UK Class D** at or below 3,000 ft: by day, at 140 kt or less, clear of cloud with the surface in sight and `5 km` visibility.\n\n!trap The 3,000 ft limit is 3,000 ft amsl or 1,000 ft above terrain, **whichever is higher**.",
+   "md": "| Where | Visibility | From cloud |\n| --- | --- | --- |\n| At or above `FL100` | `8 km` | `1,500 m` horizontally, `1,000 ft` vertically |\n| Below FL100 | `5 km` | `1,500 m`, `1,000 ft` |\n| Class F and G, at or below `3,000 ft` amsl | `5 km` | clear of cloud, surface in sight |\n\nIn F and G at or below 3,000 ft, the visibility can drop to `1,500 m` **by day** if you fly at `140 kt` or less.\n\n**UK Class D** at or below 3,000 ft: by day, at 140 kt or less, clear of cloud with the surface in sight and `5 km` visibility.\n\n!trap The 3,000 ft limit is 3,000 ft amsl or 1,000 ft above terrain, **whichever is higher**.",
    "notes": [
     "s28ghdl"
    ],
@@ -33,7 +33,7 @@
   },
   {
    "h": "Night VFR",
-   "md": "Night runs from half an hour after sunset to half an hour before sunrise.\n\n- cloud ceiling at least `1,500 ft`\n- ground visibility at least `5 km`\n- at or below 3,000 ft, keep the surface in sight\n- except taking off and landing, at least `1,000 ft` above the highest obstacle within `8 km` (`2,000 ft` over high ground)\n\nLeaving the aerodrome's vicinity at night, file a flight plan (booking out counts) and set up two-way radio contact.",
+   "md": "Night runs from half an hour after sunset to half an hour before sunrise.\n\n- cloud ceiling at least `1,500 ft`\n- normal flight visibility (`5 km` below FL100); no `1,500 m` reduction at night\n- at or below 3,000 ft, keep the surface in sight\n- SERA's rule of `1,000 ft` above the highest obstacle within `8 km` is relaxed in the UK: keep more than `500 ft` above the ground, and `1,000 ft` within `600 m` over congested areas\n\nLeaving the aerodrome's vicinity at night, file a flight plan (an abbreviated one will do) and set up two-way radio contact.",
    "notes": [
     "s32fagi"
    ],
@@ -58,7 +58,7 @@
   },
   {
    "id": "l4t55nq",
-   "q": "In Class G at 2,000 ft amsl, flying at 120 kt, what is the lowest flight visibility allowed?",
+   "q": "In Class G at 2,000 ft amsl by day, flying at 120 kt, what is the lowest flight visibility allowed?",
    "o": [
     "800 m",
     "1,500 m",
@@ -66,7 +66,7 @@
     "8 km"
    ],
    "a": 1,
-   "why": "In F and G at or below 3,000 ft you can go down to 1,500 m at 140 kt or less. 800 m is for helicopters.",
+   "why": "In F and G at or below 3,000 ft you can go down to 1,500 m by day at 140 kt or less. 800 m is not in the UK rule.",
    "ref": {
     "sec": "VMC minima by airspace class"
    }
@@ -88,7 +88,7 @@
   },
   {
    "id": "l25kuah",
-   "q": "What is the night VFR ground visibility minimum?",
+   "q": "What is the night VFR flight visibility minimum below FL100?",
    "o": [
     "1,500 m",
     "3 km",
@@ -96,7 +96,7 @@
     "8 km"
    ],
    "a": 2,
-   "why": "Night VFR needs a 5 km ground visibility and a 1,500 ft ceiling.",
+   "why": "At night the normal minima apply (5 km below FL100) with a 1,500 ft ceiling; the 1,500 m Class G reduction is not allowed.",
    "ref": {
     "sec": "Night VFR"
    }
@@ -118,7 +118,7 @@
   },
   {
    "id": "lkhyhj7",
-   "q": "At night, over flat land, how high must you stay above obstacles within 8 km?",
+   "q": "Under the SERA default rule, how high must a night VFR flight stay above obstacles within 8 km?",
    "o": [
     "500 ft",
     "1,000 ft",
@@ -126,7 +126,7 @@
     "2,000 ft"
    ],
    "a": 1,
-   "why": "1,000 ft above the highest obstacle within 8 km; 2,000 ft over high or mountainous terrain.",
+   "why": "SERA says 1,000 ft above the highest obstacle within 8 km (2,000 ft over high terrain). The UK relaxes it to the 500 ft and congested-area rules.",
    "ref": {
     "sec": "Night VFR"
    }

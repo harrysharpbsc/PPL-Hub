@@ -19,7 +19,7 @@
    [
     "<b>QNH</b>: altitude above mean sea level. On the ground it reads aerodrome elevation",
     "<b>QFE</b>: height above aerodrome level. On the ground it reads zero",
-    "<b>Regional pressure setting (RPS)</b>: the lowest forecast pressure in an altimeter setting region. The UK has <code>21</code> regions with geographic names such as Portland or Cotswold. It normally gives a lower reading than actual altitude",
+    "<b>Regional pressure setting (RPS)</b>: the lowest forecast pressure in an altimeter setting region. The UK AIP (ENR 6) lists <code>20</code> regions (the Skyway Code says 21; the codes run to 21 but 06 is unused) with geographic names such as Portland or Cotswold. It normally gives a lower reading than actual altitude",
     "<b>Standard 1013 hPa</b>: used above the transition altitude, giving flight levels and pressure altitude",
     "<code>1 hPa</code> is about <code>30 ft</code> (27 ft more precisely)"
    ],
@@ -31,7 +31,7 @@
     "TA is the altitude above which position is given as a flight level",
     "Outside CAS the UK transition altitude is normally <code>3,000 ft</code> AMSL. Within and below CAS it is normally <code>5,000 or 6,000 ft</code> (see ENR 1.7)",
     "It is not mandatory for VFR flights in the UK to change to FLs, but it is for IFR",
-    "The lowest VFR flight level is normally FL35. The transition level is always at least <code>1,000 ft</code> above the TA",
+    "The lowest VFR flight level is normally FL35, but it can be higher depending on QNH and the TA. The transition level is always at least <code>1,000 ft</code> above the TA",
     "Example: QNH 1000 and 3,000 ft altitude: set 1013 and the altimeter reads about <code>3,390 ft</code> (13 hPa x 30 ft; 3,351 ft using 27 ft)"
    ],
    "sd02k76"
@@ -96,9 +96,10 @@
   {
    "id": "ck0wca1",
    "q": "How many altimeter setting regions does the UK have?",
-   "a": "21.",
+   "a": "20 (UK AIP ENR 6).",
    "ref": {
-    "sec": "Four pressure settings"
+    "sec": "Four pressure settings",
+    "rule": "UK AIP ENR 6"
    }
   },
   {
@@ -136,7 +137,7 @@
   {
    "id": "carewel",
    "q": "What is the lowest VFR flight level?",
-   "a": "Normally FL35.",
+   "a": "Normally FL35, higher depending on QNH and transition altitude.",
    "ref": {
     "sec": "Transition altitude and level"
    }

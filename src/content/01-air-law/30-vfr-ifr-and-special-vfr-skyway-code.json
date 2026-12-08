@@ -21,7 +21,7 @@
     "Below FL100 and above 3,000 ft AMSL or 1,000 ft above terrain, whichever is higher: <code>5 km</code>, same cloud distances",
     "At and below 3,000 ft AMSL or 1,000 ft above terrain (classes A to E): 5 km, 1,500 m horizontal and 1,000 ft vertical. Class F and G: 5 km, clear of cloud and in sight of the surface",
     "<b>Class D exception (UK)</b>: by day at or below 3,000 ft AMSL, in sight of the surface and at 140 kt IAS or less you may fly clear of cloud, with 5 km visibility (1,500 m for helicopters)",
-    "<b>Class G exception (UK)</b>: 5 km may reduce to 1,500 m by day in sight of the surface at 140 kt IAS or less",
+    "<b>Class G exception (UK)</b>: at or below 3,000 ft AMSL, 5 km may reduce to 1,500 m by day, clear of cloud, in sight of the surface at 140 kt IAS or less",
     "VFR is not permitted in class A",
     "VMC minima exist to avoid other traffic (e.g. class E cloud rules keep VFR from IFR traffic)"
    ],
@@ -53,7 +53,7 @@
    [
     "Allows flight in a CTR below VMC minima without complying with IFR. Subject to ATC separation from IFR and other SVFR flights",
     "Minimum to accept a clearance: clear of cloud, in sight of the surface, flight visibility not less than <code>1,500 m</code> (<code>800 m</code> helicopters) and <code>140 kt</code> IAS or less",
-    "For take-off or landing in the CTR, reported ground visibility must be at least 1,500 m (800 m helicopter) or a cloud ceiling of <code>600 ft</code>",
+    "For take-off or landing in the CTR, reported ground visibility must be at least 1,500 m (800 m helicopter) and the cloud ceiling at least <code>600 ft</code> (SERA.5010)",
     "SVFR at night is permitted in the UK. Some aerodromes have local flying areas with standard SVFR arrangements"
    ],
    "sgdm585"
@@ -104,7 +104,7 @@
   {
    "id": "c069vzj",
    "q": "Class G visibility reduction in the UK?",
-   "a": "5 km to 1,500 m by day, in sight of the surface at 140 kt IAS or less.",
+   "a": "5 km to 1,500 m by day at or below 3,000 ft AMSL, clear of cloud, in sight of the surface, 140 kt IAS or less.",
    "ref": {
     "sec": "VMC minima"
    }
@@ -159,10 +159,11 @@
   },
   {
    "id": "crggc8b",
-   "q": "Minimum reported ceiling to take off or land under SVFR?",
-   "a": "600 ft (or ground visibility 1,500 m).",
+   "q": "Minimum reported conditions to take off or land under SVFR (aeroplane)?",
+   "a": "Ground visibility 1,500 m and cloud ceiling 600 ft.",
    "ref": {
-    "sec": "Special VFR (SVFR)"
+    "sec": "Special VFR (SVFR)",
+    "rule": "SERA.5010"
    }
   },
   {
@@ -192,7 +193,7 @@
   },
   {
    "id": "qt8k1xv",
-   "q": "In class G by day at 120 kt IAS and in sight of the surface, the UK visibility minimum can reduce to:",
+   "q": "In class G by day at 2,000 ft AMSL, 120 kt IAS, clear of cloud and in sight of the surface, the UK visibility minimum can reduce to:",
    "o": [
     "1,500 m",
     "800 m",
@@ -200,7 +201,7 @@
     "5,000 m"
    ],
    "a": 0,
-   "why": "1,500 m by day, clear of cloud and in sight of the surface at 140 kt IAS or less.",
+   "why": "1,500 m by day at or below 3,000 ft AMSL, clear of cloud, in sight of the surface, at 140 kt IAS or less.",
    "ref": {
     "sec": "VMC minima"
    }

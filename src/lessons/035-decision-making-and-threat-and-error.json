@@ -8,7 +8,7 @@
  "sections": [
   {
    "h": "Before you go: PAVE",
-   "md": "| Letter | Covers |\n| --- | --- |\n| P | Pilot: recency, fitness, I AM SAFE |\n| A | Aircraft: airworthiness, limits |\n| V | EnVironment: weather, aerodrome, terrain |\n| E | External pressures: time, delays, passengers |\n\nThe decision to start the flight is often the most critical. Ask **\"what if?\"**, and plan diversions, not just a return home.",
+   "md": "| Letter | Covers |\n| --- | --- |\n| P | Pilot: recency, fitness, I AM SAFE |\n| A | Aircraft: airworthiness, limits |\n| V | EnVironment: weather, aerodrome, terrain |\n| E | External pressures: time, delays, passengers |\n\nThe decision to start the flight is sometimes the most critical. Ask **\"what if?\"**, and plan diversions, not just a return home.",
    "notes": [
     "svvi5z3"
    ],
@@ -109,7 +109,7 @@
   },
   {
    "id": "l7evtpy",
-   "q": "Which decision is often the most critical?",
+   "q": "Which decision is sometimes the most critical?",
    "o": [
     "Choosing the runway",
     "Picking cruise level",
@@ -117,7 +117,7 @@
     "Selecting carb heat"
    ],
    "a": 2,
-   "why": "The decision to start the flight is often the most critical.",
+   "why": "The decision to start the flight is sometimes the most critical.",
    "ref": {
     "sec": "Pre-flight decisions"
    }

@@ -7,10 +7,11 @@
  "order": 110,
  "conf": "weak",
  "status": "draft",
- "summary": "UK Part-FCL licences (issued by the CAA) are for life, but you need a valid rating and medical to use them. A PPL(A) needs a Class 1 or 2 medical, 45 hours (25 dual, 10 solo with a 150 nm cross-country and two full-stop landings away), nine exams within 18 months, and a skill test; minimum age 17, solo from 16. Class 2 lasts 60 months under 40, 24 months from 40, 12 months from 50. The SEP rating lasts 24 months: revalidate by a proficiency check in the last 3 months, or by 12 hours in the last 12 months (6 PIC, 12 take-offs and landings, 1 hour with an instructor). To carry passengers, do 3 take-offs, approaches and landings in 90 days (one at night for night). Cost sharing: up to 6 on board, pilot pays a share.",
+ "summary": "UK Part-FCL licences (issued by the CAA) are for life, but you need a valid rating and medical to use them. A PPL(A) needs a Class 1 or 2 medical, 40 hours (35 on an approved ATO course), with dual as needed for the skill test and 10 supervised solo, including a 150 nm cross-country with two full-stop landings away, nine exams within 18 months, and a skill test; minimum age 17, solo from 16. Class 2 lasts 60 months under 40, 24 months from 40, 12 months from 50. The SEP rating lasts 24 months: revalidate by a proficiency check in the last 3 months, or by 12 hours in the rating's validity, 6 of them in the last 12 months (6 PIC, 12 take-offs and landings, 1 hour with an instructor). To carry passengers, do 3 take-offs, approaches and landings in 90 days (one at night for night). Cost sharing: up to 6 on board, pilot pays a share.",
  "note": {
   "file": "11 Pilots Licences.md",
-  "modified": "2026-11-27T20:26:17.317Z"
+  "modified": "2026-12-07T23:32:57.349Z",
+  "sha": "3010e35fc43fbea2"
  },
  "sections": [
   [
@@ -72,7 +73,7 @@
     "<b><code>40</code> to <code>49</code></b>: <code>24 months</code>",
     "<b><code>50</code> and over</b>: <code>12 months</code>",
     "Valid for its full period even if you move into the next age group, <b class=\"k\">but</b>: issued before <b class=\"k\">40</b> → not valid after age <b class=\"k\">42</b>; issued before <b class=\"k\">50</b> → not valid after age <b class=\"k\">51</b>.",
-    "Renew up to <code>45 days</code> before expiry without losing time (the new one runs from the old expiry). An initial medical runs from the date of the assessment.",
+    "Revalidate up to <code>45 days</code> before expiry without losing time (the new one runs from the old expiry). An initial medical runs from the date of the assessment.",
     "<code>LAPL medical</code>: an AME or a <b class=\"k\">GP</b>; <code>60 months</code> until 40 (not valid after 42), then <code>24 months</code>."
    ],
    "s8s070x"
@@ -96,10 +97,10 @@
    "The PPL(A)",
    [
     "Minimum age <code>17</code> (solo from 16). Train at an <b class=\"k\">ATO or DTO</b>. The CAA must be satisfied you are fit, knowledgeable and skilled.",
-    "<code>Theory</code>: <b class=\"k\">9 exams</b> (Air Law, Operational Procedures, Navigation, Meteorology, Aircraft General Knowledge, Principles of Flight, Human Performance, Flight Performance and Planning, Communications), all within <code>18 months</code> from the end of the month of the first pass. Credit then lasts <code>24 months</code> for licence issue.",
+    "<code>Theory</code>: <b class=\"k\">9 exams</b> (Air Law, Operational Procedures, Navigation, Meteorology, Aircraft General Knowledge, Principles of Flight, Human Performance, Flight Performance and Planning, Communications), all within <code>18 months</code> from the end of the month of your first attempt at any exam. Credit then lasts <code>24 months</code> for licence issue.",
     "Also a <b class=\"k\">radiotelephony practical</b>, and a <b class=\"k\">skill test</b> with an oral.",
-    "<code>Flying</code>: at least <code>45 h</code>, including <code>25 h</code> dual and <code>10 h</code> supervised solo, of which <code>5 h</code> solo cross-country with one flight of at least <code>270 km</code> (<code>150 nm</code>) and <b class=\"k\">two full-stop landings</b> at other aerodromes.",
-    "Pilots of another category (not balloons) may credit <b class=\"k\">10%</b> of their PIC time, up to <code>10 h</code> (not against the solo cross-country).",
+    "<code>Flying</code>: at least <code>40 h</code> (<code>35 h</code> on an approved ATO course; up to <code>5 h</code> in a simulator), including dual instruction as needed to pass the skill test and <code>10 h</code> supervised solo (FCL.210.A), of which <code>5 h</code> solo cross-country with one flight of at least <code>270 km</code> (<code>150 nm</code>) and <b class=\"k\">two full-stop landings</b> at other aerodromes.",
+    "Pilots of another category (not balloons) may credit <b class=\"k\">10%</b> of their PIC time, up to <code>10 h</code> (not against the 10 h supervised solo).",
     "Not valid until <b class=\"k\">signed in ink</b> by the holder. Then valid for <b class=\"k\">life</b>.",
     "A Part-FCL PPL(A) is also valid, with the same privileges, on <b class=\"k\">non-Part-21</b> aircraft of the same class."
    ],
@@ -142,7 +143,7 @@
    "Revalidating the SEP class rating (valid 24 months)",
    [
     "<b class=\"k\">Either</b> a <b class=\"k\">proficiency check</b> with an examiner in the <code>3 months</code> before expiry,",
-    "<b class=\"k\">or</b>, in the <code>12 months</code> before expiry: <code>12 h</code> in the class, including <code>6 h</code> PIC, <code>12</code> take-offs and <code>12</code> landings, and <code>1 h</code> refresher training with an <b class=\"k\">FI or CRI</b> (exempt if you passed another class or type proficiency check, skill test or assessment of competence).",
+    "<b class=\"k\">or</b>, within the rating's validity: <code>12 h</code> in the class, including <code>6 h</code> in the <code>12 months</code> before expiry, <code>6 h</code> PIC, <code>12</code> take-offs and <code>12</code> landings, and <code>1 h</code> refresher training with an <b class=\"k\">FI or CRI</b> (exempt if you passed another class or type proficiency check, skill test or assessment of competence).",
     "An examiner or suitably qualified instructor then <b class=\"k\">endorses</b> the licence.",
     "Lapsed: refresher training as required, then a proficiency check."
    ],
@@ -163,9 +164,9 @@
   [
    "Other licences",
    [
-    "<code>LAPL(A)</code>: leisure, no pay; age <code>17</code>; aircraft MTOW <code>2,000 kg</code> or less, at most <code>3</code> passengers (4 on board); passengers only after <code>10 h</code> as PIC after issue. Training <code>30 h</code> minimum (book: <code>15 h</code> dual, <code>6 h</code> solo, <code>80 nm</code> cross-country). Recency: <code>12 h</code> PIC in <code>24 months</code> with <code>12</code> take-offs and landings and <code>1 h</code> with an instructor.",
-    "<code>UK (ANO) PPL</code>: Schedule 8; a UK PPL(A) may <b class=\"k\">not</b> fly out of sight of the surface without an IMC rating or IR.",
-    "<code>NPPL(A) SSEA/SLMG</code> (administered by the LAA): UK airspace only, <b class=\"k\">day VFR</b>, max <code>4</code> on board, MTOW <code>2,000 kg</code>, <code>140 kt</code> cruise limit; training <code>22 h</code> dual and <code>10 h</code> solo; ratings valid <code>24 months</code>.",
+    "<code>LAPL(A)</code>: leisure, no pay; age <code>17</code>; aircraft MTOW <code>2,000 kg</code> or less, at most <code>3</code> passengers (4 on board); Training <code>30 h</code> minimum (book: <code>15 h</code> dual, <code>6 h</code> solo, <code>80 nm</code> cross-country). Since <code>1 Oct 2026</code> a LAPL(A) needs a class rating kept valid like the PPL's (FCL.140.A(c)); the old 12 h in 24 months recency is being replaced.",
+    "<code>UK (ANO) PPL</code>: Schedule 8; a UK PPL(A) may <b class=\"k\">not</b> fly IFR without an IR or IMC rating, or at night without a night rating.",
+    "<code>NPPL(A)</code> (SSEA and SLMG ratings are deemed SEP and TMG ratings since 1 Oct 2025; ANO Sch 8): non-commercial, max <code>4</code> on board, MTOM <code>2,000 kg</code>; UK, or abroad with that state's permission; night or IFR only with a night or IMC rating; differences training for aeroplanes cruising above <code>140 kt</code>; training <code>22 h</code> dual and <code>10 h</code> solo; ratings valid <code>24 months</code>.",
     "<code>Microlights</code>: two seats at most, Permit to Fly, weight and stall-speed limits (the book's mass limits are out of date; check the CAA's current definition).",
     "Also: PPL(H), PPL(As), SPL (sailplanes), BPL (balloons), UK PPL(G) (gyroplanes, not ICAO)."
    ],
@@ -186,16 +187,16 @@
   "Part-FCL terms": "Key definitions: class and type ratings, flight time, revalidation versus renewal, skill test versus proficiency check.",
   "Student pilots": "Solo from 16 with a Class 1 or 2 medical, nobody else on board, authorised by an instructor.",
   "Medicals (Part-MED)": "PPL needs Class 2 (or Class 1); LAPL can use a LAPL medical.",
-  "Class 2 validity": "60 months under 40, 24 months from 40, 12 months from 50; renew up to 45 days early.",
+  "Class 2 validity": "60 months under 40, 24 months from 40, 12 months from 50; revalidate up to 45 days early.",
   "Decrease in medical fitness": "Unfit or in doubt: don't fly, see your AME. Local anaesthetic 12 h, general 48 h, blood 24 h.",
-  "The PPL(A)": "Age 17; 45 h with 25 dual and 10 solo; nine exams in 18 months; signed in ink and valid for life.",
+  "The PPL(A)": "Age 17; 40 h (35 at an ATO) with 10 supervised solo; nine exams in 18 months; signed in ink and valid for life.",
   "Privileges": "Non-commercial PIC or co-pilot; cost sharing with up to 6 on board, pilot pays a share.",
   "Passenger recency (FCL.060)": "3 take-offs, approaches and landings in 90 days; one at night for night passengers.",
   "FRTOL": "You need a radio licence to use the aircraft radio.",
   "Ratings": "Class ratings like SEP (land); differences training for things like retractable gear, VP props and tailwheels.",
-  "Revalidating the SEP class rating (valid 24 months)": "Proficiency check in the last 3 months, or 12 h in the last 12 months with 6 PIC, 12 landings and 1 h with an instructor.",
+  "Revalidating the SEP class rating (valid 24 months)": "Proficiency check in the last 3 months, or 12 h in the validity period (6 in the last 12 months) with 6 PIC, 12 landings and 1 h with an instructor.",
   "Other ratings": "Night, IR(R)/IMC (UK only, 25 months), IR, type ratings (12 months) and instructor certificates.",
-  "Other licences": "LAPL: 2,000 kg, 3 passengers, Europe. NPPL: UK day VFR, 4 on board. Plus PPL(H), SPL, BPL.",
+  "Other licences": "LAPL: 2,000 kg, 3 passengers. NPPL: 4 on board, 2,000 kg. Plus PPL(H), SPL, BPL.",
   "Personal flying logbook": "Record every flight; falsifying it is an offence; produce it for 2 years after the last entry."
  },
  "cards": [
@@ -241,10 +242,11 @@
   },
   {
    "id": "ch3dmvs",
-   "q": "How early can you renew a medical without losing time?",
+   "q": "How early can you revalidate a medical without losing time?",
    "a": "Up to 45 days before expiry.",
    "ref": {
-    "sec": "Class 2 validity"
+    "sec": "Class 2 validity",
+    "rule": "MED.A.045"
    }
   },
   {
@@ -266,9 +268,10 @@
   {
    "id": "cmtoi9k",
    "q": "PPL(A) minimum flying hours?",
-   "a": "45 h, including 25 h dual and 10 h supervised solo.",
+   "a": "40 h (35 h on an approved ATO course), with dual as needed for the skill test and 10 h supervised solo.",
    "ref": {
-    "sec": "The PPL(A)"
+    "sec": "The PPL(A)",
+    "rule": "FCL.210.A"
    }
   },
   {
@@ -282,9 +285,10 @@
   {
    "id": "cs7tbbf",
    "q": "How long do you have to pass the nine exams?",
-   "a": "18 months from the end of the month of the first pass.",
+   "a": "18 months from the end of the month of your first attempt at any exam.",
    "ref": {
-    "sec": "The PPL(A)"
+    "sec": "The PPL(A)",
+    "rule": "FCL.025"
    }
   },
   {
@@ -314,9 +318,10 @@
   {
    "id": "cxyjd7b",
    "q": "SEP revalidation by experience?",
-   "a": "In the 12 months before expiry: 12 h, 6 h PIC, 12 take-offs and 12 landings, 1 h with an FI or CRI.",
+   "a": "Within the 24-month validity: 12 h in class (6 h in the last 12 months), 6 h PIC, 12 take-offs and 12 landings, 1 h with an FI or CRI.",
    "ref": {
-    "sec": "Revalidating the SEP class rating (valid 24 months)"
+    "sec": "Revalidating the SEP class rating (valid 24 months)",
+    "rule": "FCL.740.A"
    }
   },
   {

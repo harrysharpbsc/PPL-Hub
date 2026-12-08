@@ -7,10 +7,11 @@
  "order": 40,
  "conf": "weak",
  "status": "draft",
- "summary": "Aerodromes are listed in AIP AD. Get prior permission (PPR) before you go; tell your destination if you divert or will be 45 minutes or more late. Green Morse beacons mark civil aerodromes, red military. On the ground give way to landing traffic, turn right head-on, give way to traffic on your right. Declared distances: TORA, TODA (plus clearway), ASDA (plus stopway), LDA. Runway markings are white, taxiway yellow; threshold lights green, end lights red. Learn the signals-area symbols, holding point lines (broken side towards the runway), displaced thresholds, ATC light signals in flight and on the ground, and the main marshalling signals.",
+ "summary": "Aerodromes are listed in AIP AD. Get prior permission (PPR) before you go; tell your destination if you land somewhere else, or it will start overdue action. Green Morse beacons mark civil aerodromes, red military. On the ground give way to landing traffic, each stop or turn right head-on, give way to traffic on your right. Declared distances: TORA, TODA (plus clearway), ASDA (plus stopway), LDA. Runway markings are white, taxiway yellow; threshold lights green, end lights red. Learn the signals-area symbols, holding point lines (broken side towards the runway), displaced thresholds, ATC light signals in flight and on the ground, and the main marshalling signals.",
  "note": {
   "file": "04 Aerodromes.md",
-  "modified": "2026-11-24T18:01:27.741Z"
+  "modified": "2026-12-07T21:14:02.486Z",
+  "sha": "df41b039487caf1f"
  },
  "sections": [
   [
@@ -42,7 +43,7 @@
     "<b>Flying instruction</b> (Article 209): at an unlicensed (or non-certified) aerodrome, instruction towards a pilot's licence or a flight test for one needs the operator to be satisfied the facilities are adequate, and the commander must not take off unless they are also satisfied",
     "<b>Fuel</b> (Article 220): never use fuel you know or suspect is unfit; aerodrome fuel must be stored and sampled as the rules require",
     "Avgas equipment at aerodromes is usually marked in <b>red</b>",
-    "<b>Arrival</b>: if you are expected somewhere, tell that aerodrome as soon as possible if you change destination or will be <code>45 minutes</code> or more late, to avoid needless overdue action",
+    "<b>Arrival</b>: if you are expected somewhere and land elsewhere, tell your original destination as soon as possible, or it will start overdue action. With a flight plan, overdue action starts <code>30 minutes</code> after your ETA (Skyway Code). The old 45-minute rule (Rules of the Air 2007, rule 17) was not carried into the 2015 Regulations",
     "Where possible, report to the aerodrome authority on arrival and before departure",
     "<b>Customs</b> airports for international flights, with hours and special requirements, are listed in the <b>GEN</b> section of the AIP"
    ],
@@ -70,7 +71,7 @@
   [
    "Moving on the aerodrome (Rules 12 and 13)",
    [
-    "Do not taxi on the apron or manoeuvring area without the aerodrome authority's permission",
+    "At an uncontrolled aerodrome, do not taxi on the apron or manoeuvring area without the permission of the person in charge or the flight information unit (Rule 12); at a controlled aerodrome you need ATC's",
     "<b>Manoeuvring area</b>: the part used for take-off, landing and taxiing, <b>excluding</b> aprons and maintenance areas",
     "<b>Apron</b>: the paved area for loading and unloading, turn-rounds, maintenance and repair, and other approved uses that are not flight operations",
     "Nobody may go onto any part of an aerodrome provided for aircraft without permission, unless it is a public right of way"
@@ -83,7 +84,7 @@
     "Whatever ATC has cleared, the commander must do everything possible to avoid colliding with other aircraft, vehicles or obstacles. The onus is on you",
     "If an aircraft is being towed with its commander not on board, that duty falls on the person in charge of the towing vehicle",
     "Aircraft on the ground give way to aircraft <b>taking off or landing</b>",
-    "<b>Head-on</b>: each turns <b>right</b>",
+    "<b>Head-on</b>: each <b>stops</b> or, where practicable, turns <b>right</b> (SERA.3210(d)(4))",
     "<b>Converging</b>: the aircraft with the other on its <b>right</b> gives way, and does not cross ahead unless well clear (stop, or pass behind)",
     "<b>Overtaking</b>: the aircraft being overtaken has right of way; the overtaker keeps out of the way until past and well clear (your textbook: keep clear on the <b>left</b> of it, so its pilot can see you)"
    ],
@@ -171,10 +172,10 @@
    [
     "Some aerodromes have a <b>signals area</b> near the tower, for messages without radio: signals laid on the ground are read <b>in flight</b>; signals hoisted on a mast are read <b>on the ground</b>",
     "<b>White T</b>: take off and land parallel with the shaft, <b>towards the cross-arm</b> (into wind), unless ATC authorise otherwise",
-    "<b>White disc</b> at the head of the T: the directions of landing and take-off <b>do not necessarily coincide</b>. A <b>black ball</b> on the mast means the same",
-    "<b>White dumb-bell</b>: on the ground, keep to paved, metalled or similar hard surfaces",
+    "<b>White disc</b> at the head of the T: the directions of landing and take-off <b>do not necessarily coincide</b>. A <b>black ball</b> on the mast means the same <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "<b>White dumb-bell</b>: land, take off and taxi on runways and taxiways only (SERA App 1)",
     "Dumb-bell with a <b>black strip</b> across each disc: take off and land <b>on a runway</b>, but other ground movement is not confined to hard surfaces",
-    "Dumb-bell with a <b>red L</b>: light aircraft may take off and land on a runway or on the area marked by a <b>white L</b>"
+    "Dumb-bell with a <b>red L</b>: light aircraft may take off and land on a runway or on the area marked by a <b>white L</b> <i>(older textbook signal: not in current SERA or UK rules)</i>"
    ],
    "sjpbguv"
   ],
@@ -182,11 +183,11 @@
    "Signals area: circuit direction and warnings",
    [
     "<b>Red and yellow striped arrow</b>, bent through 90° round the edge of the signals area and pointing clockwise: turns before landing and after take-off are to the <b>right</b>",
-    "Variable circuit: a rectangular <b>red flag</b> on the mast = <b>left-hand</b> circuit, <b>green flag</b> = <b>right-hand</b> (the same as navigation lights: red port, green starboard)",
+    "Variable circuit: a rectangular <b>red flag</b> on the mast = <b>left-hand</b> circuit, <b>green flag</b> = <b>right-hand</b> (the same as navigation lights: red port, green starboard) <i>(older textbook signal: not in current SERA or UK rules)</i>",
     "<b>Red square with one yellow diagonal</b>: the manoeuvring area is in poor state; take special care approaching and landing",
     "<b>Red square with a yellow diagonal cross</b>: landing is <b>prohibited</b>, and likely to stay so",
     "<b>White H</b>: helicopters take off and land only in the designated area (marked by a much larger white H)",
-    "<b>Double white cross</b> and/or <b>two red balls</b> on the mast, one above the other: <b>glider flying</b> is taking place. A much larger double cross marks an area for gliders only",
+    "<b>Double white cross</b> in the signals area: <b>glider (sailplane) flying</b> is taking place (SERA App 1). Two red balls on the mast, and a much larger double cross for a gliders-only area, are <i>older textbook signals: not in current SERA or UK rules</i>",
     "<b>Yellow cross</b>: the tow-rope dropping area. Tow-ropes, banners and the like are picked up or dropped only at an aerodrome, as the aerodrome authority directs, or in that area flying in the landing direction"
    ],
    "sjfbv5w"
@@ -194,7 +195,7 @@
   [
    "Signals on paved runways and taxiways",
    [
-    "Two or more <b>crosses</b>, arms at <code>45°</code> to the centreline, no more than <code>300 m</code> apart: that section is <b>unfit</b> for aircraft. <b>White</b> on a runway, <b>yellow</b> on a taxiway",
+    "<b>Crosses</b> on a runway or taxiway mark a section <b>unfit</b> for aircraft: <b>white</b> on a runway, <b>yellow</b> on a taxiway (SERA App 1). The detail 'arms at 45°, no more than 300 m apart' is from older textbooks",
     "<b>Orange and white markers</b> no more than <code>15 m</code> apart mark the boundary of an unfit part of a paved runway, taxiway or apron (a base board with a slatted upright board, striped orange-white-orange)",
     "<b>Holding point</b>: parallel yellow lines across the taxiway, usually two continuous and two broken. No part of an aircraft or vehicle goes beyond them towards the runway without <b>ATC permission</b>",
     "The <b>broken</b> lines are on the <b>runway side</b>. Coming off the runway you meet the broken lines first, and need no clearance to cross",
@@ -206,13 +207,14 @@
    "Markers on unpaved manoeuvring areas",
    [
     "<b>Aerodrome boundary</b>: orange and white striped <b>wedge-shaped</b> markers (like long wheel chocks) no more than <code>45 m</code> apart, with flat orange and white markers on structures on the boundary",
-    "<b>Unserviceable unpaved area</b>: the same wedges alternating with square <b>flags</b> of orange and white triangles; the bad ground inside is marked with white crosses",
+    "<b>Unserviceable unpaved area</b>: the same wedges, no more than <code>90 m</code> apart, alternating with square <b>flags</b> of orange and white triangles; the bad ground inside is marked with white crosses",
     "<b>Unpaved runway or stopway boundary</b>: flat white rectangles, flush with the surface, no more than <code>90 m</code> apart",
     "A <b>stopway</b> is a prepared rectangle beyond the runway end, in the take-off direction, where an aircraft can stop after an abandoned take-off",
-    "<b>White L</b>: part of the manoeuvring area for light aircraft only",
+    "<b>White L</b>: part of the manoeuvring area for light aircraft only <i>(older textbook signal: not in current SERA or UK rules)</i>",
     "<b>White T</b> on the <b>left</b> of a runway (seen from the landing direction): the runway to be used. With no runway, it gives the take-off and landing direction",
-    "<b>White cross at each end</b> of a runway: landing is dangerous and the aerodrome is for <b>storage only</b>",
-    "<b>White cross and a single white bar</b> at each end, at a <b>disused</b> aerodrome: fit for <b>emergency use only</b>. Such runways are not safeguarded and may be obstructed"
+    "<b>White cross at each end</b> of a runway: landing is dangerous and the aerodrome is for <b>storage only</b> <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "<b>White cross and a single white bar</b> at each end, at a <b>disused</b> aerodrome: fit for <b>emergency use only</b>. Such runways are not safeguarded and may be obstructed <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "<b>White H</b>: an area for helicopters only to take off and land (Rules of the Air 2015, rule 20)"
    ],
    "sjzb2ju"
   ],
@@ -231,11 +233,12 @@
   [
    "Signals seen only on the ground",
    [
-    "<b>Black ball</b> on the mast: take-off and landing directions are not necessarily the same",
-    "<b>Two red balls</b> on the mast: gliding in progress",
-    "Rectangular <b>red and yellow chequered</b> flag or board: aircraft may move on the manoeuvring area and apron <b>only with ATC permission</b>",
-    "Variable circuit: <b>red flag</b> = left-hand, <b>green flag</b> = right-hand",
-    "Away from the signals area: a <b>black C on a yellow board</b> marks where to <b>report to ATC</b> or the aerodrome authority"
+    "<b>Black ball</b> on the mast: take-off and landing directions are not necessarily the same <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "<b>Two red balls</b> on the mast: gliding in progress <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "Rectangular <b>red and yellow chequered</b> flag or board: aircraft may move on the manoeuvring area and apron <b>only with ATC permission</b> <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "Variable circuit: <b>red flag</b> = left-hand, <b>green flag</b> = right-hand <i>(older textbook signal: not in current SERA or UK rules)</i>",
+    "Away from the signals area: a <b>black C on a yellow board</b> marks where to <b>report to ATC</b> or the aerodrome authority",
+    "Black two-figure numbers on a <b>yellow board</b> (with L, C or R for parallel runways): the take-off direction or runway in use (Rules of the Air 2015, rule 21)"
    ],
    "sg3gmu8"
   ],
@@ -248,7 +251,7 @@
     "<b>Steady red</b>: in flight, give way to other aircraft and continue circling; on the ground, <b>stop</b>",
     "<b>Flashing red</b>: in flight, do not land, the aerodrome is not available (go elsewhere); on the ground, move clear of the landing area",
     "<b>Red flare</b> (from the ground): do not land for the time being, wait for permission, whatever earlier instructions said",
-    "<b>Flashing white</b>: in flight, land here after a steady green, then await further instructions; on the ground, return to your starting point on the aerodrome",
+    "<b>Flashing white</b>: in flight, land at this aerodrome and go to the apron (clearances to land and taxi will follow); on the ground, return to your starting point on the aerodrome (SERA App 1)",
     "Trap: a steady green on the ground is take-off, not taxi; a flashing green is taxi"
    ],
    "se2pmb4"
@@ -267,15 +270,15 @@
    "Marshalling signals: marshaller to pilot",
    [
     "<b>Move ahead</b>: arms repeatedly moved upward and backward, beckoning",
-    "<b>Turn to port</b> (open up starboard engine): right arm down, left arm beckoning. <b>Turn to starboard</b>: left arm down, right arm beckoning. The faster the arm, the tighter the turn",
+    "<b>Turn to port</b> (open up starboard engine): right arm extended out at 90° to the body, left hand beckoning 'come ahead'. <b>Turn to starboard</b>: left arm extended, right hand beckoning (SERA App 1). The faster the arm, the tighter the turn",
     "<b>Stop</b>: arms repeatedly crossed above the head; speed shows urgency",
     "<b>Slow down</b>: arms down, palms to the ground, moved up and down. One arm only: slow the engines on that side",
     "<b>Start engine</b>: circular motion of the right hand at head level, the left arm pointing to (or the left hand's fingers showing) the engine",
-    "<b>Cut engines</b>: arm and hand level with the chest, moved sideways, palm down",
-    "<b>Chocks inserted</b>: arms out, palms in, swung inwards. <b>Chocks away</b>: arms down, palms out, swung outwards",
+    "<b>Cut engines</b>: arm out at shoulder level, then hand drawn across the throat in a slicing motion",
+    "<b>Chocks inserted</b>: arms fully above the head, jabbed inwards until the wands touch. <b>Chocks removed</b>: arms above the head, jabbed outwards",
     "<b>Engage brakes</b>: hand raised in front of the body, fingers out, then fist clenched. <b>Release brakes</b>: fist raised, then fingers extended",
     "<b>This bay</b>: arms vertical above the head. <b>Proceed to the next marshaller</b>: one arm down, the other across the body pointing to them",
-    "<b>All clear, marshalling finished</b>: right arm raised at the elbow, palm forward",
+    "<b>Affirmative / all clear</b>: right arm raised to head level, wand pointing up, or a thumbs up",
     "<b>Back the tail</b> to starboard or port: one arm pointing down, the other repeatedly brought down from overhead to horizontal forward"
    ],
    "semotp2"
@@ -317,11 +320,11 @@
  "sum": {
   "What an aerodrome is": "Any land or water used for take-off and landing; details are in the AIP AD directory.",
   "Prior permission (PPR) and limits on use": "Get permission before departure: from the aerodrome authority, or the owner at unlicensed sites. Military aerodromes have extra limits, lifted in an emergency.",
-  "ANO rules at aerodromes: instruction, fuel, arrival and customs": "Adequate facilities for training, fit fuel only, report delays of 45 minutes or more, and customs airports are in AIP GEN.",
+  "ANO rules at aerodromes: instruction, fuel, arrival and customs": "Adequate facilities for training, fit fuel only, tell your destination if you land elsewhere, and customs airports are in AIP GEN.",
   "Security (ICAO Annex 17)": "Annex 17 aims to prevent unlawful interference; security is everyone's job.",
   "Aeronautical light beacons": "Green Morse every 12 seconds is civil, red is military; aerodrome beacons flash white/white or white/green.",
   "Moving on the aerodrome (Rules 12 and 13)": "You need permission to taxi or to walk onto aircraft areas; the manoeuvring area excludes aprons.",
-  "Right of way on the ground (SERA.3210)": "Give way to landing and departing aircraft; head-on turn right, give way to traffic on your right, overtaker keeps clear. The onus is on you.",
+  "Right of way on the ground (SERA.3210)": "Give way to landing and departing aircraft; head-on stop or turn right, give way to traffic on your right, overtaker keeps clear. The onus is on you.",
   "Aerodrome Traffic Zones (ATZs)": "Airspace around busy aerodromes where you must keep radio contact; dimensions in chapter 5.",
   "Declared distances (TORA, TODA, ASDA, LDA)": "TORA is the ground run; add clearway for TODA, stopway for ASDA; LDA is for landing.",
   "Aerodrome standards (ICAO Annex 14)": "Annex 14 sets aerodrome standards; CAP 637 and CAP 1535 explain them.",
@@ -335,7 +338,7 @@
   "Markers on unpaved manoeuvring areas": "Orange/white wedges 45 m apart = boundary; flat white 90 m apart = runway edge; crosses at the ends = storage or emergency only.",
   "Displaced thresholds": "Arrows before the threshold = taxi and take-off but no landing; crosses = unfit.",
   "Signals seen only on the ground": "Black ball, two red balls, chequered board (ATC permission to move), red/green flags, black C for reporting.",
-  "Light signals from ATC": "Green steady: land or take off; green flashing: return or taxi; red steady: circle or stop; red flashing: don't land or clear the runway; white flashing: land after green or go back.",
+  "Light signals from ATC": "Green steady: land or take off; green flashing: return or taxi; red steady: circle or stop; red flashing: don't land or clear the runway; white flashing: land here and go to the apron, or go back.",
   "Light signals from aircraft": "Flashing lights = compelled to land; red flare = help; green flare = may I land (by day: in another direction).",
   "Marshalling signals: marshaller to pilot": "Beckon = come ahead; one arm down = turn the other way; crossed above head = stop.",
   "Marshalling signals: helicopters": "Arms out = hover, crossed low = land, palms show up or down.",
@@ -425,10 +428,11 @@
   },
   {
    "id": "cyy30ka",
-   "q": "When must you tell your destination you are late?",
-   "a": "As soon as possible if you will be 45 minutes or more late, or change destination.",
+   "q": "You land somewhere other than your planned destination. What must you do?",
+   "a": "Tell your original destination as soon as possible, or it will start overdue action.",
    "ref": {
-    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs"
+    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs",
+    "rule": "Skyway Code (CAP 1535)"
    }
   },
   {
@@ -508,7 +512,7 @@
   {
    "id": "cicdfnq",
    "q": "Two aircraft taxi head-on. What does each do?",
-   "a": "Turn right.",
+   "a": "Each stops or, where practicable, turns right.",
    "ref": {
     "sec": "Right of way on the ground (SERA.3210)",
     "rule": "SERA.3210"
@@ -688,7 +692,7 @@
   {
    "id": "cgb08n6",
    "q": "White disc at the head of the T (or black ball on the mast)?",
-   "a": "Landing and take-off directions do not necessarily coincide.",
+   "a": "Landing and take-off directions do not necessarily coincide. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: direction and surfaces"
    }
@@ -720,7 +724,7 @@
   {
    "id": "cs3nwzg",
    "q": "Red flag / green flag on the signals mast?",
-   "a": "Left-hand circuit / right-hand circuit.",
+   "a": "Left-hand circuit / right-hand circuit. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: circuit direction and warnings"
    }
@@ -743,8 +747,8 @@
   },
   {
    "id": "csqmjn9",
-   "q": "Double white cross or two red balls?",
-   "a": "Glider flying in progress.",
+   "q": "Double white cross in the signals area?",
+   "a": "Glider flying in progress (SERA App 1).",
    "ref": {
     "sec": "Signals area: circuit direction and warnings"
    }
@@ -760,9 +764,10 @@
   {
    "id": "cf57jfi",
    "q": "Crosses on a runway (white) or taxiway (yellow)?",
-   "a": "That section is unfit for aircraft; crosses no more than 300 m apart.",
+   "a": "That section is unfit for aircraft.",
    "ref": {
-    "sec": "Signals on paved runways and taxiways"
+    "sec": "Signals on paved runways and taxiways",
+    "rule": "SERA App 1"
    }
   },
   {
@@ -792,7 +797,7 @@
   {
    "id": "c5acnvf",
    "q": "White cross at each end of a runway?",
-   "a": "Landing dangerous; storage only.",
+   "a": "Landing dangerous; storage only. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Markers on unpaved manoeuvring areas"
    }
@@ -800,7 +805,7 @@
   {
    "id": "ck8apte",
    "q": "White cross plus a white bar at each end?",
-   "a": "Disused aerodrome: emergency use only.",
+   "a": "Disused aerodrome: emergency use only. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Markers on unpaved manoeuvring areas"
    }
@@ -824,7 +829,7 @@
   {
    "id": "ct7hbka",
    "q": "Red and yellow chequered flag or board?",
-   "a": "Move on the manoeuvring area and apron only with ATC permission.",
+   "a": "Move on the manoeuvring area and apron only with ATC permission. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals seen only on the ground"
    }
@@ -872,7 +877,7 @@
   {
    "id": "ch476pv",
    "q": "Flashing white: in flight / on the ground?",
-   "a": "Land here after a steady green, then await instructions / return to starting point.",
+   "a": "Land at this aerodrome and go to the apron / return to starting point.",
    "ref": {
     "sec": "Light signals from ATC"
    }
@@ -903,8 +908,8 @@
   },
   {
    "id": "ceqwsfk",
-   "q": "Marshaller: right arm raised at the elbow, palm forward?",
-   "a": "All clear, marshalling finished.",
+   "q": "Marshaller: right arm raised to head level, wand pointing up, or thumbs up?",
+   "a": "Affirmative / all clear.",
    "ref": {
     "sec": "Marshalling signals: marshaller to pilot"
    }
@@ -989,17 +994,18 @@
   },
   {
    "id": "q97ti69",
-   "q": "You are expected at another aerodrome. When must you tell them you are running late?",
+   "q": "You filed a flight plan and have not arrived. When does the destination start overdue action?",
    "o": [
-    "If you will be 15 minutes or more late",
-    "If you will be 30 minutes or more late",
-    "If you will be 45 minutes or more late",
-    "Only if you change destination"
+    "15 minutes after your ETA",
+    "30 minutes after your ETA",
+    "45 minutes after your ETA",
+    "60 minutes after your ETA"
    ],
-   "a": 2,
-   "why": "Forty-five minutes or more, or any change of destination, as soon as possible, so nobody starts overdue action.",
+   "a": 1,
+   "why": "30 minutes after your ETA (Skyway Code). The 45-minute figure comes from a 2007 rule that no longer applies.",
    "ref": {
-    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs"
+    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs",
+    "rule": "Skyway Code (CAP 1535)"
    }
   },
   {
@@ -1173,13 +1179,13 @@
    "id": "qgygggk",
    "q": "Two aircraft are taxiing head-on. What does each do?",
    "o": [
-    "Stop",
+    "The smaller aircraft gives way",
     "Turn left",
     "Turn right",
     "The one on the taxiway centreline holds course"
    ],
    "a": 2,
-   "why": "Each turns right, the same as in the air.",
+   "why": "Each stops or, where practicable, turns right (SERA.3210(d)(4)). Size and centreline give no priority.",
    "ref": {
     "sec": "Right of way on the ground (SERA.3210)",
     "rule": "SERA.3210"
@@ -1243,7 +1249,7 @@
     "Nobody's: aprons are not controlled"
    ],
    "a": 0,
-   "why": "The aerodrome authority's permission is needed for the apron and the manoeuvring area (Rule 12).",
+   "why": "At an uncontrolled aerodrome you need the permission of the person in charge (or the flight information unit) to taxi on the apron or manoeuvring area (Rule 12); at a controlled aerodrome, ATC's.",
    "ref": {
     "sec": "Moving on the aerodrome (Rules 12 and 13)"
    }
@@ -1265,17 +1271,18 @@
   },
   {
    "id": "q186ys6",
-   "q": "You told your destination you were coming. You are now running 50 minutes late. What must you do?",
+   "q": "You told your destination you were coming, then land at another aerodrome. What must you do?",
    "o": [
-    "Tell that aerodrome as soon as possible",
-    "Nothing, unless the delay reaches 60 minutes",
-    "Nothing, unless you change destination",
-    "Tell them on arrival"
+    "Tell your original destination at once",
+    "Nothing, as the flight plan closes itself",
+    "Nothing, unless you are 60 minutes late",
+    "Tell them when you next fly there"
    ],
    "a": 0,
-   "why": "Tell them as soon as possible if you change destination or will be 45 minutes or more late, so they do not start overdue action. 60 and 30 minutes are the usual distractors.",
+   "why": "Tell your original destination as soon as possible, or it will start overdue action for an aircraft that is safely on the ground.",
    "ref": {
-    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs"
+    "sec": "ANO rules at aerodromes: instruction, fuel, arrival and customs",
+    "rule": "Skyway Code (CAP 1535)"
    }
   },
   {
@@ -1498,7 +1505,7 @@
     "The manoeuvring area is in a poor state: take special care when landing"
    ],
    "a": 0,
-   "why": "The disc (or a black ball on the mast) warns that the two directions may differ.",
+   "why": "The disc (or a black ball on the mast) warns that the two directions may differ. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: direction and surfaces"
    }
@@ -1558,7 +1565,7 @@
     "At the pilot's discretion"
    ],
    "a": 0,
-   "why": "Green = right-hand, red = left-hand, as with nav lights (green starboard, red port).",
+   "why": "Green = right-hand, red = left-hand, as with nav lights (green starboard, red port). (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: circuit direction and warnings"
    }
@@ -1603,14 +1610,14 @@
     "ATC permission needed to move"
    ],
    "a": 0,
-   "why": "Two red balls (or a double white cross) = gliding. One black ball = directions may differ.",
+   "why": "Two red balls (or a double white cross) = gliding. One black ball = directions may differ. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals area: circuit direction and warnings"
    }
   },
   {
    "id": "qjrfvik",
-   "q": "Crosses with arms at 45° to the centreline appear on a taxiway. What colour are they and what do they mean?",
+   "q": "Crosses appear on a taxiway. What colour are they and what do they mean?",
    "o": [
     "Yellow; that section is unfit for aircraft",
     "White; that section is unfit for aircraft",
@@ -1618,7 +1625,7 @@
     "White; that section is for emergency use only"
    ],
    "a": 0,
-   "why": "Yellow on a taxiway, white on a runway, no more than 300 m apart.",
+   "why": "Crosses mark a section unfit for aircraft: yellow on a taxiway, white on a runway (SERA App 1).",
    "ref": {
     "sec": "Signals on paved runways and taxiways"
    }
@@ -1693,7 +1700,7 @@
     "Light aircraft only"
    ],
    "a": 0,
-   "why": "Cross plus bar = emergency only (and the runway is not safeguarded). A cross alone = dangerous, storage only.",
+   "why": "Cross plus bar = emergency only (and the runway is not safeguarded). A cross alone = dangerous, storage only. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Markers on unpaved manoeuvring areas"
    }
@@ -1723,7 +1730,7 @@
     "Taxi only on paved surfaces: the grass is unfit for aircraft movement"
    ],
    "a": 0,
-   "why": "Chequered = ATC permission needed to move. A black C on yellow shows where to report.",
+   "why": "Chequered = ATC permission needed to move. A black C on yellow shows where to report. (Older textbook signal: not in current SERA or UK rules.)",
    "ref": {
     "sec": "Signals seen only on the ground"
    }
@@ -1783,7 +1790,7 @@
     "Continue to the holding point and stop there"
    ],
    "a": 0,
-   "why": "Flashing white on the ground = return to starting point. In flight it means land here after a steady green, then await instructions.",
+   "why": "Flashing white on the ground = return to starting point. In flight it means land at this aerodrome and go to the apron.",
    "ref": {
     "sec": "Light signals from ATC"
    }
@@ -1835,7 +1842,7 @@
   },
   {
    "id": "qhgr50q",
-   "q": "A marshaller holds the right arm down and repeatedly beckons with the left arm. You should:",
+   "q": "A marshaller holds the right arm straight out to the side and beckons with the left hand. You should:",
    "o": [
     "Turn to port",
     "Turn to starboard",
@@ -1843,14 +1850,14 @@
     "Slow down"
    ],
    "a": 0,
-   "why": "Right arm down, left arm beckoning = turn to port (open up the starboard engine). The faster the arm, the tighter the turn.",
+   "why": "Right arm out, left hand beckoning = turn to port (SERA App 1). The faster the beckoning, the tighter the turn.",
    "ref": {
     "sec": "Marshalling signals: marshaller to pilot"
    }
   },
   {
    "id": "qhm6qsq",
-   "q": "A marshaller raises the right arm at the elbow, palm facing forwards. It means:",
+   "q": "A marshaller raises the right arm to head level, wand pointing up (or gives a thumbs up). It means:",
    "o": [
     "All clear: marshalling finished",
     "Stop immediately and hold your position",
@@ -1858,7 +1865,7 @@
     "Engage the brakes and hold the aircraft"
    ],
    "a": 0,
-   "why": "All clear. Arms crossed above the head is stop; both arms vertical is 'this bay'.",
+   "why": "Affirmative / all clear (SERA App 1). Arms crossed above the head is an emergency stop; both arms vertical is 'this bay'.",
    "ref": {
     "sec": "Marshalling signals: marshaller to pilot"
    }
@@ -1919,7 +1926,7 @@
     "The faster of the two aircraft involved"
    ],
    "a": 0,
-   "why": "The commander must do everything possible to avoid a collision regardless of ATC. Head-on, both turn right.",
+   "why": "The commander must do everything possible to avoid a collision regardless of ATC. Head-on, each stops or turns right.",
    "ref": {
     "sec": "Right of way on the ground (SERA.3210)",
     "rule": "SERA.3210"

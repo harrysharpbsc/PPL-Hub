@@ -84,7 +84,7 @@
     "Circuit reports are made as required by local procedures, such as downwind, base and final",
     "<b>Final</b> is reported when you turn onto final approach. If that turn is more than <code>4 NM</code> from touchdown the report is <b>long final</b>",
     "A landing clearance includes the runway designator. <b>CONTINUE APPROACH</b> is not an invitation to land",
-    "<b>LAND AFTER</b> (the preceding aircraft) is not a landing clearance: the pilot decides whether separation is sufficient",
+    "<b>LAND AFTER</b> (the preceding aircraft) is the UK permission to land behind an aircraft not yet clear of the runway; you are responsible for keeping separation (CAP 413 4.56)",
     "At aerodromes with a FISO the pilot hears information such as <b>LAND AT YOUR DISCRETION</b>, not clearances, and states their intentions",
     "After landing, stay on the tower frequency until the runway is vacated, then report <i>runway vacated</i> if asked"
    ],
@@ -112,7 +112,7 @@
   "Standard words and phrases": "ROGER means received, WILCO means will comply, AFFIRM means yes, NEGATIVE means no, UNABLE means you cannot comply.",
   "Callsigns and stations": "Use full callsigns at first, shorten yours only after the ground station does, and use the right suffix for the service.",
   "Clearances and readbacks": "Read back the safety-critical items in full, end with your callsign, and remember a route clearance is not a take-off clearance.",
-  "Aerodrome calls": "Keep first calls short, report long final beyond 4 NM, and never treat CONTINUE APPROACH or LAND AFTER as a landing clearance.",
+  "Aerodrome calls": "Keep first calls short, report long final beyond 4 NM, and CONTINUE APPROACH is not a landing clearance, and after LAND AFTER separation is yours.",
   "Emergencies and failures": "MAYDAY is distress, PAN PAN is urgency; use 121.5 and 7700, declare early, and transmit blind twice if you cannot make contact."
  },
  "cards": [

@@ -9,7 +9,7 @@
  "sections": [
   {
    "h": "Before you go",
-   "md": "Aerodromes are listed in **AIP AD**.\n\n- **PPR** (prior permission required): contact the operator before departure. Military aerodromes always need PPR.\n- Landing without PPR is trespass, and you may miss safety information such as a one-way strip or waterlogging.\n- If you are expected and change destination, or will be `45` minutes or more late, tell the aerodrome, so nobody starts overdue action.\n- Customs airports are listed in **AIP GEN**.\n\n!note None of the PPR rules apply in an in-flight emergency.",
+   "md": "Aerodromes are listed in **AIP AD**.\n\n- **PPR** (prior permission required): contact the operator before departure. Military aerodromes always need PPR.\n- Landing without PPR is trespass, and you may miss safety information such as a one-way strip or waterlogging.\n- If you are expected and land somewhere else, tell your original destination as soon as possible, so nobody starts overdue action. With a flight plan, it starts `30` minutes after your ETA.\n- Customs airports are listed in **AIP GEN**.\n\n!note None of the PPR rules apply in an in-flight emergency.",
    "notes": [
     "sm7psue",
     "smhpejd",
@@ -19,7 +19,7 @@
   },
   {
    "h": "Moving on the ground",
-   "md": "You need the aerodrome authority's permission to taxi on the apron or manoeuvring area. Whatever ATC has cleared, avoiding a collision is your job.\n\n- Give way to aircraft taking off or landing.\n- Head-on: both turn **right**.\n- Converging: give way to the aircraft on your **right**.\n- Overtaking: the aircraft ahead has right of way.",
+   "md": "You need the aerodrome authority's permission to taxi on the apron or manoeuvring area. Whatever ATC has cleared, avoiding a collision is your job.\n\n- Give way to aircraft taking off or landing.\n- Head-on: each **stops** or, where practicable, turns **right**.\n- Converging: give way to the aircraft on your **right**.\n- Overtaking: the aircraft ahead has right of way.",
    "notes": [
     "snlntb9",
     "smrp08c"
@@ -65,15 +65,15 @@
  "quiz": [
   {
    "id": "lymupn2",
-   "q": "You will arrive 50 minutes late at an aerodrome expecting you. What should you do?",
+   "q": "You land somewhere other than your planned destination. What should you do?",
    "o": [
-    "Let them know straight away",
-    "Nothing until after you land",
-    "Call the CAA before departure",
-    "File a new flight plan"
+    "Tell your original destination straight away",
+    "Wait for them to phone you",
+    "Tell them on your next visit",
+    "File a fresh flight plan later"
    ],
    "a": 0,
-   "why": "At 45 minutes or more late, tell the destination so it doesn't start overdue action. Waiting until you land is the tempting wrong answer.",
+   "why": "Tell your original destination as soon as possible, or it will start overdue action. Waiting for them to call is the tempting wrong answer.",
    "ref": {
     "sec": "ANO rules at aerodromes"
    }
@@ -84,11 +84,11 @@
    "o": [
     "Both turn left",
     "Both turn right",
-    "Both stop now",
+    "Larger one stops",
     "Larger one continues"
    ],
    "a": 1,
-   "why": "On the ground, as in the air, head-on aircraft both turn right.",
+   "why": "Head-on on the ground, each stops or, where practicable, turns right (SERA.3210). Size gives no priority.",
    "ref": {
     "sec": "Right of way on the ground"
    }

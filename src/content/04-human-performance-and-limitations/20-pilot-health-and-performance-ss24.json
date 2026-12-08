@@ -74,7 +74,7 @@
     "Trapped gas expands as you climb: ear, sinus and gut discomfort. Do not fly with a cold, and use the <b>Valsalva</b> technique to clear ears",
     "Above <code>8,000 ft</code> contrast sensitivity falls, especially in low light",
     "Above <code>10,000 ft</code>: confusion, clumsiness, drowsiness, alcohol-like effects",
-    "Without oxygen or pressurisation stay below <code>10,000 ft</code>, and above that use supplementary oxygen per NCO.OP.190",
+    "Safety Sense advice: without oxygen or pressurisation stay below <code>10,000 ft</code>. The legal rule is NCO.OP.190: oxygen when crew cannot be kept free of hypoxia",
     "If hypoxia is suspected, descend. Hyperventilation can be a sign of hypoxia or stress"
    ],
    "s57byue"
@@ -298,7 +298,7 @@
   },
   {
    "id": "qdxehf2",
-   "q": "Without oxygen or pressurisation, which ceiling applies?",
+   "q": "Without oxygen or pressurisation, Safety Sense advises staying:",
    "o": [
     "Below 10,000 ft",
     "Below 8,000 ft",
@@ -306,7 +306,7 @@
     "No limit applies"
    ],
    "a": 0,
-   "why": "Flights without oxygen or pressurisation must stay below 10,000 ft.",
+   "why": "Safety Sense advises staying below 10,000 ft without oxygen. The legal requirement (NCO.OP.190) is to use oxygen whenever lack of it could impair the crew or harm passengers.",
    "ref": {
     "sec": "Altitude and gas effects"
    }

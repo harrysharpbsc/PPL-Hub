@@ -10,7 +10,8 @@
  "summary": "An accident happens between boarding with the intention of flight and everyone getting off, when someone is killed or seriously injured by the aircraft (including parts that fall off, and jet blast), when the aircraft suffers structural damage needing major repair (damage only to the engine, propeller, wingtips, aerials, tyres, brakes or small dents doesn't count), or when it is missing. The commander tells the AAIB (Chief Inspector of Air Accidents) and the police by the quickest means. The State where it happens investigates, to find the cause and prevent a repeat, never to blame. Report all bird strikes, and MORs through the CAA's portal.",
  "note": {
   "file": "15 Accident Investigation Regulations.md",
-  "modified": "2026-11-27T20:26:22.006Z"
+  "modified": "2026-12-07T23:35:16.491Z",
+  "sha": "0cad82c55cbfc156"
  },
  "sections": [
   [
@@ -39,9 +40,9 @@
   [
    "Notifying an accident",
    [
-    "The <b class=\"k\">commander</b> (or the <b class=\"k\">operator</b> if the commander is killed or incapacitated) tells, <b class=\"k\">by the quickest means</b>:",
+    "<b class=\"k\">Any person involved</b> who knows of it (commander, crew, owner, operator and others) must tell, <b class=\"k\">without delay</b> (Civil Aviation (Investigation…) Regulations 2018, reg. 20):",
     "– the <b class=\"k\">Chief Inspector of Air Accidents</b> (the <b class=\"k\">AAIB</b>)",
-    "– the <b class=\"k\">local police</b>, if it happened in or over the UK",
+    "– the <b class=\"k\">police</b>, for an accident in or over the UK. Serious incidents go to the AAIB too.",
     "The <b class=\"k\">State in which the accident happens</b> starts the investigation."
    ],
    "sznfjel"
@@ -59,7 +60,7 @@
    [
     "<b class=\"k\">Only</b> to find the <b class=\"k\">cause</b> and <b class=\"k\">prevent recurrence</b>. Investigators do <b class=\"k\">not</b> apportion <b class=\"k\">blame or liability</b>.",
     "The commander must <b class=\"k\">assist</b> the investigators.",
-    "The <b class=\"k\">CAA</b> is legally responsible for implementing safety recommendations.",
+    "Whoever a safety recommendation is addressed to (often the <b class=\"k\">CAA</b>) must reply to the AAIB within <code>90 days</code> saying what action it is taking (Reg. 996/2010 art. 18).",
     "<b class=\"k\">CHIRP</b> (the Confidential Human Factors <b class=\"k\">Incident</b> Reporting Programme) takes confidential reports; its <b class=\"k\">GA Feedback</b> is published online."
    ],
    "sxzhx8r"
@@ -134,10 +135,11 @@
   },
   {
    "id": "cfhgll7",
-   "q": "Who tells them if the commander is killed?",
-   "a": "The operator.",
+   "q": "Who must notify an accident if the commander is killed?",
+   "a": "Any other person involved, such as the operator or owner: the duty is on all of them.",
    "ref": {
-    "sec": "Notifying an accident"
+    "sec": "Notifying an accident",
+    "rule": "Investigation Regs 2018, reg. 20"
    }
   },
   {
