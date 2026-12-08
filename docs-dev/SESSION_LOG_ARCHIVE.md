@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-05 (afternoon) · `claude/tender-goldberg-adjt3e` → PR (see Current state)
+- **Done:** cleaner Today header (mock-up "After v2"): brand row with sync chip and theme, mini week chart beside the title, week figures row; `weekCard` only on Progress; new `t_todaytop.py`.
+
 ### 2026-12-05 (later) · `claude/tender-goldberg-adjt3e` → PR #16
 - **Done:** each Labs area became a drop-down (all closed on open, several open at once); new `t_labacc.py`; Labs-clicking tests open the areas first.
 

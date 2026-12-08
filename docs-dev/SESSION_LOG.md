@@ -8,7 +8,7 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-08)
+## Current state (updated 2026-12-08, evening)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
@@ -30,11 +30,17 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Also live:** lesson page centred (PR #20).
 - **Also live:** Ask Claude section removed from lessons (PR #21).
 - **Also live:** lessons for every topic (40), half-done lessons resume (PR #22).
-- **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk`: facts in notes, cards, quizzes and lessons checked against downloaded UK sources and corrected (7 Dec, PR #23).
-- **On a branch, waiting for review:** `claude/loving-lovelace-0z1voc`: CODEMAP and CLAUDE.md graphify notes brought up to date (8 Dec).
+- **Also live:** source check of notes, cards, quizzes and lessons (PR #25); graphify and rtk (PR #24); CODEMAP and graphify notes (PR #26).
+- **On a branch, waiting for review:** `claude/ecstatic-keller-1v6zcp`: Today's route "Quiz what you know" replaces the topic leg (8 Dec, PR: see the latest entry).
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-08 (route quiz) · `claude/ecstatic-keller-1v6zcp` → PR (see Current state)
+- **Done:** Harry: rework the route legs with the teach skill's ideas; keep the daily review and the lessons; replace the "Recall the cards" step (it offered a whole topic's deck and stuck on one topic). Brainstormed (design `docs-dev/specs/2026-12-08-quiz-what-you-know-design.md`, plan `docs-dev/plans/2026-12-08-quiz-what-you-know.md`). The topic leg is replaced by **"Quiz what you know"**: 10 untimed MCQs from note sections with a card in review or secure, not in Fix mistakes, least recently answered first (`S.qa`, syncs, later day wins). Shown from 5 eligible questions; done for the day when finished (entries `m:'known'`, `f:1`), back the next day. `knownPool`, `knownQuiz`, `knownDone`, `secIdx` in `hub.html`. Final review fixes: known quizzes no longer tick a topic's "Test yourself" step or move readiness (`lastQuiz`, `subQuizPct`); answering all 10 then tapping End counts as finished.
+- **Tests:** new `t_known.py` (in `ci`; 430/800/1280 px); `run.py ci` 19 PASS. Playwright walk-through at 800 px with screenshots sent to Harry.
+- **Left:** Harry tries it on the tablet once he has cards in review. Fix mistakes runs still tick a topic's "Test yourself" step (older behaviour, BACKLOG).
+- **Questions:** none.
 
 ### 2026-12-08 (context graph) · `claude/loving-lovelace-0z1voc` → PR (see Current state)
 - **Done:** Harry: "map the app and update the context map". Ran the full `/graphify` pipeline: code by AST plus 44 docs (`hub.html`, skills, agent, `docs-dev/`, mock-up designs, note fixtures) read by 5 subagents. Graph: 1,408 nodes, 2,844 edges, 89 labelled communities (`graphify-out/`, gitignored, so it lives only in the session). Screenshots, icons, licences and the generated `docs/index.html` were skipped.
@@ -101,10 +107,4 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Done:** PR #17 merged. "PPL Study Hub" was cut off beside "Tap to sync" on the phone. `hub.html`: the name no longer shrinks (`.tbar .mbrand{flex:none}`, no ellipsis); `syShort()` now returns two parts and `syChip()` shows them on two short lines under 600 px ("Tap to sync" / "4 Dec 23:46"), one line with " · " above; under 420 px the logo is 32 px, the name 1.1rem and the small sync icon hidden (the dot stays). Same words; full wording still in the aria-label.
 - **Tests:** `t_todaytop` now also 360 and 390 px, checks the name is never cut and the label lines, plus a real "Tap to sync" state (stubbed sign-in refusal). `run.py quick`, `t_sync`: pass. Below 360 px the sync lines (not the name) get an ellipsis.
 - **Left:** check on the phone after merging.
-- **Questions:** none.
-
-### 2026-12-05 (afternoon) · `claude/tender-goldberg-adjt3e` → PR (see Current state)
-- **Done:** PR #16 merged. Harry's screenshot showed a cluttered Today header; mock-ups on a design canvas (https://claude.ai/artifact/AASC5eStL9zpVz29PzZCMM: Before, After, After v2). He chose v2; built it in `hub.html`: `.tbar` (brand + sync chip + theme top right), `weekMini()` beside the title, `weekStatsRow()` figures row; `syChip` shows a short label (`syShort`) with a sync icon (`IC.sync`), full text stays in its aria-label. `weekCard` now only on Progress; `.syrow` CSS removed.
-- **Tests:** new `t_todaytop.py` (in `ci`); `run.py ci layout`: 17 PASS, 5 print-only (logs read: no overflow, only blocked model downloads); `t_sync` passes with the short label.
-- **Left:** check it on the tablet and phone after merging.
 - **Questions:** none.
