@@ -71,5 +71,10 @@
  {
   "re": "(?i)dumb-bell[^.|]{0,30}(keep to|on the ground)[^.|]{0,20}hard surfaces",
   "msg": "SERA App 1: a white dumb-bell means land, take off and taxi on runways and taxiways only."
+ },
+ {
+  "re": "(?i)(PPL\\(?A\\)?|aeroplane)[^.]{0,80}\\b45 ?(h|hours)\\b[^.]{0,30}(flight instruction|flying|minimum)",
+  "unless": "(?i)(older|before 1 Oct(ober)? 2025|helicopter|PPL\\(H\\))",
+  "msg": "Part-FCL FCL.210.A since 1 Oct 2025 (SI 2025/878): PPL(A) needs at least 40 h flight time as a pilot (35 h on an approved ATO course), dual as needed for the skill test. The 45 h of instruction / 25 h dual was the old rule."
  }
 ]
