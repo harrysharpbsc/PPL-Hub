@@ -27,7 +27,7 @@ sandbox; `PPL_TEST_LOGS` and `PPL_VARIANT_DIR` say where logs and variant builds
 
 ## CI
 `.github/workflows/check.yml` runs on every pull request and every push to `main`: build, fail if
-`docs/index.html` is out of date, then `run.py ci` (quick + `t_idsync`, `t_sync`, `t_ref`, notes tools, `t_back`, `t_rseq`, `t_today_read`, `t_labacc`, `t_todaytop`, `t_lesson`).
+`docs/index.html` is out of date, then `run.py ci` (quick + `t_idsync`, `t_sync`, `t_ref`, notes tools, `t_back`, `t_rseq`, `t_today_read`, `t_labacc`, `t_todaytop`, `t_lesson`, `t_known`).
 Logs are kept as the run's `test-logs` artifact. A red Check must be fixed before Harry merges.
 
 ## Which tests to run
@@ -39,6 +39,7 @@ Logs are kept as the run's `test-logs` artifact. A red Check must be fixed befor
 | Notes import / scans scripts | `t_md2sec.py`, `t_drift.py`, `t_assemble.py` |
 | A diagram | `t_dgsize.py`, `t_dgtext.py`, `t_secdg.py` |
 | Today's reading, the note reader, reading order | `run.py reading` (`t_rseq.py`, `t_today_read.py`, `t_secdg.py`, `t_lesson.py`) |
+| Today's route, "Quiz what you know" | `t_known.py`, `t_todaytop.py` |
 | Lessons (`src/lessons/`, the lesson page) | `python3 content.py --assign-ids`, then `t_content.py`, `t_lesson.py` |
 | Layout, buttons, cards | `t_scan.py`, `t_scan2.py`, `t_sp.py`, `t_mock.py`, `t_dark.py` |
 | Radio call marking | `t_grade.py` |

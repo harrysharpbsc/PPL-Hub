@@ -20,6 +20,9 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
 - **Syllabus topic lists** per subject in `SYLLABUS.md`. **TBC — needs CAA source** (Harry will supply).
 - **Thin explanations:** 52 `why`s are under 40 characters and don't say why the trap is wrong (e.g. "7600 is radio failure."). Run `ppl-content-review` over them. Rewording `why` doesn't reset progress. (Audit)
 
+- **Fix mistakes runs tick a topic's "Test yourself" step** (entries `m:'mistakes'` count in `lastQuiz`/`subQuizPct`). Found in the 8 Dec review; left as it was. Harry decides. (Review, 8 Dec)
+- **"Quiz what you know" off the route** (a Practice-tab button). Not built; add if Harry wants it. (Design default, 8 Dec)
+
 ## Later
 - **Second lesson parts for the biggest topics** (Rules of the Air, Air Traffic Services, Operation of Aircraft, ICAO terminology): one lesson covers the core; the rest is in the note.
 - **Rename the app to Fledgeway (Harry, 4 Dec 2026), after his name checks.** App title, install name, manifest and icon text; branding only, so stable ids and progress are unaffected. On its own branch and PR.
