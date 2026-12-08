@@ -109,6 +109,10 @@ Node Playwright) and `export PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`.
 sessions. Voice/speech models can't be heard here: test the plumbing with Playwright route mocks and say
 so. CAP 413 can't be read until the CAA site is allowed or the PDF is in Drive.
 
+## rtk
+
+rtk (github.com/rtk-ai/rtk) rewrites shell commands (`git`, `ls`, `grep`...) to `rtk <cmd>` so their output is shorter. Hook in `.claude/settings.json`, guarded: it does nothing unless rtk is installed. Setup in a fresh session: download `https://raw.githubusercontent.com/rtk-ai/rtk/refs/heads/master/install.sh`, read it, then run it with `RTK_VERSION=v1.3.0` (the GitHub API is blocked here, so the version must be pinned). Commands denied in settings (pushes to `main`) are left untouched. If output looks wrong, re-run with `rtk bypass <cmd>`.
+
 ## graphify
 
 Setup in a fresh session (not installed by default; the hooks do nothing without it): `uv tool install graphifyy && graphify update .`. `graphify-out/` is gitignored. The graph covers code only; content lives in JSON, so for facts still read the topic files.

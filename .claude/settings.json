@@ -24,6 +24,16 @@
     ],
     "PreToolUse": [
       {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "command -v rtk >/dev/null 2>&1 && rtk hook claude || true",
+            "timeout": 10
+          }
+        ]
+      },
+      {
         "matcher": "Bash|Grep",
         "hooks": [
           {
@@ -104,5 +114,8 @@
       "Bash(git push -f origin main*)",
       "Bash(git push --force origin main*)"
     ]
+  },
+  "env": {
+    "RTK_SUPPRESS_HOOK_WARNING": "1"
   }
 }
