@@ -111,7 +111,7 @@ so. CAP 413 can't be read until the CAA site is allowed or the PDF is in Drive.
 
 ## rtk and graphify setup
 
-The PPL-Hub cloud environment's setup script installs both and builds the graph. If either is missing, use the commands below.
+The PPL-Hub cloud environment's setup script installs both, builds the graph, and runs `npm install` and `pip install playwright==1.63.0` (so the build and tests work straight away). If either is missing, use the commands below.
 
 ## rtk
 
