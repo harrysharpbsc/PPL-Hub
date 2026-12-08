@@ -8,7 +8,7 @@ This is memory between Claude sessions.
 
 An entry has: date · branch · what was done (commits) · left to do · questions for Harry.
 
-## Current state (updated 2026-12-07)
+## Current state (updated 2026-12-08)
 - **Live on `main`:**
   - Air Law notes 01–16 with style B diagrams; "From your note" source lines; one JSON file per topic with a content lint
   - the "Plotted route" design, Drive sync, Piper/Kokoro voices, Moonshine speech recognition, glass tab bar
@@ -31,9 +31,17 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Also live:** Ask Claude section removed from lessons (PR #21).
 - **Also live:** lessons for every topic (40), half-done lessons resume (PR #22).
 - **On a branch, waiting for review:** `claude/stoic-dijkstra-cq9wlk`: facts in notes, cards, quizzes and lessons checked against downloaded UK sources and corrected (7 Dec, PR #23).
+- **On a branch, waiting for review:** `claude/loving-lovelace-0z1voc`: CODEMAP and CLAUDE.md graphify notes brought up to date (8 Dec).
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
+
+### 2026-12-08 (context graph) · `claude/loving-lovelace-0z1voc` → PR (see Current state)
+- **Done:** Harry: "map the app and update the context map". Ran the full `/graphify` pipeline: code by AST plus 44 docs (`hub.html`, skills, agent, `docs-dev/`, mock-up designs, note fixtures) read by 5 subagents. Graph: 1,408 nodes, 2,844 edges, 89 labelled communities (`graphify-out/`, gitignored, so it lives only in the session). Screenshots, icons, licences and the generated `docs/index.html` were skipped.
+- **Also:** `CODEMAP.md` brought up to date: `makeXC` → `makeXC2`/`makeCirc`/`makeCtl`; `settings.json` hooks (graphify, rtk) and four plugin marketplaces; added `mockups/refined/`, `READING_CHECK.md`, `docs-dev/teach/`, the graphify skill, `.claude/CLAUDE.md`/`RTK.md`, `graphify-out/`. Root `CLAUDE.md`: the graph is gitignored and rebuilt per session (not committed); `graphify update .` maps code only, a full `/graphify` run maps docs too.
+- **Tests:** `run.py quick`: 6 PASS (content, codemap, ids, sec3, err, smoke).
+- **Left:** nothing. Docs-only change.
+- **Questions:** none.
 
 ### 2026-12-08 · `claude/confident-thompson-ny7639`
 - **Done:** Harry: "Install the graphify plug". Installed the CLI (`uv tool install graphifyy`, v0.9.128) and ran `graphify install --project`: skill, CLAUDE.md rules, hooks. Guarded the hooks so they no-op without the CLI; gitignored `graphify-out/`. Built the code graph (1,120 nodes, 84 communities).
@@ -99,11 +107,4 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Done:** PR #16 merged. Harry's screenshot showed a cluttered Today header; mock-ups on a design canvas (https://claude.ai/artifact/AASC5eStL9zpVz29PzZCMM: Before, After, After v2). He chose v2; built it in `hub.html`: `.tbar` (brand + sync chip + theme top right), `weekMini()` beside the title, `weekStatsRow()` figures row; `syChip` shows a short label (`syShort`) with a sync icon (`IC.sync`), full text stays in its aria-label. `weekCard` now only on Progress; `.syrow` CSS removed.
 - **Tests:** new `t_todaytop.py` (in `ci`); `run.py ci layout`: 17 PASS, 5 print-only (logs read: no overflow, only blocked model downloads); `t_sync` passes with the short label.
 - **Left:** check it on the tablet and phone after merging.
-- **Questions:** none.
-
-### 2026-12-05 (later) · `claude/tender-goldberg-adjt3e` → PR (see Current state)
-- **Done:** PR #15 merged; branch restarted from `main`. Harry asked for each Labs area to be a drop-down; he chose all closed on open, several open at once.
-  - `labs1.js` `vLabs`: five `details.how.lgrp` areas (title + count line), content unchanged inside. `hub.html`: `.lgrp` CSS, focus ring on `details.how summary`, `ui.labOpen` + a `toggle` listener so re-renders keep open areas; `radioBlocks` drills no longer carry their own heading.
-- **Tests:** new `t_labacc.py` (in `ci`). 47 test lines that click the Labs tab now open every area first (they click lab buttons inside); `t_back` opens the area it needs (its first run failed: the radio scenario sat in the closed Fly and talk area; test fixed). `run.py ci layout flights`: all asserting tests PASS, print-only logs read (no overflow, only blocked model downloads).
-- **Left:** try it on the tablet and phone after merging.
 - **Questions:** none.

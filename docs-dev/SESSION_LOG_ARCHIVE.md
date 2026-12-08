@@ -6,6 +6,9 @@ any decision).
 
 ## Summaries
 
+### 2026-12-05 (later) · `claude/tender-goldberg-adjt3e` → PR #16
+- **Done:** each Labs area became a drop-down (all closed on open, several open at once); new `t_labacc.py`; Labs-clicking tests open the areas first.
+
 ### 2026-12-05 · `claude/tender-goldberg-adjt3e` → PR (see Current state)
 - **Done:** Radio tab merged into Labs (laid out by skill); "Your week" moved above Today's route. `t_back` and tab lists updated; layout checked at 430/800/1280.
 
