@@ -119,7 +119,7 @@ rtk (github.com/rtk-ai/rtk) rewrites shell commands (`git`, `ls`, `grep`...) to 
 
 ## graphify
 
-Setup in a fresh session (not installed by default; the hooks do nothing without it): `uv tool install graphifyy && graphify update .`. `graphify-out/` is gitignored. The graph covers code only; content lives in JSON, so for facts still read the topic files.
+Setup in a fresh session (not installed by default; the hooks do nothing without it): `uv tool install graphifyy && graphify update .`. `graphify-out/` is gitignored. `graphify update .` maps code only; a full `/graphify` run also maps the docs (skills, `docs-dev/`, `hub.html`). Content lives in JSON either way, so for facts still read the topic files.
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
 
@@ -128,4 +128,4 @@ Rules:
 - If graphify-out/wiki/index.md exists, use it for broad navigation instead of raw source browsing.
 - Read graphify-out/GRAPH_REPORT.md only for broad architecture review or when query/path/explain do not surface enough context.
 - After modifying code, run `graphify update .` to keep the graph current (AST-only, no API cost).
-- A committed graphify-out/graph.json is rewritten whole on every build, so a large diff to it in a pull request is expected. Do not flag it as churn or suggest skipping the graph rebuild or its hooks.
+- `graphify-out/` is gitignored, so the graph is never committed: each session rebuilds it locally. Do not suggest skipping the graph rebuild or its hooks.
