@@ -38,7 +38,7 @@ This is the roadmap and the inbox: ideas and unfinished work, kept so they are n
   - Old ground signals: **done** (Harry, 7 Dec: mark them). Tagged "older textbook signal" in the aerodromes topic, its cards, quizzes and signals lesson; dumb-bell and crosses corrected to SERA App 1; white H and runway numerals added.
   - Logbook: **app right.** ANO art. 235(5): produce it for two years from the last entry. (No 12/36-month rule found.)
   - Practice approaches with a "competent observer": **done** (Harry, 7 Dec: reword). Note 02 bullet, card and quiz now say there is no general rule (aerodrome arrangements, often PPR); the quiz tests SERA.3220's observer instead.
-  - 45 h in the exam bank: **can't check** (the bank isn't public). The CAA PPL(A) page says 40 h, 35 h at an ATO; the app says the same.
+  - 45 h in the exam bank: **app right; the bank is out of date.** FCL.210.A was amended on 1 Oct 2025 (SI 2025/878 reg. 6(4)(b)): "45" hours of flight *instruction* became 40 h of flight *time*, 25 h dual became "dual as needed to pass the skill test", and the ATO reduction to 35 h was added. Questions written before then expect 45 h. `errata.json` blocks the old figure for the PPL(A).
 - **Name checks for "Fledgeway"** (chosen 2026-12-04, see DECISIONS "Name and brand").
   - Domains: .com, .co.uk and .app. Domain lookups are blocked from cloud sessions.
   - Social handles.

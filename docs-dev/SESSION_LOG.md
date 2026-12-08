@@ -48,7 +48,7 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Obsidian notes (Harry: "update my notes to match"):** 91 bullet changes applied to notes 01–15. Notes 04–15 (made by an earlier session) replaced in Drive, old ones binned; 01–03 are Harry's own and read-only to the connector, so Harry swapped in corrected copies himself (8 Dec). Practice-question answers that relied on old rules annotated. Note dates recorded in the topic files (`drift.py --record`).
 - **ASR count:** note 05's 20 is right (AIP ENR 6: codes to 21, 06 unused); the Skyway Code topic now says 20.
 - **Tests:** build + lint clean; `run.py ci`.
-- **Also (8 Dec):** Harry tidied the vault root: stray drafts, templates and broken files deleted; pictures moved to a new `Attachments` folder. Main (graphify/rtk, PR #24) merged into this branch; only the log and decisions conflicted (both sides kept).
+- **Also (8 Dec):** Harry tidied the vault root: stray drafts, templates and broken files deleted; pictures moved to a new `Attachments` folder. Main (graphify/rtk, PR #24) merged into this branch; only the log and decisions conflicted (both sides kept). Later: the exam bank's 45 h PPL(A) figure checked: it is FCL.210.A before SI 2025/878 (1 Oct 2025); the app's 40 h (35 h at an ATO) is current. Errata entry added.
 - **Left:** the open points in BACKLOG "Waiting for Harry".
 - **Questions:** BACKLOG "Waiting for Harry" (tailwind factor, squawk 2000, old ground signals, logbook retention, competent observer, 45 h in exam bank).
 
