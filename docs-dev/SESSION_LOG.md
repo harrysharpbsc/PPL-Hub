@@ -37,7 +37,8 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 ### 2026-12-08 · `claude/confident-thompson-ny7639`
 - **Done:** Harry: "Install the graphify plug". Installed the CLI (`uv tool install graphifyy`, v0.9.128) and ran `graphify install --project`: skill, CLAUDE.md rules, hooks. Guarded the hooks so they no-op without the CLI; gitignored `graphify-out/`. Built the code graph (1,120 nodes, 84 communities).
 - **Also:** Harry: "install rtk plugin". rtk 1.3.0 installed (install script read first, release pinned because the GitHub API is blocked); project-scoped hook and `.claude/RTK.md` added by hand, guarded like graphify's.
-- **Left:** fresh cloud sessions don't have either CLI. To make them automatic, add both installs to the environment's setup script (commands in CLAUDE.md).
+- **Also:** the PPL-Hub cloud environment now has a setup script that installs graphify and rtk (v1.3.0, install script pinned to its tag) and builds the graph. Tested here; unproven until a fresh session starts.
+- **Left:** Harry decides whether to open a PR for `claude/confident-thompson-ny7639`.
 
 ### 2026-12-07 (later) · `claude/stoic-dijkstra-cq9wlk` → PR #22
 - **Done:** Harry: "Do the rest of the topics". Wrote a lesson for every remaining topic: 40 lessons now cover all 39 topics (Aerodromes in two parts: using an aerodrome; signals). Each is built from its topic's note sections and diagrams only, 3–6 sections with a quick check each and at least 3 lesson-check questions (four same-length options). Files `src/lessons/NNN-<topicId>.json`, numbered by topic `seq` + 1.
