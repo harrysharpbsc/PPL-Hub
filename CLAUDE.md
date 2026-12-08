@@ -108,3 +108,24 @@ Node Playwright) and `export PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`.
 `cdn.jsdelivr.net`, `huggingface.co`, font sites, `github.io` and `www.caa.co.uk` are blocked from cloud
 sessions. Voice/speech models can't be heard here: test the plumbing with Playwright route mocks and say
 so. CAP 413 can't be read until the CAA site is allowed or the PDF is in Drive.
+
+## rtk and graphify setup
+
+The PPL-Hub cloud environment's setup script installs both, builds the graph, and runs `npm install` and `pip install playwright==1.63.0` (so the build and tests work straight away). If either is missing, use the commands below.
+
+## rtk
+
+rtk (github.com/rtk-ai/rtk) rewrites shell commands (`git`, `ls`, `grep`...) to `rtk <cmd>` so their output is shorter. Hook in `.claude/settings.json`, guarded: it does nothing unless rtk is installed. Setup in a fresh session: download `https://raw.githubusercontent.com/rtk-ai/rtk/refs/heads/master/install.sh`, read it, then run it with `RTK_VERSION=v1.3.0` (the GitHub API is blocked here, so the version must be pinned). Commands denied in settings (pushes to `main`) are left untouched. If output looks wrong, re-run with `rtk bypass <cmd>`.
+
+## graphify
+
+Setup in a fresh session (not installed by default; the hooks do nothing without it): `uv tool install graphifyy && graphify update .`. `graphify-out/` is gitignored. The graph covers code only; content lives in JSON, so for facts still read the topic files.
+
+This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
+
+Rules:
+- When graphify-out/graph.json exists, use the graph before your first grep, search or source-file read for a codebase question, and put this rule in every subagent prompt that explores code. For a precise structural lookup, run a terse `file:line` command — `graphify def NAME`, `graphify callers NAME` / `graphify callees NAME` (add `--depth 3` for callers of callers), `graphify chain FROM TO`, `graphify importers FILE`, `graphify tests NAME`, or `graphify outline FILE`; `callers` already cross-checks with rg, so do not grep again to confirm. Use `graphify query "<question>"` for a broad question about how a feature spans files. Read raw files only for the lines these commands point to. Use `graphify path "<A>" "<B>"` for relationships and `graphify explain "<concept>"` for focused concepts. When the answer is under a Markdown heading, `graphify section "<heading>"` prints that section's text, so the .md need not be opened. These return a scoped subgraph, usually much smaller than GRAPH_REPORT.md or raw grep output.
+- If graphify-out/wiki/index.md exists, use it for broad navigation instead of raw source browsing.
+- Read graphify-out/GRAPH_REPORT.md only for broad architecture review or when query/path/explain do not surface enough context.
+- After modifying code, run `graphify update .` to keep the graph current (AST-only, no API cost).
+- A committed graphify-out/graph.json is rewritten whole on every build, so a large diff to it in a pull request is expected. Do not flag it as churn or suggest skipping the graph rebuild or its hooks.
