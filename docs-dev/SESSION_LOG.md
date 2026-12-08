@@ -31,12 +31,12 @@ An entry has: date · branch · what was done (commits) · left to do · questio
 - **Also live:** Ask Claude section removed from lessons (PR #21).
 - **Also live:** lessons for every topic (40), half-done lessons resume (PR #22).
 - **Also live:** source check of notes, cards, quizzes and lessons (PR #25); graphify and rtk (PR #24); CODEMAP and graphify notes (PR #26).
-- **On a branch, waiting for review:** `claude/ecstatic-keller-1v6zcp`: Today's route "Quiz what you know" replaces the topic leg (8 Dec, PR: see the latest entry).
+- **On a branch, waiting for review:** `claude/ecstatic-keller-1v6zcp`: Today's route "Quiz what you know" replaces the topic leg (8 Dec, PR #27).
 - **Next likely work:** a new subject from scans; radio facts review; converting print-only tests.
 
 ## Entries
 
-### 2026-12-08 (route quiz) · `claude/ecstatic-keller-1v6zcp` → PR (see Current state)
+### 2026-12-08 (route quiz) · `claude/ecstatic-keller-1v6zcp` → PR #27
 - **Done:** Harry: rework the route legs with the teach skill's ideas; keep the daily review and the lessons; replace the "Recall the cards" step (it offered a whole topic's deck and stuck on one topic). Brainstormed (design `docs-dev/specs/2026-12-08-quiz-what-you-know-design.md`, plan `docs-dev/plans/2026-12-08-quiz-what-you-know.md`). The topic leg is replaced by **"Quiz what you know"**: 10 untimed MCQs from note sections with a card in review or secure, not in Fix mistakes, least recently answered first (`S.qa`, syncs, later day wins). Shown from 5 eligible questions; done for the day when finished (entries `m:'known'`, `f:1`), back the next day. `knownPool`, `knownQuiz`, `knownDone`, `secIdx` in `hub.html`. Final review fixes: known quizzes no longer tick a topic's "Test yourself" step or move readiness (`lastQuiz`, `subQuizPct`); answering all 10 then tapping End counts as finished.
 - **Tests:** new `t_known.py` (in `ci`; 430/800/1280 px); `run.py ci` 19 PASS. Playwright walk-through at 800 px with screenshots sent to Harry.
 - **Left:** Harry tries it on the tablet once he has cards in review. Fix mistakes runs still tick a topic's "Test yourself" step (older behaviour, BACKLOG).
