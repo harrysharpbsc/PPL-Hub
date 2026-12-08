@@ -74,6 +74,38 @@ with sync_playwright() as p:
     check('sync qa takes later day', m.get('qa') == {'a/q1': 9, 'b/q2': 3}, m.get('qa'))
     check('no page errors (pool)', not errs, errs)
     ctx.close()
+    # the leg on Today's route, at three widths
+    for w, h, theme in [(430, 900, 'light'), (800, 1200, 'dark'), (1280, 900, 'light')]:
+        ctx = br.new_context(viewport={'width': w, 'height': h}); pg = ctx.new_page(); errs = []
+        pg.on('pageerror', lambda e: errs.append(str(e)))
+        pg.goto(URL); pg.evaluate("localStorage.clear()"); pg.evaluate("localStorage.setItem('ppl-hub-theme',%r)" % theme)
+        pg.reload(); pg.wait_for_timeout(400); tag = '%d %s: ' % (w, theme)
+        leg = '.route .leg:has-text("Quiz what you know")'
+        # add learned cards one at a time until 1-4 questions qualify
+        n = pg.evaluate("""(function(){var t=%s;for(var i=0;i<__T.NOTES.length;i++){var cl=__T.NOTES[i].cl;for(var j=0;j<cl.length;j++){
+            __T.S.cards[cl[j].key]={b:1,d:t+5,n:1};var k=__T.known.pool().length;if(k>=1&&k<=4){__T.render();return k}if(k>4){delete __T.S.cards[cl[j].key]}}}return -1})()""" % TODAY)
+        pg.wait_for_timeout(200)
+        check(tag + 'leg hidden below 5', 1 <= n <= 4 and pg.locator(leg).count() == 0, n)
+        seed(pg, {'cards': pg.evaluate(SEED + "([0,1,2],999,2)")})
+        txt = pg.locator(leg).inner_text() if pg.locator(leg).count() else ''
+        check(tag + 'leg shows', '10 questions' in txt and pg.locator(leg + ' button:has-text("Start quiz")').count() + pg.locator('.route button.lg' + ':has-text("Quiz what you know")').count() >= 1
+              and pg.locator('.route .leg:has-text("next step")').count() == 0, txt)
+        check(tag + 'layout', not pg.evaluate(LAYOUT), pg.evaluate(LAYOUT)[:5])
+        pg.locator('.route [data-a="known"]').first.click(); pg.wait_for_timeout(200)
+        answer(pg); pg.locator('[data-a="end"]').first.click(); pg.wait_for_timeout(200)
+        if pg.locator('.route').count() == 0: pg.locator('button.nv:visible:has-text("Today")').first.click(); pg.wait_for_timeout(200)
+        check(tag + 'quit part way', pg.locator(leg).count() == 1 and pg.locator('.route .leg.done' + ':has-text("Quiz")').count() == 0 and len(pg.evaluate("__T.S.qa")) == 1, pg.evaluate("__T.S.qa"))
+        pg.locator('.route [data-a="known"]').first.click(); pg.wait_for_timeout(200)
+        for i in range(10): answer(pg)
+        pg.locator('[data-a="back"]:has-text("Done")').first.click(); pg.wait_for_timeout(200)
+        if pg.locator('.route').count() == 0: pg.locator('button.nv:visible:has-text("Today")').first.click(); pg.wait_for_timeout(200)
+        done = pg.locator('.route .leg.done:has-text("Quiz done")')
+        check(tag + 'finish marks done', done.count() == 1 and ' of 10' in done.inner_text(), pg.locator('.route').inner_text()[:300])
+        check(tag + 'layout when done', not pg.evaluate(LAYOUT), pg.evaluate(LAYOUT)[:5])
+        seed(pg, {'cards': pg.evaluate(SEED + "([0,1,2],999,2)"), 'quiz': {'x': [{'d': t - 1, 'm': 'known', 's': 7, 'n': 10, 't': 1, 'f': 1}]}})
+        check(tag + "yesterday's quiz", pg.locator(leg).count() == 1 and pg.locator('.route .leg.done:has-text("Quiz done")').count() == 0)
+        check(tag + 'no page errors', not errs, errs)
+        ctx.close()
     br.close()
 assert not fails, fails
 print('PASS')

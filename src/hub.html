@@ -1115,11 +1115,13 @@ function vToday(){
   else if(nl)legs.push({done:true,w:'Today\'s lesson done',y:'Next up: lesson '+nl.num+', '+lmIn(nl.title)+'. Start it below if you have time.'});
   else if(rch.length){var rn=NOTES[rch[0][0]];legs.push({w:'Today\'s reading',d:'~'+rdMin(rch)+' min',y:rn.topic+(rdGroups(rch).length>1?' and more':'')+', '+rch.length+' section'+(rch.length>1?'s':'')+' of your notes, in course order.',a:'data-a="rdgo"',cta:'Read now'})}
   else if(rq.length)legs.push({done:true,w:'Today\'s reading done',y:'Next up: '+NOTES[rq[0][0]].topic+'. Read more below if you have time.'});
-  var pick=null;NOTES.forEach(function(n){if(pick===null&&nextStep(n)>=0)pick=n});
-  if(pick){var st=stepList(pick)[nextStep(pick)];legs.push({w:pick.topic,y:SUBJECTS[pick.s]+', next step: '+st.t.toLowerCase(),a:'data-a="topic" data-i="'+pick.id+'"',cta:st.cta})}
+  var kd=knownDone(),kp=kd?null:knownPool();
+  if(kd)legs.push({done:true,w:'Quiz what you know',y:'Quiz done: '+kd.s+' of '+kd.n+'. Another tomorrow.'});
+  else if(kp.length>=5){var kn=Math.min(10,kp.length),kt={};kp.forEach(function(p){kt[p.n]=1});var ktn=Object.keys(kt).length;
+    legs.push({w:'Quiz what you know',d:kn+' questions',y:'Multiple choice on sections you have started cards for, mixed across '+ktn+' topic'+(ktn>1?'s':'')+'.',a:'data-a="known"',cta:'Start quiz'})}
   var weak=NOTES.filter(function(n){var t=tStats(n);return t.secure<t.total&&(t.learning>0||t.secure>0||lastQuiz(n.tid))}).sort(function(a,b){return tStats(a).pct-tStats(b).pct}).slice(0,3);
   if(mis)legs.push({w:'Fix mistakes',d:mis+' question'+(mis>1?'s':''),y:'Questions you got wrong and have not yet got right with confidence.',a:'data-a="fix"',cta:'Practise mistakes'});
-  else{var wn=weak.filter(function(n){return n!==pick})[0];if(wn){var wt=tStats(wn);legs.push({w:wn.topic,d:wt.secure+' of '+wt.total+' secure',y:SUBJECTS[wn.s]+', needs attention',a:'data-a="topic" data-i="'+wn.id+'"',cta:'Open topic'})}}
+  else{var wn=weak[0];if(wn){var wt=tStats(wn);legs.push({w:wn.topic,d:wt.secure+' of '+wt.total+' secure',y:SUBJECTS[wn.s]+', needs attention',a:'data-a="topic" data-i="'+wn.id+'"',cta:'Open topic'})}}
   var left=legs.filter(function(l){return!l.done}).length,mainI=-1;legs.forEach(function(l,i){if(mainI<0&&!l.done)mainI=i});
   var lead=left?['','One leg','Two legs','Three legs','Four legs'][left]+' today':'Route complete for today';
   var li=legs.map(function(l,i){var inner='<span class="lg-w">'+(l.d?'<span class="lg-d">'+l.d+'</span>':'')+esc(l.w)+'</span><span class="lg-y">'+l.y+'</span>';
@@ -1494,14 +1496,17 @@ function secIdx(n,r){var si=-1;if(r&&r.sec)n.sections.some(function(x,i){if(x[0]
 function knownPool(){var out=[],miss=S.miss||{};NOTES.forEach(function(n){var ok={};
   n.cl.forEach(function(c){if(getc(c.key).b>0){var si=secIdx(n,c.ref);if(si>=0)ok[si]=1}});
   n.quiz.forEach(function(q){var si=secIdx(n,q[4]);if(si>=0&&ok[si]&&!miss[n.tid+'/'+q[5]])out.push({n:n.id,q:q})})});return out}
+/* today's finished quiz (entries logged together share t): {s, n}, or null */
+function knownDone(){var t=today(),last=0,s=0,n=0;Object.keys(S.quiz).forEach(function(k){S.quiz[k].forEach(function(e){if(e.m==='known'&&e.f&&e.d===t&&e.t>last)last=e.t})});
+  if(!last)return null;Object.keys(S.quiz).forEach(function(k){S.quiz[k].forEach(function(e){if(e.m==='known'&&e.f&&e.t===last){s+=e.s;n+=e.n}})});return{s:s,n:n}}
 function knownQuiz(){var qa=S.qa||{},pool=shuffle(knownPool());if(!pool.length){toast('Nothing to quiz yet');return}
   var k=function(p){var v=qa[NOTES[p.n].tid+'/'+p.q[5]];return typeof v==='number'?v:-1};
   pool=pool.map(function(p,i){return{p:p,i:i}}).sort(function(a,b){return k(a.p)-k(b.p)||a.i-b.i}).map(function(x){return x.p});
   startQuiz(pool.slice(0,10).map(function(p){return mkQ(NOTES[p.n],p.q)}),'known',null)}
 function logQuiz(){
   if(!ses||ses.logged||!ses.res.length||ses.mode==='mock')return;
-  var by={};ses.res.forEach(function(r){var t=NOTES[r.n].tid;by[t]=by[t]||{s:0,n:0};by[t].n++;if(r.ok)by[t].s++});
-  Object.keys(by).forEach(function(t){if(ses.mode==='pretest')stepsOf(t).pre={s:by[t].s,n:by[t].n,d:today()};else(S.quiz[t]=S.quiz[t]||[]).push({d:today(),s:by[t].s,n:by[t].n,m:ses.mode,t:Date.now()})});
+  var by={},now=Date.now();ses.res.forEach(function(r){var t=NOTES[r.n].tid;by[t]=by[t]||{s:0,n:0};by[t].n++;if(r.ok)by[t].s++});
+  Object.keys(by).forEach(function(t){if(ses.mode==='pretest')stepsOf(t).pre={s:by[t].s,n:by[t].n,d:today()};else{var e={d:today(),s:by[t].s,n:by[t].n,m:ses.mode,t:now};if(ses.mode==='known'&&ses.done)e.f=1;(S.quiz[t]=S.quiz[t]||[]).push(e)}});
   ses.logged=true;save()}
 function rateCard(c,r){
   if(!ses.noSched){var x=S.cards[c.key]||(S.cards[c.key]={b:0,d:0,n:0});if(x.b===0){if(S.newd.d!==today())S.newd={d:today(),n:0};S.newd.n++}if(r===0&&x.b>0)x.l=(x.l||0)+1;var ob=x.b;x.b=nextBox(x.b,r);x.d=today()+INT[x.b];x.n++;if(ob<3&&x.b>=3)S.sec[today()]=(S.sec[today()]||0)+1}
