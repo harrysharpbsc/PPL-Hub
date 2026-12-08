@@ -37,7 +37,7 @@ Because labs load in filename order, a file can only use globals from files befo
 | `labs51.js` | UK airspace map (`ukmap`) and quiz (`ukquiz`). |
 | `labs60.js` | Circuit joining (`join`), Class D arrival/departure (`ctlarr`, `ctldep`). |
 | `labs61.js` | Aerodrome signs, markings and lights (`signs`), diversion drill (`divert`). |
-| `labs62.js` | Random scenario generators for the fly-and-talk flights, stored in `RND` (`RND.xc`, `RND.circ`, ...). Also `makeXC`, call signs, frequencies, squawks. |
+| `labs62.js` | Random scenario generators for the fly-and-talk flights, stored in `RND`: `RND.xc` = `makeXC2`, `RND.circ` = `makeCirc`, `RND.ctlarr`/`RND.ctldep` = `makeCtl`. Also call signs, frequencies, squawks. |
 | `labs63kb.js` | Kneeboard `KB` (`kb*` functions; localStorage `ppl-kb`). |
 | `labs64tts.js` | ATC voices `NTTS`: Piper VCTK (default) or Kokoro. Runs in a blob worker; models are cached in IndexedDB `ppl-tts`. |
 | `labs65asr.js` | Speech recognition `ASR`: Moonshine base on the device, with Chrome's recogniser as a fallback. |
@@ -132,16 +132,20 @@ Every `labs84*`/`85`/`86` file sets `DSEC[topic] = [section heading prefix, figu
 - **`index.html` (root):** redirects to `docs/`.
 - **`.github/workflows/check.yml`:** CI on every PR and push to `main` (build, `docs/index.html` up to date, `run.py ci`).
 - **`mockups/route/`:** the "Plotted route" design mock-up (`DESIGN.md`, `src.html`, `build.py`, fonts, shots).
+- **`mockups/refined/`:** mock-up E, the chosen refinement pass of the real app (`DESIGN.md`, `shots/`, before/after `compare/`); the change itself is the "Refinement pass" CSS block at the end of `hub.html`.
 - **`.claude/`:**
-  - `settings.json`: SessionStart hook, command allowlist, deny rules for direct pushes to `main`, the `ui-ux-pro-max` plugin (marketplace `nextlevelbuilder/ui-ux-pro-max-skill`)
+  - `CLAUDE.md` (graphify pointer) and `RTK.md` (how to read rtk-condensed output), both imported by the root `CLAUDE.md`
+  - `settings.json`: hooks (SessionStart brief; graphify `hook-guard` on compact, search and read; rtk command rewrite on Bash; all guarded, so they do nothing unless the tool is installed), command allowlist, deny rules for direct pushes to `main`, plugins from four marketplaces (`ui-ux-pro-max`, `mattpocock/skills`, `ponytail`, `logo-design-skill`)
   - `hooks/session_start.py`: the session brief (branch, unmerged `claude/*` branches, last 3 log entries, BACKLOG "Now", coverage, skills); stdlib, < 3 s, always exits 0
   - `agents/aviation-reviewer.md`: read-only fact-check agent (CONFIRMED / UNSURE / WRONG per item)
   - `skills/ppl-scans`: scripts `md2sec.py`, `assemble.py`, `review.py`, `figs.js`
   - `skills/ppl-notes-sync`: `drift.py`
   - `skills/ppl-content-review`: `review_quiz.py`, `suggest_refs.py`
   - `skills/ppl-diagram`, `skills/ppl-questions`, `skills/ppl-rt-scenario`, `skills/ppl-ship`
+  - `skills/graphify`: builds and queries the code knowledge graph (`references/` holds the extraction prompt and the update, query, export and hook flows)
   - `skills/teach`: Matt Pocock's `teach` skill, copied unchanged (MIT; `SOURCE.md`), for writing lessons; its workspace is `docs-dev/teach/`
-- **`docs-dev/`:** these development notes (not published): `SESSION_LOG.md` (+ `SESSION_LOG_ARCHIVE.md`), `DECISIONS.md`, `CODEMAP.md`, `ARCHITECTURE.md`, `CONTENT_SCHEMA.md`, `QUESTION_WRITING_GUIDE.md`, `GUIDELINES.md`, `TESTING.md`, `SYLLABUS.md`, `BACKLOG.md` (roadmap), `AUDIT.md`.
+- **`docs-dev/`:** these development notes (not published): `SESSION_LOG.md` (+ `SESSION_LOG_ARCHIVE.md`), `DECISIONS.md`, `CODEMAP.md`, `ARCHITECTURE.md`, `CONTENT_SCHEMA.md`, `QUESTION_WRITING_GUIDE.md`, `GUIDELINES.md`, `TESTING.md`, `SYLLABUS.md`, `BACKLOG.md` (roadmap), `AUDIT.md`, `READING_CHECK.md` (fact check of the first fortnight of Today's reading), and `teach/` (the `teach` skill's workspace: `MISSION.md`, `RESOURCES.md`, `NOTES.md`, `README.md`).
+- **`graphify-out/`** (gitignored, rebuilt per session with `graphify update .`): the knowledge graph `graph.json`, `GRAPH_REPORT.md` and `graph.html`. Code is mapped by AST; docs by the `/graphify` skill.
 
 ## tests/
 Run every test from `src/`, after `python3 build.py`. Most tests open `hub_test.html`. `_srv.py` starts a local server for the tests that need one. Which test to run for which change: see `TESTING.md`.
