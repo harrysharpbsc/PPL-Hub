@@ -762,7 +762,7 @@ function today(){var d=new Date();return Math.floor((d.getTime()-d.getTimezoneOf
 
 /* ---------- progress store (this browser only) ---------- */
 var KEY='ppl-hub-v1';
-function freshS(){return{cards:{},quiz:{},miss:{},blurt:{},cloze:{},steps:{},days:{},newd:{d:0,n:0},cal:{cw:0,cr:0,gr:0,gw:0},custom:[],plan:0,pq:{d:0,v:10},mock:[],calc:{},ms:{},sec:{},radio:{},lab:{},rd:{},rdr:0,les:{},lans:{},lpos:{}}}
+function freshS(){return{cards:{},quiz:{},miss:{},blurt:{},cloze:{},steps:{},days:{},newd:{d:0,n:0},cal:{cw:0,cr:0,gr:0,gw:0},custom:[],plan:0,pq:{d:0,v:10},mock:[],calc:{},ms:{},sec:{},radio:{},lab:{},rd:{},rdr:0,les:{},lans:{},lpos:{},qa:{}}}
 var S=freshS();
 try{var raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw)for(var k in raw)S[k]=raw[k]}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}sySched()}
@@ -1488,6 +1488,16 @@ function mkQ(n,item){var idx=shuffle(item[1].map(function(_,i){return i}));retur
 function startQuiz(qs,mode,topicId,sub){if(!qs.length){toast('No questions available');return}ses={type:'quiz',qs:qs,i:0,sel:null,conf:null,res:[],mode:mode,topic:topicId,sub:sub,done:false,logged:false};render()}
 function topicQuiz(n,count,mode){startQuiz(shuffle(n.quiz).slice(0,count).map(function(q){return mkQ(n,q)}),mode,n.id)}
 function mistakeQuiz(){var out=[];NOTES.forEach(function(n){n.quiz.forEach(function(q){if(S.miss[n.tid+'/'+q[5]])out.push(mkQ(n,q))})});startQuiz(shuffle(out).slice(0,12),'mistakes',null)}
+/* Quiz what you know (Harry, 8 Dec 2026): MCQs from note sections that have a card in review or secure (never new-only
+   sections), not already in Fix mistakes; never or least recently answered here first. S.qa[key] = day last answered here. */
+function secIdx(n,r){var si=-1;if(r&&r.sec)n.sections.some(function(x,i){if(x[0].indexOf(r.sec)===0){si=i;return true}});return si}
+function knownPool(){var out=[],miss=S.miss||{};NOTES.forEach(function(n){var ok={};
+  n.cl.forEach(function(c){if(getc(c.key).b>0){var si=secIdx(n,c.ref);if(si>=0)ok[si]=1}});
+  n.quiz.forEach(function(q){var si=secIdx(n,q[4]);if(si>=0&&ok[si]&&!miss[n.tid+'/'+q[5]])out.push({n:n.id,q:q})})});return out}
+function knownQuiz(){var qa=S.qa||{},pool=shuffle(knownPool());if(!pool.length){toast('Nothing to quiz yet');return}
+  var k=function(p){var v=qa[NOTES[p.n].tid+'/'+p.q[5]];return typeof v==='number'?v:-1};
+  pool=pool.map(function(p,i){return{p:p,i:i}}).sort(function(a,b){return k(a.p)-k(b.p)||a.i-b.i}).map(function(x){return x.p});
+  startQuiz(pool.slice(0,10).map(function(p){return mkQ(NOTES[p.n],p.q)}),'known',null)}
 function logQuiz(){
   if(!ses||ses.logged||!ses.res.length||ses.mode==='mock')return;
   var by={};ses.res.forEach(function(r){var t=NOTES[r.n].tid;by[t]=by[t]||{s:0,n:0};by[t].n++;if(r.ok)by[t].s++});
@@ -1551,6 +1561,7 @@ function act(a,d){
    case'review':{var rv=buildReview();if(!rv.all.length){toast('Nothing due today');return}startReviewSession(rv.all,'Daily review','daily');return}
    case'more':{var r2=buildReview(10);startReviewSession(r2.all,'Daily review','daily');return}
    case'fix':mistakeQuiz();return;
+   case'known':knownQuiz();return;
    case'step':{var n=NOTES[ui.topic];
      if(d.k==='pre')topicQuiz(n,4,'pretest');
      else if(d.k==='readnote')go('read',{});
@@ -1582,6 +1593,7 @@ function act(a,d){
      s.res.push({n:q.n,q:q.q,ok:ok,conf:s.conf,ans:q.o[q.a]});
      var cal=S.cal;if(s.conf===2){if(ok)cal.cr++;else cal.cw++}if(s.conf===0){if(ok)cal.gr++;else cal.gw++}
      if(ok){if(s.conf>0||s.mode==='mistakes')delete S.miss[q.key]}else{var m0=S.miss[q.key]||{n:0};S.miss[q.key]={n:m0.n+1}}
+     if(s.mode==='known'){S.qa=S.qa||{};S.qa[q.key]=today()}
      S.days[today()]=(S.days[today()]||0)+1;save();render();return}
    case'nq':if(s.i>=s.qs.length-1){s.done=true;logQuiz()}else{s.i++;s.sel=null;s.conf=null}render();return;
    case'retry':{var wrong=s.res.filter(function(r){return!r.ok}).map(function(r){return r.q}),qs=s.qs.filter(function(q){return wrong.indexOf(q.q)>=0}).map(function(q){var n2=NOTES[q.n],src=n2.quiz.filter(function(z){return z[0]===q.q})[0];return mkQ(n2,src)});startQuiz(shuffle(qs),'retry',s.topic,s.sub);return}
@@ -1615,6 +1627,7 @@ function syRule(p){var t=p[0],n=p.length,l=p[n-1];
   if(n===3&&(t==='lab'||t==='miss')&&l==='n')return'add';
   if(n===3&&t==='lans')return'add';
   if(n===2&&t==='lpos')return'newest';
+  if(n===2&&t==='qa')return'max';
   if(n===3&&t==='les'&&(l==='c'||l==='d'))return'min';
   if((n===3&&t==='lab'&&l==='best')||(n===2&&t==='ms')||(n===2&&t==='rd')||(n===1&&t==='rdr'))return'max';
   if((n===2&&(t==='quiz'||t==='blurt'))||(n===1&&(t==='mock'||t==='custom')))return'bag';
